@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 28.11.2026 20:13 (Rīgas laiks)_
+_Atjaunināts 28.11.2026 21:17 (Rīgas laiks)_
 
 ## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1
 
@@ -44,9 +44,9 @@ Robots: **NJ 49% · X 24% · WPG 27%**, vārti 3.5–2.7 · bukmeikeri: NJ 62% a
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 41/100 | 2.25 | 2.41 | ⏳ gaida |
-| 2 | **WPG uzvar (ieskaitot papildlaiku)** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
-| 3 | **NJ zem 2.5** | 33/100 | 2.80 | 3.01 | ⏳ gaida |
+| 1 ★ | **NJ virs 3.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **zem 5.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
+| 3 | **WPG uzvar (ieskaitot papildlaiku)** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
 
 Savainojumi/sastāvs: NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06; WPG: vārtsargs Nico Daws (apstiprināts) +0.00
 
@@ -77,8 +77,8 @@ Robots: **CAR 58% · X 22% · OTT 20%**, vārti 3.8–2.4 · bukmeikeri: CAR 70%
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **OTT virs 2.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 ★ | **CAR -1.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 | **OTT virs 2.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
+| 2 ★ | **CAR -1.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **zem 5.5** | 42/100 | 2.24 | 2.40 | ⏳ gaida |
 
 Savainojumi/sastāvs: CAR: vārtsargs Pyotr Kochetkov (apstiprināts) +0.06; OTT: vārtsargs Samuel Ersson (gaidāms) -0.30
@@ -117,7 +117,7 @@ Robots: **DAL 44% · X 25% · UTA 31%**, vārti 3.2–2.7 · bukmeikeri: DAL 58%
 Savainojumi/sastāvs: DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05; UTA: vārtsargs Sebastian Cossa (gaidāms) +0.09
 
 ### ANA @ LA · 04:00
-Robots: **LA 43% · X 25% · ANA 32%**, vārti 3.3–3.0 · bukmeikeri: LA 56% ar papildl., kopā 6.5
+Robots: **LA 43% · X 25% · ANA 33%**, vārti 3.3–3.0 · bukmeikeri: LA 56% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
@@ -125,7 +125,7 @@ Robots: **LA 43% · X 25% · ANA 32%**, vārti 3.3–3.0 · bukmeikeri: LA 56% a
 | 2 | **LA uzvar** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
 | 3 | **virs 6.5** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
 
-Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (gaidāms) -0.04; ANA: vārtsargs Lukas Dostal (apstiprināts) -0.10
+Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (apstiprināts) -0.04; ANA: vārtsargs Lukas Dostal (apstiprināts) -0.10
 
 ### SJ @ COL · 04:00
 Robots: **COL 57% · X 22% · SJ 21%**, vārti 3.8–2.5 · bukmeikeri: COL 68% ar papildl., kopā 6.5

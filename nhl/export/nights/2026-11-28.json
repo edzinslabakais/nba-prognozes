@@ -1,7 +1,7 @@
 {
  "date": "2026-11-28",
  "min_odds": 2.1,
- "generated_at": "2026-11-28T18:13+00:00",
+ "generated_at": "2026-11-28T19:17+00:00",
  "games": [
   {
    "game_id": "401892810",
@@ -189,15 +189,26 @@
    "score": null,
    "picks": [
     {
-     "category": "kopā",
-     "bet": "virs 6.5",
-     "p_model": 0.4507,
-     "p_market": 0.406,
-     "fair_odds": 2.41,
-     "est_odds": 2.25,
-     "confidence": 41,
+     "category": "komandas vārti",
+     "bet": "NJ virs 3.5",
+     "p_model": 0.4227,
+     "p_market": 0.4409,
+     "fair_odds": 2.29,
+     "est_odds": 2.13,
+     "confidence": 44,
      "result": null,
      "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.3762,
+     "p_market": 0.4303,
+     "fair_odds": 2.38,
+     "est_odds": 2.21,
+     "confidence": 42,
+     "result": null,
+     "top": false
     },
     {
      "category": "uzvarētājs / handikaps",
@@ -207,17 +218,6 @@
      "fair_odds": 2.54,
      "est_odds": 2.36,
      "confidence": 39,
-     "result": null,
-     "top": false
-    },
-    {
-     "category": "komandas vārti",
-     "bet": "NJ zem 2.5",
-     "p_model": 0.349,
-     "p_market": 0.3274,
-     "fair_odds": 3.01,
-     "est_odds": 2.8,
-     "confidence": 33,
      "result": null,
      "top": false
     }
@@ -356,10 +356,10 @@
     {
      "category": "komandas vārti",
      "bet": "OTT virs 2.5",
-     "p_model": 0.483,
+     "p_model": 0.4885,
      "p_market": 0.4309,
-     "fair_odds": 2.27,
-     "est_odds": 2.11,
+     "fair_odds": 2.26,
+     "est_odds": 2.1,
      "confidence": 44,
      "result": null,
      "top": false
@@ -367,18 +367,18 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "CAR -1.5",
-     "p_model": 0.4238,
+     "p_model": 0.4169,
      "p_market": 0.4382,
      "fair_odds": 2.3,
      "est_odds": 2.14,
-     "confidence": 44,
+     "confidence": 43,
      "result": null,
      "top": true
     },
     {
      "category": "kopā",
      "bet": "zem 5.5",
-     "p_model": 0.3793,
+     "p_model": 0.3792,
      "p_market": 0.4251,
      "fair_odds": 2.4,
      "est_odds": 2.24,
@@ -563,12 +563,12 @@
    "home_record": "9-12-2",
    "start_utc": "2026-11-29 02:00:00+00:00",
    "riga_time": "29.11 04:00",
-   "robot_line": "LA 43% · X 25% · ANA 32%",
+   "robot_line": "LA 43% · X 25% · ANA 33%",
    "robot_total": "vārti 3.3–3.0",
    "market_line": "LA 56% ar papildl.",
    "market_total": "kopā 6.5",
    "injuries": [
-    "LA: vārtsargs Anton Forsberg (gaidāms) -0.04",
+    "LA: vārtsargs Anton Forsberg (apstiprināts) -0.04",
     "ANA: vārtsargs Lukas Dostal (apstiprināts) -0.10"
    ],
    "score": null,
@@ -576,7 +576,7 @@
     {
      "category": "komandas vārti",
      "bet": "ANA zem 2.5",
-     "p_model": 0.363,
+     "p_model": 0.3626,
      "p_market": 0.4462,
      "fair_odds": 2.33,
      "est_odds": 2.17,
@@ -587,7 +587,7 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "LA uzvar",
-     "p_model": 0.3836,
+     "p_model": 0.383,
      "p_market": 0.4405,
      "fair_odds": 2.33,
      "est_odds": 2.17,
@@ -999,6 +999,24 @@
    "score": null
   },
   {
+   "game_id": "401892813",
+   "game": "WPG@NJ",
+   "start_utc": "2026-11-29 00:00:00+00:00",
+   "riga_time": "29.11 02:00",
+   "category": "komandas vārti",
+   "bet": "WPG zem 2.5",
+   "confidence": 49,
+   "data_conf": 51,
+   "p_model": 0.4021,
+   "p_market": 0.5075,
+   "fair_odds": 2.05,
+   "est_odds": 1.91,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
    "game_id": "401892816",
    "game": "OTT@CAR",
    "start_utc": "2026-11-29 00:00:00+00:00",
@@ -1007,28 +1025,10 @@
    "bet": "CAR zem 3.5",
    "confidence": 50,
    "data_conf": 50,
-   "p_model": 0.479,
+   "p_model": 0.4833,
    "p_market": 0.5008,
    "fair_odds": 2.01,
    "est_odds": 1.87,
-   "result": null,
-   "away_short": null,
-   "home_short": null,
-   "score": null
-  },
-  {
-   "game_id": "401892813",
-   "game": "WPG@NJ",
-   "start_utc": "2026-11-29 00:00:00+00:00",
-   "riga_time": "29.11 02:00",
-   "category": "komandas vārti",
-   "bet": "WPG zem 2.5",
-   "confidence": 48,
-   "data_conf": 50,
-   "p_model": 0.4021,
-   "p_market": 0.4994,
-   "fair_odds": 2.08,
-   "est_odds": 1.94,
    "result": null,
    "away_short": null,
    "home_short": null,
@@ -1061,7 +1061,7 @@
    "bet": "ANA zem 2.5",
    "confidence": 43,
    "data_conf": 45,
-   "p_model": 0.363,
+   "p_model": 0.3626,
    "p_market": 0.4462,
    "fair_odds": 2.33,
    "est_odds": 2.17,
