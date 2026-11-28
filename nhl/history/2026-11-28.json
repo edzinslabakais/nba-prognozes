@@ -265,7 +265,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 2 - 6 VGK"
   },
   {
    "game_id": "401892810",
@@ -280,7 +281,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "MTL 2 - 6 VGK"
   },
   {
    "game_id": "401892810",
@@ -295,7 +297,8 @@
    "fair_odds": 2.58,
    "est_odds": 2.4,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "MTL 2 - 6 VGK"
   },
   {
    "game_id": "401892811",
@@ -863,7 +866,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "MTL 2 - 6 VGK"
   },
   {
    "game_id": "401892821",
@@ -1120,7 +1124,8 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 50,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 2 - 6 VGK"
   },
   {
    "game_id": "401892821",

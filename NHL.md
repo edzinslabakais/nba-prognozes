@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 28.11.2026 22:00 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 01:58 (Rīgas laiks)_
 
-## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1
+## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 2/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### MTL @ VGK · 23:00
-Robots: **VGK 39% · X 25% · MTL 36%**, vārti 3.2–3.1 · bukmeikeri: VGK 50% ar papildl., kopā 6.5
+Robots: **VGK 39% · X 25% · MTL 36%**, vārti 3.2–3.1 · bukmeikeri: VGK 50% ar papildl., kopā 6.5 · gala rezultāts: **MTL 2 - 6 VGK**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
-| 2 | **MTL zem 2.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
-| 3 | **VGK uzvar** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 41/100 | 2.26 | 2.43 | ❌ neizgāja |
+| 2 | **MTL zem 2.5** | 41/100 | 2.27 | 2.44 | ✅ izgāja |
+| 3 | **VGK uzvar** | 39/100 | 2.40 | 2.58 | ✅ izgāja |
 
 Savainojumi/sastāvs: VGK: vārtsargs Adin Hill (gaidāms) +0.06; MTL: vārtsargs Jakub Dobes (apstiprināts) -0.24
 
@@ -166,25 +166,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | TB@FLA | **FLA -1.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
-| MTL@VGK | **VGK uzvar & virs 5.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
+| MTL@VGK | **VGK uzvar & virs 5.5** | 23/100 | 4.05 | 4.36 | ✅ izgāja |
 | ANA@LA | **LA virs 4.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 30/70, vienības -4.05
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 30/71, vienības -5.05
 
-2.1+ kopā: izgāja 84/210 (40%), robots gaidīja ~84.4, vienības -15.52
+2.1+ kopā: izgāja 86/213 (40%), robots gaidīja ~85.6, vienības -13.85
 1.7+ kopā: izgāja 16/22 (73%), robots gaidīja ~11.6, vienības +6.31
-Crazy Dazy kopā: izgāja 6/22 (27%), robots gaidīja ~5.0, vienības +2.51
+Crazy Dazy kopā: izgāja 7/23 (30%), robots gaidīja ~5.3, vienības +5.56
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 84/210 | -15.52 | 30/70 | -4.05 | 16/22 | +6.31 | 6/22 | +2.51 |
+| Novembris 2026 (18.–30.11.) | 86/213 | -13.85 | 30/71 | -5.05 | 16/22 | +6.31 | 7/23 | +5.56 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 29.11. | 2/3 | 1.2 | +1.67 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
 | 26.11. | 24/42 | 17.2 | +12.88 |
 | 25.11. | 1/3 | 1.2 | -0.63 |
@@ -199,5 +200,5 @@ Crazy Dazy kopā: izgāja 6/22 (27%), robots gaidīja ~5.0, vienības +2.51
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 15 | 33% | 32% |
-| 35-39 | 55 | 38% | 38% |
-| 40-44 | 140 | 41% | 42% |
+| 35-39 | 56 | 39% | 38% |
+| 40-44 | 142 | 42% | 42% |
