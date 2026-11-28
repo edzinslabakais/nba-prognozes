@@ -1,18 +1,18 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 28.11.2026 21:17 (Rīgas laiks)_
+_Atjaunināts 28.11.2026 22:00 (Rīgas laiks)_
 
 ## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### MTL @ VGK · 23:00
-Robots: **VGK 39% · X 25% · MTL 36%**, vārti 3.1–3.0 · bukmeikeri: VGK 50% ar papildl., kopā 6.5
+Robots: **VGK 39% · X 25% · MTL 36%**, vārti 3.2–3.1 · bukmeikeri: VGK 50% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 2 | **MTL zem 2.5** | 42/100 | 2.24 | 2.40 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
+| 2 | **MTL zem 2.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
 | 3 | **VGK uzvar** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
 
 Savainojumi/sastāvs: VGK: vārtsargs Adin Hill (gaidāms) +0.06; MTL: vārtsargs Jakub Dobes (apstiprināts) -0.24
@@ -166,8 +166,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | TB@FLA | **FLA -1.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
+| MTL@VGK | **VGK uzvar & virs 5.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
 | ANA@LA | **LA virs 4.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
-| EDM@SEA | **EDM uzvar & virs 6.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
 
 ## Statistika
 

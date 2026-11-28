@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 28.11.2026 21:17 (Rīgas laiks)_
+_Atjaunināts 28.11.2026 21:59 (Rīgas laiks)_
 
 ## Nakts uz 29.11. — 5 spēles, koef. ≥ 2.1
 
@@ -29,24 +29,24 @@ Robots: **CHA -6.5**, kopā 212.5 · bukmeikeri: CHA -6.5, kopā 212.5
 Savainojumi/sastāvs: BKN: Moritz Wagner (Out) -0.9; BKN: Nolan Traore (Out) -0.7
 
 ### OKC @ MIL · 03:00
-Robots: **OKC -12.5**, kopā 228.5 · bukmeikeri: OKC -12.5, kopā 228.5
+Robots: **OKC -13.5**, kopā 224.5 · bukmeikeri: OKC -13.5, kopā 224.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **OKC -14.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **zem 224.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIL virs 109.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **OKC -15.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **OKC zem 116.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: OKC: Aday Mara (Out) -0.9
+Savainojumi/sastāvs: MIL: Tyler Herro (Out) -2.1; MIL: Jaime Jaquez Jr. (Out) -1.3; MIL: Kyle Kuzma (Out) -0.8; OKC: Aday Mara (Out) -0.9
 
 ### IND @ CHI · 03:00
-Robots: **CHI -1.5**, kopā 231.5 · bukmeikeri: CHI -1.5, kopā 231.5
+Robots: **IND -1.5**, kopā 231.5 · bukmeikeri: IND -1.5, kopā 231.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **IND -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **IND virs 116.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 2 | **CHI -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **CHI virs 116.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.8; CHI: Josh Giddey (Day-To-Day) -0.5; IND: Quenton Jackson (Out) -0.9
 
@@ -67,7 +67,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| IND@CHI | **IND virs 113.5** | 54/100 | 1.74 | ⏳ gaida |
+| IND@CHI | **CHI virs 113.5** | 54/100 | 1.74 | ⏳ gaida |
 | ORL@WSH | **ORL virs 109.5** | 53/100 | 1.74 | ⏳ gaida |
 | BKN@CHA | **BKN zem 103.5** | 53/100 | 1.75 | ⏳ gaida |
 
@@ -77,7 +77,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| IND@CHI | **CHI virs 124.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| IND@CHI | **CHI uzvar & virs 231.5** | 21/100 | 4.33 | 4.66 | ⏳ gaida |
 | BKN@CHA | **CHA -16.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
 | PHI@HOU | **HOU zem 107.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
 
