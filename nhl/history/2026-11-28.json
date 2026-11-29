@@ -649,7 +649,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 2 - 1 PHI"
   },
   {
    "game_id": "401892818",
@@ -664,7 +665,8 @@
    "fair_odds": 2.56,
    "est_odds": 2.38,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 2 - 1 PHI"
   },
   {
    "game_id": "401892818",
@@ -679,7 +681,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 1 PHI"
   },
   {
    "game_id": "401892819",
@@ -694,7 +697,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 4 - 7 DAL"
   },
   {
    "game_id": "401892819",
@@ -709,7 +713,8 @@
    "fair_odds": 2.53,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 4 - 7 DAL"
   },
   {
    "game_id": "401892819",
@@ -724,7 +729,8 @@
    "fair_odds": 2.78,
    "est_odds": 2.58,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 4 - 7 DAL"
   },
   {
    "game_id": "401892821",
@@ -954,7 +960,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 1 PHI"
   }
  ],
  "safe_all": [
@@ -1006,7 +1013,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 1 PHI"
   },
   {
    "game_id": "401892819",
@@ -1022,7 +1030,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 4 - 7 DAL"
   },
   {
    "game_id": "401892812",

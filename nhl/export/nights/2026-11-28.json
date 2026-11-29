@@ -485,7 +485,7 @@
     "PHI: vārtsargs Joseph Woll (apstiprināts) +0.00",
     "NYI: vārtsargs Ilya Sorokin (apstiprināts) +0.07"
    ],
-   "score": null,
+   "score": "NYI 2 - 1 PHI",
    "picks": [
     {
      "category": "komandas vārti",
@@ -495,8 +495,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NYI 2 - 1 PHI",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.56,
      "est_odds": 2.38,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NYI 2 - 1 PHI",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.57,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NYI 2 - 1 PHI",
      "top": false
     }
    ]
@@ -543,7 +543,7 @@
     "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05",
     "UTA: vārtsargs Sebastian Cossa (gaidāms) +0.09"
    ],
-   "score": null,
+   "score": "UTA 4 - 7 DAL",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -553,8 +553,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 4 - 7 DAL",
      "top": true
     },
     {
@@ -565,8 +565,8 @@
      "fair_odds": 2.53,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 4 - 7 DAL",
      "top": false
     },
     {
@@ -577,8 +577,8 @@
      "fair_odds": 2.78,
      "est_odds": 2.58,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 4 - 7 DAL",
      "top": false
     }
    ]
@@ -760,11 +760,11 @@
  ],
  "summary": {
   "picks": 39,
-  "settled": 24,
-  "hits": 9,
+  "settled": 30,
+  "hits": 12,
   "pushes": 0,
-  "expected_hits": 9.7,
-  "profit_units": -3.61
+  "expected_hits": 12.07,
+  "profit_units": -2.46
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -815,11 +815,11 @@
  },
  "top_summary": {
   "picks": 13,
-  "settled": 8,
-  "hits": 2,
+  "settled": 10,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 3.41,
-  "profit_units": -3.7
+  "expected_hits": 4.27,
+  "profit_units": -3.51
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -862,17 +862,17 @@
    "p_model": 0.5167,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 1 PHI"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.09,
-  "profit_units": -0.28
+  "expected_hits": 1.62,
+  "profit_units": -1.28
  },
  "safe_all": [
   {
@@ -924,10 +924,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NYI 2 - 1 PHI"
   },
   {
    "game_id": "401892819",
@@ -942,10 +942,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTA 4 - 7 DAL"
   },
   {
    "game_id": "401892812",
@@ -1112,10 +1112,10 @@
  ],
  "safe_all_summary": {
   "picks": 13,
-  "settled": 8,
-  "hits": 5,
+  "settled": 10,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 4.13,
-  "profit_units": 1.09
+  "expected_hits": 5.2,
+  "profit_units": 0.83
  }
 }

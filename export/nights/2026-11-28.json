@@ -138,7 +138,7 @@
     "MIL: Kyle Kuzma (Out) -0.8",
     "OKC: Aday Mara (Out) -0.9"
    ],
-   "score": null,
+   "score": "OKC 111 - 119 MIL",
    "picks": [
     {
      "category": "starpība",
@@ -148,8 +148,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 111 - 119 MIL",
      "top": true
     },
     {
@@ -160,8 +160,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 111 - 119 MIL",
      "top": false
     },
     {
@@ -172,8 +172,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "OKC 111 - 119 MIL",
      "top": false
     }
    ]
@@ -197,7 +197,7 @@
     "CHI: Josh Giddey (Day-To-Day) -0.5",
     "IND: Quenton Jackson (Out) -0.9"
    ],
-   "score": null,
+   "score": "IND 107 - 108 CHI",
    "picks": [
     {
      "category": "kopā",
@@ -207,8 +207,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 107 - 108 CHI",
      "top": true
     },
     {
@@ -219,8 +219,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 107 - 108 CHI",
      "top": false
     },
     {
@@ -231,8 +231,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 107 - 108 CHI",
      "top": false
     }
    ]
@@ -257,7 +257,7 @@
     "PHI: Joel Embiid (Out) -1.4",
     "PHI: Jaylen Brown (Out) -1.4"
    ],
-   "score": null,
+   "score": "PHI 93 - 131 HOU",
    "picks": [
     {
      "category": "starpība",
@@ -267,8 +267,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHI 93 - 131 HOU",
      "top": true
     },
     {
@@ -279,8 +279,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHI 93 - 131 HOU",
      "top": false
     },
     {
@@ -291,8 +291,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHI 93 - 131 HOU",
      "top": false
     }
    ]
@@ -300,11 +300,11 @@
  ],
  "summary": {
   "picks": 15,
-  "settled": 6,
-  "hits": 3,
+  "settled": 15,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 2.6,
-  "profit_units": 0.43
+  "expected_hits": 6.51,
+  "profit_units": -0.01
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -317,8 +317,8 @@
    "confidence": 21,
    "fair_odds": 4.66,
    "est_odds": 4.33,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "IND 107 - 108 CHI"
   },
   {
    "game_id": "401910047",
@@ -341,25 +341,25 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.05,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PHI 93 - 131 HOU"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.67,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 5,
-  "settled": 2,
-  "hits": 1,
+  "settled": 5,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.87,
-  "profit_units": 0.14
+  "expected_hits": 2.18,
+  "profit_units": -0.73
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -374,8 +374,8 @@
    "p_model": 0.7262,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "IND 107 - 108 CHI"
   },
   {
    "game_id": "401910046",
@@ -408,11 +408,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 1.6,
+  "profit_units": -1.26
  },
  "safe_all": [
   {
@@ -428,10 +428,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 107 - 108 CHI"
   },
   {
    "game_id": "401910046",
@@ -482,10 +482,10 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 93 - 131 HOU"
   },
   {
    "game_id": "401910049",
@@ -500,18 +500,18 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "OKC 111 - 119 MIL"
   }
  ],
  "safe_all_summary": {
   "picks": 5,
-  "settled": 2,
-  "hits": 1,
+  "settled": 5,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 2.66,
+  "profit_units": -1.51
  }
 }

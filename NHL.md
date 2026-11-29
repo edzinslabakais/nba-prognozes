@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 29.11.2026 05:03 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 06:00 (Rīgas laiks)_
 
-## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 9/24
+## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 12/30
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -95,24 +95,24 @@ Robots: **STL 37% · X 24% · WSH 39%**, vārti 3.4–3.5 · bukmeikeri: WSH 52%
 Savainojumi/sastāvs: STL: vārtsargs Jordan Binnington (apstiprināts) -0.41; WSH: vārtsargs Charlie Lindgren (gaidāms) -0.05
 
 ### NYI @ PHI · 02:30
-Robots: **PHI 35% · X 26% · NYI 39%**, vārti 2.9–3.0 · bukmeikeri: NYI 52% ar papildl., kopā 5.5
+Robots: **PHI 35% · X 26% · NYI 39%**, vārti 2.9–3.0 · bukmeikeri: NYI 52% ar papildl., kopā 5.5 · gala rezultāts: **NYI 2 - 1 PHI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NYI zem 2.5** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
-| 2 | **NYI uzvar** | 39/100 | 2.38 | 2.56 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.57 | 2.76 | ⏳ gaida |
+| 1 ★ | **NYI zem 2.5** | 42/100 | 2.19 | 2.35 | ✅ izgāja |
+| 2 | **NYI uzvar** | 39/100 | 2.38 | 2.56 | ✅ izgāja |
+| 3 | **virs 6.5** | 36/100 | 2.57 | 2.76 | ❌ neizgāja |
 
 Savainojumi/sastāvs: PHI: vārtsargs Joseph Woll (apstiprināts) +0.00; NYI: vārtsargs Ilya Sorokin (apstiprināts) +0.07
 
 ### UTA @ DAL · 03:00
-Robots: **DAL 44% · X 25% · UTA 31%**, vārti 3.2–2.7 · bukmeikeri: DAL 58% ar papildl., kopā 5.5
+Robots: **DAL 44% · X 25% · UTA 31%**, vārti 3.2–2.7 · bukmeikeri: DAL 58% ar papildl., kopā 5.5 · gala rezultāts: **UTA 4 - 7 DAL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **UTA uzvar (ieskaitot papildlaiku)** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DAL zem 2.5** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.58 | 2.78 | ⏳ gaida |
+| 1 ★ | **UTA uzvar (ieskaitot papildlaiku)** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **DAL zem 2.5** | 40/100 | 2.35 | 2.53 | ❌ neizgāja |
+| 3 | **virs 6.5** | 36/100 | 2.58 | 2.78 | ✅ izgāja |
 
 Savainojumi/sastāvs: DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05; UTA: vārtsargs Sebastian Cossa (gaidāms) +0.09
 
@@ -157,7 +157,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | WSH@STL | **WSH zem 3.5** | 56/100 | 1.70 | ❌ neizgāja |
 | TOR@PIT | **PIT uzvar (ieskaitot papildlaiku)** | 55/100 | 1.72 | ✅ izgāja |
-| NYI@PHI | **virs 5.5** | 54/100 | 1.73 | ⏳ gaida |
+| NYI@PHI | **virs 5.5** | 54/100 | 1.73 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -171,21 +171,21 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 32/78, vienības -7.75
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 33/80, vienības -7.56
 
-2.1+ kopā: izgāja 93/234 (40%), robots gaidīja ~94.1, vienības -19.13
-1.7+ kopā: izgāja 17/24 (71%), robots gaidīja ~12.7, vienības +6.03
+2.1+ kopā: izgāja 96/240 (40%), robots gaidīja ~96.5, vienības -17.98
+1.7+ kopā: izgāja 17/25 (68%), robots gaidīja ~13.2, vienības +5.03
 Crazy Dazy kopā: izgāja 7/24 (29%), robots gaidīja ~5.5, vienības +4.56
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 93/234 | -19.13 | 32/78 | -7.75 | 17/24 | +6.03 | 7/24 | +4.56 |
+| Novembris 2026 (18.–30.11.) | 96/240 | -17.98 | 33/80 | -7.56 | 17/25 | +5.03 | 7/24 | +4.56 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.11. | 9/24 | 9.7 | -3.61 |
+| 29.11. | 12/30 | 12.1 | -2.46 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
 | 26.11. | 24/42 | 17.2 | +12.88 |
 | 25.11. | 1/3 | 1.2 | -0.63 |
@@ -200,5 +200,5 @@ Crazy Dazy kopā: izgāja 7/24 (29%), robots gaidīja ~5.5, vienības +4.56
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 15 | 33% | 32% |
-| 35-39 | 66 | 36% | 38% |
-| 40-44 | 153 | 42% | 42% |
+| 35-39 | 69 | 38% | 38% |
+| 40-44 | 156 | 42% | 42% |
