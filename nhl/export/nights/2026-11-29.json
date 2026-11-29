@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "min_odds": 2.1,
- "generated_at": "2026-11-29T19:28+00:00",
+ "generated_at": "2026-11-29T20:02+00:00",
  "games": [
   {
    "game_id": "401892824",
@@ -37,7 +37,7 @@
     {
      "category": "komandas vārti",
      "bet": "BOS virs 4.5",
-     "p_model": 0.318,
+     "p_model": 0.3191,
      "p_market": 0.35,
      "fair_odds": 2.91,
      "est_odds": 2.71,
@@ -48,9 +48,9 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "BOS -2.5",
-     "p_model": 0.2807,
+     "p_model": 0.2823,
      "p_market": 0.3263,
-     "fair_odds": 3.16,
+     "fair_odds": 3.15,
      "est_odds": 2.93,
      "confidence": 32,
      "result": null,
@@ -108,7 +108,7 @@
    "bet": "BOS virs 3.5",
    "confidence": 54,
    "data_conf": 54,
-   "p_model": 0.5121,
+   "p_model": 0.5132,
    "fair_odds": 1.86,
    "est_odds": 1.73,
    "result": null,
@@ -133,7 +133,7 @@
    "bet": "BOS virs 3.5",
    "confidence": 54,
    "data_conf": 54,
-   "p_model": 0.5121,
+   "p_model": 0.5132,
    "p_market": 0.5443,
    "fair_odds": 1.86,
    "est_odds": 1.73,

@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 29.11.2026 21:28 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 22:02 (Rīgas laiks)_
 
 ## Nakts uz 30.11. — 1 spēles, koef. ≥ 2.1
 
@@ -13,7 +13,7 @@ Robots: **BOS 61% · X 21% · VAN 19%**, vārti 4.0–2.4 · bukmeikeri: BOS 72%
 |---|---|---|---|---|---|
 | 1 ★ | **virs 6.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
 | 2 | **BOS virs 4.5** | 34/100 | 2.71 | 2.91 | ⏳ gaida |
-| 3 | **BOS -2.5** | 32/100 | 2.93 | 3.16 | ⏳ gaida |
+| 3 | **BOS -2.5** | 32/100 | 2.93 | 3.15 | ⏳ gaida |
 
 Savainojumi/sastāvs: BOS: vārtsargs Michael DiPietro (apstiprināts) +0.07; VAN: vārtsargs Leevi Merilainen (gaidāms) +0.02
 

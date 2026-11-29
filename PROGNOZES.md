@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 29.11.2026 21:28 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 22:02 (Rīgas laiks)_
 
 ## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1
 
@@ -18,24 +18,24 @@ Robots: **CLE -1.5**, kopā 241.5 · bukmeikeri: CLE -1.5, kopā 241.5
 Savainojumi/sastāvs: CLE: Evan Mobley (Out) -0.6
 
 ### LAL @ MEM · 23:00
-Robots: **LAL -4.5**, kopā 230.5 · bukmeikeri: LAL -4.5, kopā 230.5
+Robots: **LAL -4.5**, kopā 229.5 · bukmeikeri: LAL -4.5, kopā 229.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **LAL -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **MEM virs 114.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **LAL zem 114.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: MEM: Cameron Boozer (Out) -1.1; MEM: Zach Edey (Out) -0.7; MEM: Ty Jerome (spēlēja 6/10 pēdējās) +1.0; LAL: Luka Doncic (spēlēja 9/10 pēdējās) +0.4; LAL: Austin Reaves (spēlēja 4/10 pēdējās) +1.3
 
 ### BOS @ SA · 23:00
-Robots: **SA -4.5**, kopā 214.5 · bukmeikeri: SA -4.5, kopā 214.5
+Robots: **SA -3.5**, kopā 214.5 · bukmeikeri: SA -3.5, kopā 214.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 210.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **SA -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **BOS virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **SA -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **SA zem 106.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: SA: Victor Wembanyama (spēlēja 9/10 pēdējās) +0.5; SA: Dylan Harper (spēlēja 6/10 pēdējās) +0.8; BOS: Mike Conley (spēlēja 3/10 pēdējās) +0.5
 
@@ -51,13 +51,13 @@ Robots: **PHX -4.5**, kopā 221.5 · bukmeikeri: PHX -4.5, kopā 221.5
 Savainojumi/sastāvs: UTAH: Jusuf Nurkic (spēlēja 1/10 pēdējās) +0.5
 
 ### ORL @ DET · 01:00
-Robots: **DET -4.5**, kopā 205.5 · bukmeikeri: DET -4.5, kopā 205.5
+Robots: **DET -4.5**, kopā 206.5 · bukmeikeri: DET -4.5, kopā 206.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 207.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 202.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **DET -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **DET zem 102.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **ORL virs 102.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: DET: Cade Cunningham (Out) -1.9; DET: Duncan Robinson (Out) -0.6; DET: Isaiah Joe (spēlēja 5/10 pēdējās) +0.5
 
@@ -106,15 +106,15 @@ Robots: **GS -2.5**, kopā 215.5 · bukmeikeri: GS -2.5, kopā 215.5
 Savainojumi/sastāvs: GS: Stephen Curry (Out) -1.0; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.5
 
 ### MIN @ SAC · 04:00
-Robots: **MIN -8.5**, kopā 220.5 · bukmeikeri: MIN -8.5, kopā 220.5
+Robots: **MIN -9.5**, kopā 219.5 · bukmeikeri: MIN -9.5, kopā 219.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **MIN -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SAC virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **MIN -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **SAC virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIN: LaMelo Ball (Out) -1.3
+Savainojumi/sastāvs: SAC: Zach LaVine (Out) -1.4; MIN: LaMelo Ball (Out) -1.3
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -132,9 +132,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
+| MIN@SAC | **MIN 21+** | 22/100 | 4.27 | 4.59 | ⏳ gaida |
+| BOS@SA | **SA -13.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
 | MIA@CLE | **MIA -8.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
-| ORL@DET | **ORL zem 91.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| MIN@SAC | **MIN virs 122.5** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
 
 ## Statistika
 
