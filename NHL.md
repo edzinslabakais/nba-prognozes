@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 29.11.2026 07:40 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 08:02 (Rīgas laiks)_
 
-## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 17/36
+## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 18/39
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -139,13 +139,13 @@ Robots: **COL 57% · X 22% · SJ 21%**, vārti 3.8–2.5 · bukmeikeri: COL 68% 
 Savainojumi/sastāvs: COL: vārtsargs Scott Wedgewood (gaidāms) -0.17; SJ: vārtsargs Alex Nedeljkovic (gaidāms) -0.02
 
 ### EDM @ SEA · 05:00
-Robots: **SEA 28% · X 24% · EDM 48%**, vārti 2.8–3.5 · bukmeikeri: EDM 60% ar papildl., kopā 6.5
+Robots: **SEA 28% · X 24% · EDM 48%**, vārti 2.8–3.5 · bukmeikeri: EDM 60% ar papildl., kopā 6.5 · gala rezultāts: **EDM 2 - 2 SEA (pamatlaikā; papildlaikā 3 - 2)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
-| 2 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
-| 3 | **EDM zem 2.5** | 33/100 | 2.81 | 3.03 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 43/100 | 2.18 | 2.34 | ❌ neizgāja |
+| 2 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.30 | 2.47 | ❌ neizgāja |
+| 3 | **EDM zem 2.5** | 33/100 | 2.81 | 3.03 | ✅ izgāja |
 
 Savainojumi/sastāvs: SEA: vārtsargs Joey Daccord (gaidāms) -0.05; EDM: vārtsargs Devon Levi (gaidāms) -0.07
 
@@ -171,9 +171,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/82, vienības -7.41
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/83, vienības -8.41
 
-2.1+ kopā: izgāja 101/246 (41%), robots gaidīja ~98.9, vienības -12.30
+2.1+ kopā: izgāja 102/249 (41%), robots gaidīja ~100.1, vienības -12.49
 1.7+ kopā: izgāja 17/25 (68%), robots gaidīja ~13.2, vienības +5.03
 Crazy Dazy kopā: izgāja 8/25 (32%), robots gaidīja ~5.7, vienības +7.62
 
@@ -181,11 +181,11 @@ Crazy Dazy kopā: izgāja 8/25 (32%), robots gaidīja ~5.7, vienības +7.62
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 101/246 | -12.30 | 34/82 | -7.41 | 17/25 | +5.03 | 8/25 | +7.62 |
+| Novembris 2026 (18.–30.11.) | 102/249 | -12.49 | 34/83 | -8.41 | 17/25 | +5.03 | 8/25 | +7.62 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.11. | 17/36 | 14.5 | +3.22 |
+| 29.11. | 18/39 | 15.7 | +3.03 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
 | 26.11. | 24/42 | 17.2 | +12.88 |
 | 25.11. | 1/3 | 1.2 | -0.63 |
@@ -199,6 +199,6 @@ Crazy Dazy kopā: izgāja 8/25 (32%), robots gaidīja ~5.7, vienības +7.62
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 16 | 38% | 32% |
+| 0-34 | 17 | 41% | 32% |
 | 35-39 | 69 | 38% | 38% |
-| 40-44 | 161 | 43% | 42% |
+| 40-44 | 163 | 42% | 42% |

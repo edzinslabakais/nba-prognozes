@@ -841,7 +841,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 2 - 2 SEA (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892822",
@@ -856,7 +857,8 @@
    "fair_odds": 2.47,
    "est_odds": 2.3,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 2 - 2 SEA (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892822",
@@ -871,7 +873,8 @@
    "fair_odds": 3.03,
    "est_odds": 2.81,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 2 - 2 SEA (pamatlaikā; papildlaikā 3 - 2)"
   }
  ],
  "crazy": [
@@ -1105,7 +1108,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 2 - 2 SEA (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892811",
