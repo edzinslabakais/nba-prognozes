@@ -745,7 +745,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 4 - 5 LA"
   },
   {
    "game_id": "401892821",
@@ -760,7 +761,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ANA 4 - 5 LA"
   },
   {
    "game_id": "401892821",
@@ -775,7 +777,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ANA 4 - 5 LA"
   },
   {
    "game_id": "401892820",
@@ -790,7 +793,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 6 COL"
   },
   {
    "game_id": "401892820",
@@ -805,7 +809,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 6 COL"
   },
   {
    "game_id": "401892820",
@@ -820,7 +825,8 @@
    "fair_odds": 3.18,
    "est_odds": 2.96,
    "confidence": 31,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 6 COL"
   },
   {
    "game_id": "401892822",
@@ -908,7 +914,8 @@
    "fair_odds": 4.37,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "ANA 4 - 5 LA"
   }
  ],
  "safe": [
@@ -1081,7 +1088,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 COL"
   },
   {
    "game_id": "401892822",
@@ -1181,7 +1189,8 @@
    "est_odds": 2.17,
    "confidence": 43,
    "data_conf": 45,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 4 - 5 LA"
   }
  ]
 }

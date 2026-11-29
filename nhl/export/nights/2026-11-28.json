@@ -601,7 +601,7 @@
     "LA: vārtsargs Anton Forsberg (apstiprināts) -0.04",
     "ANA: vārtsargs Lukas Dostal (apstiprināts) -0.10"
    ],
-   "score": null,
+   "score": "ANA 4 - 5 LA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -611,8 +611,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ANA 4 - 5 LA",
      "top": true
     },
     {
@@ -623,8 +623,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ANA 4 - 5 LA",
      "top": false
     },
     {
@@ -635,8 +635,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ANA 4 - 5 LA",
      "top": false
     }
    ]
@@ -659,7 +659,7 @@
     "COL: vārtsargs Scott Wedgewood (gaidāms) -0.17",
     "SJ: vārtsargs Alex Nedeljkovic (gaidāms) -0.02"
    ],
-   "score": null,
+   "score": "SJ 3 - 6 COL",
    "picks": [
     {
      "category": "kopā",
@@ -669,8 +669,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 3 - 6 COL",
      "top": true
     },
     {
@@ -681,8 +681,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 3 - 6 COL",
      "top": false
     },
     {
@@ -693,8 +693,8 @@
      "fair_odds": 3.18,
      "est_odds": 2.96,
      "confidence": 31,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 3 - 6 COL",
      "top": false
     }
    ]
@@ -760,11 +760,11 @@
  ],
  "summary": {
   "picks": 39,
-  "settled": 30,
-  "hits": 12,
+  "settled": 36,
+  "hits": 17,
   "pushes": 0,
-  "expected_hits": 12.07,
-  "profit_units": -2.46
+  "expected_hits": 14.52,
+  "profit_units": 3.22
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -801,25 +801,25 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "ANA 4 - 5 LA"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": 2.05
+  "expected_hits": 0.69,
+  "profit_units": 5.11
  },
  "top_summary": {
   "picks": 13,
-  "settled": 10,
-  "hits": 3,
+  "settled": 12,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 4.27,
-  "profit_units": -3.51
+  "expected_hits": 5.13,
+  "profit_units": -3.36
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -996,10 +996,10 @@
    "p_market": 0.5343,
    "fair_odds": 1.9,
    "est_odds": 1.76,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 3 - 6 COL"
   },
   {
    "game_id": "401892822",
@@ -1104,18 +1104,18 @@
    "p_market": 0.4462,
    "fair_odds": 2.33,
    "est_odds": 2.17,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "ANA 4 - 5 LA"
   }
  ],
  "safe_all_summary": {
   "picks": 13,
-  "settled": 10,
+  "settled": 12,
   "hits": 6,
   "pushes": 0,
-  "expected_hits": 5.2,
-  "profit_units": 0.83
+  "expected_hits": 6.16,
+  "profit_units": -1.17
  }
 }

@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 29.11.2026 06:00 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 07:05 (Rīgas laiks)_
 
-## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 12/30
+## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 17/36
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -117,24 +117,24 @@ Robots: **DAL 44% · X 25% · UTA 31%**, vārti 3.2–2.7 · bukmeikeri: DAL 58%
 Savainojumi/sastāvs: DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05; UTA: vārtsargs Sebastian Cossa (gaidāms) +0.09
 
 ### ANA @ LA · 04:00
-Robots: **LA 43% · X 25% · ANA 33%**, vārti 3.3–3.0 · bukmeikeri: LA 56% ar papildl., kopā 6.5
+Robots: **LA 43% · X 25% · ANA 33%**, vārti 3.3–3.0 · bukmeikeri: LA 56% ar papildl., kopā 6.5 · gala rezultāts: **ANA 4 - 5 LA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **ANA zem 2.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **LA uzvar** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 3 | **virs 6.5** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
+| 1 ★ | **ANA zem 2.5** | 43/100 | 2.17 | 2.33 | ❌ neizgāja |
+| 2 | **LA uzvar** | 43/100 | 2.17 | 2.33 | ✅ izgāja |
+| 3 | **virs 6.5** | 43/100 | 2.19 | 2.35 | ✅ izgāja |
 
 Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (apstiprināts) -0.04; ANA: vārtsargs Lukas Dostal (apstiprināts) -0.10
 
 ### SJ @ COL · 04:00
-Robots: **COL 57% · X 22% · SJ 21%**, vārti 3.8–2.5 · bukmeikeri: COL 68% ar papildl., kopā 6.5
+Robots: **COL 57% · X 22% · SJ 21%**, vārti 3.8–2.5 · bukmeikeri: COL 68% ar papildl., kopā 6.5 · gala rezultāts: **SJ 3 - 6 COL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 2 | **COL -1.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 3 | **COL virs 4.5** | 31/100 | 2.96 | 3.18 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 2 | **COL -1.5** | 42/100 | 2.21 | 2.38 | ✅ izgāja |
+| 3 | **COL virs 4.5** | 31/100 | 2.96 | 3.18 | ✅ izgāja |
 
 Savainojumi/sastāvs: COL: vārtsargs Scott Wedgewood (gaidāms) -0.17; SJ: vārtsargs Alex Nedeljkovic (gaidāms) -0.02
 
@@ -167,25 +167,25 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | TB@FLA | **FLA -1.5** | 23/100 | 4.05 | 4.36 | ❌ neizgāja |
 | MTL@VGK | **VGK uzvar & virs 5.5** | 23/100 | 4.05 | 4.36 | ✅ izgāja |
-| ANA@LA | **LA virs 4.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
+| ANA@LA | **LA virs 4.5** | 23/100 | 4.06 | 4.37 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 33/80, vienības -7.56
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/82, vienības -7.41
 
-2.1+ kopā: izgāja 96/240 (40%), robots gaidīja ~96.5, vienības -17.98
+2.1+ kopā: izgāja 101/246 (41%), robots gaidīja ~98.9, vienības -12.30
 1.7+ kopā: izgāja 17/25 (68%), robots gaidīja ~13.2, vienības +5.03
-Crazy Dazy kopā: izgāja 7/24 (29%), robots gaidīja ~5.5, vienības +4.56
+Crazy Dazy kopā: izgāja 8/25 (32%), robots gaidīja ~5.7, vienības +7.62
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 96/240 | -17.98 | 33/80 | -7.56 | 17/25 | +5.03 | 7/24 | +4.56 |
+| Novembris 2026 (18.–30.11.) | 101/246 | -12.30 | 34/82 | -7.41 | 17/25 | +5.03 | 8/25 | +7.62 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.11. | 12/30 | 12.1 | -2.46 |
+| 29.11. | 17/36 | 14.5 | +3.22 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
 | 26.11. | 24/42 | 17.2 | +12.88 |
 | 25.11. | 1/3 | 1.2 | -0.63 |
@@ -199,6 +199,6 @@ Crazy Dazy kopā: izgāja 7/24 (29%), robots gaidīja ~5.5, vienības +4.56
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 15 | 33% | 32% |
+| 0-34 | 16 | 38% | 32% |
 | 35-39 | 69 | 38% | 38% |
-| 40-44 | 156 | 42% | 42% |
+| 40-44 | 161 | 43% | 42% |
