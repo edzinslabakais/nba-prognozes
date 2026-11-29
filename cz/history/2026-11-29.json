@@ -130,7 +130,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "TRI 0 - 3 MBL"
   },
   {
    "game_id": "2928421",
@@ -145,7 +146,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "TRI 0 - 3 MBL"
   },
   {
    "game_id": "2928421",
@@ -160,7 +162,8 @@
    "fair_odds": 3.3,
    "est_odds": 3.07,
    "confidence": 30,
-   "result": null
+   "result": "izgāja",
+   "score": "TRI 0 - 3 MBL"
   },
   {
    "game_id": "2928419",
@@ -175,7 +178,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PCE 3 - 1 LIB"
   },
   {
    "game_id": "2928419",
@@ -190,7 +194,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PCE 3 - 1 LIB"
   },
   {
    "game_id": "2928419",
@@ -205,7 +210,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.3,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "PCE 3 - 1 LIB"
   },
   {
    "game_id": "2928416",
@@ -220,7 +226,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLO 1 - 0 KVA"
   },
   {
    "game_id": "2928416",
@@ -235,7 +242,8 @@
    "fair_odds": 2.83,
    "est_odds": 2.63,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "OLO 1 - 0 KVA"
   },
   {
    "game_id": "2928416",
@@ -250,7 +258,8 @@
    "fair_odds": 3.59,
    "est_odds": 3.34,
    "confidence": 28,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLO 1 - 0 KVA"
   },
   {
    "game_id": "2928418",
@@ -265,7 +274,8 @@
    "fair_odds": 2.49,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIT 0 - 2 CEB"
   },
   {
    "game_id": "2928418",
@@ -280,7 +290,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "VIT 0 - 2 CEB"
   },
   {
    "game_id": "2928418",
@@ -295,7 +306,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "VIT 0 - 2 CEB"
   },
   {
    "game_id": "2928420",
@@ -310,7 +322,8 @@
    "fair_odds": 2.47,
    "est_odds": 2.3,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "LIT 0 - 1 MHK"
   },
   {
    "game_id": "2928420",
@@ -325,7 +338,8 @@
    "fair_odds": 2.79,
    "est_odds": 2.59,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "LIT 0 - 1 MHK"
   },
   {
    "game_id": "2928420",
@@ -340,7 +354,8 @@
    "fair_odds": 2.84,
    "est_odds": 2.64,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "LIT 0 - 1 MHK"
   },
   {
    "game_id": "2928417",
@@ -355,7 +370,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PLZ 2 - 0 SPA"
   },
   {
    "game_id": "2928417",
@@ -370,7 +386,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PLZ 2 - 0 SPA"
   },
   {
    "game_id": "2928417",
@@ -385,7 +402,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "PLZ 2 - 0 SPA"
   },
   {
    "game_id": "2928422",
@@ -458,7 +476,8 @@
    "fair_odds": 4.38,
    "est_odds": 4.07,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "LIT 0 - 1 MHK"
   },
   {
    "game_id": "2928418",
@@ -471,7 +490,8 @@
    "fair_odds": 4.4,
    "est_odds": 4.09,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIT 0 - 2 CEB"
   }
  ],
  "safe": [
@@ -489,7 +509,8 @@
    "est_odds": 1.71,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "TRI 0 - 3 MBL"
   },
   {
    "game_id": "2928419",
@@ -505,7 +526,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "PCE 3 - 1 LIB"
   },
   {
    "game_id": "2928418",
@@ -521,7 +543,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "VIT 0 - 2 CEB"
   }
  ],
  "safe_all": [
@@ -539,9 +562,10 @@
    "est_odds": 1.71,
    "confidence": 55,
    "data_conf": 55,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Třinec",
-   "home_short": "Ml. Boleslav"
+   "home_short": "Ml. Boleslav",
+   "score": "TRI 0 - 3 MBL"
   },
   {
    "game_id": "2928419",
@@ -557,9 +581,10 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Pardubice",
-   "home_short": "Liberec"
+   "home_short": "Liberec",
+   "score": "PCE 3 - 1 LIB"
   },
   {
    "game_id": "2928418",
@@ -575,9 +600,10 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Vítkovice",
-   "home_short": "Č. Budějovice"
+   "home_short": "Č. Budějovice",
+   "score": "VIT 0 - 2 CEB"
   },
   {
    "game_id": "2928422",
@@ -611,9 +637,10 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Olomouc",
-   "home_short": "Karlovy Vary"
+   "home_short": "Karlovy Vary",
+   "score": "OLO 1 - 0 KVA"
   },
   {
    "game_id": "2928420",
@@ -629,9 +656,10 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Litvínov",
-   "home_short": "Hr. Králové"
+   "home_short": "Hr. Králové",
+   "score": "LIT 0 - 1 MHK"
   },
   {
    "game_id": "2928417",
@@ -647,9 +675,10 @@
    "est_odds": 2.17,
    "confidence": 43,
    "data_conf": 43,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Plzeň",
-   "home_short": "Sparta"
+   "home_short": "Sparta",
+   "score": "PLZ 2 - 0 SPA"
   }
  ]
 }
