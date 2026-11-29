@@ -1,0 +1,124 @@
+{
+ "date": "2026-11-29",
+ "min_odds": 2.1,
+ "generated_at": "2026-11-29T19:28+00:00",
+ "games": {
+  "401892824": {
+   "game_id": "401892824",
+   "away": "VAN",
+   "home": "BOS",
+   "away_name": "Vancouver Canucks",
+   "home_name": "Boston Bruins",
+   "away_record": "6-21-1",
+   "home_record": "15-9-1",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "riga_time": "30.11 00:00",
+   "robot_line": "BOS 61% · X 21% · VAN 19%",
+   "robot_total": "vārti 4.0–2.4",
+   "market_line": "BOS 72% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "BOS: vārtsargs Michael DiPietro (apstiprināts) +0.07",
+    "VAN: vārtsargs Leevi Merilainen (gaidāms) +0.02"
+   ]
+  }
+ },
+ "picks": [
+  {
+   "game_id": "401892824",
+   "game": "VAN@BOS",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "category": "kopā",
+   "bet": "virs 6.5",
+   "p": 0.44077688389144604,
+   "p_model": 0.4398,
+   "p_market": 0.4413,
+   "data_score": 0.4413,
+   "fair_odds": 2.27,
+   "est_odds": 2.11,
+   "confidence": 44,
+   "result": null
+  },
+  {
+   "game_id": "401892824",
+   "game": "VAN@BOS",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "category": "komandas vārti",
+   "bet": "BOS virs 4.5",
+   "p": 0.34339573155798875,
+   "p_model": 0.318,
+   "p_market": 0.35,
+   "data_score": 0.35,
+   "fair_odds": 2.91,
+   "est_odds": 2.71,
+   "confidence": 34,
+   "result": null
+  },
+  {
+   "game_id": "401892824",
+   "game": "VAN@BOS",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "BOS -2.5",
+   "p": 0.3169319709752631,
+   "p_model": 0.2807,
+   "p_market": 0.3263,
+   "data_score": 0.3263,
+   "fair_odds": 3.16,
+   "est_odds": 2.93,
+   "confidence": 32,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "401892824",
+   "game": "VAN@BOS",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "riga_time": "30.11 00:00",
+   "category": "komandas vārti",
+   "bet": "VAN virs 3.5",
+   "p": 0.22845700905512875,
+   "fair_odds": 4.38,
+   "est_odds": 4.07,
+   "confidence": 23,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "401892824",
+   "game": "VAN@BOS",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "riga_time": "30.11 00:00",
+   "category": "komandas vārti",
+   "bet": "BOS virs 3.5",
+   "p": 0.5377535220767935,
+   "p_model": 0.5121,
+   "p_market": 0.5443,
+   "fair_odds": 1.86,
+   "est_odds": 1.73,
+   "confidence": 54,
+   "data_conf": 54,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "401892824",
+   "game": "VAN@BOS",
+   "start_utc": "2026-11-29 22:00:00+00:00",
+   "riga_time": "30.11 00:00",
+   "category": "komandas vārti",
+   "bet": "BOS virs 3.5",
+   "p": 0.5377535220767935,
+   "p_model": 0.5121,
+   "p_market": 0.5443,
+   "fair_odds": 1.86,
+   "est_odds": 1.73,
+   "confidence": 54,
+   "data_conf": 54,
+   "result": null
+  }
+ ]
+}
