@@ -361,7 +361,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 3 - 2 DET"
   },
   {
    "game_id": "401892812",
@@ -376,7 +377,8 @@
    "fair_odds": 2.61,
    "est_odds": 2.43,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 DET"
   },
   {
    "game_id": "401892812",
@@ -391,7 +393,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 DET"
   },
   {
    "game_id": "401892813",
@@ -406,7 +409,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 1 - 2 NJ"
   },
   {
    "game_id": "401892813",
@@ -421,7 +425,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "WPG 1 - 2 NJ"
   },
   {
    "game_id": "401892813",
@@ -436,7 +441,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 1 - 2 NJ"
   },
   {
    "game_id": "401892814",
@@ -451,7 +457,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 1 NYR"
   },
   {
    "game_id": "401892814",
@@ -466,7 +473,8 @@
    "fair_odds": 2.56,
    "est_odds": 2.38,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 1 NYR"
   },
   {
    "game_id": "401892814",
@@ -481,7 +489,8 @@
    "fair_odds": 2.8,
    "est_odds": 2.61,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 1 NYR"
   },
   {
    "game_id": "401892815",
@@ -496,7 +505,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892815",
@@ -511,7 +521,8 @@
    "fair_odds": 2.56,
    "est_odds": 2.38,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892815",
@@ -526,7 +537,8 @@
    "fair_odds": 2.85,
    "est_odds": 2.65,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892816",
@@ -541,7 +553,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "OTT 2 - 3 CAR"
   },
   {
    "game_id": "401892816",
@@ -556,7 +569,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OTT 2 - 3 CAR"
   },
   {
    "game_id": "401892816",
@@ -571,7 +585,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.24,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "OTT 2 - 3 CAR"
   },
   {
    "game_id": "401892817",
@@ -586,7 +601,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 4 - 1 STL"
   },
   {
    "game_id": "401892817",
@@ -601,7 +617,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 4 - 1 STL"
   },
   {
    "game_id": "401892817",
@@ -616,7 +633,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.41,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 4 - 1 STL"
   },
   {
    "game_id": "401892818",
@@ -902,7 +920,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 4 - 1 STL"
   },
   {
    "game_id": "401892815",
@@ -918,7 +937,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892818",
@@ -952,7 +972,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 4 - 1 STL"
   },
   {
    "game_id": "401892815",
@@ -968,7 +989,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892818",
@@ -1016,7 +1038,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 DET"
   },
   {
    "game_id": "401892814",
@@ -1032,7 +1055,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 0 - 1 NYR"
   },
   {
    "game_id": "401892820",
@@ -1097,7 +1121,8 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "WPG 1 - 2 NJ"
   },
   {
    "game_id": "401892816",
@@ -1113,7 +1138,8 @@
    "est_odds": 1.87,
    "confidence": 50,
    "data_conf": 50,
-   "result": null
+   "result": "izgāja",
+   "score": "OTT 2 - 3 CAR"
   },
   {
    "game_id": "401892810",
