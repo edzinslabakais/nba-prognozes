@@ -216,7 +216,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 124 - 119 CLE"
   },
   {
    "game_id": "401910054",
@@ -231,7 +232,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 124 - 119 CLE"
   },
   {
    "game_id": "401910054",
@@ -246,7 +248,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 124 - 119 CLE"
   },
   {
    "game_id": "401910051",
@@ -261,7 +264,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 103 - 95 MEM"
   },
   {
    "game_id": "401910051",
@@ -276,7 +280,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 103 - 95 MEM"
   },
   {
    "game_id": "401910051",
@@ -291,7 +296,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 103 - 95 MEM"
   },
   {
    "game_id": "401910052",
@@ -306,7 +312,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 105 - 126 SA"
   },
   {
    "game_id": "401910052",
@@ -321,7 +328,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 105 - 126 SA"
   },
   {
    "game_id": "401910052",
@@ -336,7 +344,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 105 - 126 SA"
   },
   {
    "game_id": "401910053",
@@ -679,7 +688,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 105 - 126 SA"
   },
   {
    "game_id": "401910054",
@@ -692,7 +702,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 124 - 119 CLE"
   }
  ],
  "safe": [
@@ -710,7 +721,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 124 - 119 CLE"
   },
   {
    "game_id": "401910059",
@@ -760,7 +772,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 124 - 119 CLE"
   },
   {
    "game_id": "401910059",
@@ -808,7 +821,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 105 - 126 SA"
   },
   {
    "game_id": "401910055",
@@ -856,7 +870,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 103 - 95 MEM"
   },
   {
    "game_id": "401910056",
