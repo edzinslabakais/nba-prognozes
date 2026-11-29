@@ -79,7 +79,7 @@
     "FLA: vārtsargs Akira Schmid (gaidāms) -0.03",
     "TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.07"
    ],
-   "score": null,
+   "score": "TB 2 - 1 FLA",
    "picks": [
     {
      "category": "kopā",
@@ -89,8 +89,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TB 2 - 1 FLA",
      "top": true
     },
     {
@@ -101,8 +101,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TB 2 - 1 FLA",
      "top": false
     },
     {
@@ -113,8 +113,8 @@
      "fair_odds": 2.6,
      "est_odds": 2.42,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TB 2 - 1 FLA",
      "top": false
     }
    ]
@@ -760,11 +760,11 @@
  ],
  "summary": {
   "picks": 39,
-  "settled": 3,
-  "hits": 2,
+  "settled": 6,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 1.21,
-  "profit_units": 1.67
+  "expected_hits": 2.45,
+  "profit_units": 5.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -777,8 +777,8 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.05,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892810",
@@ -807,19 +807,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": 3.05
+  "expected_hits": 0.46,
+  "profit_units": 2.05
  },
  "top_summary": {
   "picks": 13,
-  "settled": 1,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.41,
-  "profit_units": -1
+  "expected_hits": 0.85,
+  "profit_units": 0.14
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -1032,10 +1032,10 @@
    "p_market": 0.5108,
    "fair_odds": 1.96,
    "est_odds": 1.82,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892813",
@@ -1112,10 +1112,10 @@
  ],
  "safe_all_summary": {
   "picks": 13,
-  "settled": 1,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.49,
-  "profit_units": -1
+  "expected_hits": 1.0,
+  "profit_units": -0.18
  }
 }

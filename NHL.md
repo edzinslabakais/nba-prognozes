@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 29.11.2026 01:58 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 04:12 (Rīgas laiks)_
 
-## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 2/3
+## Nakts uz 29.11. — 13 spēles, koef. ≥ 2.1 — izgāja 5/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,13 +18,13 @@ Robots: **VGK 39% · X 25% · MTL 36%**, vārti 3.2–3.1 · bukmeikeri: VGK 50%
 Savainojumi/sastāvs: VGK: vārtsargs Adin Hill (gaidāms) +0.06; MTL: vārtsargs Jakub Dobes (apstiprināts) -0.24
 
 ### TB @ FLA · 01:00
-Robots: **FLA 36% · X 25% · TB 38%**, vārti 3.0–3.1 · bukmeikeri: TB 51% ar papildl., kopā 6.5
+Robots: **FLA 36% · X 25% · TB 38%**, vārti 3.0–3.1 · bukmeikeri: TB 51% ar papildl., kopā 6.5 · gala rezultāts: **TB 2 - 1 FLA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **FLA zem 2.5** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
-| 3 | **TB uzvar** | 38/100 | 2.42 | 2.60 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **FLA zem 2.5** | 43/100 | 2.19 | 2.35 | ✅ izgāja |
+| 3 | **TB uzvar** | 38/100 | 2.42 | 2.60 | ✅ izgāja |
 
 Savainojumi/sastāvs: FLA: vārtsargs Akira Schmid (gaidāms) -0.03; TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.07
 
@@ -165,27 +165,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| TB@FLA | **FLA -1.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
+| TB@FLA | **FLA -1.5** | 23/100 | 4.05 | 4.36 | ❌ neizgāja |
 | MTL@VGK | **VGK uzvar & virs 5.5** | 23/100 | 4.05 | 4.36 | ✅ izgāja |
 | ANA@LA | **LA virs 4.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 30/71, vienības -5.05
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 31/72, vienības -3.91
 
-2.1+ kopā: izgāja 86/213 (40%), robots gaidīja ~85.6, vienības -13.85
+2.1+ kopā: izgāja 89/216 (41%), robots gaidīja ~86.9, vienības -10.10
 1.7+ kopā: izgāja 16/22 (73%), robots gaidīja ~11.6, vienības +6.31
-Crazy Dazy kopā: izgāja 7/23 (30%), robots gaidīja ~5.3, vienības +5.56
+Crazy Dazy kopā: izgāja 7/24 (29%), robots gaidīja ~5.5, vienības +4.56
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 86/213 | -13.85 | 30/71 | -5.05 | 16/22 | +6.31 | 7/23 | +5.56 |
+| Novembris 2026 (18.–30.11.) | 89/216 | -10.10 | 31/72 | -3.91 | 16/22 | +6.31 | 7/24 | +4.56 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.11. | 2/3 | 1.2 | +1.67 |
+| 29.11. | 5/6 | 2.5 | +5.42 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
 | 26.11. | 24/42 | 17.2 | +12.88 |
 | 25.11. | 1/3 | 1.2 | -0.63 |
@@ -200,5 +200,5 @@ Crazy Dazy kopā: izgāja 7/23 (30%), robots gaidīja ~5.3, vienības +5.56
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 15 | 33% | 32% |
-| 35-39 | 56 | 39% | 38% |
-| 40-44 | 142 | 42% | 42% |
+| 35-39 | 57 | 40% | 38% |
+| 40-44 | 144 | 42% | 42% |

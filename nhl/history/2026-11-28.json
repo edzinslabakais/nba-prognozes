@@ -313,7 +313,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892811",
@@ -328,7 +329,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892811",
@@ -343,7 +345,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.42,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892812",
@@ -853,7 +856,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892810",
@@ -1076,7 +1080,8 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 1 FLA"
   },
   {
    "game_id": "401892813",
