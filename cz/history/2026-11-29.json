@@ -418,7 +418,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "KLA 3 - 2 KOM"
   },
   {
    "game_id": "2928422",
@@ -433,7 +434,8 @@
    "fair_odds": 2.57,
    "est_odds": 2.39,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "KLA 3 - 2 KOM"
   },
   {
    "game_id": "2928422",
@@ -448,7 +450,8 @@
    "fair_odds": 3.66,
    "est_odds": 3.41,
    "confidence": 27,
-   "result": null
+   "result": "neizgāja",
+   "score": "KLA 3 - 2 KOM"
   }
  ],
  "crazy": [
@@ -463,7 +466,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "KLA 3 - 2 KOM"
   },
   {
    "game_id": "2928420",
@@ -619,9 +623,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Kladno",
-   "home_short": "Kometa"
+   "home_short": "Kometa",
+   "score": "KLA 3 - 2 KOM"
   },
   {
    "game_id": "2928416",

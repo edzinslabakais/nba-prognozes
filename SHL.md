@@ -1,6 +1,6 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 29.11.2026 11:15 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 21:27 (Rīgas laiks)_
 
 ## Spēles 28.11. — 7 spēles, koef. ≥ 2.1 — izgāja 10/21
 

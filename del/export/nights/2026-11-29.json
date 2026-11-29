@@ -348,7 +348,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "WOB 0 - 3 SWW",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -358,8 +358,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WOB 0 - 3 SWW",
      "top": true
     },
     {
@@ -370,8 +370,8 @@
      "fair_odds": 2.45,
      "est_odds": 2.28,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WOB 0 - 3 SWW",
      "top": false
     },
     {
@@ -382,8 +382,8 @@
      "fair_odds": 2.94,
      "est_odds": 2.74,
      "confidence": 34,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WOB 0 - 3 SWW",
      "top": false
     }
    ]
@@ -391,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
-  "hits": 7,
+  "settled": 21,
+  "hits": 8,
   "pushes": 0,
-  "expected_hits": 6.9,
-  "profit_units": -0.09
+  "expected_hits": 8.06,
+  "profit_units": -0.35
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -408,8 +408,8 @@
    "confidence": 22,
    "fair_odds": 4.45,
    "est_odds": 4.14,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "WOB 0 - 3 SWW",
    "away_short": "Wolfsburg",
    "home_short": "Schwenningen"
   },
@@ -444,19 +444,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.45,
-  "profit_units": -2
+  "expected_hits": 0.67,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 2.49,
-  "profit_units": -3.63
+  "expected_hits": 2.9,
+  "profit_units": -4.63
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -471,8 +471,8 @@
    "p_model": 0.5306,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "WOB 0 - 3 SWW",
    "away_short": "Wolfsburg",
    "home_short": "Schwenningen"
   },
@@ -511,11 +511,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.06,
-  "profit_units": -0.23
+  "expected_hits": 1.59,
+  "profit_units": 0.52
  },
  "safe_all": [
   {
@@ -531,10 +531,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Wolfsburg",
    "home_short": "Schwenningen",
-   "score": null
+   "score": "WOB 0 - 3 SWW"
   },
   {
    "game_id": "20261129_krefeld-pinguine_iserlohn-roosters",
@@ -647,10 +647,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
-  "hits": 4,
+  "settled": 7,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 3.09,
-  "profit_units": 1.28
+  "expected_hits": 3.62,
+  "profit_units": 2.03
  }
 }

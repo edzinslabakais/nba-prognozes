@@ -348,7 +348,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "KLA 3 - 2 KOM",
    "picks": [
     {
      "category": "kopā",
@@ -358,8 +358,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KLA 3 - 2 KOM",
      "top": true
     },
     {
@@ -370,8 +370,8 @@
      "fair_odds": 2.57,
      "est_odds": 2.39,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KLA 3 - 2 KOM",
      "top": false
     },
     {
@@ -382,8 +382,8 @@
      "fair_odds": 3.66,
      "est_odds": 3.41,
      "confidence": 27,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KLA 3 - 2 KOM",
      "top": false
     }
    ]
@@ -391,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
+  "settled": 21,
   "hits": 7,
   "pushes": 0,
-  "expected_hits": 6.96,
-  "profit_units": -0.58
+  "expected_hits": 8.05,
+  "profit_units": -3.58
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -408,8 +408,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "KLA 3 - 2 KOM",
    "away_short": "Kladno",
    "home_short": "Kometa"
   },
@@ -444,19 +444,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": 2.07
+  "expected_hits": 0.69,
+  "profit_units": 1.07
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 2.52,
-  "profit_units": -1.43
+  "expected_hits": 2.95,
+  "profit_units": -2.43
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -585,10 +585,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Kladno",
    "home_short": "Kometa",
-   "score": null
+   "score": "KLA 3 - 2 KOM"
   },
   {
    "game_id": "2928416",
@@ -647,10 +647,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
-  "hits": 2,
+  "settled": 7,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 3.09,
-  "profit_units": -2.49
+  "expected_hits": 3.62,
+  "profit_units": -1.73
  }
 }

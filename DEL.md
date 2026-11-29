@@ -1,8 +1,8 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 29.11.2026 18:18 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 21:27 (Rīgas laiks)_
 
-## Spēles 29.11. — 7 spēles, koef. ≥ 2.1 — izgāja 7/18
+## Spēles 29.11. — 7 spēles, koef. ≥ 2.1 — izgāja 8/21
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -61,13 +61,13 @@ Robots: **KEV 53% · X 17% · IEC 30%**, vārti 3.2–2.5 · gala rezultāts: **
 | 3 | **virs 6.5** | 34/100 | 2.73 | 2.94 | ❌ neizgāja |
 
 ### WOB @ SWW · 20:00
-Robots: **SWW 50% · X 18% · WOB 33%**, vārti 3.1–2.6
+Robots: **SWW 50% · X 18% · WOB 33%**, vārti 3.1–2.6 · gala rezultāts: **WOB 0 - 3 SWW**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WOB uzvar (ieskaitot papildlaiku)** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
-| 2 | **SWW zem 2.5** | 41/100 | 2.28 | 2.45 | ⏳ gaida |
-| 3 | **zem 4.5** | 34/100 | 2.74 | 2.94 | ⏳ gaida |
+| 1 ★ | **WOB uzvar (ieskaitot papildlaiku)** | 42/100 | 2.24 | 2.41 | ❌ neizgāja |
+| 2 | **SWW zem 2.5** | 41/100 | 2.28 | 2.45 | ❌ neizgāja |
+| 3 | **zem 4.5** | 34/100 | 2.74 | 2.94 | ✅ izgāja |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -75,7 +75,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| WOB@SWW | **WOB zem 2.5** | 53/100 | 1.75 | ⏳ gaida |
+| WOB@SWW | **WOB zem 2.5** | 53/100 | 1.75 | ✅ izgāja |
 | IEC@KEV | **KEV uzvar** | 53/100 | 1.76 | ❌ neizgāja |
 | ING@KEC | **zem 6.5** | 53/100 | 1.77 | ✅ izgāja |
 
@@ -85,27 +85,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| WOB@SWW | **WOB uzvar & virs 4.5** | 22/100 | 4.14 | 4.45 | ⏳ gaida |
+| WOB@SWW | **WOB uzvar & virs 4.5** | 22/100 | 4.14 | 4.45 | ❌ neizgāja |
 | ING@KEC | **zem 4.5** | 22/100 | 4.15 | 4.46 | ❌ neizgāja |
 | AEV@MAN | **MAN uzvar & zem 5.5** | 22/100 | 4.16 | 4.47 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 4/13, vienības -4.06
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 4/14, vienības -5.06
 
-2.1+ kopā: izgāja 17/39 (44%), robots gaidīja ~15.3, vienības +3.59
-1.7+ kopā: izgāja 3/6 (50%), robots gaidīja ~3.2, vienības -0.73
-Crazy Dazy kopā: izgāja 1/6 (17%), robots gaidīja ~1.4, vienības -1.74
+2.1+ kopā: izgāja 18/42 (43%), robots gaidīja ~16.5, vienības +3.33
+1.7+ kopā: izgāja 4/7 (57%), robots gaidīja ~3.7, vienības +0.02
+Crazy Dazy kopā: izgāja 1/7 (14%), robots gaidīja ~1.6, vienības -2.74
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (26.–30.11.) | 17/39 | +3.59 | 4/13 | -4.06 | 3/6 | -0.73 | 1/6 | -1.74 |
+| Novembris 2026 (26.–30.11.) | 18/42 | +3.33 | 4/14 | -5.06 | 4/7 | +0.02 | 1/7 | -2.74 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.11. | 7/18 | 6.9 | -0.09 |
+| 29.11. | 8/21 | 8.1 | -0.35 |
 | 27.11. | 7/18 | 7.4 | -1.79 |
 | 26.11. | 3/3 | 1.0 | +5.47 |
 
@@ -113,6 +113,6 @@ Crazy Dazy kopā: izgāja 1/6 (17%), robots gaidīja ~1.4, vienības -1.74
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 8 | 50% | 32% |
+| 0-34 | 9 | 56% | 32% |
 | 35-39 | 9 | 78% | 38% |
-| 40-44 | 22 | 27% | 42% |
+| 40-44 | 24 | 25% | 42% |

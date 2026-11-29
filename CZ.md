@@ -1,8 +1,8 @@
 # 🏒 Extraliga prognozes
 
-_Atjaunināts 29.11.2026 18:18 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 21:26 (Rīgas laiks)_
 
-## Spēles 29.11. — 7 spēles, koef. ≥ 2.1 — izgāja 7/18
+## Spēles 29.11. — 7 spēles, koef. ≥ 2.1 — izgāja 7/21
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -61,13 +61,13 @@ Robots: **SPA 43% · X 24% · PLZ 33%**, vārti 2.3–2.0 · gala rezultāts: **
 | 3 | **SPA virs 2.5** | 40/100 | 2.31 | 2.48 | ❌ neizgāja |
 
 ### KLA @ KOM · 19:00
-Robots: **KOM 39% · X 22% · KLA 39%**, vārti 2.6–2.6
+Robots: **KOM 39% · X 22% · KLA 39%**, vārti 2.6–2.6 · gala rezultāts: **KLA 3 - 2 KOM**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 4.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
-| 2 | **KOM uzvar** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
-| 3 | **KLA zem 1.5** | 27/100 | 3.41 | 3.66 | ⏳ gaida |
+| 1 ★ | **zem 4.5** | 43/100 | 2.18 | 2.34 | ❌ neizgāja |
+| 2 | **KOM uzvar** | 39/100 | 2.39 | 2.57 | ❌ neizgāja |
+| 3 | **KLA zem 1.5** | 27/100 | 3.41 | 3.66 | ❌ neizgāja |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -85,33 +85,33 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| KLA@KOM | **KOM uzvar & zem 5.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
+| KLA@KOM | **KOM uzvar & zem 5.5** | 23/100 | 4.04 | 4.35 | ❌ neizgāja |
 | LIT@MHK | **MHK zem 1.5** | 23/100 | 4.07 | 4.38 | ✅ izgāja |
 | VIT@CEB | **CEB -2.5** | 23/100 | 4.09 | 4.40 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 2/12, vienības -7.43
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 2/13, vienības -8.43
 
-2.1+ kopā: izgāja 11/36 (31%), robots gaidīja ~13.8, vienības -8.00
+2.1+ kopā: izgāja 11/39 (28%), robots gaidīja ~14.9, vienības -11.00
 1.7+ kopā: izgāja 2/6 (33%), robots gaidīja ~3.2, vienības -2.54
-Crazy Dazy kopā: izgāja 3/5 (60%), robots gaidīja ~1.1, vienības +7.19
+Crazy Dazy kopā: izgāja 3/6 (50%), robots gaidīja ~1.4, vienības +6.19
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (27.–30.11.) | 11/36 | -8.00 | 2/12 | -7.43 | 2/6 | -2.54 | 3/5 | +7.19 |
+| Novembris 2026 (27.–30.11.) | 11/39 | -11.00 | 2/13 | -8.43 | 2/6 | -2.54 | 3/6 | +6.19 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.11. | 7/18 | 7.0 | -0.58 |
+| 29.11. | 7/21 | 8.1 | -3.58 |
 | 27.11. | 4/18 | 6.9 | -7.42 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 4 | 50% | 31% |
-| 35-39 | 17 | 35% | 37% |
-| 40-44 | 15 | 20% | 42% |
+| 0-34 | 5 | 40% | 30% |
+| 35-39 | 18 | 33% | 37% |
+| 40-44 | 16 | 19% | 42% |
