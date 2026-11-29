@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 28.11.2026 21:59 (Rīgas laiks)_
+_Atjaunināts 29.11.2026 02:59 (Rīgas laiks)_
 
-## Nakts uz 29.11. — 5 spēles, koef. ≥ 2.1
+## Nakts uz 29.11. — 5 spēles, koef. ≥ 2.1 — izgāja 2/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### ORL @ WSH · 00:00
-Robots: **ORL -3.5**, kopā 218.5 · bukmeikeri: ORL -3.5, kopā 218.5
+Robots: **ORL -3.5**, kopā 218.5 · bukmeikeri: ORL -3.5, kopā 218.5 · gala rezultāts: **ORL 116 - 91 WSH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **ORL -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **ORL zem 108.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **ORL -5.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 3 | **ORL zem 108.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: ORL: Anthony Black (Day-To-Day) -0.5
 
@@ -68,7 +68,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | IND@CHI | **CHI virs 113.5** | 54/100 | 1.74 | ⏳ gaida |
-| ORL@WSH | **ORL virs 109.5** | 53/100 | 1.74 | ⏳ gaida |
+| ORL@WSH | **ORL virs 109.5** | 53/100 | 1.74 | ✅ izgāja |
 | BKN@CHA | **BKN zem 103.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -83,20 +83,21 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/71, vienības +1.73
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 35/72, vienības +2.87
 
-2.1+ kopā: izgāja 86/213 (40%), robots gaidīja ~92.4, vienības -28.73
-1.7+ kopā: izgāja 16/29 (55%), robots gaidīja ~15.5, vienības -1.10
+2.1+ kopā: izgāja 88/216 (41%), robots gaidīja ~93.7, vienības -27.45
+1.7+ kopā: izgāja 17/30 (57%), robots gaidīja ~16.0, vienības -0.36
 Crazy Dazy kopā: izgāja 7/27 (26%), robots gaidīja ~6.1, vienības +1.16
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 86/213 | -28.73 | 34/71 | +1.73 | 16/29 | -1.10 | 7/27 | +1.16 |
+| Novembris 2026 (18.–30.11.) | 88/216 | -27.45 | 35/72 | +2.87 | 17/30 | -0.36 | 7/27 | +1.16 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 29.11. | 2/3 | 1.3 | +1.28 |
 | 28.11. | 14/33 | 14.3 | -3.02 |
 | 26.11. | 10/27 | 11.7 | -5.52 |
 | 25.11. | 5/9 | 3.9 | +1.71 |
@@ -111,4 +112,4 @@ Crazy Dazy kopā: izgāja 7/27 (26%), robots gaidīja ~6.1, vienības +1.16
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 213 | 40% | 43% |
+| 40-44 | 216 | 41% | 43% |

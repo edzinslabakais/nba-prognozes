@@ -117,7 +117,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 116 - 91 WSH"
   },
   {
    "game_id": "401910046",
@@ -132,7 +133,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 116 - 91 WSH"
   },
   {
    "game_id": "401910046",
@@ -147,7 +149,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 116 - 91 WSH"
   },
   {
    "game_id": "401910047",
@@ -402,7 +405,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 116 - 91 WSH"
   },
   {
    "game_id": "401910047",
@@ -452,7 +456,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 116 - 91 WSH"
   },
   {
    "game_id": "401910047",
