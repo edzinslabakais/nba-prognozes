@@ -1,21 +1,65 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 30.11.2026 10:00 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 21:53 (Rīgas laiks)_
 
-## Nakts uz 30.11. — 1 spēles, koef. ≥ 2.1 — izgāja 0/3
+## Nakts uz 01.12. — 5 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### VAN @ BOS · 00:00
-Robots: **BOS 61% · X 21% · VAN 19%**, vārti 4.0–2.4 · bukmeikeri: BOS 72% ar papildl., kopā 6.5 · gala rezultāts: **VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)**
+### CAR @ NYR · 02:00
+Robots: **NYR 24% · X 24% · CAR 52%**, vārti 2.5–3.5 · bukmeikeri: CAR 64% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 44/100 | 2.11 | 2.27 | ❌ neizgāja |
-| 2 | **BOS virs 4.5** | 34/100 | 2.71 | 2.91 | ❌ neizgāja |
-| 3 | **BOS -2.5** | 32/100 | 2.93 | 3.15 | ❌ neizgāja |
+| 1 ★ | **virs 6.5** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
+| 2 | **CAR -1.5** | 37/100 | 2.48 | 2.67 | ⏳ gaida |
+| 3 | **CAR zem 2.5** | 33/100 | 2.81 | 3.02 | ⏳ gaida |
 
-Savainojumi/sastāvs: BOS: vārtsargs Michael DiPietro (apstiprināts) +0.07; VAN: vārtsargs Leevi Merilainen (gaidāms) +0.02
+Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) +0.00; CAR: vārtsargs Brandon Bussi (apstiprināts) -0.10
+
+### CBJ @ PIT · 02:00
+Robots: **PIT 38% · X 25% · CBJ 36%**, vārti 3.0–3.0 · bukmeikeri: PIT 51% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **CBJ zem 2.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **PIT uzvar** | 38/100 | 2.42 | 2.61 | ⏳ gaida |
+| 3 | **virs 6.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
+
+Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.09; CBJ: vārtsargs Cam Talbot (apstiprināts) +0.09
+
+### CHI @ WPG · 02:30
+Robots: **WPG 58% · X 22% · CHI 20%**, vārti 3.7–2.4 · bukmeikeri: WPG 71% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 | **zem 5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 2 | **CHI virs 2.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
+| 3 ★ | **WPG -1.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
+
+Savainojumi/sastāvs: WPG: vārtsargs Stuart Skinner (apstiprināts) -0.02; CHI: vārtsargs Drew Commesso (gaidāms) -0.06
+
+### PHI @ TOR · 02:30
+Robots: **TOR 42% · X 25% · PHI 33%**, vārti 3.2–2.9 · bukmeikeri: TOR 55% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **zem 5.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **TOR uzvar** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
+| 3 | **TOR zem 2.5** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
+
+Savainojumi/sastāvs: TOR: vārtsargs Anthony Stolarz (gaidāms) +0.06; PHI: vārtsargs Dan Vladar (apstiprināts) -0.01
+
+### MTL @ UTA · 04:30
+Robots: **UTA 35% · X 25% · MTL 40%**, vārti 3.0–3.2 · bukmeikeri: MTL 52% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 6.5** | 42/100 | 2.20 | 2.37 | ⏳ gaida |
+| 2 | **UTA zem 2.5** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
+| 3 | **MTL uzvar** | 40/100 | 2.32 | 2.50 | ⏳ gaida |
+
+Savainojumi/sastāvs: UTA: vārtsargs Karel Vejmelka (apstiprināts) -0.04; MTL: vārtsargs Jacob Fowler (apstiprināts) +0.16
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -23,7 +67,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| VAN@BOS | **BOS virs 3.5** | 54/100 | 1.73 | ❌ neizgāja |
+| PHI@TOR | **TOR uzvar (ieskaitot papildlaiku)** | 55/100 | 1.71 | ⏳ gaida |
+| CAR@NYR | **CAR uzvar** | 53/100 | 1.77 | ⏳ gaida |
+| MTL@UTA | **MTL uzvar (ieskaitot papildlaiku)** | 52/100 | 1.77 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -31,7 +77,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| VAN@BOS | **VAN virs 3.5** | 23/100 | 4.07 | 4.38 | ❌ neizgāja |
+| CAR@NYR | **CAR uzvar & virs 6.5** | 23/100 | 4.02 | 4.33 | ⏳ gaida |
+| CBJ@PIT | **CBJ -1.5** | 23/100 | 4.08 | 4.38 | ⏳ gaida |
+| MTL@UTA | **UTA -1.5** | 22/100 | 4.20 | 4.52 | ⏳ gaida |
 
 ## Statistika
 

@@ -1,0 +1,654 @@
+{
+ "date": "2026-11-30",
+ "min_odds": 2.1,
+ "generated_at": "2026-11-30T19:53+00:00",
+ "games": [
+  {
+   "game_id": "401910061",
+   "away": "WSH",
+   "home": "CHA",
+   "away_name": "Washington Wizards",
+   "home_name": "Charlotte Hornets",
+   "away_record": "7-13",
+   "home_record": "4-14",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "robot_line": "CHA -3.5",
+   "robot_total": 213.5,
+   "market_line": "CHA -3.5",
+   "market_total": 213.5,
+   "injuries": [
+    "CHA: Moussa Diabate (spēlēja 7/10 pēdējās) +0.4",
+    "CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 215.5",
+     "p_model": 0.5014,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "CHA -5.5",
+     "p_model": 0.394,
+     "p_market": 0.4337,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "WSH virs 106.5",
+     "p_model": 0.512,
+     "p_market": 0.4316,
+     "fair_odds": 2.32,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910062",
+   "away": "DEN",
+   "home": "DET",
+   "away_name": "Denver Nuggets",
+   "home_name": "Detroit Pistons",
+   "away_record": "11-7",
+   "home_record": "12-7",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "robot_line": "DET -2.5",
+   "robot_total": 219.5,
+   "market_line": "DET -2.5",
+   "market_total": 219.5,
+   "injuries": [
+    "DET: Cade Cunningham (Out) -1.6",
+    "DET: Paul Reed (Day-To-Day) -0.6",
+    "DET: Duncan Robinson (Out) +0.4",
+    "DEN: Jamal Murray (Day-To-Day) -1.2",
+    "DEN: Christian Braun (Day-To-Day) -0.6"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 221.5",
+     "p_model": 0.538,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "DET -4.5",
+     "p_model": 0.4971,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "DET zem 108.5",
+     "p_model": 0.3231,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910063",
+   "away": "OKC",
+   "home": "BKN",
+   "away_name": "Oklahoma City Thunder",
+   "home_name": "Brooklyn Nets",
+   "away_record": "10-10",
+   "home_record": "5-14",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "robot_line": "OKC -8.5",
+   "robot_total": 225.5,
+   "market_line": "OKC -8.5",
+   "market_total": 225.5,
+   "injuries": [
+    "BKN: Moritz Wagner (Out) -0.8",
+    "BKN: Nolan Traore (Out) -0.6",
+    "OKC: Aday Mara (Out) -0.7"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 227.5",
+     "p_model": 0.4964,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "OKC -10.5",
+     "p_model": 0.474,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "OKC zem 114.5",
+     "p_model": 0.3693,
+     "p_market": 0.4333,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910064",
+   "away": "LAL",
+   "home": "HOU",
+   "away_name": "Los Angeles Lakers",
+   "home_name": "Houston Rockets",
+   "away_record": "16-4",
+   "home_record": "15-5",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "robot_line": "HOU -6.5",
+   "robot_total": 222.5,
+   "market_line": "HOU -6.5",
+   "market_total": 222.5,
+   "injuries": [
+    "HOU: Clint Capela (spēlēja 1/10 pēdējās) +0.5",
+    "LAL: Luka Doncic (spēlēja 9/10 pēdējās) +0.4",
+    "LAL: Austin Reaves (spēlēja 4/10 pēdējās) +1.4"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 218.5",
+     "p_model": 0.3333,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "HOU -8.5",
+     "p_model": 0.4214,
+     "p_market": 0.4343,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "LAL virs 109.5",
+     "p_model": 0.5322,
+     "p_market": 0.4327,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910066",
+   "away": "SA",
+   "home": "MIL",
+   "away_name": "San Antonio Spurs",
+   "home_name": "Milwaukee Bucks",
+   "away_record": "17-4",
+   "home_record": "3-18",
+   "start_utc": "2026-12-01 01:00:00+00:00",
+   "riga_time": "01.12 03:00",
+   "robot_line": "SA -8.5",
+   "robot_total": 227.5,
+   "market_line": "SA -8.5",
+   "market_total": 227.5,
+   "injuries": [
+    "MIL: Kasparas Jakucionis (Out) -0.5",
+    "MIL: Myles Turner (Out) -0.4",
+    "SA: Victor Wembanyama (Out) -4.3",
+    "SA: Dylan Harper (Out) -1.2"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 229.5",
+     "p_model": 0.3869,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "SA -10.5",
+     "p_model": 0.4473,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "SA zem 115.5",
+     "p_model": 0.4715,
+     "p_market": 0.4333,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910065",
+   "away": "BOS",
+   "home": "DAL",
+   "away_name": "Boston Celtics",
+   "home_name": "Dallas Mavericks",
+   "away_record": "12-8",
+   "home_record": "12-7",
+   "start_utc": "2026-12-01 01:00:00+00:00",
+   "riga_time": "01.12 03:00",
+   "robot_line": "BOS -1.5",
+   "robot_total": 218.5,
+   "market_line": "BOS -1.5",
+   "market_total": 218.5,
+   "injuries": [
+    "DAL: Daniel Gafford (Day-To-Day) -0.5",
+    "DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4",
+    "BOS: Paul George (Out) -1.5",
+    "BOS: Mike Conley (spēlēja 3/10 pēdējās) +0.6"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 214.5",
+     "p_model": 0.5336,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "DAL -0.5",
+     "p_model": 0.4682,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "BOS zem 107.5",
+     "p_model": 0.5297,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910067",
+   "away": "NO",
+   "home": "SAC",
+   "away_name": "New Orleans Pelicans",
+   "home_name": "Sacramento Kings",
+   "away_record": "6-15",
+   "home_record": "2-17",
+   "start_utc": "2026-12-01 03:00:00+00:00",
+   "riga_time": "01.12 05:00",
+   "robot_line": "NO -2.5",
+   "robot_total": 228.5,
+   "market_line": "NO -2.5",
+   "market_total": 228.5,
+   "injuries": [
+    "NO: Zion Williamson (Day-To-Day) -0.5",
+    "NO: Trendon Watford (spēlēja 2/10 pēdējās) +0.4",
+    "NO: DeAndre Jordan (spēlēja 3/10 pēdējās) +0.4"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 224.5",
+     "p_model": 0.3387,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "NO -4.5",
+     "p_model": 0.4259,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "SAC virs 114.5",
+     "p_model": 0.523,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 21,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401910065",
+   "game": "BOS@DAL",
+   "riga_time": "01.12 03:00",
+   "category": "kombinācija",
+   "bet": "DAL uzvar & zem 218.5",
+   "confidence": 23,
+   "fair_odds": 4.39,
+   "est_odds": 4.08,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910064",
+   "game": "LAL@HOU",
+   "riga_time": "01.12 02:30",
+   "category": "handikaps",
+   "bet": "LAL -3.5",
+   "confidence": 23,
+   "fair_odds": 4.34,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910061",
+   "game": "WSH@CHA",
+   "riga_time": "01.12 02:00",
+   "category": "komandas punkti",
+   "bet": "CHA zem 99.5",
+   "confidence": 23,
+   "fair_odds": 4.34,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 7,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401910065",
+   "game": "BOS@DAL",
+   "riga_time": "01.12 03:00",
+   "category": "komandas punkti",
+   "bet": "BOS zem 110.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.6281,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910067",
+   "game": "NO@SAC",
+   "riga_time": "01.12 05:00",
+   "category": "komandas punkti",
+   "bet": "SAC zem 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4436,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910062",
+   "game": "DEN@DET",
+   "riga_time": "01.12 02:00",
+   "category": "komandas punkti",
+   "bet": "DET virs 109.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.6462,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401910065",
+   "game": "BOS@DAL",
+   "start_utc": "2026-12-01 01:00:00+00:00",
+   "riga_time": "01.12 03:00",
+   "category": "komandas punkti",
+   "bet": "BOS zem 110.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.6281,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910067",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-01 03:00:00+00:00",
+   "riga_time": "01.12 05:00",
+   "category": "komandas punkti",
+   "bet": "SAC zem 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4436,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910062",
+   "game": "DEN@DET",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "category": "komandas punkti",
+   "bet": "DET virs 109.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.6462,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910061",
+   "game": "WSH@CHA",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "category": "komandas punkti",
+   "bet": "WSH zem 105.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4545,
+   "p_market": 0.5336,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910064",
+   "game": "LAL@HOU",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "category": "komandas punkti",
+   "bet": "LAL zem 108.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4346,
+   "p_market": 0.5325,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910063",
+   "game": "OKC@BKN",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "category": "komandas punkti",
+   "bet": "OKC virs 115.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5986,
+   "p_market": 0.532,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910066",
+   "game": "SA@MIL",
+   "start_utc": "2026-12-01 01:00:00+00:00",
+   "riga_time": "01.12 03:00",
+   "category": "komandas punkti",
+   "bet": "SA virs 116.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4951,
+   "p_market": 0.532,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 7,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}

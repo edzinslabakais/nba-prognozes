@@ -1,0 +1,498 @@
+{
+ "date": "2026-11-30",
+ "min_odds": 2.1,
+ "generated_at": "2026-11-30T19:53+00:00",
+ "games": [
+  {
+   "game_id": "401892826",
+   "away": "CAR",
+   "home": "NYR",
+   "away_name": "Carolina Hurricanes",
+   "home_name": "New York Rangers",
+   "away_record": "20-3-3",
+   "home_record": "14-11-1",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "robot_line": "NYR 24% · X 24% · CAR 52%",
+   "robot_total": "vārti 2.5–3.5",
+   "market_line": "CAR 64% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "NYR: vārtsargs Joonas Korpisalo (apstiprināts) +0.00",
+    "CAR: vārtsargs Brandon Bussi (apstiprināts) -0.10"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3661,
+     "p_market": 0.3868,
+     "fair_odds": 2.61,
+     "est_odds": 2.43,
+     "confidence": 38,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "CAR -1.5",
+     "p_model": 0.3631,
+     "p_market": 0.3776,
+     "fair_odds": 2.67,
+     "est_odds": 2.48,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "CAR zem 2.5",
+     "p_model": 0.3472,
+     "p_market": 0.3267,
+     "fair_odds": 3.02,
+     "est_odds": 2.81,
+     "confidence": 33,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892827",
+   "away": "CBJ",
+   "home": "PIT",
+   "away_name": "Columbus Blue Jackets",
+   "home_name": "Pittsburgh Penguins",
+   "away_record": "9-14-1",
+   "home_record": "9-15-2",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "robot_line": "PIT 38% · X 25% · CBJ 36%",
+   "robot_total": "vārti 3.0–3.0",
+   "market_line": "PIT 51% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "PIT: vārtsargs Sergei Murashov (apstiprināts) +0.09",
+    "CBJ: vārtsargs Cam Talbot (apstiprināts) +0.09"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "CBJ zem 2.5",
+     "p_model": 0.4757,
+     "p_market": 0.4244,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "PIT uzvar",
+     "p_model": 0.3784,
+     "p_market": 0.3848,
+     "fair_odds": 2.61,
+     "est_odds": 2.42,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3221,
+     "p_market": 0.3911,
+     "fair_odds": 2.65,
+     "est_odds": 2.47,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892829",
+   "away": "CHI",
+   "home": "WPG",
+   "away_name": "Chicago Blackhawks",
+   "home_name": "Winnipeg Jets",
+   "away_record": "11-14-2",
+   "home_record": "14-10-4",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "robot_line": "WPG 58% · X 22% · CHI 20%",
+   "robot_total": "vārti 3.7–2.4",
+   "market_line": "WPG 71% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "WPG: vārtsargs Stuart Skinner (apstiprināts) -0.02",
+    "CHI: vārtsargs Drew Commesso (gaidāms) -0.06"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.426,
+     "p_market": 0.434,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "CHI virs 2.5",
+     "p_model": 0.5102,
+     "p_market": 0.4106,
+     "fair_odds": 2.33,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "WPG -1.5",
+     "p_model": 0.337,
+     "p_market": 0.4539,
+     "fair_odds": 2.33,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    }
+   ]
+  },
+  {
+   "game_id": "401892828",
+   "away": "PHI",
+   "home": "TOR",
+   "away_name": "Philadelphia Flyers",
+   "home_name": "Toronto Maple Leafs",
+   "away_record": "10-13-6",
+   "home_record": "10-14-4",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "robot_line": "TOR 42% · X 25% · PHI 33%",
+   "robot_total": "vārti 3.2–2.9",
+   "market_line": "TOR 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "TOR: vārtsargs Anthony Stolarz (gaidāms) +0.06",
+    "PHI: vārtsargs Dan Vladar (apstiprināts) -0.01"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4278,
+     "p_market": 0.4433,
+     "fair_odds": 2.27,
+     "est_odds": 2.11,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "TOR uzvar",
+     "p_model": 0.3826,
+     "p_market": 0.4259,
+     "fair_odds": 2.4,
+     "est_odds": 2.23,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "TOR zem 2.5",
+     "p_model": 0.4068,
+     "p_market": 0.3888,
+     "fair_odds": 2.55,
+     "est_odds": 2.37,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892830",
+   "away": "MTL",
+   "home": "UTA",
+   "away_name": "Montreal Canadiens",
+   "home_name": "Utah Mammoth",
+   "away_record": "14-9-4",
+   "home_record": "14-11-3",
+   "start_utc": "2026-12-01 02:30:00+00:00",
+   "riga_time": "01.12 04:30",
+   "robot_line": "UTA 35% · X 25% · MTL 40%",
+   "robot_total": "vārti 3.0–3.2",
+   "market_line": "MTL 52% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "UTA: vārtsargs Karel Vejmelka (apstiprināts) -0.04",
+    "MTL: vārtsargs Jacob Fowler (apstiprināts) +0.16"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3985,
+     "p_market": 0.4284,
+     "fair_odds": 2.37,
+     "est_odds": 2.2,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "UTA zem 2.5",
+     "p_model": 0.4374,
+     "p_market": 0.4053,
+     "fair_odds": 2.43,
+     "est_odds": 2.26,
+     "confidence": 41,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "MTL uzvar",
+     "p_model": 0.4112,
+     "p_market": 0.3981,
+     "fair_odds": 2.5,
+     "est_odds": 2.32,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 15,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401892826",
+   "game": "CAR@NYR",
+   "riga_time": "01.12 02:00",
+   "category": "kombinācija",
+   "bet": "CAR uzvar & virs 6.5",
+   "confidence": 23,
+   "fair_odds": 4.33,
+   "est_odds": 4.02,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892827",
+   "game": "CBJ@PIT",
+   "riga_time": "01.12 02:00",
+   "category": "handikaps",
+   "bet": "CBJ -1.5",
+   "confidence": 23,
+   "fair_odds": 4.38,
+   "est_odds": 4.08,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892830",
+   "game": "MTL@UTA",
+   "riga_time": "01.12 04:30",
+   "category": "handikaps",
+   "bet": "UTA -1.5",
+   "confidence": 22,
+   "fair_odds": 4.52,
+   "est_odds": 4.2,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 5,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401892828",
+   "game": "PHI@TOR",
+   "riga_time": "01.12 02:30",
+   "category": "uzvarētājs",
+   "bet": "TOR uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.5083,
+   "fair_odds": 1.84,
+   "est_odds": 1.71,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892826",
+   "game": "CAR@NYR",
+   "riga_time": "01.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "CAR uzvar",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.5139,
+   "fair_odds": 1.91,
+   "est_odds": 1.77,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892830",
+   "game": "MTL@UTA",
+   "riga_time": "01.12 04:30",
+   "category": "uzvarētājs",
+   "bet": "MTL uzvar (ieskaitot papildlaiku)",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5363,
+   "fair_odds": 1.91,
+   "est_odds": 1.77,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401892828",
+   "game": "PHI@TOR",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "category": "uzvarētājs",
+   "bet": "TOR uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.5083,
+   "p_market": 0.5514,
+   "fair_odds": 1.84,
+   "est_odds": 1.71,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892826",
+   "game": "CAR@NYR",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "CAR uzvar",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.5139,
+   "p_market": 0.5273,
+   "fair_odds": 1.91,
+   "est_odds": 1.77,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892830",
+   "game": "MTL@UTA",
+   "start_utc": "2026-12-01 02:30:00+00:00",
+   "riga_time": "01.12 04:30",
+   "category": "uzvarētājs",
+   "bet": "MTL uzvar (ieskaitot papildlaiku)",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5363,
+   "p_market": 0.5217,
+   "fair_odds": 1.91,
+   "est_odds": 1.77,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892827",
+   "game": "CBJ@PIT",
+   "start_utc": "2026-12-01 00:00:00+00:00",
+   "riga_time": "01.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "PIT uzvar (ieskaitot papildlaiku)",
+   "confidence": 51,
+   "data_conf": 51,
+   "p_model": 0.5089,
+   "p_market": 0.5108,
+   "fair_odds": 1.96,
+   "est_odds": 1.82,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892829",
+   "game": "CHI@WPG",
+   "start_utc": "2026-12-01 00:30:00+00:00",
+   "riga_time": "01.12 02:30",
+   "category": "komandas vārti",
+   "bet": "WPG virs 3.5",
+   "confidence": 49,
+   "data_conf": 50,
+   "p_model": 0.4314,
+   "p_market": 0.5032,
+   "fair_odds": 2.05,
+   "est_odds": 1.9,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 5,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
