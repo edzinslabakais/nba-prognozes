@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 30.11.2026 02:43 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 04:07 (Rīgas laiks)_
 
-## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 6/12
+## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 10/24
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -51,46 +51,46 @@ Robots: **PHX -4.5**, kopā 221.5 · bukmeikeri: PHX -4.5, kopā 221.5 · gala r
 Savainojumi/sastāvs: UTAH: Jusuf Nurkic (spēlēja 1/10 pēdējās) +0.5
 
 ### ORL @ DET · 01:00
-Robots: **DET -4.5**, kopā 206.5 · bukmeikeri: DET -4.5, kopā 206.5
+Robots: **DET -4.5**, kopā 206.5 · bukmeikeri: DET -4.5, kopā 206.5 · gala rezultāts: **ORL 108 - 101 DET**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 202.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DET -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **ORL virs 102.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 202.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **DET -6.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 3 | **ORL virs 102.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: DET: Cade Cunningham (Out) -1.9; DET: Duncan Robinson (Out) -0.6; DET: Isaiah Joe (spēlēja 5/10 pēdējās) +0.5
 
 ### ATL @ NY · 01:00
-Robots: **NY -5.5**, kopā 218.5 · bukmeikeri: NY -5.5, kopā 218.5
+Robots: **NY -5.5**, kopā 218.5 · bukmeikeri: NY -5.5, kopā 218.5 · gala rezultāts: **ATL 132 - 108 NY**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NY -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **NY zem 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **NY -7.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **NY zem 109.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: NY: Andre Drummond (Out) -0.4; ATL: CJ McCollum (Out) -0.7; ATL: Jalen Johnson (spēlēja 8/10 pēdējās) +0.4
 
 ### DEN @ TOR · 01:00
-Robots: **DEN -2.5**, kopā 223.5 · bukmeikeri: DEN -2.5, kopā 223.5
+Robots: **DEN -2.5**, kopā 223.5 · bukmeikeri: DEN -2.5, kopā 223.5 · gala rezultāts: **DEN 105 - 118 TOR**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DEN -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **DEN zem 110.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **DEN -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **DEN zem 110.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
 
 Savainojumi/sastāvs: TOR: RJ Barrett (Out) -1.1; TOR: Scottie Barnes (spēlēja 5/10 pēdējās) +1.3
 
 ### NO @ POR · 01:00
-Robots: **POR -10.5**, kopā 228.5 · bukmeikeri: POR -10.5, kopā 228.5
+Robots: **POR -10.5**, kopā 228.5 · bukmeikeri: POR -10.5, kopā 228.5 · gala rezultāts: **NO 109 - 112 POR**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **POR -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 224.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **NO virs 110.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **POR -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **zem 224.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **NO virs 110.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.8; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.6; POR: Ja Morant (Out) +0.8; NO: Trendon Watford (spēlēja 1/10 pēdējās) +0.4; NO: DeAndre Jordan (spēlēja 3/10 pēdējās) +0.4; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.5
 
@@ -124,7 +124,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | MIA@CLE | **MIA virs 118.5** | 54/100 | 1.74 | ✅ izgāja |
 | LAC@GS | **GS virs 107.5** | 53/100 | 1.74 | ⏳ gaida |
-| DEN@TOR | **DEN virs 111.5** | 53/100 | 1.74 | ⏳ gaida |
+| DEN@TOR | **DEN virs 111.5** | 53/100 | 1.74 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -138,21 +138,21 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/80, vienības -3.00
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/84, vienības -7.00
 
-2.1+ kopā: izgāja 99/240 (41%), robots gaidīja ~104.1, vienības -27.85
-1.7+ kopā: izgāja 18/33 (55%), robots gaidīja ~17.6, vienības -1.62
+2.1+ kopā: izgāja 103/252 (41%), robots gaidīja ~109.3, vienības -31.25
+1.7+ kopā: izgāja 18/34 (53%), robots gaidīja ~18.1, vienības -2.62
 Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 99/240 | -27.85 | 36/80 | -3.00 | 18/33 | -1.62 | 8/32 | +0.16 |
+| Novembris 2026 (18.–30.11.) | 103/252 | -31.25 | 36/84 | -7.00 | 18/34 | -2.62 | 8/32 | +0.16 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 30.11. | 6/12 | 5.2 | +0.89 |
+| 30.11. | 10/24 | 10.4 | -2.51 |
 | 29.11. | 7/15 | 6.5 | -0.01 |
 | 28.11. | 14/33 | 14.3 | -3.02 |
 | 26.11. | 10/27 | 11.7 | -5.52 |
@@ -168,4 +168,4 @@ Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 240 | 41% | 43% |
+| 40-44 | 252 | 41% | 43% |

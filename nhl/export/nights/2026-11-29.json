@@ -21,7 +21,7 @@
     "BOS: vārtsargs Michael DiPietro (apstiprināts) +0.07",
     "VAN: vārtsargs Leevi Merilainen (gaidāms) +0.02"
    ],
-   "score": null,
+   "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)",
    "picks": [
     {
      "category": "kopā",
@@ -31,7 +31,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.91,
      "est_odds": 2.71,
      "confidence": 34,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 3.15,
      "est_odds": 2.93,
      "confidence": 32,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     }
    ]
@@ -61,11 +64,11 @@
  ],
  "summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.1,
+  "profit_units": -3
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -78,25 +81,25 @@
    "confidence": 23,
    "fair_odds": 4.38,
    "est_odds": 4.07,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "crazy_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.44,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -111,17 +114,17 @@
    "p_model": 0.5132,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "safe_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -137,18 +140,18 @@
    "p_market": 0.5443,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "VAN 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "safe_all_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  }
 }

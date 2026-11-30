@@ -408,7 +408,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 108 - 101 DET"
   },
   {
    "game_id": "401910055",
@@ -423,7 +424,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 108 - 101 DET"
   },
   {
    "game_id": "401910055",
@@ -438,7 +440,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 108 - 101 DET"
   },
   {
    "game_id": "401910056",
@@ -453,7 +456,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 132 - 108 NY"
   },
   {
    "game_id": "401910056",
@@ -468,7 +472,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 132 - 108 NY"
   },
   {
    "game_id": "401910056",
@@ -483,7 +488,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 132 - 108 NY"
   },
   {
    "game_id": "401910057",
@@ -498,7 +504,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 105 - 118 TOR"
   },
   {
    "game_id": "401910057",
@@ -513,7 +520,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 105 - 118 TOR"
   },
   {
    "game_id": "401910057",
@@ -528,7 +536,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 105 - 118 TOR"
   },
   {
    "game_id": "401910058",
@@ -543,7 +552,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 109 - 112 POR"
   },
   {
    "game_id": "401910058",
@@ -558,7 +568,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 109 - 112 POR"
   },
   {
    "game_id": "401910058",
@@ -573,7 +584,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 109 - 112 POR"
   },
   {
    "game_id": "401910059",
@@ -757,7 +769,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 105 - 118 TOR"
   }
  ],
  "safe_all": [
@@ -808,7 +821,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 105 - 118 TOR"
   },
   {
    "game_id": "401910052",
@@ -841,7 +855,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 108 - 101 DET"
   },
   {
    "game_id": "401910053",
@@ -891,7 +906,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 132 - 108 NY"
   },
   {
    "game_id": "401910060",
@@ -923,7 +939,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 109 - 112 POR"
   }
  ]
 }
