@@ -1,6 +1,6 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 29.11.2026 21:27 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 07:48 (Rīgas laiks)_
 
 ## Spēles 29.11. — 7 spēles, koef. ≥ 2.1 — izgāja 8/21
 

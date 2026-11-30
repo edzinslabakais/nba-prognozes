@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 30.11.2026 04:07 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 07:48 (Rīgas laiks)_
 
 ## Nakts uz 30.11. — 1 spēles, koef. ≥ 2.1 — izgāja 0/3
 
