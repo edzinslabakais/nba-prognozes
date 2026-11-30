@@ -551,7 +551,7 @@
     "SAC: Zach LaVine (Out) -1.4",
     "MIN: LaMelo Ball (Out) -1.3"
    ],
-   "score": null,
+   "score": "MIN 116 - 98 SAC",
    "picks": [
     {
      "category": "starpība",
@@ -561,8 +561,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 116 - 98 SAC",
      "top": true
     },
     {
@@ -573,8 +573,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 116 - 98 SAC",
      "top": false
     },
     {
@@ -585,8 +585,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 116 - 98 SAC",
      "top": false
     }
    ]
@@ -594,11 +594,11 @@
  ],
  "summary": {
   "picks": 30,
-  "settled": 27,
-  "hits": 11,
+  "settled": 30,
+  "hits": 12,
   "pushes": 0,
-  "expected_hits": 11.71,
-  "profit_units": -3.35
+  "expected_hits": 13.01,
+  "profit_units": -4.21
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -611,8 +611,8 @@
    "confidence": 22,
    "fair_odds": 4.59,
    "est_odds": 4.27,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "MIN 116 - 98 SAC"
   },
   {
    "game_id": "401910052",
@@ -641,19 +641,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": 2.0
+  "expected_hits": 0.68,
+  "profit_units": 1.0
  },
  "top_summary": {
   "picks": 10,
-  "settled": 9,
-  "hits": 0,
+  "settled": 10,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 3.91,
-  "profit_units": -9
+  "expected_hits": 4.35,
+  "profit_units": -7.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -866,10 +866,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 116 - 98 SAC"
   },
   {
    "game_id": "401910058",
@@ -892,10 +892,10 @@
  ],
  "safe_all_summary": {
   "picks": 10,
-  "settled": 9,
-  "hits": 3,
+  "settled": 10,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 4.8,
-  "profit_units": -3.77
+  "expected_hits": 5.33,
+  "profit_units": -3.02
  }
 }

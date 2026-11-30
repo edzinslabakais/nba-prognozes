@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 30.11.2026 06:25 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 07:44 (Rīgas laiks)_
 
-## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 11/27
+## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 12/30
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -106,13 +106,13 @@ Robots: **GS -2.5**, kopā 215.5 · bukmeikeri: GS -2.5, kopā 215.5 · gala rez
 Savainojumi/sastāvs: GS: Stephen Curry (Out) -1.0; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.5
 
 ### MIN @ SAC · 04:00
-Robots: **MIN -9.5**, kopā 219.5 · bukmeikeri: MIN -9.5, kopā 219.5
+Robots: **MIN -9.5**, kopā 219.5 · bukmeikeri: MIN -9.5, kopā 219.5 · gala rezultāts: **MIN 116 - 98 SAC**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MIN -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SAC virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **MIN -11.5** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **SAC virs 106.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SAC: Zach LaVine (Out) -1.4; MIN: LaMelo Ball (Out) -1.3
 
@@ -132,27 +132,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| MIN@SAC | **MIN 21+** | 22/100 | 4.27 | 4.59 | ⏳ gaida |
+| MIN@SAC | **MIN 21+** | 22/100 | 4.27 | 4.59 | ❌ neizgāja |
 | BOS@SA | **SA -13.5** | 23/100 | 4.00 | 4.30 | ✅ izgāja |
 | MIA@CLE | **MIA -8.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/85, vienības -8.00
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 37/86, vienības -6.86
 
-2.1+ kopā: izgāja 104/255 (41%), robots gaidīja ~110.6, vienības -32.09
+2.1+ kopā: izgāja 105/258 (41%), robots gaidīja ~111.9, vienības -32.95
 1.7+ kopā: izgāja 18/35 (51%), robots gaidīja ~18.7, vienības -3.62
-Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
+Crazy Dazy kopā: izgāja 8/33 (24%), robots gaidīja ~7.5, vienības -0.84
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 104/255 | -32.09 | 36/85 | -8.00 | 18/35 | -3.62 | 8/32 | +0.16 |
+| Novembris 2026 (18.–30.11.) | 105/258 | -32.95 | 37/86 | -6.86 | 18/35 | -3.62 | 8/33 | -0.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 30.11. | 11/27 | 11.7 | -3.35 |
+| 30.11. | 12/30 | 13.0 | -4.21 |
 | 29.11. | 7/15 | 6.5 | -0.01 |
 | 28.11. | 14/33 | 14.3 | -3.02 |
 | 26.11. | 10/27 | 11.7 | -5.52 |
@@ -168,4 +168,4 @@ Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 255 | 41% | 43% |
+| 40-44 | 258 | 41% | 43% |
