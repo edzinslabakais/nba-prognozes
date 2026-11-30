@@ -493,7 +493,7 @@
     "GS: Stephen Curry (Out) -1.0",
     "GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "LAC 103 - 105 GS",
    "picks": [
     {
      "category": "kopā",
@@ -503,8 +503,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 103 - 105 GS",
      "top": true
     },
     {
@@ -515,8 +515,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 103 - 105 GS",
      "top": false
     },
     {
@@ -527,8 +527,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LAC 103 - 105 GS",
      "top": false
     }
    ]
@@ -594,11 +594,11 @@
  ],
  "summary": {
   "picks": 30,
-  "settled": 24,
-  "hits": 10,
+  "settled": 27,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 10.41,
-  "profit_units": -2.51
+  "expected_hits": 11.71,
+  "profit_units": -3.35
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -649,11 +649,11 @@
  },
  "top_summary": {
   "picks": 10,
-  "settled": 8,
+  "settled": 9,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 3.48,
-  "profit_units": -8
+  "expected_hits": 3.91,
+  "profit_units": -9
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -682,8 +682,8 @@
    "p_model": 0.676,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910057",
@@ -702,11 +702,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 1.6,
+  "profit_units": -1.26
  },
  "safe_all": [
   {
@@ -740,10 +740,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910057",
@@ -892,10 +892,10 @@
  ],
  "safe_all_summary": {
   "picks": 10,
-  "settled": 8,
+  "settled": 9,
   "hits": 3,
   "pushes": 0,
-  "expected_hits": 4.27,
-  "profit_units": -2.77
+  "expected_hits": 4.8,
+  "profit_units": -3.77
  }
 }

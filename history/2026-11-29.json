@@ -600,7 +600,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910059",
@@ -615,7 +616,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910059",
@@ -630,7 +632,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910060",
@@ -753,7 +756,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910057",
@@ -805,7 +809,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 103 - 105 GS"
   },
   {
    "game_id": "401910057",

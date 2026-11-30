@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 30.11.2026 04:07 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 06:25 (Rīgas laiks)_
 
-## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 10/24
+## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 11/27
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -95,13 +95,13 @@ Robots: **POR -10.5**, kopā 228.5 · bukmeikeri: POR -10.5, kopā 228.5 · gala
 Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.8; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.6; POR: Ja Morant (Out) +0.8; NO: Trendon Watford (spēlēja 1/10 pēdējās) +0.4; NO: DeAndre Jordan (spēlēja 3/10 pēdējās) +0.4; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.5
 
 ### LAC @ GS · 03:30
-Robots: **GS -2.5**, kopā 215.5 · bukmeikeri: GS -2.5, kopā 215.5
+Robots: **GS -2.5**, kopā 215.5 · bukmeikeri: GS -2.5, kopā 215.5 · gala rezultāts: **LAC 103 - 105 GS**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 217.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **GS -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **GS zem 106.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 217.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **GS -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **GS zem 106.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
 
 Savainojumi/sastāvs: GS: Stephen Curry (Out) -1.0; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.5
 
@@ -123,7 +123,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | MIA@CLE | **MIA virs 118.5** | 54/100 | 1.74 | ✅ izgāja |
-| LAC@GS | **GS virs 107.5** | 53/100 | 1.74 | ⏳ gaida |
+| LAC@GS | **GS virs 107.5** | 53/100 | 1.74 | ❌ neizgāja |
 | DEN@TOR | **DEN virs 111.5** | 53/100 | 1.74 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -138,21 +138,21 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/84, vienības -7.00
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/85, vienības -8.00
 
-2.1+ kopā: izgāja 103/252 (41%), robots gaidīja ~109.3, vienības -31.25
-1.7+ kopā: izgāja 18/34 (53%), robots gaidīja ~18.1, vienības -2.62
+2.1+ kopā: izgāja 104/255 (41%), robots gaidīja ~110.6, vienības -32.09
+1.7+ kopā: izgāja 18/35 (51%), robots gaidīja ~18.7, vienības -3.62
 Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 103/252 | -31.25 | 36/84 | -7.00 | 18/34 | -2.62 | 8/32 | +0.16 |
+| Novembris 2026 (18.–30.11.) | 104/255 | -32.09 | 36/85 | -8.00 | 18/35 | -3.62 | 8/32 | +0.16 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 30.11. | 10/24 | 10.4 | -2.51 |
+| 30.11. | 11/27 | 11.7 | -3.35 |
 | 29.11. | 7/15 | 6.5 | -0.01 |
 | 28.11. | 14/33 | 14.3 | -3.02 |
 | 26.11. | 10/27 | 11.7 | -5.52 |
@@ -168,4 +168,4 @@ Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 252 | 41% | 43% |
+| 40-44 | 255 | 41% | 43% |
