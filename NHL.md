@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 30.11.2026 21:53 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 22:10 (Rīgas laiks)_
 
 ## Nakts uz 01.12. — 5 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### CAR @ NYR · 02:00
-Robots: **NYR 24% · X 24% · CAR 52%**, vārti 2.5–3.5 · bukmeikeri: CAR 64% ar papildl., kopā 6.5
+Robots: **NYR 24% · X 24% · CAR 53%**, vārti 2.5–3.5 · bukmeikeri: CAR 64% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 6.5** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
-| 2 | **CAR -1.5** | 37/100 | 2.48 | 2.67 | ⏳ gaida |
-| 3 | **CAR zem 2.5** | 33/100 | 2.81 | 3.02 | ⏳ gaida |
+| 2 | **CAR -1.5** | 38/100 | 2.47 | 2.66 | ⏳ gaida |
+| 3 | **CAR zem 2.5** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
 
 Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) +0.00; CAR: vārtsargs Brandon Bussi (apstiprināts) -0.10
 
@@ -34,7 +34,7 @@ Robots: **WPG 58% · X 22% · CHI 20%**, vārti 3.7–2.4 · bukmeikeri: WPG 71%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 | **zem 5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 2 | **CHI virs 2.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
+| 2 | **CHI virs 2.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 | 3 ★ | **WPG -1.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
 
 Savainojumi/sastāvs: WPG: vārtsargs Stuart Skinner (apstiprināts) -0.02; CHI: vārtsargs Drew Commesso (gaidāms) -0.06
@@ -77,7 +77,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| CAR@NYR | **CAR uzvar & virs 6.5** | 23/100 | 4.02 | 4.33 | ⏳ gaida |
+| CAR@NYR | **CAR uzvar & virs 6.5** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
 | CBJ@PIT | **CBJ -1.5** | 23/100 | 4.08 | 4.38 | ⏳ gaida |
 | MTL@UTA | **UTA -1.5** | 22/100 | 4.20 | 4.52 | ⏳ gaida |
 
