@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 30.11.2026 01:53 (Rīgas laiks)_
+_Atjaunināts 30.11.2026 02:43 (Rīgas laiks)_
 
-## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 5/9
+## Nakts uz 30.11. — 10 spēles, koef. ≥ 2.1 — izgāja 6/12
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -40,13 +40,13 @@ Robots: **SA -3.5**, kopā 214.5 · bukmeikeri: SA -3.5, kopā 214.5 · gala rez
 Savainojumi/sastāvs: SA: Victor Wembanyama (spēlēja 9/10 pēdējās) +0.5; SA: Dylan Harper (spēlēja 6/10 pēdējās) +0.8; BOS: Mike Conley (spēlēja 3/10 pēdējās) +0.5
 
 ### PHX @ UTAH · 00:00
-Robots: **PHX -4.5**, kopā 221.5 · bukmeikeri: PHX -4.5, kopā 221.5
+Robots: **PHX -4.5**, kopā 221.5 · bukmeikeri: PHX -4.5, kopā 221.5 · gala rezultāts: **PHX 105 - 112 UTAH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **PHX -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **PHX zem 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **PHX -6.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 3 | **PHX zem 110.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: UTAH: Jusuf Nurkic (spēlēja 1/10 pēdējās) +0.5
 
@@ -138,9 +138,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/79, vienības -2.00
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/80, vienības -3.00
 
-2.1+ kopā: izgāja 98/237 (41%), robots gaidīja ~102.8, vienības -27.00
+2.1+ kopā: izgāja 99/240 (41%), robots gaidīja ~104.1, vienības -27.85
 1.7+ kopā: izgāja 18/33 (55%), robots gaidīja ~17.6, vienības -1.62
 Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
@@ -148,11 +148,11 @@ Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 98/237 | -27.00 | 36/79 | -2.00 | 18/33 | -1.62 | 8/32 | +0.16 |
+| Novembris 2026 (18.–30.11.) | 99/240 | -27.85 | 36/80 | -3.00 | 18/33 | -1.62 | 8/32 | +0.16 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 30.11. | 5/9 | 3.9 | +1.74 |
+| 30.11. | 6/12 | 5.2 | +0.89 |
 | 29.11. | 7/15 | 6.5 | -0.01 |
 | 28.11. | 14/33 | 14.3 | -3.02 |
 | 26.11. | 10/27 | 11.7 | -5.52 |
@@ -168,4 +168,4 @@ Crazy Dazy kopā: izgāja 8/32 (25%), robots gaidīja ~7.3, vienības +0.16
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 237 | 41% | 43% |
+| 40-44 | 240 | 41% | 43% |

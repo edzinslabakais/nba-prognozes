@@ -197,7 +197,7 @@
    "injuries": [
     "UTAH: Jusuf Nurkic (spēlēja 1/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "PHX 105 - 112 UTAH",
    "picks": [
     {
      "category": "kopā",
@@ -207,8 +207,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHX 105 - 112 UTAH",
      "top": true
     },
     {
@@ -219,8 +219,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHX 105 - 112 UTAH",
      "top": false
     },
     {
@@ -231,8 +231,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHX 105 - 112 UTAH",
      "top": false
     }
    ]
@@ -594,11 +594,11 @@
  ],
  "summary": {
   "picks": 30,
-  "settled": 9,
-  "hits": 5,
+  "settled": 12,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 3.9,
-  "profit_units": 1.74
+  "expected_hits": 5.2,
+  "profit_units": 0.89
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -649,11 +649,11 @@
  },
  "top_summary": {
   "picks": 10,
-  "settled": 3,
+  "settled": 4,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 1.3,
-  "profit_units": -3
+  "expected_hits": 1.74,
+  "profit_units": -4
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -812,10 +812,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHX 105 - 112 UTAH"
   },
   {
    "game_id": "401910051",
@@ -892,10 +892,10 @@
  ],
  "safe_all_summary": {
   "picks": 10,
-  "settled": 3,
+  "settled": 4,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.6,
-  "profit_units": 0.48
+  "expected_hits": 2.14,
+  "profit_units": -0.52
  }
 }

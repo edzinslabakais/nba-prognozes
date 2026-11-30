@@ -360,7 +360,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHX 105 - 112 UTAH"
   },
   {
    "game_id": "401910053",
@@ -375,7 +376,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHX 105 - 112 UTAH"
   },
   {
    "game_id": "401910053",
@@ -390,7 +392,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHX 105 - 112 UTAH"
   },
   {
    "game_id": "401910055",
@@ -854,7 +857,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHX 105 - 112 UTAH"
   },
   {
    "game_id": "401910051",
