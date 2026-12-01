@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 01.12.2026 21:53 (Rīgas laiks)_
+_Atjaunināts 01.12.2026 23:08 (Rīgas laiks)_
 
 ## Nakts uz 02.12. — 8 spēles, koef. ≥ 2.1
 
@@ -29,13 +29,13 @@ Robots: **PHI -4.5**, kopā 225.5 · bukmeikeri: PHI -4.5, kopā 225.5
 Savainojumi/sastāvs: PHI: Jaylen Brown (Out) -1.2; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.6; PHI: Joel Embiid (spēlēja 6/10 pēdējās) +0.8; MEM: Cameron Boozer (Out) -0.9; MEM: Zach Edey (Out) -0.6; MEM: Ty Jerome (spēlēja 6/10 pēdējās) +0.9
 
 ### ATL @ MIA · 02:30
-Robots: **MIA -3.5**, kopā 235.5 · bukmeikeri: MIA -3.5, kopā 235.5
+Robots: **MIA -4.5**, kopā 235.5 · bukmeikeri: MIA -4.5, kopā 235.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 237.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **MIA -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **ATL virs 117.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 2 | **MIA -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **MIA zem 117.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (Day-To-Day) -1.2; ATL: Nickeil Alexander-Walker (Day-To-Day) -0.7; ATL: CJ McCollum (Out) -0.6
 
@@ -99,8 +99,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | MIN@POR | **POR virs 108.5** | 53/100 | 1.74 | ⏳ gaida |
-| ATL@MIA | **ATL zem 116.5** | 53/100 | 1.74 | ⏳ gaida |
 | IND@CLE | **CLE virs 119.5** | 53/100 | 1.74 | ⏳ gaida |
+| UTAH@GS | **UTAH zem 106.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 

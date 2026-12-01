@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 01.12.2026 21:53 (Rīgas laiks)_
+_Atjaunināts 01.12.2026 23:08 (Rīgas laiks)_
 
 ## Nakts uz 02.12. — 9 spēles, koef. ≥ 2.1
 
@@ -73,26 +73,26 @@ Robots: **EDM 43% · X 25% · BUF 32%**, vārti 3.3–2.9 · bukmeikeri: EDM 56%
 Savainojumi/sastāvs: EDM: vārtsargs Devon Levi (apstiprināts) -0.07; BUF: vārtsargs Colten Ellis (apstiprināts) -0.03
 
 ### DAL @ SEA · 04:40
-Robots: **SEA 27% · X 25% · DAL 48%**, vārti 2.6–3.3 · bukmeikeri: DAL 62% ar papildl., kopā 5.5
+Robots: **SEA 26% · X 24% · DAL 49%**, vārti 2.5–3.4 · bukmeikeri: DAL 63% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DAL virs 3.5** | 40/100 | 2.31 | 2.49 | ⏳ gaida |
-| 2 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
+| 1 ★ | **DAL virs 3.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
+| 2 | **SEA uzvar (ieskaitot papildlaiku)** | 38/100 | 2.42 | 2.60 | ⏳ gaida |
 | 3 | **virs 6.5** | 36/100 | 2.58 | 2.77 | ⏳ gaida |
 
-Savainojumi/sastāvs: SEA: vārtsargs Joey Daccord (gaidāms) -0.04; DAL: vārtsargs Jake Oettinger (gaidāms) +0.04
+Savainojumi/sastāvs: SEA: vārtsargs Joey Daccord (gaidāms) -0.04; DAL: vārtsargs Jake Oettinger (apstiprināts) +0.04
 
 ### MIN @ ANA · 05:00
-Robots: **ANA 29% · X 24% · MIN 47%**, vārti 2.9–3.5 · bukmeikeri: MIN 59% ar papildl., kopā 6.5
+Robots: **ANA 29% · X 24% · MIN 47%**, vārti 2.8–3.5 · bukmeikeri: MIN 59% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **ANA uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
-| 3 | **MIN zem 2.5** | 33/100 | 2.83 | 3.04 | ⏳ gaida |
+| 1 ★ | **MIN virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **virs 6.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
+| 3 | **ANA uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
 
-Savainojumi/sastāvs: ANA: vārtsargs Laurent Brossoit (apstiprināts) +0.11; MIN: vārtsargs Jesper Wallstedt (gaidāms) +0.06
+Savainojumi/sastāvs: ANA: vārtsargs Laurent Brossoit (apstiprināts) +0.11; MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.06
 
 ### VGK @ LA · 05:00
 Robots: **LA 34% · X 25% · VGK 40%**, vārti 2.9–3.1 · bukmeikeri: VGK 53% ar papildl., kopā 6.5
@@ -103,7 +103,7 @@ Robots: **LA 34% · X 25% · VGK 40%**, vārti 2.9–3.1 · bukmeikeri: VGK 53% 
 | 2 | **VGK zem 2.5** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
 | 3 | **virs 6.5** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
 
-Savainojumi/sastāvs: LA: vārtsargs Darcy Kuemper (gaidāms) +0.02; VGK: vārtsargs Carter Hart (gaidāms) -0.06
+Savainojumi/sastāvs: LA: vārtsargs Darcy Kuemper (gaidāms) +0.02; VGK: vārtsargs Carter Hart (apstiprināts) -0.06
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 

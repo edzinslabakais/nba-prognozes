@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "min_odds": 2.1,
- "generated_at": "2026-12-01T19:53+00:00",
+ "generated_at": "2026-12-01T21:08+00:00",
  "games": {
   "401892831": {
    "game_id": "401892831",
@@ -127,13 +127,13 @@
    "home_record": "12-10-2",
    "start_utc": "2026-12-02 02:40:00+00:00",
    "riga_time": "02.12 04:40",
-   "robot_line": "SEA 27% · X 25% · DAL 48%",
-   "robot_total": "vārti 2.6–3.3",
-   "market_line": "DAL 62% ar papildl.",
+   "robot_line": "SEA 26% · X 24% · DAL 49%",
+   "robot_total": "vārti 2.5–3.4",
+   "market_line": "DAL 63% ar papildl.",
    "market_total": "kopā 5.5",
    "injuries": [
     "SEA: vārtsargs Joey Daccord (gaidāms) -0.04",
-    "DAL: vārtsargs Jake Oettinger (gaidāms) +0.04"
+    "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.04"
    ]
   },
   "401892838": {
@@ -147,12 +147,12 @@
    "start_utc": "2026-12-02 03:00:00+00:00",
    "riga_time": "02.12 05:00",
    "robot_line": "ANA 29% · X 24% · MIN 47%",
-   "robot_total": "vārti 2.9–3.5",
+   "robot_total": "vārti 2.8–3.5",
    "market_line": "MIN 59% ar papildl.",
    "market_total": "kopā 6.5",
    "injuries": [
     "ANA: vārtsargs Laurent Brossoit (apstiprināts) +0.11",
-    "MIN: vārtsargs Jesper Wallstedt (gaidāms) +0.06"
+    "MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.06"
    ]
   },
   "401892839": {
@@ -171,7 +171,7 @@
    "market_total": "kopā 6.5",
    "injuries": [
     "LA: vārtsargs Darcy Kuemper (gaidāms) +0.02",
-    "VGK: vārtsargs Carter Hart (gaidāms) -0.06"
+    "VGK: vārtsargs Carter Hart (apstiprināts) -0.06"
    ]
   }
  },
@@ -452,13 +452,13 @@
    "start_utc": "2026-12-02 02:40:00+00:00",
    "category": "komandas vārti",
    "bet": "DAL virs 3.5",
-   "p": 0.4021067727568402,
+   "p": 0.41039126502657847,
    "p_model": 0.347,
-   "p_market": 0.4165,
-   "data_score": 0.4165,
-   "fair_odds": 2.49,
-   "est_odds": 2.31,
-   "confidence": 40,
+   "p_market": 0.4271,
+   "data_score": 0.4271,
+   "fair_odds": 2.44,
+   "est_odds": 2.27,
+   "confidence": 41,
    "result": null
   },
   {
@@ -467,13 +467,13 @@
    "start_utc": "2026-12-02 02:40:00+00:00",
    "category": "uzvarētājs / handikaps",
    "bet": "SEA uzvar (ieskaitot papildlaiku)",
-   "p": 0.39560389417952585,
+   "p": 0.3839229764340178,
    "p_model": 0.4436,
-   "p_market": 0.3836,
-   "data_score": 0.3836,
-   "fair_odds": 2.53,
-   "est_odds": 2.35,
-   "confidence": 40,
+   "p_market": 0.3691,
+   "data_score": 0.3691,
+   "fair_odds": 2.6,
+   "est_odds": 2.42,
+   "confidence": 38,
    "result": null
   },
   {
@@ -482,10 +482,10 @@
    "start_utc": "2026-12-02 02:40:00+00:00",
    "category": "kopā",
    "bet": "virs 6.5",
-   "p": 0.36064493553302973,
+   "p": 0.3606059216653881,
    "p_model": 0.3321,
-   "p_market": 0.3684,
-   "data_score": 0.3684,
+   "p_market": 0.3687,
+   "data_score": 0.3687,
    "fair_odds": 2.77,
    "est_odds": 2.58,
    "confidence": 36,
@@ -495,14 +495,29 @@
    "game_id": "401892838",
    "game": "MIN@ANA",
    "start_utc": "2026-12-02 03:00:00+00:00",
+   "category": "komandas vārti",
+   "bet": "MIN virs 3.5",
+   "p": 0.4399659716275279,
+   "p_model": 0.4602,
+   "p_market": 0.435,
+   "data_score": 0.435,
+   "fair_odds": 2.27,
+   "est_odds": 2.11,
+   "confidence": 44,
+   "result": null
+  },
+  {
+   "game_id": "401892838",
+   "game": "MIN@ANA",
+   "start_utc": "2026-12-02 03:00:00+00:00",
    "category": "kopā",
    "bet": "virs 6.5",
-   "p": 0.4345954461237339,
+   "p": 0.4257482518902093,
    "p_model": 0.4687,
-   "p_market": 0.4263,
-   "data_score": 0.4263,
-   "fair_odds": 2.3,
-   "est_odds": 2.14,
+   "p_market": 0.4153,
+   "data_score": 0.4153,
+   "fair_odds": 2.35,
+   "est_odds": 2.18,
    "confidence": 43,
    "result": null
   },
@@ -512,28 +527,13 @@
    "start_utc": "2026-12-02 03:00:00+00:00",
    "category": "uzvarētājs / handikaps",
    "bet": "ANA uzvar (ieskaitot papildlaiku)",
-   "p": 0.4104954615189657,
+   "p": 0.4104728533378227,
    "p_model": 0.4264,
    "p_market": 0.4066,
    "data_score": 0.4066,
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
-  },
-  {
-   "game_id": "401892838",
-   "game": "MIN@ANA",
-   "start_utc": "2026-12-02 03:00:00+00:00",
-   "category": "komandas vārti",
-   "bet": "MIN zem 2.5",
-   "p": 0.3286817075703871,
-   "p_model": 0.3164,
-   "p_market": 0.3318,
-   "data_score": 0.3318,
-   "fair_odds": 3.04,
-   "est_odds": 2.83,
-   "confidence": 33,
    "result": null
   },
   {
@@ -739,6 +739,22 @@
    "result": null
   },
   {
+   "game_id": "401892837",
+   "game": "DAL@SEA",
+   "start_utc": "2026-12-02 02:40:00+00:00",
+   "riga_time": "02.12 04:40",
+   "category": "komandas vārti",
+   "bet": "SEA zem 2.5",
+   "p": 0.5288733645850181,
+   "p_model": 0.5034,
+   "p_market": 0.5353,
+   "fair_odds": 1.89,
+   "est_odds": 1.76,
+   "confidence": 53,
+   "data_conf": 54,
+   "result": null
+  },
+  {
    "game_id": "401892839",
    "game": "VGK@LA",
    "start_utc": "2026-12-02 03:00:00+00:00",
@@ -755,19 +771,19 @@
    "result": null
   },
   {
-   "game_id": "401892837",
-   "game": "DAL@SEA",
-   "start_utc": "2026-12-02 02:40:00+00:00",
-   "riga_time": "02.12 04:40",
+   "game_id": "401892838",
+   "game": "MIN@ANA",
+   "start_utc": "2026-12-02 03:00:00+00:00",
+   "riga_time": "02.12 05:00",
    "category": "komandas vārti",
-   "bet": "SEA zem 2.5",
-   "p": 0.5191009648834883,
-   "p_model": 0.5034,
-   "p_market": 0.5231,
-   "fair_odds": 1.93,
-   "est_odds": 1.79,
-   "confidence": 52,
-   "data_conf": 52,
+   "bet": "ANA virs 2.5",
+   "p": 0.542257883426352,
+   "p_model": 0.5856,
+   "p_market": 0.5315,
+   "fair_odds": 1.84,
+   "est_odds": 1.72,
+   "confidence": 54,
+   "data_conf": 53,
    "result": null
   },
   {
@@ -784,22 +800,6 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 51,
-   "result": null
-  },
-  {
-   "game_id": "401892838",
-   "game": "MIN@ANA",
-   "start_utc": "2026-12-02 03:00:00+00:00",
-   "riga_time": "02.12 05:00",
-   "category": "komandas vārti",
-   "bet": "ANA zem 2.5",
-   "p": 0.4512352137360998,
-   "p_model": 0.4144,
-   "p_market": 0.4604,
-   "fair_odds": 2.22,
-   "est_odds": 2.06,
-   "confidence": 45,
-   "data_conf": 46,
    "result": null
   },
   {
