@@ -200,7 +200,7 @@
     "LAL: Luka Doncic (spēlēja 9/10 pēdējās) +0.4",
     "LAL: Austin Reaves (spēlēja 4/10 pēdējās) +1.4"
    ],
-   "score": null,
+   "score": "LAL 105 - 110 HOU",
    "picks": [
     {
      "category": "kopā",
@@ -210,8 +210,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LAL 105 - 110 HOU",
      "top": true
     },
     {
@@ -222,8 +222,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAL 105 - 110 HOU",
      "top": false
     },
     {
@@ -234,8 +234,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAL 105 - 110 HOU",
      "top": false
     }
    ]
@@ -260,7 +260,7 @@
     "SA: Victor Wembanyama (Out) -4.3",
     "SA: Dylan Harper (Out) -1.2"
    ],
-   "score": null,
+   "score": "SA 125 - 132 MIL",
    "picks": [
     {
      "category": "kopā",
@@ -270,8 +270,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SA 125 - 132 MIL",
      "top": true
     },
     {
@@ -282,8 +282,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SA 125 - 132 MIL",
      "top": false
     },
     {
@@ -294,8 +294,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SA 125 - 132 MIL",
      "top": false
     }
    ]
@@ -320,7 +320,7 @@
     "BOS: Paul George (Out) -1.5",
     "BOS: Mike Conley (spēlēja 3/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "BOS 125 - 101 DAL",
    "picks": [
     {
      "category": "kopā",
@@ -330,8 +330,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BOS 125 - 101 DAL",
      "top": true
     },
     {
@@ -342,8 +342,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BOS 125 - 101 DAL",
      "top": false
     },
     {
@@ -354,8 +354,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BOS 125 - 101 DAL",
      "top": false
     }
    ]
@@ -422,11 +422,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 9,
-  "hits": 4,
+  "settled": 18,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 3.9,
-  "profit_units": -0.42
+  "expected_hits": 7.81,
+  "profit_units": -5.14
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -439,8 +439,8 @@
    "confidence": 23,
    "fair_odds": 4.39,
    "est_odds": 4.08,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BOS 125 - 101 DAL"
   },
   {
    "game_id": "401910064",
@@ -451,8 +451,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LAL 105 - 110 HOU"
   },
   {
    "game_id": "401910061",
@@ -469,19 +469,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 7,
-  "settled": 3,
-  "hits": 1,
+  "settled": 6,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.3,
-  "profit_units": -0.86
+  "expected_hits": 2.61,
+  "profit_units": 0.42
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -496,8 +496,8 @@
    "p_model": 0.6281,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BOS 125 - 101 DAL"
   },
   {
    "game_id": "401910067",
@@ -530,11 +530,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.53,
-  "profit_units": 0.74
+  "expected_hits": 1.07,
+  "profit_units": -0.26
  },
  "safe_all": [
   {
@@ -550,10 +550,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BOS 125 - 101 DAL"
   },
   {
    "game_id": "401910067",
@@ -622,10 +622,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAL 105 - 110 HOU"
   },
   {
    "game_id": "401910063",
@@ -658,18 +658,18 @@
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SA 125 - 132 MIL"
   }
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 3,
-  "hits": 2,
+  "settled": 6,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 1.6,
-  "profit_units": 0.48
+  "expected_hits": 3.2,
+  "profit_units": 0.98
  }
 }

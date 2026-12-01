@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 01.12.2026 04:55 (Rīgas laiks)_
+_Atjaunināts 01.12.2026 06:50 (Rīgas laiks)_
 
-## Nakts uz 01.12. — 5 spēles, koef. ≥ 2.1 — izgāja 2/6
+## Nakts uz 01.12. — 5 spēles, koef. ≥ 2.1 — izgāja 6/12
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -29,24 +29,24 @@ Robots: **PIT 38% · X 25% · CBJ 36%**, vārti 3.0–3.0 · bukmeikeri: PIT 51%
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.09; CBJ: vārtsargs Cam Talbot (apstiprināts) +0.09
 
 ### CHI @ WPG · 02:30
-Robots: **WPG 58% · X 22% · CHI 20%**, vārti 3.7–2.4 · bukmeikeri: WPG 71% ar papildl., kopā 6.5
+Robots: **WPG 58% · X 22% · CHI 20%**, vārti 3.7–2.4 · bukmeikeri: WPG 71% ar papildl., kopā 6.5 · gala rezultāts: **CHI 3 - 2 WPG**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **zem 5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 2 | **CHI virs 2.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
-| 3 ★ | **WPG -1.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
+| 1 | **zem 5.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 2 | **CHI virs 2.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
+| 3 ★ | **WPG -1.5** | 43/100 | 2.16 | 2.33 | ❌ neizgāja |
 
 Savainojumi/sastāvs: WPG: vārtsargs Stuart Skinner (apstiprināts) -0.02; CHI: vārtsargs Drew Commesso (gaidāms) -0.06
 
 ### PHI @ TOR · 02:30
-Robots: **TOR 42% · X 25% · PHI 33%**, vārti 3.2–2.9 · bukmeikeri: TOR 55% ar papildl., kopā 6.5
+Robots: **TOR 42% · X 25% · PHI 33%**, vārti 3.2–2.9 · bukmeikeri: TOR 55% ar papildl., kopā 6.5 · gala rezultāts: **PHI 2 - 3 TOR**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **TOR uzvar** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 3 | **TOR zem 2.5** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 44/100 | 2.11 | 2.27 | ✅ izgāja |
+| 2 | **TOR uzvar** | 42/100 | 2.23 | 2.40 | ✅ izgāja |
+| 3 | **TOR zem 2.5** | 39/100 | 2.37 | 2.55 | ❌ neizgāja |
 
 Savainojumi/sastāvs: TOR: vārtsargs Anthony Stolarz (gaidāms) +0.06; PHI: vārtsargs Dan Vladar (apstiprināts) -0.01
 
@@ -67,7 +67,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| PHI@TOR | **TOR uzvar (ieskaitot papildlaiku)** | 55/100 | 1.71 | ⏳ gaida |
+| PHI@TOR | **TOR uzvar (ieskaitot papildlaiku)** | 55/100 | 1.71 | ✅ izgāja |
 | CAR@NYR | **CAR uzvar** | 53/100 | 1.77 | ✅ izgāja |
 | MTL@UTA | **MTL uzvar (ieskaitot papildlaiku)** | 52/100 | 1.77 | ⏳ gaida |
 
@@ -83,21 +83,21 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/86, vienības -11.41
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 35/88, vienības -11.30
 
-2.1+ kopā: izgāja 104/258 (40%), robots gaidīja ~103.5, vienības -16.55
-1.7+ kopā: izgāja 18/27 (67%), robots gaidīja ~14.3, vienības +4.80
+2.1+ kopā: izgāja 108/264 (41%), robots gaidīja ~106.0, vienības -13.91
+1.7+ kopā: izgāja 19/28 (68%), robots gaidīja ~14.8, vienības +5.51
 Crazy Dazy kopā: izgāja 9/28 (32%), robots gaidīja ~6.4, vienības +8.70
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 104/258 | -16.55 | 34/86 | -11.41 | 18/27 | +4.80 | 9/28 | +8.70 |
+| Novembris 2026 (18.–30.11.) | 108/264 | -13.91 | 35/88 | -11.30 | 19/28 | +5.51 | 9/28 | +8.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 01.12. | 2/6 | 2.3 | -1.06 |
+| 01.12. | 6/12 | 4.8 | +1.58 |
 | 30.11. | 0/3 | 1.1 | -3.00 |
 | 29.11. | 18/39 | 15.7 | +3.03 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
@@ -114,5 +114,5 @@ Crazy Dazy kopā: izgāja 9/28 (32%), robots gaidīja ~6.4, vienības +8.70
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 20 | 35% | 32% |
-| 35-39 | 73 | 38% | 38% |
-| 40-44 | 165 | 42% | 42% |
+| 35-39 | 74 | 38% | 38% |
+| 40-44 | 170 | 43% | 42% |

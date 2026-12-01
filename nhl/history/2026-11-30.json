@@ -209,7 +209,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 3 - 2 WPG"
   },
   {
    "game_id": "401892829",
@@ -224,7 +225,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 3 - 2 WPG"
   },
   {
    "game_id": "401892829",
@@ -239,7 +241,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 3 - 2 WPG"
   },
   {
    "game_id": "401892828",
@@ -254,7 +257,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 2 - 3 TOR"
   },
   {
    "game_id": "401892828",
@@ -269,7 +273,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 2 - 3 TOR"
   },
   {
    "game_id": "401892828",
@@ -284,7 +289,8 @@
    "fair_odds": 2.55,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 2 - 3 TOR"
   },
   {
    "game_id": "401892830",
@@ -390,7 +396,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 2 - 3 TOR"
   },
   {
    "game_id": "401892826",
@@ -441,7 +448,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 2 - 3 TOR"
   },
   {
    "game_id": "401892826",
@@ -507,7 +515,8 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 50,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 3 - 2 WPG"
   }
  ]
 }

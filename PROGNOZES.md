@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 01.12.2026 04:55 (Rīgas laiks)_
+_Atjaunināts 01.12.2026 06:50 (Rīgas laiks)_
 
-## Nakts uz 01.12. — 7 spēles, koef. ≥ 2.1 — izgāja 4/9
+## Nakts uz 01.12. — 7 spēles, koef. ≥ 2.1 — izgāja 6/18
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -40,35 +40,35 @@ Robots: **OKC -8.5**, kopā 225.5 · bukmeikeri: OKC -8.5, kopā 225.5 · gala r
 Savainojumi/sastāvs: BKN: Moritz Wagner (Out) -0.8; BKN: Nolan Traore (Out) -0.6; OKC: Aday Mara (Out) -0.7
 
 ### LAL @ HOU · 02:30
-Robots: **HOU -6.5**, kopā 222.5 · bukmeikeri: HOU -6.5, kopā 222.5
+Robots: **HOU -6.5**, kopā 222.5 · bukmeikeri: HOU -6.5, kopā 222.5 · gala rezultāts: **LAL 105 - 110 HOU**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **HOU -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAL virs 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **HOU -8.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **LAL virs 109.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: HOU: Clint Capela (spēlēja 1/10 pēdējās) +0.5; LAL: Luka Doncic (spēlēja 9/10 pēdējās) +0.4; LAL: Austin Reaves (spēlēja 4/10 pēdējās) +1.4
 
 ### SA @ MIL · 03:00
-Robots: **SA -8.5**, kopā 227.5 · bukmeikeri: SA -8.5, kopā 227.5
+Robots: **SA -8.5**, kopā 227.5 · bukmeikeri: SA -8.5, kopā 227.5 · gala rezultāts: **SA 125 - 132 MIL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **SA -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SA zem 115.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **SA -10.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **SA zem 115.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: MIL: Kasparas Jakucionis (Out) -0.5; MIL: Myles Turner (Out) -0.4; SA: Victor Wembanyama (Out) -4.3; SA: Dylan Harper (Out) -1.2
 
 ### BOS @ DAL · 03:00
-Robots: **BOS -1.5**, kopā 218.5 · bukmeikeri: BOS -1.5, kopā 218.5
+Robots: **BOS -1.5**, kopā 218.5 · bukmeikeri: BOS -1.5, kopā 218.5 · gala rezultāts: **BOS 125 - 101 DAL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DAL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **BOS zem 107.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **DAL -0.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **BOS zem 107.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DAL: Daniel Gafford (Day-To-Day) -0.5; DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4; BOS: Paul George (Out) -1.5; BOS: Mike Conley (spēlēja 3/10 pēdējās) +0.6
 
@@ -89,7 +89,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| BOS@DAL | **BOS zem 110.5** | 54/100 | 1.74 | ⏳ gaida |
+| BOS@DAL | **BOS zem 110.5** | 54/100 | 1.74 | ❌ neizgāja |
 | NO@SAC | **SAC zem 113.5** | 53/100 | 1.74 | ⏳ gaida |
 | DEN@DET | **DET virs 109.5** | 53/100 | 1.74 | ✅ izgāja |
 
@@ -99,27 +99,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| BOS@DAL | **DAL uzvar & zem 218.5** | 23/100 | 4.08 | 4.39 | ⏳ gaida |
-| LAL@HOU | **LAL -3.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| BOS@DAL | **DAL uzvar & zem 218.5** | 23/100 | 4.08 | 4.39 | ❌ neizgāja |
+| LAL@HOU | **LAL -3.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
 | WSH@CHA | **CHA zem 99.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 38/89, vienības -7.72
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 40/92, vienības -6.44
 
-2.1+ kopā: izgāja 109/267 (41%), robots gaidīja ~115.8, vienības -33.37
-1.7+ kopā: izgāja 19/36 (53%), robots gaidīja ~19.2, vienības -2.88
-Crazy Dazy kopā: izgāja 8/34 (24%), robots gaidīja ~7.7, vienības -1.84
+2.1+ kopā: izgāja 111/276 (40%), robots gaidīja ~119.7, vienības -38.09
+1.7+ kopā: izgāja 19/37 (51%), robots gaidīja ~19.7, vienības -3.88
+Crazy Dazy kopā: izgāja 8/36 (22%), robots gaidīja ~8.2, vienības -3.84
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 109/267 | -33.37 | 38/89 | -7.72 | 19/36 | -2.88 | 8/34 | -1.84 |
+| Novembris 2026 (18.–30.11.) | 111/276 | -38.09 | 40/92 | -6.44 | 19/37 | -3.88 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 01.12. | 4/9 | 3.9 | -0.42 |
+| 01.12. | 6/18 | 7.8 | -5.14 |
 | 30.11. | 12/30 | 13.0 | -4.21 |
 | 29.11. | 7/15 | 6.5 | -0.01 |
 | 28.11. | 14/33 | 14.3 | -3.02 |
@@ -136,4 +136,4 @@ Crazy Dazy kopā: izgāja 8/34 (24%), robots gaidīja ~7.7, vienības -1.84
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 267 | 41% | 43% |
+| 40-44 | 276 | 40% | 43% |
