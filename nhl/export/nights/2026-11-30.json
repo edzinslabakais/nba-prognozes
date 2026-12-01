@@ -21,7 +21,7 @@
     "NYR: vārtsargs Joonas Korpisalo (apstiprināts) +0.00",
     "CAR: vārtsargs Brandon Bussi (apstiprināts) -0.10"
    ],
-   "score": null,
+   "score": "CAR 5 - 0 NYR",
    "picks": [
     {
      "category": "kopā",
@@ -31,7 +31,8 @@
      "fair_odds": 2.61,
      "est_odds": 2.43,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CAR 5 - 0 NYR",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "CAR 5 - 0 NYR",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 3.03,
      "est_odds": 2.82,
      "confidence": 33,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CAR 5 - 0 NYR",
      "top": false
     }
    ]
@@ -76,7 +79,7 @@
     "PIT: vārtsargs Sergei Murashov (apstiprināts) +0.09",
     "CBJ: vārtsargs Cam Talbot (apstiprināts) +0.09"
    ],
-   "score": null,
+   "score": "CBJ 5 - 3 PIT",
    "picks": [
     {
      "category": "komandas vārti",
@@ -86,7 +89,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CBJ 5 - 3 PIT",
      "top": true
     },
     {
@@ -97,7 +101,8 @@
      "fair_odds": 2.61,
      "est_odds": 2.42,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CBJ 5 - 3 PIT",
      "top": false
     },
     {
@@ -108,7 +113,8 @@
      "fair_odds": 2.65,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "CBJ 5 - 3 PIT",
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     }
    ]
@@ -197,6 +206,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -208,6 +218,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -219,6 +230,7 @@
      "est_odds": 2.37,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -252,6 +264,7 @@
      "est_odds": 2.2,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -263,6 +276,7 @@
      "est_odds": 2.26,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -274,6 +288,7 @@
      "est_odds": 2.32,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -281,11 +296,11 @@
  ],
  "summary": {
   "picks": 15,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.28,
+  "profit_units": -1.06
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -298,8 +313,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.01,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892827",
@@ -310,8 +325,8 @@
    "confidence": 23,
    "fair_odds": 4.38,
    "est_odds": 4.08,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892830",
@@ -328,19 +343,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.46,
+  "profit_units": 2.08
  },
  "top_summary": {
   "picks": 5,
-  "settled": 0,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.82,
+  "profit_units": -2
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -369,8 +384,8 @@
    "p_model": 0.5201,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892830",
@@ -389,11 +404,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": 0.77
  },
  "safe_all": [
   {
@@ -427,10 +442,10 @@
    "p_market": 0.5273,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892830",
@@ -463,10 +478,10 @@
    "p_market": 0.5108,
    "fair_odds": 1.96,
    "est_odds": 1.82,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892829",
@@ -489,10 +504,10 @@
  ],
  "safe_all_summary": {
   "picks": 5,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.04,
+  "profit_units": -0.23
  }
 }

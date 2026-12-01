@@ -113,7 +113,8 @@
    "fair_odds": 2.61,
    "est_odds": 2.43,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892826",
@@ -128,7 +129,8 @@
    "fair_odds": 2.66,
    "est_odds": 2.47,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892826",
@@ -143,7 +145,8 @@
    "fair_odds": 3.03,
    "est_odds": 2.82,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892827",
@@ -158,7 +161,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892827",
@@ -173,7 +177,8 @@
    "fair_odds": 2.61,
    "est_odds": 2.42,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892827",
@@ -188,7 +193,8 @@
    "fair_odds": 2.65,
    "est_odds": 2.47,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892829",
@@ -338,7 +344,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892827",
@@ -351,7 +358,8 @@
    "fair_odds": 4.38,
    "est_odds": 4.08,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892830",
@@ -398,7 +406,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892830",
@@ -448,7 +457,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CAR 5 - 0 NYR"
   },
   {
    "game_id": "401892830",
@@ -480,7 +490,8 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 5 - 3 PIT"
   },
   {
    "game_id": "401892829",

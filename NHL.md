@@ -1,30 +1,30 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 30.11.2026 22:10 (Rīgas laiks)_
+_Atjaunināts 01.12.2026 04:55 (Rīgas laiks)_
 
-## Nakts uz 01.12. — 5 spēles, koef. ≥ 2.1
+## Nakts uz 01.12. — 5 spēles, koef. ≥ 2.1 — izgāja 2/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### CAR @ NYR · 02:00
-Robots: **NYR 24% · X 24% · CAR 53%**, vārti 2.5–3.5 · bukmeikeri: CAR 64% ar papildl., kopā 6.5
+Robots: **NYR 24% · X 24% · CAR 53%**, vārti 2.5–3.5 · bukmeikeri: CAR 64% ar papildl., kopā 6.5 · gala rezultāts: **CAR 5 - 0 NYR**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
-| 2 | **CAR -1.5** | 38/100 | 2.47 | 2.66 | ⏳ gaida |
-| 3 | **CAR zem 2.5** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 38/100 | 2.43 | 2.61 | ❌ neizgāja |
+| 2 | **CAR -1.5** | 38/100 | 2.47 | 2.66 | ✅ izgāja |
+| 3 | **CAR zem 2.5** | 33/100 | 2.82 | 3.03 | ❌ neizgāja |
 
 Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) +0.00; CAR: vārtsargs Brandon Bussi (apstiprināts) -0.10
 
 ### CBJ @ PIT · 02:00
-Robots: **PIT 38% · X 25% · CBJ 36%**, vārti 3.0–3.0 · bukmeikeri: PIT 51% ar papildl., kopā 6.5
+Robots: **PIT 38% · X 25% · CBJ 36%**, vārti 3.0–3.0 · bukmeikeri: PIT 51% ar papildl., kopā 6.5 · gala rezultāts: **CBJ 5 - 3 PIT**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CBJ zem 2.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **PIT uzvar** | 38/100 | 2.42 | 2.61 | ⏳ gaida |
-| 3 | **virs 6.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
+| 1 ★ | **CBJ zem 2.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **PIT uzvar** | 38/100 | 2.42 | 2.61 | ❌ neizgāja |
+| 3 | **virs 6.5** | 38/100 | 2.47 | 2.65 | ✅ izgāja |
 
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.09; CBJ: vārtsargs Cam Talbot (apstiprināts) +0.09
 
@@ -68,7 +68,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | PHI@TOR | **TOR uzvar (ieskaitot papildlaiku)** | 55/100 | 1.71 | ⏳ gaida |
-| CAR@NYR | **CAR uzvar** | 53/100 | 1.77 | ⏳ gaida |
+| CAR@NYR | **CAR uzvar** | 53/100 | 1.77 | ✅ izgāja |
 | MTL@UTA | **MTL uzvar (ieskaitot papildlaiku)** | 52/100 | 1.77 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -77,26 +77,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| CAR@NYR | **CAR uzvar & virs 6.5** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
-| CBJ@PIT | **CBJ -1.5** | 23/100 | 4.08 | 4.38 | ⏳ gaida |
+| CAR@NYR | **CAR uzvar & virs 6.5** | 23/100 | 4.01 | 4.32 | ❌ neizgāja |
+| CBJ@PIT | **CBJ -1.5** | 23/100 | 4.08 | 4.38 | ✅ izgāja |
 | MTL@UTA | **UTA -1.5** | 22/100 | 4.20 | 4.52 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/84, vienības -9.41
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 34/86, vienības -11.41
 
-2.1+ kopā: izgāja 102/252 (40%), robots gaidīja ~101.2, vienības -15.49
-1.7+ kopā: izgāja 17/26 (65%), robots gaidīja ~13.8, vienības +4.03
-Crazy Dazy kopā: izgāja 8/26 (31%), robots gaidīja ~6.0, vienības +6.62
+2.1+ kopā: izgāja 104/258 (40%), robots gaidīja ~103.5, vienības -16.55
+1.7+ kopā: izgāja 18/27 (67%), robots gaidīja ~14.3, vienības +4.80
+Crazy Dazy kopā: izgāja 9/28 (32%), robots gaidīja ~6.4, vienības +8.70
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Novembris 2026 (18.–30.11.) | 102/252 | -15.49 | 34/84 | -9.41 | 17/26 | +4.03 | 8/26 | +6.62 |
+| Novembris 2026 (18.–30.11.) | 104/258 | -16.55 | 34/86 | -11.41 | 18/27 | +4.80 | 9/28 | +8.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 01.12. | 2/6 | 2.3 | -1.06 |
 | 30.11. | 0/3 | 1.1 | -3.00 |
 | 29.11. | 18/39 | 15.7 | +3.03 |
 | 28.11. | 16/45 | 17.8 | -7.79 |
@@ -112,6 +113,6 @@ Crazy Dazy kopā: izgāja 8/26 (31%), robots gaidīja ~6.0, vienības +6.62
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 19 | 37% | 32% |
-| 35-39 | 69 | 38% | 38% |
-| 40-44 | 164 | 42% | 42% |
+| 0-34 | 20 | 35% | 32% |
+| 35-39 | 73 | 38% | 38% |
+| 40-44 | 165 | 42% | 42% |
