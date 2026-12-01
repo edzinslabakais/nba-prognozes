@@ -379,7 +379,7 @@
     "NO: Trendon Watford (spēlēja 2/10 pēdējās) +0.4",
     "NO: DeAndre Jordan (spēlēja 3/10 pēdējās) +0.4"
    ],
-   "score": null,
+   "score": "NO 113 - 105 SAC",
    "picks": [
     {
      "category": "kopā",
@@ -389,8 +389,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NO 113 - 105 SAC",
      "top": true
     },
     {
@@ -401,8 +401,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NO 113 - 105 SAC",
      "top": false
     },
     {
@@ -413,8 +413,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NO 113 - 105 SAC",
      "top": false
     }
    ]
@@ -422,11 +422,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
-  "hits": 6,
+  "settled": 21,
+  "hits": 8,
   "pushes": 0,
-  "expected_hits": 7.81,
-  "profit_units": -5.14
+  "expected_hits": 9.11,
+  "profit_units": -3.85
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -477,11 +477,11 @@
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
-  "hits": 3,
+  "settled": 7,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.61,
-  "profit_units": 0.42
+  "expected_hits": 3.04,
+  "profit_units": 1.56
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -510,8 +510,8 @@
    "p_model": 0.4436,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "NO 113 - 105 SAC"
   },
   {
    "game_id": "401910062",
@@ -530,11 +530,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 1.6,
+  "profit_units": 0.48
  },
  "safe_all": [
   {
@@ -568,10 +568,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NO 113 - 105 SAC"
   },
   {
    "game_id": "401910062",
@@ -666,10 +666,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
-  "hits": 4,
+  "settled": 7,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 3.2,
-  "profit_units": 0.98
+  "expected_hits": 3.73,
+  "profit_units": 1.72
  }
 }

@@ -449,7 +449,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 113 - 105 SAC"
   },
   {
    "game_id": "401910067",
@@ -464,7 +465,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 113 - 105 SAC"
   },
   {
    "game_id": "401910067",
@@ -479,7 +481,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 113 - 105 SAC"
   }
  ],
  "crazy": [
@@ -558,7 +561,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 113 - 105 SAC"
   },
   {
    "game_id": "401910062",
@@ -610,7 +614,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 113 - 105 SAC"
   },
   {
    "game_id": "401910062",

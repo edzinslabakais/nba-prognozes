@@ -305,7 +305,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 0 - 0 UTA (pamatlaikā; papildlaikā 0 - 1)"
   },
   {
    "game_id": "401892830",
@@ -320,7 +321,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "MTL 0 - 0 UTA (pamatlaikā; papildlaikā 0 - 1)"
   },
   {
    "game_id": "401892830",
@@ -335,7 +337,8 @@
    "fair_odds": 2.5,
    "est_odds": 2.32,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 0 - 0 UTA (pamatlaikā; papildlaikā 0 - 1)"
   }
  ],
  "crazy": [
@@ -378,7 +381,8 @@
    "fair_odds": 4.52,
    "est_odds": 4.2,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 0 - 0 UTA (pamatlaikā; papildlaikā 0 - 1)"
   }
  ],
  "safe": [
@@ -430,7 +434,8 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 0 - 0 UTA (pamatlaikā; papildlaikā 0 - 1)"
   }
  ],
  "safe_all": [
@@ -482,7 +487,8 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "MTL 0 - 0 UTA (pamatlaikā; papildlaikā 0 - 1)"
   },
   {
    "game_id": "401892827",
