@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "LIB 6 - 3 VIT",
    "picks": [
     {
      "category": "kopā",
@@ -28,7 +28,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "LIB 6 - 3 VIT",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "LIB 6 - 3 VIT",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.48,
      "est_odds": 2.31,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LIB 6 - 3 VIT",
      "top": false
     }
    ]
@@ -58,11 +61,11 @@
  ],
  "summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.25,
+  "profit_units": 1.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -75,27 +78,27 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.05,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "LIB 6 - 3 VIT",
    "away_short": "Liberec",
    "home_short": "Vítkovice"
   }
  ],
  "crazy_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": 1.16
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -110,19 +113,19 @@
    "p_model": 0.4901,
    "fair_odds": 2.04,
    "est_odds": 1.9,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "LIB 6 - 3 VIT",
    "away_short": "Liberec",
    "home_short": "Vítkovice"
   }
  ],
  "safe_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.49,
+  "profit_units": 0.9
  },
  "safe_all": [
   {
@@ -138,18 +141,18 @@
    "p_market": null,
    "fair_odds": 2.04,
    "est_odds": 1.9,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Liberec",
    "home_short": "Vítkovice",
-   "score": null
+   "score": "LIB 6 - 3 VIT"
   }
  ],
  "safe_all_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.49,
+  "profit_units": 0.9
  }
 }

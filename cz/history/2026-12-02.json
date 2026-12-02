@@ -34,7 +34,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LIB 6 - 3 VIT"
   },
   {
    "game_id": "2928537",
@@ -49,7 +50,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "LIB 6 - 3 VIT"
   },
   {
    "game_id": "2928537",
@@ -64,7 +66,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "LIB 6 - 3 VIT"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LIB 6 - 3 VIT"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.9,
    "confidence": 49,
    "data_conf": 49,
-   "result": null
+   "result": "izgāja",
+   "score": "LIB 6 - 3 VIT"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.9,
    "confidence": 49,
    "data_conf": 49,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Liberec",
-   "home_short": "Vítkovice"
+   "home_short": "Vítkovice",
+   "score": "LIB 6 - 3 VIT"
   }
  ]
 }
