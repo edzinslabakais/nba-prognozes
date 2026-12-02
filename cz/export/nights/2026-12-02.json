@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-02",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-02T10:20+00:00",
+ "games": [
+  {
+   "game_id": "2928537",
+   "away": "LIB",
+   "home": "VIT",
+   "away_name": "Bílí Tygři Liberec",
+   "home_name": "HC VÍTKOVICE RIDERA",
+   "away_short": "Liberec",
+   "home_short": "Vítkovice",
+   "start_utc": "2026-12-02 16:30:00+00:00",
+   "riga_time": "02.12 18:30",
+   "robot_line": "VIT 30% · X 21% · LIB 49%",
+   "robot_total": "vārti 2.3–2.9",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": [],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 5.5",
+     "p_model": 0.4303,
+     "p_market": null,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "VIT virs 2.5",
+     "p_model": 0.4122,
+     "p_market": null,
+     "fair_odds": 2.43,
+     "est_odds": 2.26,
+     "confidence": 41,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "VIT uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.403,
+     "p_market": null,
+     "fair_odds": 2.48,
+     "est_odds": 2.31,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "2928537",
+   "game": "LIB@VIT",
+   "riga_time": "02.12 18:30",
+   "category": "kopā",
+   "bet": "zem 3.5",
+   "confidence": 23,
+   "fair_odds": 4.36,
+   "est_odds": 4.05,
+   "result": null,
+   "score": null,
+   "away_short": "Liberec",
+   "home_short": "Vítkovice"
+  }
+ ],
+ "crazy_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "2928537",
+   "game": "LIB@VIT",
+   "riga_time": "02.12 18:30",
+   "category": "uzvarētājs",
+   "bet": "LIB uzvar",
+   "confidence": 49,
+   "data_conf": 49,
+   "p_model": 0.4901,
+   "fair_odds": 2.04,
+   "est_odds": 1.9,
+   "result": null,
+   "score": null,
+   "away_short": "Liberec",
+   "home_short": "Vítkovice"
+  }
+ ],
+ "safe_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "2928537",
+   "game": "LIB@VIT",
+   "start_utc": "2026-12-02 16:30:00+00:00",
+   "riga_time": "02.12 18:30",
+   "category": "uzvarētājs",
+   "bet": "LIB uzvar",
+   "confidence": 49,
+   "data_conf": 49,
+   "p_model": 0.4901,
+   "p_market": null,
+   "fair_odds": 2.04,
+   "est_odds": 1.9,
+   "result": null,
+   "away_short": "Liberec",
+   "home_short": "Vítkovice",
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
