@@ -1,7 +1,7 @@
 {
  "date": "2026-12-02",
  "min_odds": 2.1,
- "generated_at": "2026-12-02T20:04+00:00",
+ "generated_at": "2026-12-02T21:14+00:00",
  "games": [
   {
    "game_id": "401892840",
@@ -26,7 +26,7 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "MTL uzvar",
-     "p_model": 0.3755,
+     "p_model": 0.3741,
      "p_market": 0.4371,
      "fair_odds": 2.36,
      "est_odds": 2.19,
@@ -37,7 +37,7 @@
     {
      "category": "komandas vārti",
      "bet": "MTL zem 2.5",
-     "p_model": 0.4871,
+     "p_model": 0.4881,
      "p_market": 0.398,
      "fair_odds": 2.4,
      "est_odds": 2.24,

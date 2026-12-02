@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 02.12.2026 22:04 (Rīgas laiks)_
+_Atjaunināts 02.12.2026 23:14 (Rīgas laiks)_
 
 ## Nakts uz 03.12. — 11 spēles, koef. ≥ 2.1
 
@@ -29,13 +29,13 @@ Robots: **DEN -8.5**, kopā 227.5 · bukmeikeri: DEN -8.5, kopā 227.5
 Savainojumi/sastāvs: PHI: Joel Embiid (Out) -1.2; PHI: Jaylen Brown (Out) -1.0; PHI: Dominick Barlow (Out) -0.6; DEN: Christian Braun (Day-To-Day) -0.4
 
 ### CHA @ BOS · 02:30
-Robots: **BOS -12.5**, kopā 205.5 · bukmeikeri: BOS -12.5, kopā 205.5
+Robots: **BOS -12.5**, kopā 204.5 · bukmeikeri: BOS -12.5, kopā 204.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **BOS -14.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **virs 207.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BOS zem 106.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 2 | **zem 200.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **CHA virs 97.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5; BOS: Paul George (spēlēja 7/10 pēdējās) +0.5; CHA: Moussa Diabate (spēlēja 7/10 pēdējās) +0.5; CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5
 
@@ -51,13 +51,13 @@ Robots: **OKC -12.5**, kopā 222.5 · bukmeikeri: OKC -12.5, kopā 222.5
 Savainojumi/sastāvs: OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.6; BKN: Moritz Wagner (Out) -0.7; BKN: Nolan Traore (Out) -0.5
 
 ### LAL @ NO · 03:00
-Robots: **LAL -8.5**, kopā 229.5 · bukmeikeri: LAL -8.5, kopā 229.5
+Robots: **LAL -8.5**, kopā 230.5 · bukmeikeri: LAL -8.5, kopā 230.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **LAL -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAL zem 116.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **NO virs 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: NO: DeAndre Jordan (spēlēja 3/10 pēdējās) +0.4; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6; LAL: Austin Reaves (spēlēja 4/10 pēdējās) +1.3
 
@@ -84,24 +84,24 @@ Robots: **DAL -1.5**, kopā 219.5 · bukmeikeri: DAL -1.5, kopā 219.5
 Savainojumi/sastāvs: DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4
 
 ### NY @ MIL · 03:00
-Robots: **NY -7.5**, kopā 220.5 · bukmeikeri: NY -7.5, kopā 220.5
+Robots: **NY -7.5**, kopā 222.5 · bukmeikeri: NY -7.5, kopā 222.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **NY -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **NY zem 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **NY zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: MIL: Kasparas Jakucionis (Out) -0.5; MIL: Myles Turner (Out) -0.4; NY: OG Anunoby (spēlēja 6/10 pēdējās) +0.5
 
 ### TOR @ SA · 03:00
-Robots: **SA -14.5**, kopā 213.5 · bukmeikeri: SA -14.5, kopā 213.5
+Robots: **SA -14.5**, kopā 214.5 · bukmeikeri: SA -14.5, kopā 214.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **SA -16.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **virs 215.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SA zem 111.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 2 | **zem 210.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **TOR virs 101.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: SA: Stephon Castle (Out) -2.0; SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0; SA: Dylan Harper (spēlēja 5/10 pēdējās) +1.0; TOR: Immanuel Quickley (Out) -1.9; TOR: Collin Murray-Boyles (Out) -0.8; TOR: RJ Barrett (Out) -0.7
 
@@ -117,13 +117,13 @@ Robots: **PHX -9.5**, kopā 221.5 · bukmeikeri: PHX -9.5, kopā 221.5
 Savainojumi/sastāvs: SAC: Zach LaVine (Out) -1.0
 
 ### MIN @ LAC · 05:30
-Robots: **MIN -5.5**, kopā 214.5 · bukmeikeri: MIN -5.5, kopā 214.5
+Robots: **MIN -5.5**, kopā 216.5 · bukmeikeri: MIN -5.5, kopā 216.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 210.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **MIN -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIN zem 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **MIN zem 108.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: MIN: LaMelo Ball (Out) -1.0
 
@@ -135,7 +135,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | ORL@DAL | **ORL virs 107.5** | 54/100 | 1.74 | ⏳ gaida |
 | MEM@DET | **MEM zem 106.5** | 53/100 | 1.74 | ⏳ gaida |
-| MIN@LAC | **MIN virs 108.5** | 53/100 | 1.75 | ⏳ gaida |
+| MIN@LAC | **MIN virs 109.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -143,7 +143,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| SAC@PHX | **SAC uzvar** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
+| SAC@PHX | **SAC uzvar** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 | DEN@PHI | **DEN virs 125.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
 | ORL@DAL | **DAL -11.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
 
