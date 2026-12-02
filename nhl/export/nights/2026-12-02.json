@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-02",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-02T20:04+00:00",
+ "games": [
+  {
+   "game_id": "401892840",
+   "away": "TB",
+   "home": "MTL",
+   "away_name": "Tampa Bay Lightning",
+   "home_name": "Montreal Canadiens",
+   "away_record": "16-8-2",
+   "home_record": "14-9-5",
+   "start_utc": "2026-12-03 00:30:00+00:00",
+   "riga_time": "03.12 02:30",
+   "robot_line": "MTL 42% · X 26% · TB 32%",
+   "robot_total": "vārti 3.1–2.7",
+   "market_line": "MTL 56% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "MTL: vārtsargs Jacob Fowler (apstiprināts) +0.17",
+    "TB: vārtsargs Andrei Vasilevskiy (apstiprināts) +0.05"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "MTL uzvar",
+     "p_model": 0.3755,
+     "p_market": 0.4371,
+     "fair_odds": 2.36,
+     "est_odds": 2.19,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "MTL zem 2.5",
+     "p_model": 0.4871,
+     "p_market": 0.398,
+     "fair_odds": 2.4,
+     "est_odds": 2.24,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.2928,
+     "p_market": 0.3579,
+     "fair_odds": 2.91,
+     "est_odds": 2.7,
+     "confidence": 34,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892841",
+   "away": "PIT",
+   "home": "STL",
+   "away_name": "Pittsburgh Penguins",
+   "home_name": "St. Louis Blues",
+   "away_record": "9-16-2",
+   "home_record": "14-10-3",
+   "start_utc": "2026-12-03 01:00:00+00:00",
+   "riga_time": "03.12 03:00",
+   "robot_line": "STL 44% · X 24% · PIT 32%",
+   "robot_total": "vārti 3.4–2.9",
+   "market_line": "STL 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "STL: vārtsargs Joel Hofer (apstiprināts) +0.15",
+    "PIT: vārtsargs Arturs Silovs (apstiprināts) -0.08"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "STL uzvar",
+     "p_model": 0.4869,
+     "p_market": 0.4282,
+     "fair_odds": 2.27,
+     "est_odds": 2.11,
+     "confidence": 44,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "PIT zem 2.5",
+     "p_model": 0.4569,
+     "p_market": 0.4326,
+     "fair_odds": 2.29,
+     "est_odds": 2.13,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.444,
+     "p_market": 0.4202,
+     "fair_odds": 2.35,
+     "est_odds": 2.19,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892842",
+   "away": "WPG",
+   "home": "UTA",
+   "away_name": "Winnipeg Jets",
+   "home_name": "Utah Mammoth",
+   "away_record": "14-11-4",
+   "home_record": "15-11-3",
+   "start_utc": "2026-12-03 02:30:00+00:00",
+   "riga_time": "03.12 04:30",
+   "robot_line": "UTA 41% · X 25% · WPG 34%",
+   "robot_total": "vārti 3.2–2.9",
+   "market_line": "UTA 54% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "UTA: vārtsargs Karel Vejmelka (apstiprināts) -0.00",
+    "WPG: vārtsargs Stuart Skinner (gaidāms) -0.03"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "WPG zem 2.5",
+     "p_model": 0.3864,
+     "p_market": 0.4472,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4074,
+     "p_market": 0.4332,
+     "fair_odds": 2.33,
+     "est_odds": 2.17,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "UTA uzvar",
+     "p_model": 0.3589,
+     "p_market": 0.4175,
+     "fair_odds": 2.47,
+     "est_odds": 2.29,
+     "confidence": 41,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 9,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401892841",
+   "game": "PIT@STL",
+   "riga_time": "03.12 03:00",
+   "category": "kombinācija",
+   "bet": "STL uzvar & zem 6.5",
+   "confidence": 23,
+   "fair_odds": 4.35,
+   "est_odds": 4.04,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892840",
+   "game": "TB@MTL",
+   "riga_time": "03.12 02:30",
+   "category": "kombinācija",
+   "bet": "TB uzvar & virs 4.5",
+   "confidence": 23,
+   "fair_odds": 4.39,
+   "est_odds": 4.08,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892842",
+   "game": "WPG@UTA",
+   "riga_time": "03.12 04:30",
+   "category": "kombinācija",
+   "bet": "UTA uzvar & zem 6.5",
+   "confidence": 23,
+   "fair_odds": 4.44,
+   "est_odds": 4.13,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401892842",
+   "game": "WPG@UTA",
+   "riga_time": "03.12 04:30",
+   "category": "uzvarētājs",
+   "bet": "UTA uzvar (ieskaitot papildlaiku)",
+   "confidence": 53,
+   "data_conf": 54,
+   "p_model": 0.4833,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892840",
+   "game": "TB@MTL",
+   "riga_time": "03.12 02:30",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.4627,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892841",
+   "game": "PIT@STL",
+   "riga_time": "03.12 03:00",
+   "category": "komandas vārti",
+   "bet": "PIT zem 2.5",
+   "confidence": 44,
+   "data_conf": 43,
+   "p_model": 0.4569,
+   "fair_odds": 2.29,
+   "est_odds": 2.13,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401892842",
+   "game": "WPG@UTA",
+   "start_utc": "2026-12-03 02:30:00+00:00",
+   "riga_time": "03.12 04:30",
+   "category": "uzvarētājs",
+   "bet": "UTA uzvar (ieskaitot papildlaiku)",
+   "confidence": 53,
+   "data_conf": 54,
+   "p_model": 0.4833,
+   "p_market": 0.5427,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892840",
+   "game": "TB@MTL",
+   "start_utc": "2026-12-03 00:30:00+00:00",
+   "riga_time": "03.12 02:30",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.4627,
+   "p_market": 0.5325,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892841",
+   "game": "PIT@STL",
+   "start_utc": "2026-12-03 01:00:00+00:00",
+   "riga_time": "03.12 03:00",
+   "category": "komandas vārti",
+   "bet": "PIT zem 2.5",
+   "confidence": 44,
+   "data_conf": 43,
+   "p_model": 0.4569,
+   "p_market": 0.4326,
+   "fair_odds": 2.29,
+   "est_odds": 2.13,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
