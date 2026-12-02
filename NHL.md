@@ -1,52 +1,52 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 01.12.2026 23:08 (Rīgas laiks)_
+_Atjaunināts 02.12.2026 05:30 (Rīgas laiks)_
 
-## Nakts uz 02.12. — 9 spēles, koef. ≥ 2.1
+## Nakts uz 02.12. — 9 spēles, koef. ≥ 2.1 — izgāja 7/12
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### CGY @ DET · 02:00
-Robots: **DET 44% · X 26% · CGY 30%**, vārti 3.0–2.6 · bukmeikeri: DET 57% ar papildl., kopā 5.5
+Robots: **DET 44% · X 26% · CGY 30%**, vārti 3.0–2.6 · bukmeikeri: DET 57% ar papildl., kopā 5.5 · gala rezultāts: **CGY 3 - 1 DET**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DET uzvar** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **DET zem 2.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
-| 3 | **zem 4.5** | 36/100 | 2.57 | 2.77 | ⏳ gaida |
+| 1 ★ | **DET uzvar** | 44/100 | 2.11 | 2.27 | ❌ neizgāja |
+| 2 | **DET zem 2.5** | 43/100 | 2.18 | 2.35 | ✅ izgāja |
+| 3 | **zem 4.5** | 36/100 | 2.57 | 2.77 | ✅ izgāja |
 
 Savainojumi/sastāvs: DET: vārtsargs Daniil Tarasov (apstiprināts) +0.20; CGY: vārtsargs Devin Cooley (apstiprināts) +0.11
 
 ### FLA @ NYI · 02:00
-Robots: **NYI 34% · X 26% · FLA 40%**, vārti 2.8–3.0 · bukmeikeri: FLA 54% ar papildl., kopā 5.5
+Robots: **NYI 34% · X 26% · FLA 40%**, vārti 2.8–3.0 · bukmeikeri: FLA 54% ar papildl., kopā 5.5 · gala rezultāts: **FLA 6 - 3 NYI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **FLA zem 2.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
-| 2 | **FLA uzvar** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
-| 3 | **virs 6.5** | 34/100 | 2.73 | 2.94 | ⏳ gaida |
+| 1 ★ | **FLA zem 2.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
+| 2 | **FLA uzvar** | 40/100 | 2.30 | 2.47 | ✅ izgāja |
+| 3 | **virs 6.5** | 34/100 | 2.73 | 2.94 | ✅ izgāja |
 
 Savainojumi/sastāvs: NYI: vārtsargs Ilya Sorokin (apstiprināts) +0.07; FLA: vārtsargs Jacob Markstrom (gaidāms) +0.01
 
 ### VAN @ WSH · 02:00
-Robots: **WSH 65% · X 19% · VAN 16%**, vārti 4.4–2.5 · bukmeikeri: WSH 76% ar papildl., kopā 6.5
+Robots: **WSH 65% · X 19% · VAN 16%**, vārti 4.4–2.5 · bukmeikeri: WSH 76% ar papildl., kopā 6.5 · gala rezultāts: **VAN 0 - 3 WSH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WSH virs 4.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
-| 2 | **virs 7.5** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
-| 3 | **WSH -2.5** | 37/100 | 2.53 | 2.72 | ⏳ gaida |
+| 1 ★ | **WSH virs 4.5** | 42/100 | 2.20 | 2.36 | ❌ neizgāja |
+| 2 | **virs 7.5** | 38/100 | 2.43 | 2.61 | ❌ neizgāja |
+| 3 | **WSH -2.5** | 37/100 | 2.53 | 2.72 | ✅ izgāja |
 
 Savainojumi/sastāvs: WSH: vārtsargs Logan Thompson (apstiprināts) +0.02; VAN: vārtsargs Kevin Lankinen (apstiprināts) -0.29
 
 ### SJ @ NJ · 02:30
-Robots: **NJ 59% · X 21% · SJ 20%**, vārti 3.9–2.5 · bukmeikeri: NJ 71% ar papildl., kopā 6.5
+Robots: **NJ 59% · X 21% · SJ 20%**, vārti 3.9–2.5 · bukmeikeri: NJ 71% ar papildl., kopā 6.5 · gala rezultāts: **SJ 2 - 5 NJ**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **NJ virs 4.5** | 33/100 | 2.81 | 3.02 | ⏳ gaida |
-| 3 | **virs 7.5** | 30/100 | 3.05 | 3.28 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
+| 2 | **NJ virs 4.5** | 33/100 | 2.81 | 3.02 | ✅ izgāja |
+| 3 | **virs 7.5** | 30/100 | 3.05 | 3.28 | ❌ neizgāja |
 
 Savainojumi/sastāvs: NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06; SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.03
 
@@ -111,8 +111,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| SJ@NJ | **SJ zem 2.5** | 56/100 | 1.71 | ⏳ gaida |
-| VAN@WSH | **VAN zem 2.5** | 56/100 | 1.76 | ⏳ gaida |
+| SJ@NJ | **SJ zem 2.5** | 56/100 | 1.71 | ✅ izgāja |
+| VAN@WSH | **VAN zem 2.5** | 56/100 | 1.76 | ✅ izgāja |
 | COL@BOS | **BOS virs 2.5** | 55/100 | 1.70 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -127,21 +127,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 35/89, vienības -12.30
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 36/93, vienības -14.17
 
-2.1+ kopā: izgāja 109/267 (41%), robots gaidīja ~107.2, vienības -14.65
-1.7+ kopā: izgāja 19/29 (66%), robots gaidīja ~15.4, vienības +4.51
+2.1+ kopā: izgāja 116/279 (42%), robots gaidīja ~111.9, vienības -9.40
+1.7+ kopā: izgāja 21/31 (68%), robots gaidīja ~16.4, vienības +5.98
 Crazy Dazy kopā: izgāja 9/29 (31%), robots gaidīja ~6.6, vienības +7.70
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | – | – | – | – | – | – | – | – |
+| Decembris 2026 (1.–31.12.) | 7/12 | +5.25 | 1/4 | -1.87 | 2/2 | +1.47 | – | – |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 02.12. | 7/12 | 4.7 | +5.25 |
 | 01.12. | 7/15 | 6.1 | +0.84 |
 | 30.11. | 0/3 | 1.1 | -3.00 |
 | 29.11. | 18/39 | 15.7 | +3.03 |
@@ -158,6 +159,6 @@ Crazy Dazy kopā: izgāja 9/29 (31%), robots gaidīja ~6.6, vienības +7.70
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 20 | 35% | 32% |
-| 35-39 | 74 | 38% | 38% |
-| 40-44 | 173 | 43% | 42% |
+| 0-34 | 23 | 39% | 32% |
+| 35-39 | 77 | 39% | 38% |
+| 40-44 | 179 | 43% | 42% |

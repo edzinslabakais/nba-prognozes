@@ -21,7 +21,7 @@
     "DET: vārtsargs Daniil Tarasov (apstiprināts) +0.20",
     "CGY: vārtsargs Devin Cooley (apstiprināts) +0.11"
    ],
-   "score": null,
+   "score": "CGY 3 - 1 DET",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -31,7 +31,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CGY 3 - 1 DET",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "CGY 3 - 1 DET",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.77,
      "est_odds": 2.57,
      "confidence": 36,
-     "result": null,
+     "result": "izgāja",
+     "score": "CGY 3 - 1 DET",
      "top": false
     }
    ]
@@ -76,7 +79,7 @@
     "NYI: vārtsargs Ilya Sorokin (apstiprināts) +0.07",
     "FLA: vārtsargs Jacob Markstrom (gaidāms) +0.01"
    ],
-   "score": null,
+   "score": "FLA 6 - 3 NYI",
    "picks": [
     {
      "category": "komandas vārti",
@@ -86,7 +89,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "FLA 6 - 3 NYI",
      "top": true
     },
     {
@@ -97,7 +101,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.3,
      "confidence": 40,
-     "result": null,
+     "result": "izgāja",
+     "score": "FLA 6 - 3 NYI",
      "top": false
     },
     {
@@ -108,7 +113,8 @@
      "fair_odds": 2.94,
      "est_odds": 2.73,
      "confidence": 34,
-     "result": null,
+     "result": "izgāja",
+     "score": "FLA 6 - 3 NYI",
      "top": false
     }
    ]
@@ -131,7 +137,7 @@
     "WSH: vārtsargs Logan Thompson (apstiprināts) +0.02",
     "VAN: vārtsargs Kevin Lankinen (apstiprināts) -0.29"
    ],
-   "score": null,
+   "score": "VAN 0 - 3 WSH",
    "picks": [
     {
      "category": "komandas vārti",
@@ -141,7 +147,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VAN 0 - 3 WSH",
      "top": true
     },
     {
@@ -152,7 +159,8 @@
      "fair_odds": 2.61,
      "est_odds": 2.43,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VAN 0 - 3 WSH",
      "top": false
     },
     {
@@ -163,7 +171,8 @@
      "fair_odds": 2.72,
      "est_odds": 2.53,
      "confidence": 37,
-     "result": null,
+     "result": "izgāja",
+     "score": "VAN 0 - 3 WSH",
      "top": false
     }
    ]
@@ -186,7 +195,7 @@
     "NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06",
     "SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.03"
    ],
-   "score": null,
+   "score": "SJ 2 - 5 NJ",
    "picks": [
     {
      "category": "kopā",
@@ -196,7 +205,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 2 - 5 NJ",
      "top": true
     },
     {
@@ -207,7 +217,8 @@
      "fair_odds": 3.02,
      "est_odds": 2.81,
      "confidence": 33,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 2 - 5 NJ",
      "top": false
     },
     {
@@ -218,7 +229,8 @@
      "fair_odds": 3.28,
      "est_odds": 3.05,
      "confidence": 30,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 2 - 5 NJ",
      "top": false
     }
    ]
@@ -252,6 +264,7 @@
      "est_odds": 2.26,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -263,6 +276,7 @@
      "est_odds": 2.31,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -274,6 +288,7 @@
      "est_odds": 2.47,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -307,6 +322,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -318,6 +334,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -329,6 +346,7 @@
      "est_odds": 2.19,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -362,6 +380,7 @@
      "est_odds": 2.27,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -373,6 +392,7 @@
      "est_odds": 2.42,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -384,6 +404,7 @@
      "est_odds": 2.58,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -417,6 +438,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -428,6 +450,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -439,6 +462,7 @@
      "est_odds": 2.27,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -472,6 +496,7 @@
      "est_odds": 2.3,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -483,6 +508,7 @@
      "est_odds": 2.3,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -494,6 +520,7 @@
      "est_odds": 2.45,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -501,11 +528,11 @@
  ],
  "summary": {
   "picks": 27,
-  "settled": 0,
-  "hits": 0,
+  "settled": 12,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 4.65,
+  "profit_units": 5.25
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -556,11 +583,11 @@
  },
  "top_summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.73,
+  "profit_units": -1.87
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -575,8 +602,8 @@
    "p_model": 0.4919,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "SJ 2 - 5 NJ"
   },
   {
    "game_id": "401892834",
@@ -589,8 +616,8 @@
    "p_model": 0.4109,
    "fair_odds": 1.9,
    "est_odds": 1.76,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "VAN 0 - 3 WSH"
   },
   {
    "game_id": "401892835",
@@ -609,11 +636,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": 1.47
  },
  "safe_all": [
   {
@@ -629,10 +656,10 @@
    "p_market": 0.557,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 2 - 5 NJ"
   },
   {
    "game_id": "401892834",
@@ -647,10 +674,10 @@
    "p_market": 0.5553,
    "fair_odds": 1.9,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "VAN 0 - 3 WSH"
   },
   {
    "game_id": "401892835",
@@ -683,10 +710,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "FLA 6 - 3 NYI"
   },
   {
    "game_id": "401892837",
@@ -755,10 +782,10 @@
    "p_market": 0.5108,
    "fair_odds": 2.05,
    "est_odds": 1.91,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CGY 3 - 1 DET"
   },
   {
    "game_id": "401892836",
@@ -781,10 +808,10 @@
  ],
  "safe_all_summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.09,
+  "profit_units": 1.21
  }
 }

@@ -178,7 +178,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 124 - 107 CLE"
   },
   {
    "game_id": "401910068",
@@ -193,7 +194,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 124 - 107 CLE"
   },
   {
    "game_id": "401910068",
@@ -208,7 +210,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 124 - 107 CLE"
   },
   {
    "game_id": "401910069",
@@ -223,7 +226,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MEM 97 - 103 PHI"
   },
   {
    "game_id": "401910069",
@@ -238,7 +242,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MEM 97 - 103 PHI"
   },
   {
    "game_id": "401910069",
@@ -253,7 +258,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MEM 97 - 103 PHI"
   },
   {
    "game_id": "401910070",
@@ -268,7 +274,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 100 - 105 MIA"
   },
   {
    "game_id": "401910070",
@@ -283,7 +290,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 100 - 105 MIA"
   },
   {
    "game_id": "401910070",
@@ -298,7 +306,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 100 - 105 MIA"
   },
   {
    "game_id": "401910071",
@@ -551,7 +560,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "MEM 97 - 103 PHI"
   },
   {
    "game_id": "401910072",
@@ -598,7 +608,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 124 - 107 CLE"
   },
   {
    "game_id": "401910075",
@@ -648,7 +659,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 124 - 107 CLE"
   },
   {
    "game_id": "401910075",
@@ -680,7 +692,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "MEM 97 - 103 PHI"
   },
   {
    "game_id": "401910070",
@@ -696,7 +709,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 100 - 105 MIA"
   },
   {
    "game_id": "401910073",
