@@ -485,7 +485,7 @@
     "LA: vārtsargs Darcy Kuemper (gaidāms) +0.02",
     "VGK: vārtsargs Carter Hart (apstiprināts) -0.06"
    ],
-   "score": null,
+   "score": "VGK 3 - 3 LA (pamatlaikā; bullīšos 3 - 4)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -495,8 +495,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.3,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "VGK 3 - 3 LA (pamatlaikā; bullīšos 3 - 4)",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.3,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "VGK 3 - 3 LA (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.63,
      "est_odds": 2.45,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "VGK 3 - 3 LA (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     }
    ]
@@ -528,11 +528,11 @@
  ],
  "summary": {
   "picks": 27,
-  "settled": 24,
+  "settled": 27,
   "hits": 13,
   "pushes": 0,
-  "expected_hits": 9.57,
-  "profit_units": 6.68
+  "expected_hits": 10.76,
+  "profit_units": 3.68
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -569,25 +569,25 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "VGK 3 - 3 LA (pamatlaikā; bullīšos 3 - 4)"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": 2.04
+  "expected_hits": 0.69,
+  "profit_units": 1.04
  },
  "top_summary": {
   "picks": 9,
-  "settled": 8,
+  "settled": 9,
   "hits": 4,
   "pushes": 0,
-  "expected_hits": 3.42,
-  "profit_units": 0.65
+  "expected_hits": 3.82,
+  "profit_units": -0.35
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -746,10 +746,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "VGK 3 - 3 LA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401892838",
@@ -808,10 +808,10 @@
  ],
  "safe_all_summary": {
   "picks": 9,
-  "settled": 8,
+  "settled": 9,
   "hits": 7,
   "pushes": 0,
-  "expected_hits": 4.14,
-  "profit_units": 4.53
+  "expected_hits": 4.67,
+  "profit_units": 3.53
  }
 }

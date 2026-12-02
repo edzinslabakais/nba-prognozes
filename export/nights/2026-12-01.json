@@ -435,7 +435,7 @@
     "POR: Ja Morant (spēlēja 1/10 pēdējās) +1.3",
     "MIN: LaMelo Ball (Out) -1.1"
    ],
-   "score": null,
+   "score": "MIN 113 - 104 POR",
    "picks": [
     {
      "category": "kopā",
@@ -445,8 +445,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 113 - 104 POR",
      "top": true
     },
     {
@@ -457,8 +457,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 113 - 104 POR",
      "top": false
     },
     {
@@ -469,8 +469,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 113 - 104 POR",
      "top": false
     }
    ]
@@ -478,11 +478,11 @@
  ],
  "summary": {
   "picks": 24,
-  "settled": 21,
-  "hits": 8,
+  "settled": 24,
+  "hits": 9,
   "pushes": 0,
-  "expected_hits": 9.11,
-  "profit_units": -3.83
+  "expected_hits": 10.41,
+  "profit_units": -4.67
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -533,11 +533,11 @@
  },
  "top_summary": {
   "picks": 8,
-  "settled": 7,
+  "settled": 8,
   "hits": 3,
   "pushes": 0,
-  "expected_hits": 3.04,
-  "profit_units": -0.58
+  "expected_hits": 3.48,
+  "profit_units": -1.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -552,8 +552,8 @@
    "p_model": 0.5609,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "MIN 113 - 104 POR"
   },
   {
    "game_id": "401910068",
@@ -586,11 +586,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -2
+  "expected_hits": 1.6,
+  "profit_units": -3
  },
  "safe_all": [
   {
@@ -606,10 +606,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 113 - 104 POR"
   },
   {
    "game_id": "401910068",
@@ -740,10 +740,10 @@
  ],
  "safe_all_summary": {
   "picks": 8,
-  "settled": 7,
+  "settled": 8,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 3.73,
-  "profit_units": -3.5
+  "expected_hits": 4.26,
+  "profit_units": -4.5
  }
 }
