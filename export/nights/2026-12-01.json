@@ -200,7 +200,7 @@
     "CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5",
     "NY: OG Anunoby (spēlēja 6/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "NY 117 - 123 CHI",
    "picks": [
     {
      "category": "kopā",
@@ -210,8 +210,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NY 117 - 123 CHI",
      "top": true
     },
     {
@@ -222,8 +222,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NY 117 - 123 CHI",
      "top": false
     },
     {
@@ -234,8 +234,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NY 117 - 123 CHI",
      "top": false
     }
    ]
@@ -260,7 +260,7 @@
     "TOR: RJ Barrett (Out) -0.9",
     "TOR: Scottie Barnes (spēlēja 6/10 pēdējās) +1.1"
    ],
-   "score": null,
+   "score": "TOR 114 - 119 HOU",
    "picks": [
     {
      "category": "kopā",
@@ -270,8 +270,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 114 - 119 HOU",
      "top": true
     },
     {
@@ -282,8 +282,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 114 - 119 HOU",
      "top": false
     },
     {
@@ -294,8 +294,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 114 - 119 HOU",
      "top": false
     }
    ]
@@ -315,7 +315,7 @@
    "market_line": "PHX -6.5",
    "market_total": 222.5,
    "injuries": [],
-   "score": null,
+   "score": "LAC 104 - 94 PHX",
    "picks": [
     {
      "category": "kopā",
@@ -325,8 +325,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LAC 104 - 94 PHX",
      "top": true
     },
     {
@@ -337,8 +337,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 104 - 94 PHX",
      "top": false
     },
     {
@@ -349,8 +349,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 104 - 94 PHX",
      "top": false
     }
    ]
@@ -375,7 +375,7 @@
     "GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.5",
     "UTAH: Jusuf Nurkic (spēlēja 2/10 pēdējās) +0.8"
    ],
-   "score": null,
+   "score": "UTAH 114 - 110 GS",
    "picks": [
     {
      "category": "kopā",
@@ -385,8 +385,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTAH 114 - 110 GS",
      "top": true
     },
     {
@@ -397,8 +397,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTAH 114 - 110 GS",
      "top": false
     },
     {
@@ -409,8 +409,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTAH 114 - 110 GS",
      "top": false
     }
    ]
@@ -478,11 +478,11 @@
  ],
  "summary": {
   "picks": 24,
-  "settled": 9,
-  "hits": 4,
+  "settled": 21,
+  "hits": 8,
   "pushes": 0,
-  "expected_hits": 3.9,
-  "profit_units": -0.41
+  "expected_hits": 9.11,
+  "profit_units": -3.83
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -495,8 +495,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910069",
@@ -519,25 +519,25 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TOR 114 - 119 HOU"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.7,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 8,
-  "settled": 3,
-  "hits": 1,
+  "settled": 7,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.3,
-  "profit_units": -0.86
+  "expected_hits": 3.04,
+  "profit_units": -0.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -580,17 +580,17 @@
    "p_model": 0.4767,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.53,
-  "profit_units": -1
+  "expected_hits": 1.07,
+  "profit_units": -2
  },
  "safe_all": [
   {
@@ -642,10 +642,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910069",
@@ -696,10 +696,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAC 104 - 94 PHX"
   },
   {
    "game_id": "401910072",
@@ -714,10 +714,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 114 - 119 HOU"
   },
   {
    "game_id": "401910071",
@@ -732,18 +732,18 @@
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NY 117 - 123 CHI"
   }
  ],
  "safe_all_summary": {
   "picks": 8,
-  "settled": 3,
-  "hits": 0,
+  "settled": 7,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.6,
-  "profit_units": -3
+  "expected_hits": 3.73,
+  "profit_units": -3.5
  }
 }

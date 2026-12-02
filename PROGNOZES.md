@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 02.12.2026 05:29 (Rīgas laiks)_
+_Atjaunināts 02.12.2026 07:44 (Rīgas laiks)_
 
-## Nakts uz 02.12. — 8 spēles, koef. ≥ 2.1 — izgāja 4/9
+## Nakts uz 02.12. — 8 spēles, koef. ≥ 2.1 — izgāja 8/21
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -40,44 +40,44 @@ Robots: **MIA -4.5**, kopā 235.5 · bukmeikeri: MIA -4.5, kopā 235.5 · gala r
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (Day-To-Day) -1.2; ATL: Nickeil Alexander-Walker (Day-To-Day) -0.7; ATL: CJ McCollum (Out) -0.6
 
 ### NY @ CHI · 03:00
-Robots: **NY -8.5**, kopā 221.5 · bukmeikeri: NY -8.5, kopā 221.5
+Robots: **NY -8.5**, kopā 221.5 · bukmeikeri: NY -8.5, kopā 221.5 · gala rezultāts: **NY 117 - 123 CHI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NY -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **NY zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **NY -10.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **NY zem 112.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.8; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5; NY: OG Anunoby (spēlēja 6/10 pēdējās) +0.5
 
 ### TOR @ HOU · 03:30
-Robots: **HOU -6.5**, kopā 214.5 · bukmeikeri: HOU -6.5, kopā 214.5
+Robots: **HOU -6.5**, kopā 214.5 · bukmeikeri: HOU -6.5, kopā 214.5 · gala rezultāts: **TOR 114 - 119 HOU**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 210.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **HOU -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **TOR virs 105.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 210.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **HOU -8.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **TOR virs 105.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: HOU: Fred VanVleet (Out) -1.3; HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4; TOR: RJ Barrett (Out) -0.9; TOR: Scottie Barnes (spēlēja 6/10 pēdējās) +1.1
 
 ### LAC @ PHX · 04:00
-Robots: **PHX -6.5**, kopā 222.5 · bukmeikeri: PHX -6.5, kopā 222.5
+Robots: **PHX -6.5**, kopā 222.5 · bukmeikeri: PHX -6.5, kopā 222.5 · gala rezultāts: **LAC 104 - 94 PHX**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **PHX -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAC virs 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **PHX -8.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **LAC virs 109.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 ### UTAH @ GS · 05:00
-Robots: **GS -4.5**, kopā 216.5 · bukmeikeri: GS -4.5, kopā 216.5
+Robots: **GS -4.5**, kopā 216.5 · bukmeikeri: GS -4.5, kopā 216.5 · gala rezultāts: **UTAH 114 - 110 GS**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **GS -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **UTAH virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **GS -6.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 3 | **UTAH virs 107.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: GS: Stephen Curry (Out) -0.7; GS: Brandin Podziemski (Day-To-Day) -0.6; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.5; UTAH: Jusuf Nurkic (spēlēja 2/10 pēdējās) +0.8
 
@@ -100,7 +100,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | MIN@POR | **POR virs 108.5** | 53/100 | 1.74 | ⏳ gaida |
 | IND@CLE | **CLE virs 119.5** | 53/100 | 1.74 | ❌ neizgāja |
-| UTAH@GS | **UTAH zem 106.5** | 53/100 | 1.74 | ⏳ gaida |
+| UTAH@GS | **UTAH zem 106.5** | 53/100 | 1.74 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -108,28 +108,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| UTAH@GS | **UTAH -5.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| UTAH@GS | **UTAH -5.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
 | MEM@PHI | **PHI virs 122.5** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
-| TOR@HOU | **TOR -3.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| TOR@HOU | **TOR -3.5** | 23/100 | 4.04 | 4.34 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 42/96, vienības -6.16
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 44/100, vienības -5.88
 
-2.1+ kopā: izgāja 117/288 (41%), robots gaidīja ~124.9, vienības -37.21
-1.7+ kopā: izgāja 20/39 (51%), robots gaidīja ~20.8, vienības -4.14
-Crazy Dazy kopā: izgāja 8/37 (22%), robots gaidīja ~8.4, vienības -4.84
+2.1+ kopā: izgāja 121/300 (40%), robots gaidīja ~130.2, vienības -40.63
+1.7+ kopā: izgāja 20/40 (50%), robots gaidīja ~21.3, vienības -5.14
+Crazy Dazy kopā: izgāja 8/39 (21%), robots gaidīja ~8.9, vienības -6.84
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 4/9 | -0.41 | 1/3 | -0.86 | 0/1 | -1.00 | 0/1 | -1.00 |
+| Decembris 2026 (1.–31.12.) | 8/21 | -3.83 | 3/7 | -0.58 | 0/2 | -2.00 | 0/3 | -3.00 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 02.12. | 4/9 | 3.9 | -0.41 |
+| 02.12. | 8/21 | 9.1 | -3.83 |
 | 01.12. | 8/21 | 9.1 | -3.85 |
 | 30.11. | 12/30 | 13.0 | -4.21 |
 | 29.11. | 7/15 | 6.5 | -0.01 |
@@ -147,4 +147,4 @@ Crazy Dazy kopā: izgāja 8/37 (22%), robots gaidīja ~8.4, vienības -4.84
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 288 | 41% | 43% |
+| 40-44 | 300 | 40% | 43% |

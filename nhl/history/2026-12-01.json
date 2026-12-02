@@ -381,7 +381,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892835",
@@ -396,7 +397,8 @@
    "fair_odds": 2.49,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892835",
@@ -411,7 +413,8 @@
    "fair_odds": 2.66,
    "est_odds": 2.47,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892836",
@@ -426,7 +429,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   },
   {
    "game_id": "401892836",
@@ -441,7 +445,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   },
   {
    "game_id": "401892836",
@@ -456,7 +461,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   },
   {
    "game_id": "401892837",
@@ -471,7 +477,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 4 - 2 SEA"
   },
   {
    "game_id": "401892837",
@@ -486,7 +493,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.42,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 4 - 2 SEA"
   },
   {
    "game_id": "401892837",
@@ -501,7 +509,8 @@
    "fair_odds": 2.77,
    "est_odds": 2.58,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 4 - 2 SEA"
   },
   {
    "game_id": "401892838",
@@ -516,7 +525,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892838",
@@ -531,7 +541,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892838",
@@ -546,7 +557,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892839",
@@ -606,7 +618,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892836",
@@ -619,7 +632,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   },
   {
    "game_id": "401892839",
@@ -684,7 +698,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   }
  ],
  "safe_all": [
@@ -736,7 +751,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892833",
@@ -769,7 +785,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 4 - 2 SEA"
   },
   {
    "game_id": "401892839",
@@ -801,7 +818,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892831",
@@ -834,7 +852,8 @@
    "est_odds": 2.14,
    "confidence": 43,
    "data_conf": 45,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   }
  ]
 }

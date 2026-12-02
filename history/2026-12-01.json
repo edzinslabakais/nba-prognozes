@@ -322,7 +322,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 117 - 123 CHI"
   },
   {
    "game_id": "401910071",
@@ -337,7 +338,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 117 - 123 CHI"
   },
   {
    "game_id": "401910071",
@@ -352,7 +354,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 117 - 123 CHI"
   },
   {
    "game_id": "401910072",
@@ -367,7 +370,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 114 - 119 HOU"
   },
   {
    "game_id": "401910072",
@@ -382,7 +386,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 114 - 119 HOU"
   },
   {
    "game_id": "401910072",
@@ -397,7 +402,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 114 - 119 HOU"
   },
   {
    "game_id": "401910073",
@@ -412,7 +418,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 104 - 94 PHX"
   },
   {
    "game_id": "401910073",
@@ -427,7 +434,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 94 PHX"
   },
   {
    "game_id": "401910073",
@@ -442,7 +450,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 94 PHX"
   },
   {
    "game_id": "401910075",
@@ -457,7 +466,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910075",
@@ -472,7 +482,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910075",
@@ -487,7 +498,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910074",
@@ -547,7 +559,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910069",
@@ -574,7 +587,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 114 - 119 HOU"
   }
  ],
  "safe": [
@@ -625,7 +639,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   }
  ],
  "safe_all": [
@@ -676,7 +691,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 114 - 110 GS"
   },
   {
    "game_id": "401910069",
@@ -726,7 +742,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 104 - 94 PHX"
   },
   {
    "game_id": "401910072",
@@ -742,7 +759,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 114 - 119 HOU"
   },
   {
    "game_id": "401910071",
@@ -758,7 +776,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 117 - 123 CHI"
   }
  ]
 }

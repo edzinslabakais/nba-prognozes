@@ -253,7 +253,7 @@
     "BOS: vārtsargs Jeremy Swayman (apstiprināts) -0.04",
     "COL: vārtsargs Mackenzie Blackwood (apstiprināts) +0.06"
    ],
-   "score": null,
+   "score": "COL 6 - 3 BOS",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -263,8 +263,8 @@
      "fair_odds": 2.44,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "COL 6 - 3 BOS",
      "top": false
     },
     {
@@ -275,8 +275,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.31,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 6 - 3 BOS",
      "top": true
     },
     {
@@ -287,8 +287,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "COL 6 - 3 BOS",
      "top": false
     }
    ]
@@ -311,7 +311,7 @@
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.07",
     "BUF: vārtsargs Colten Ellis (apstiprināts) -0.03"
    ],
-   "score": null,
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -321,8 +321,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)",
      "top": false
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)",
      "top": true
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)",
      "top": false
     }
    ]
@@ -369,7 +369,7 @@
     "SEA: vārtsargs Joey Daccord (gaidāms) -0.04",
     "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.04"
    ],
-   "score": null,
+   "score": "DAL 4 - 2 SEA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -379,8 +379,8 @@
      "fair_odds": 2.44,
      "est_odds": 2.27,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DAL 4 - 2 SEA",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.6,
      "est_odds": 2.42,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 4 - 2 SEA",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.77,
      "est_odds": 2.58,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 4 - 2 SEA",
      "top": false
     }
    ]
@@ -427,7 +427,7 @@
     "ANA: vārtsargs Laurent Brossoit (apstiprināts) +0.11",
     "MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.06"
    ],
-   "score": null,
+   "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -437,8 +437,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)",
      "top": true
     },
     {
@@ -449,8 +449,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)",
      "top": false
     },
     {
@@ -461,8 +461,8 @@
      "fair_odds": 2.44,
      "est_odds": 2.27,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)",
      "top": false
     }
    ]
@@ -528,11 +528,11 @@
  ],
  "summary": {
   "picks": 27,
-  "settled": 12,
-  "hits": 7,
+  "settled": 24,
+  "hits": 13,
   "pushes": 0,
-  "expected_hits": 4.65,
-  "profit_units": 5.25
+  "expected_hits": 9.57,
+  "profit_units": 6.68
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -545,8 +545,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892836",
@@ -557,8 +557,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   },
   {
    "game_id": "401892839",
@@ -575,19 +575,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.46,
+  "profit_units": 2.04
  },
  "top_summary": {
   "picks": 9,
-  "settled": 4,
-  "hits": 1,
+  "settled": 8,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 1.73,
-  "profit_units": -1.87
+  "expected_hits": 3.42,
+  "profit_units": 0.65
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -630,17 +630,17 @@
    "p_model": 0.5268,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "COL 6 - 3 BOS"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 2,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": 1.47
+  "expected_hits": 1.62,
+  "profit_units": 2.17
  },
  "safe_all": [
   {
@@ -692,10 +692,10 @@
    "p_market": 0.5503,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "COL 6 - 3 BOS"
   },
   {
    "game_id": "401892833",
@@ -728,10 +728,10 @@
    "p_market": 0.5353,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 4 - 2 SEA"
   },
   {
    "game_id": "401892839",
@@ -764,10 +764,10 @@
    "p_market": 0.5315,
    "fair_odds": 1.84,
    "est_odds": 1.72,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 4 - 4 ANA (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892831",
@@ -800,18 +800,18 @@
    "p_market": 0.4462,
    "fair_odds": 2.3,
    "est_odds": 2.14,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BUF 2 - 2 EDM (pamatlaikā; bullīšos 2 - 3)"
   }
  ],
  "safe_all_summary": {
   "picks": 9,
-  "settled": 4,
-  "hits": 3,
+  "settled": 8,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 2.09,
-  "profit_units": 1.21
+  "expected_hits": 4.14,
+  "profit_units": 4.53
  }
 }
