@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-03",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-03T19:22+00:00",
+ "games": [
+  {
+   "game_id": "401910086",
+   "away": "WSH",
+   "home": "MIA",
+   "away_name": "Washington Wizards",
+   "home_name": "Miami Heat",
+   "away_record": "7-14",
+   "home_record": "13-7",
+   "start_utc": "2026-12-04 00:30:00+00:00",
+   "riga_time": "04.12 02:30",
+   "robot_line": "MIA -10.5",
+   "robot_total": 231.5,
+   "market_line": "MIA -10.5",
+   "market_total": 231.5,
+   "injuries": [
+    "MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "starpība",
+     "bet": "MIA -12.5",
+     "p_model": 0.4634,
+     "p_market": 0.4356,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 233.5",
+     "p_model": 0.5622,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "MIA zem 118.5",
+     "p_model": 0.3271,
+     "p_market": 0.4336,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910087",
+   "away": "CLE",
+   "home": "CHI",
+   "away_name": "Cleveland Cavaliers",
+   "home_name": "Chicago Bulls",
+   "away_record": "9-12",
+   "home_record": "8-12",
+   "start_utc": "2026-12-04 01:00:00+00:00",
+   "riga_time": "04.12 03:00",
+   "robot_line": "CLE -4.5",
+   "robot_total": 237.5,
+   "market_line": "CLE -4.5",
+   "market_total": 237.5,
+   "injuries": [
+    "CHI: Norman Powell (Out) -0.8",
+    "CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 239.5",
+     "p_model": 0.5776,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "CLE -6.5",
+     "p_model": 0.2918,
+     "p_market": 0.4338,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "CLE zem 118.5",
+     "p_model": 0.4163,
+     "p_market": 0.432,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910089",
+   "away": "UTAH",
+   "home": "POR",
+   "away_name": "Utah Jazz",
+   "home_name": "Portland Trail Blazers",
+   "away_record": "5-17",
+   "home_record": "14-7",
+   "start_utc": "2026-12-04 03:00:00+00:00",
+   "riga_time": "04.12 05:00",
+   "robot_line": "POR -10.5",
+   "robot_total": 225.5,
+   "market_line": "POR -10.5",
+   "market_total": 225.5,
+   "injuries": [
+    "POR: Damian Lillard (Out) -1.4",
+    "POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.5",
+    "POR: Ja Morant (spēlēja 2/10 pēdējās) +1.0",
+    "UTAH: Jusuf Nurkic (spēlēja 3/10 pēdējās) +0.7"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "starpība",
+     "bet": "POR -12.5",
+     "p_model": 0.436,
+     "p_market": 0.4356,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 227.5",
+     "p_model": 0.3846,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "POR zem 115.5",
+     "p_model": 0.481,
+     "p_market": 0.4336,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 9,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401910086",
+   "game": "WSH@MIA",
+   "riga_time": "04.12 02:30",
+   "category": "uzvaras starpība",
+   "bet": "MIA 21+",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910087",
+   "game": "CLE@CHI",
+   "riga_time": "04.12 03:00",
+   "category": "komandas punkti",
+   "bet": "CLE virs 128.5",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910089",
+   "game": "UTAH@POR",
+   "riga_time": "04.12 05:00",
+   "category": "komandas punkti",
+   "bet": "UTAH virs 115.5",
+   "confidence": 23,
+   "fair_odds": 4.34,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401910087",
+   "game": "CLE@CHI",
+   "riga_time": "04.12 03:00",
+   "category": "komandas punkti",
+   "bet": "CLE virs 119.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5506,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910089",
+   "game": "UTAH@POR",
+   "riga_time": "04.12 05:00",
+   "category": "komandas punkti",
+   "bet": "POR virs 116.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4856,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910086",
+   "game": "WSH@MIA",
+   "riga_time": "04.12 02:30",
+   "category": "komandas punkti",
+   "bet": "MIA virs 119.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.6421,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401910087",
+   "game": "CLE@CHI",
+   "start_utc": "2026-12-04 01:00:00+00:00",
+   "riga_time": "04.12 03:00",
+   "category": "komandas punkti",
+   "bet": "CLE virs 119.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5506,
+   "p_market": 0.5332,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910089",
+   "game": "UTAH@POR",
+   "start_utc": "2026-12-04 03:00:00+00:00",
+   "riga_time": "04.12 05:00",
+   "category": "komandas punkti",
+   "bet": "POR virs 116.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4856,
+   "p_market": 0.5317,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910086",
+   "game": "WSH@MIA",
+   "start_utc": "2026-12-04 00:30:00+00:00",
+   "riga_time": "04.12 02:30",
+   "category": "komandas punkti",
+   "bet": "MIA virs 119.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.6421,
+   "p_market": 0.5317,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
