@@ -21,7 +21,7 @@
     "MTL: vārtsargs Jacob Fowler (apstiprināts) +0.17",
     "TB: vārtsargs Andrei Vasilevskiy (apstiprināts) +0.05"
    ],
-   "score": null,
+   "score": "TB 2 - 1 MTL",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -31,7 +31,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TB 2 - 1 MTL",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.24,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "TB 2 - 1 MTL",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.91,
      "est_odds": 2.7,
      "confidence": 34,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TB 2 - 1 MTL",
      "top": false
     }
    ]
@@ -76,7 +79,7 @@
     "STL: vārtsargs Joel Hofer (apstiprināts) +0.15",
     "PIT: vārtsargs Arturs Silovs (apstiprināts) -0.08"
    ],
-   "score": null,
+   "score": "PIT 3 - 2 STL",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -86,7 +89,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PIT 3 - 2 STL",
      "top": false
     },
     {
@@ -97,7 +101,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PIT 3 - 2 STL",
      "top": true
     },
     {
@@ -108,7 +113,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PIT 3 - 2 STL",
      "top": false
     }
    ]
@@ -131,7 +137,7 @@
     "UTA: vārtsargs Karel Vejmelka (apstiprināts) -0.00",
     "WPG: vārtsargs Stuart Skinner (gaidāms) -0.03"
    ],
-   "score": null,
+   "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -141,7 +147,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)",
      "top": true
     },
     {
@@ -152,7 +159,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)",
      "top": false
     },
     {
@@ -163,7 +171,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.29,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)",
      "top": false
     }
    ]
@@ -171,11 +180,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 9,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.75,
+  "profit_units": -6.76
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -188,8 +197,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PIT 3 - 2 STL"
   },
   {
    "game_id": "401892840",
@@ -200,8 +209,8 @@
    "confidence": 23,
    "fair_odds": 4.39,
    "est_odds": 4.08,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TB 2 - 1 MTL"
   },
   {
    "game_id": "401892842",
@@ -212,25 +221,25 @@
    "confidence": 23,
    "fair_odds": 4.44,
    "est_odds": 4.13,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.68,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.3,
+  "profit_units": -3
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -245,8 +254,8 @@
    "p_model": 0.4833,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)"
   },
   {
    "game_id": "401892840",
@@ -259,8 +268,8 @@
    "p_model": 0.4627,
    "fair_odds": 1.93,
    "est_odds": 1.8,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TB 2 - 1 MTL"
   },
   {
    "game_id": "401892841",
@@ -273,17 +282,17 @@
    "p_model": 0.4569,
    "fair_odds": 2.29,
    "est_odds": 2.13,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PIT 3 - 2 STL"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.49,
+  "profit_units": -1.25
  },
  "safe_all": [
   {
@@ -299,10 +308,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WPG 5 - 5 UTA (pamatlaikā; bullīšos 5 - 6)"
   },
   {
    "game_id": "401892840",
@@ -317,10 +326,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.93,
    "est_odds": 1.8,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TB 2 - 1 MTL"
   },
   {
    "game_id": "401892841",
@@ -335,18 +344,18 @@
    "p_market": 0.4326,
    "fair_odds": 2.29,
    "est_odds": 2.13,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PIT 3 - 2 STL"
   }
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.49,
+  "profit_units": -1.25
  }
 }

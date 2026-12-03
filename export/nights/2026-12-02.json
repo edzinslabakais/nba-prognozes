@@ -203,7 +203,7 @@
     "BKN: Moritz Wagner (Out) -0.7",
     "BKN: Nolan Traore (Out) -0.5"
    ],
-   "score": null,
+   "score": "BKN 119 - 111 OKC",
    "picks": [
     {
      "category": "starpība",
@@ -213,8 +213,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BKN 119 - 111 OKC",
      "top": true
     },
     {
@@ -225,8 +225,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BKN 119 - 111 OKC",
      "top": false
     },
     {
@@ -237,8 +237,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BKN 119 - 111 OKC",
      "top": false
     }
    ]
@@ -262,7 +262,7 @@
     "NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6",
     "LAL: Austin Reaves (spēlēja 4/10 pēdējās) +1.3"
    ],
-   "score": null,
+   "score": "LAL 129 - 123 NO",
    "picks": [
     {
      "category": "kopā",
@@ -272,8 +272,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAL 129 - 123 NO",
      "top": true
     },
     {
@@ -284,8 +284,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAL 129 - 123 NO",
      "top": false
     },
     {
@@ -296,8 +296,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LAL 129 - 123 NO",
      "top": false
     }
    ]
@@ -320,7 +320,7 @@
     "ATL: CJ McCollum (Out) -0.5",
     "IND: T.J. McConnell (Out) -0.7"
    ],
-   "score": null,
+   "score": "IND 127 - 119 ATL",
    "picks": [
     {
      "category": "kopā",
@@ -330,8 +330,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 127 - 119 ATL",
      "top": true
     },
     {
@@ -342,8 +342,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 127 - 119 ATL",
      "top": false
     },
     {
@@ -354,8 +354,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 127 - 119 ATL",
      "top": false
     }
    ]
@@ -377,7 +377,7 @@
    "injuries": [
     "DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4"
    ],
-   "score": null,
+   "score": "ORL 104 - 96 DAL",
    "picks": [
     {
      "category": "kopā",
@@ -387,8 +387,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ORL 104 - 96 DAL",
      "top": true
     },
     {
@@ -399,8 +399,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ORL 104 - 96 DAL",
      "top": false
     },
     {
@@ -411,8 +411,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ORL 104 - 96 DAL",
      "top": false
     }
    ]
@@ -436,7 +436,7 @@
     "MIL: Myles Turner (Out) -0.4",
     "NY: OG Anunoby (spēlēja 6/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "NY 103 - 114 MIL",
    "picks": [
     {
      "category": "kopā",
@@ -446,8 +446,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NY 103 - 114 MIL",
      "top": true
     },
     {
@@ -458,8 +458,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NY 103 - 114 MIL",
      "top": false
     },
     {
@@ -470,8 +470,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NY 103 - 114 MIL",
      "top": false
     }
    ]
@@ -498,7 +498,7 @@
     "TOR: Collin Murray-Boyles (Out) -0.8",
     "TOR: RJ Barrett (Out) -0.7"
    ],
-   "score": null,
+   "score": "TOR 109 - 120 SA",
    "picks": [
     {
      "category": "starpība",
@@ -508,8 +508,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 109 - 120 SA",
      "top": true
     },
     {
@@ -520,8 +520,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 109 - 120 SA",
      "top": false
     },
     {
@@ -532,8 +532,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 109 - 120 SA",
      "top": false
     }
    ]
@@ -555,7 +555,7 @@
    "injuries": [
     "SAC: Zach LaVine (Out) -1.0"
    ],
-   "score": null,
+   "score": "SAC 101 - 116 PHX",
    "picks": [
     {
      "category": "starpība",
@@ -565,8 +565,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SAC 101 - 116 PHX",
      "top": true
     },
     {
@@ -577,8 +577,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SAC 101 - 116 PHX",
      "top": false
     },
     {
@@ -589,8 +589,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SAC 101 - 116 PHX",
      "top": false
     }
    ]
@@ -655,11 +655,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 9,
-  "hits": 3,
+  "settled": 30,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 3.91,
-  "profit_units": -2.57
+  "expected_hits": 13.03,
+  "profit_units": -6.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -672,8 +672,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910077",
@@ -696,25 +696,25 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
-  "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
- },
- "top_summary": {
-  "picks": 11,
   "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 1.31,
+  "expected_hits": 0.7,
   "profit_units": -3
+ },
+ "top_summary": {
+  "picks": 11,
+  "settled": 10,
+  "hits": 3,
+  "pushes": 0,
+  "expected_hits": 4.35,
+  "profit_units": -3.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -729,8 +729,8 @@
    "p_model": 0.5285,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910076",
@@ -763,11 +763,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.53,
-  "profit_units": 0.74
+  "expected_hits": 1.07,
+  "profit_units": -0.26
  },
  "safe_all": [
   {
@@ -783,10 +783,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910076",
@@ -837,10 +837,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 127 - 119 ATL"
   },
   {
    "game_id": "401910080",
@@ -855,10 +855,10 @@
    "p_market": 0.5322,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NY 103 - 114 MIL"
   },
   {
    "game_id": "401910081",
@@ -873,10 +873,10 @@
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAL 129 - 123 NO"
   },
   {
    "game_id": "401910077",
@@ -909,10 +909,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910088",
@@ -927,10 +927,10 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 109 - 120 SA"
   },
   {
    "game_id": "401910082",
@@ -945,10 +945,10 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BKN 119 - 111 OKC"
   },
   {
    "game_id": "401910078",
@@ -971,10 +971,10 @@
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 3,
-  "hits": 1,
+  "settled": 10,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.6,
-  "profit_units": -1.26
+  "expected_hits": 5.32,
+  "profit_units": -4.76
  }
 }

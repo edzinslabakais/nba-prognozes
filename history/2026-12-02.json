@@ -382,7 +382,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 119 - 111 OKC"
   },
   {
    "game_id": "401910082",
@@ -397,7 +398,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 119 - 111 OKC"
   },
   {
    "game_id": "401910082",
@@ -412,7 +414,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BKN 119 - 111 OKC"
   },
   {
    "game_id": "401910081",
@@ -427,7 +430,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 129 - 123 NO"
   },
   {
    "game_id": "401910081",
@@ -442,7 +446,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 129 - 123 NO"
   },
   {
    "game_id": "401910081",
@@ -457,7 +462,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 129 - 123 NO"
   },
   {
    "game_id": "401910085",
@@ -472,7 +478,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 127 - 119 ATL"
   },
   {
    "game_id": "401910085",
@@ -487,7 +494,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 127 - 119 ATL"
   },
   {
    "game_id": "401910085",
@@ -502,7 +510,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 127 - 119 ATL"
   },
   {
    "game_id": "401910079",
@@ -517,7 +526,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910079",
@@ -532,7 +542,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910079",
@@ -547,7 +558,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910080",
@@ -562,7 +574,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 103 - 114 MIL"
   },
   {
    "game_id": "401910080",
@@ -577,7 +590,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 103 - 114 MIL"
   },
   {
    "game_id": "401910080",
@@ -592,7 +606,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 103 - 114 MIL"
   },
   {
    "game_id": "401910088",
@@ -607,7 +622,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 109 - 120 SA"
   },
   {
    "game_id": "401910088",
@@ -622,7 +638,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 109 - 120 SA"
   },
   {
    "game_id": "401910088",
@@ -637,7 +654,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 109 - 120 SA"
   },
   {
    "game_id": "401910083",
@@ -652,7 +670,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910083",
@@ -667,7 +686,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910083",
@@ -682,7 +702,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910084",
@@ -742,7 +763,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910077",
@@ -769,7 +791,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   }
  ],
  "safe": [
@@ -787,7 +810,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910076",
@@ -838,7 +862,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 96 DAL"
   },
   {
    "game_id": "401910076",
@@ -887,7 +912,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 127 - 119 ATL"
   },
   {
    "game_id": "401910080",
@@ -903,7 +929,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 103 - 114 MIL"
   },
   {
    "game_id": "401910081",
@@ -919,7 +946,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 129 - 123 NO"
   },
   {
    "game_id": "401910077",
@@ -952,7 +980,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "SAC 101 - 116 PHX"
   },
   {
    "game_id": "401910088",
@@ -968,7 +997,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 109 - 120 SA"
   },
   {
    "game_id": "401910082",
@@ -984,7 +1014,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 119 - 111 OKC"
   },
   {
    "game_id": "401910078",
