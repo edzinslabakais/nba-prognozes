@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PAM 79 - 78 IST",
    "picks": [
     {
      "category": "kopā",
@@ -28,7 +28,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAM 79 - 78 IST",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAM 79 - 78 IST",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAM 79 - 78 IST",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "RED 85 - 95 ULK",
    "picks": [
     {
      "category": "komandas punkti",
@@ -80,7 +83,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "RED 85 - 95 ULK",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "RED 85 - 95 ULK",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "RED 85 - 95 ULK",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "MIL 83 - 74 HTA",
    "picks": [
     {
      "category": "kopā",
@@ -132,7 +138,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "MIL 83 - 74 HTA",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MIL 83 - 74 HTA",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MIL 83 - 74 HTA",
      "top": false
     }
    ]
@@ -174,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PRS 87 - 77 MUN",
    "picks": [
     {
      "category": "kopā",
@@ -184,7 +193,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PRS 87 - 77 MUN",
      "top": true
     },
     {
@@ -195,7 +205,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PRS 87 - 77 MUN",
      "top": false
     },
     {
@@ -206,7 +217,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "PRS 87 - 77 MUN",
      "top": false
     }
    ]
@@ -237,6 +249,7 @@
      "est_odds": 2.12,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -248,6 +261,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -259,6 +273,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -289,6 +304,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -300,6 +316,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -311,6 +328,7 @@
      "est_odds": 2.14,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -341,6 +359,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -352,6 +371,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -363,6 +383,7 @@
      "est_odds": 2.19,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -370,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 0,
-  "hits": 0,
+  "settled": 12,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 5.2,
+  "profit_units": -1.28
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -387,8 +408,8 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.01,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "PAM 79 - 78 IST",
    "away_short": "Valencia",
    "home_short": "Anadolu Efes"
   },
@@ -415,27 +436,27 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "MIL 83 - 74 HTA",
    "away_short": "Milan",
    "home_short": "Hapoel TLV"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.46,
+  "profit_units": 2.02
  },
  "top_summary": {
   "picks": 7,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.76,
+  "profit_units": 0.24
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -450,8 +471,8 @@
    "p_model": 0.5355,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "PAM 79 - 78 IST",
    "away_short": "Valencia",
    "home_short": "Anadolu Efes"
   },
@@ -482,19 +503,19 @@
    "p_model": 0.5271,
    "fair_odds": 1.9,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "MIL 83 - 74 HTA",
    "away_short": "Milan",
    "home_short": "Hapoel TLV"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.06,
+  "profit_units": -0.24
  },
  "safe_all": [
   {
@@ -510,10 +531,10 @@
    "p_market": null,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Valencia",
    "home_short": "Anadolu Efes",
-   "score": null
+   "score": "PAM 79 - 78 IST"
   },
   {
    "game_id": "E2026_148",
@@ -546,10 +567,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Milan",
    "home_short": "Hapoel TLV",
-   "score": null
+   "score": "MIL 83 - 74 HTA"
   },
   {
    "game_id": "E2026_145",
@@ -582,10 +603,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Crvena Zvezda",
    "home_short": "Fenerbahce",
-   "score": null
+   "score": "RED 85 - 95 ULK"
   },
   {
    "game_id": "E2026_143",
@@ -600,10 +621,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Paris",
    "home_short": "Bayern Munich",
-   "score": null
+   "score": "PRS 87 - 77 MUN"
   },
   {
    "game_id": "E2026_149",
@@ -626,10 +647,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.11,
+  "profit_units": 1.3
  }
 }

@@ -34,7 +34,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "SPA 4 - 3 TRI"
   },
   {
    "game_id": "2928427",
@@ -49,7 +50,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "SPA 4 - 3 TRI"
   },
   {
    "game_id": "2928427",
@@ -64,7 +66,8 @@
    "fair_odds": 2.85,
    "est_odds": 2.65,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "SPA 4 - 3 TRI"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.49,
    "est_odds": 4.18,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "SPA 4 - 3 TRI"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "SPA 4 - 3 TRI"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Sparta",
-   "home_short": "Třinec"
+   "home_short": "Třinec",
+   "score": "SPA 4 - 3 TRI"
   }
  ]
 }

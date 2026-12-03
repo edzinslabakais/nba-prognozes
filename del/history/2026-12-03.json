@@ -34,7 +34,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 1 STR"
   },
   {
    "game_id": "20261203_straubing-tigers_augsburger-panther",
@@ -49,7 +50,8 @@
    "fair_odds": 2.5,
    "est_odds": 2.32,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "AEV 4 - 1 STR"
   },
   {
    "game_id": "20261203_straubing-tigers_augsburger-panther",
@@ -64,7 +66,8 @@
    "fair_odds": 3.02,
    "est_odds": 2.81,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "AEV 4 - 1 STR"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 1 STR"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 1 STR"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Augsburg",
-   "home_short": "Straubing"
+   "home_short": "Straubing",
+   "score": "AEV 4 - 1 STR"
   }
  ]
 }
