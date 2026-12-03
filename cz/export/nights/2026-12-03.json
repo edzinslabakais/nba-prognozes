@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-03",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-03T10:35+00:00",
+ "games": [
+  {
+   "game_id": "2928427",
+   "away": "SPA",
+   "home": "TRI",
+   "away_name": "HC Sparta Praha",
+   "home_name": "HC Oceláři Třinec",
+   "away_short": "Sparta",
+   "home_short": "Třinec",
+   "start_utc": "2026-12-03 16:00:00+00:00",
+   "riga_time": "03.12 18:00",
+   "robot_line": "TRI 54% · X 20% · SPA 26%",
+   "robot_total": "vārti 3.3–2.3",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": [],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "SPA virs 2.5",
+     "p_model": 0.4167,
+     "p_market": null,
+     "fair_odds": 2.4,
+     "est_odds": 2.23,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "TRI -1.5",
+     "p_model": 0.3783,
+     "p_market": null,
+     "fair_odds": 2.64,
+     "est_odds": 2.46,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "zem 4.5",
+     "p_model": 0.3503,
+     "p_market": null,
+     "fair_odds": 2.85,
+     "est_odds": 2.65,
+     "confidence": 35,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "2928427",
+   "game": "SPA@TRI",
+   "riga_time": "03.12 18:00",
+   "category": "komandas vārti",
+   "bet": "TRI virs 4.5",
+   "confidence": 22,
+   "fair_odds": 4.49,
+   "est_odds": 4.18,
+   "result": null,
+   "score": null,
+   "away_short": "Sparta",
+   "home_short": "Třinec"
+  }
+ ],
+ "crazy_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "2928427",
+   "game": "SPA@TRI",
+   "riga_time": "03.12 18:00",
+   "category": "uzvarētājs",
+   "bet": "TRI uzvar",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5425,
+   "fair_odds": 1.84,
+   "est_odds": 1.71,
+   "result": null,
+   "score": null,
+   "away_short": "Sparta",
+   "home_short": "Třinec"
+  }
+ ],
+ "safe_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "2928427",
+   "game": "SPA@TRI",
+   "start_utc": "2026-12-03 16:00:00+00:00",
+   "riga_time": "03.12 18:00",
+   "category": "uzvarētājs",
+   "bet": "TRI uzvar",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5425,
+   "p_market": null,
+   "fair_odds": 1.84,
+   "est_odds": 1.71,
+   "result": null,
+   "away_short": "Sparta",
+   "home_short": "Třinec",
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}

@@ -1,19 +1,19 @@
 # 🏒 Extraliga prognozes
 
-_Atjaunināts 03.12.2026 11:01 (Rīgas laiks)_
+_Atjaunināts 03.12.2026 12:35 (Rīgas laiks)_
 
-## Spēles 02.12. — 1 spēles, koef. ≥ 2.1 — izgāja 2/3
+## Spēles 03.12. — 1 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### LIB @ VIT · 18:30
-Robots: **VIT 30% · X 21% · LIB 49%**, vārti 2.3–2.9 · gala rezultāts: **LIB 6 - 3 VIT**
+### SPA @ TRI · 18:00
+Robots: **TRI 54% · X 20% · SPA 26%**, vārti 3.3–2.3
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 5.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
-| 2 | **VIT virs 2.5** | 41/100 | 2.26 | 2.43 | ✅ izgāja |
-| 3 | **VIT uzvar (ieskaitot papildlaiku)** | 40/100 | 2.31 | 2.48 | ❌ neizgāja |
+| 1 ★ | **SPA virs 2.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
+| 2 | **TRI -1.5** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
+| 3 | **zem 4.5** | 35/100 | 2.65 | 2.85 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -21,7 +21,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| LIB@VIT | **LIB uzvar** | 49/100 | 1.90 | ✅ izgāja |
+| SPA@TRI | **TRI uzvar** | 54/100 | 1.71 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -29,7 +29,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| LIB@VIT | **zem 3.5** | 23/100 | 4.05 | 4.36 | ❌ neizgāja |
+| SPA@TRI | **TRI virs 4.5** | 22/100 | 4.18 | 4.49 | ⏳ gaida |
 
 ## Statistika
 

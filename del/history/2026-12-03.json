@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-03",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-03T10:35+00:00",
+ "games": {
+  "20261203_straubing-tigers_augsburger-panther": {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "away": "AEV",
+   "home": "STR",
+   "away_name": "Augsburger Panther",
+   "home_name": "Straubing Tigers",
+   "away_short": "Augsburg",
+   "home_short": "Straubing",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "riga_time": "03.12 20:30",
+   "robot_line": "STR 52% · X 16% · AEV 32%",
+   "robot_total": "vārti 3.4–2.8",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": []
+  }
+ },
+ "picks": [
+  {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "game": "AEV@STR",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "category": "kopā",
+   "bet": "virs 6.5",
+   "p": 0.4320087471825275,
+   "p_model": 0.432,
+   "p_market": null,
+   "data_score": 0.432,
+   "fair_odds": 2.31,
+   "est_odds": 2.15,
+   "confidence": 43,
+   "result": null
+  },
+  {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "game": "AEV@STR",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "AEV uzvar (ieskaitot papildlaiku)",
+   "p": 0.4000834371625936,
+   "p_model": 0.4001,
+   "p_market": null,
+   "data_score": 0.4001,
+   "fair_odds": 2.5,
+   "est_odds": 2.32,
+   "confidence": 40,
+   "result": null
+  },
+  {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "game": "AEV@STR",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "category": "komandas vārti",
+   "bet": "STR zem 2.5",
+   "p": 0.3311393507793338,
+   "p_model": 0.3311,
+   "p_market": null,
+   "data_score": 0.3311,
+   "fair_odds": 3.02,
+   "est_odds": 2.81,
+   "confidence": 33,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "game": "AEV@STR",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "riga_time": "03.12 20:30",
+   "category": "komandas vārti",
+   "bet": "AEV zem 1.5",
+   "p": 0.23061446534380642,
+   "fair_odds": 4.34,
+   "est_odds": 4.03,
+   "confidence": 23,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "game": "AEV@STR",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "riga_time": "03.12 20:30",
+   "category": "uzvarētājs",
+   "bet": "STR uzvar",
+   "p": 0.5175229939158925,
+   "p_model": 0.5175,
+   "p_market": null,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "20261203_straubing-tigers_augsburger-panther",
+   "game": "AEV@STR",
+   "start_utc": "2026-12-03 18:30:00+00:00",
+   "riga_time": "03.12 20:30",
+   "category": "uzvarētājs",
+   "bet": "STR uzvar",
+   "p": 0.5175229939158925,
+   "p_model": 0.5175,
+   "p_market": null,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null,
+   "away_short": "Augsburg",
+   "home_short": "Straubing"
+  }
+ ]
+}
