@@ -1,6 +1,6 @@
 # ⚽ Čempionu līga prognozes
 
-_Atjaunināts 03.12.2026 09:33 (Rīgas laiks)_
+_Atjaunināts 03.12.2026 11:01 (Rīgas laiks)_
 
 ## Spēles 25.11. — 9 spēles, koef. ≥ 2.1 — izgāja 8/27
 
