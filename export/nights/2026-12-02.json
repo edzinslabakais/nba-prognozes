@@ -24,7 +24,7 @@
     "MEM: Cameron Boozer (Out) -0.7",
     "MEM: Ty Jerome (spēlēja 6/10 pēdējās) +0.9"
    ],
-   "score": null,
+   "score": "MEM 89 - 97 DET",
    "picks": [
     {
      "category": "kopā",
@@ -34,7 +34,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MEM 89 - 97 DET",
      "top": true
     },
     {
@@ -45,7 +46,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "MEM 89 - 97 DET",
      "top": false
     },
     {
@@ -56,7 +58,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MEM 89 - 97 DET",
      "top": false
     }
    ]
@@ -81,7 +84,7 @@
     "PHI: Dominick Barlow (Out) -0.6",
     "DEN: Christian Braun (Day-To-Day) -0.4"
    ],
-   "score": null,
+   "score": "DEN 103 - 119 PHI",
    "picks": [
     {
      "category": "kopā",
@@ -91,7 +94,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DEN 103 - 119 PHI",
      "top": true
     },
     {
@@ -102,7 +106,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DEN 103 - 119 PHI",
      "top": false
     },
     {
@@ -113,7 +118,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "DEN 103 - 119 PHI",
      "top": false
     }
    ]
@@ -138,7 +144,7 @@
     "CHA: Moussa Diabate (spēlēja 7/10 pēdējās) +0.5",
     "CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "CHA 99 - 105 BOS",
    "picks": [
     {
      "category": "starpība",
@@ -148,7 +154,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CHA 99 - 105 BOS",
      "top": true
     },
     {
@@ -159,7 +166,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CHA 99 - 105 BOS",
      "top": false
     },
     {
@@ -170,7 +178,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "CHA 99 - 105 BOS",
      "top": false
     }
    ]
@@ -205,6 +214,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -216,6 +226,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -227,6 +238,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -261,6 +273,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -272,6 +285,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -283,6 +297,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -316,6 +331,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -327,6 +343,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -338,6 +355,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -370,6 +388,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -381,6 +400,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -392,6 +412,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -426,6 +447,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -437,6 +459,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -448,6 +471,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -485,6 +509,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -496,6 +521,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -507,6 +533,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -539,6 +566,7 @@
      "est_odds": 2.14,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -550,6 +578,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -561,6 +590,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -593,6 +623,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -604,6 +635,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -615,6 +647,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -622,11 +655,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 0,
-  "hits": 0,
+  "settled": 9,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.91,
+  "profit_units": -2.57
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -651,8 +684,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "DEN 103 - 119 PHI"
   },
   {
    "game_id": "401910079",
@@ -669,19 +702,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 11,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.31,
+  "profit_units": -3
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -710,8 +743,8 @@
    "p_model": 0.4326,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MEM 89 - 97 DET"
   },
   {
    "game_id": "401910084",
@@ -730,11 +763,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": 0.74
  },
  "safe_all": [
   {
@@ -768,10 +801,10 @@
    "p_market": 0.5336,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MEM 89 - 97 DET"
   },
   {
    "game_id": "401910084",
@@ -858,10 +891,10 @@
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DEN 103 - 119 PHI"
   },
   {
    "game_id": "401910083",
@@ -930,18 +963,18 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CHA 99 - 105 BOS"
   }
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.6,
+  "profit_units": -1.26
  }
 }
