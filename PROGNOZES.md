@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 03.12.2026 21:22 (Rīgas laiks)_
+_Atjaunināts 03.12.2026 23:12 (Rīgas laiks)_
 
 ## Nakts uz 04.12. — 3 spēles, koef. ≥ 2.1
 
@@ -18,13 +18,13 @@ Robots: **MIA -10.5**, kopā 231.5 · bukmeikeri: MIA -10.5, kopā 231.5
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4
 
 ### CLE @ CHI · 03:00
-Robots: **CLE -4.5**, kopā 237.5 · bukmeikeri: CLE -4.5, kopā 237.5
+Robots: **CLE -4.5**, kopā 236.5 · bukmeikeri: CLE -4.5, kopā 236.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 239.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 232.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **CLE -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **CLE zem 118.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **CHI virs 117.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.8; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5
 
@@ -37,7 +37,7 @@ Robots: **POR -10.5**, kopā 225.5 · bukmeikeri: POR -10.5, kopā 225.5
 | 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **POR zem 115.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.4; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.5; POR: Ja Morant (spēlēja 2/10 pēdējās) +1.0; UTAH: Jusuf Nurkic (spēlēja 3/10 pēdējās) +0.7
+Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.4; POR: Robert Williams III (Out) -0.8; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.5; UTAH: Jusuf Nurkic (spēlēja 3/10 pēdējās) +0.7
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -45,7 +45,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| CLE@CHI | **CLE virs 119.5** | 53/100 | 1.74 | ⏳ gaida |
+| CLE@CHI | **CHI zem 116.5** | 53/100 | 1.74 | ⏳ gaida |
 | UTAH@POR | **POR virs 116.5** | 53/100 | 1.75 | ⏳ gaida |
 | WSH@MIA | **MIA virs 119.5** | 53/100 | 1.75 | ⏳ gaida |
 
@@ -56,8 +56,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | WSH@MIA | **MIA 21+** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| CLE@CHI | **CLE virs 128.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| UTAH@POR | **UTAH virs 115.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| CLE@CHI | **CHI zem 107.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| UTAH@POR | **UTAH virs 115.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 
 ## Statistika
 
