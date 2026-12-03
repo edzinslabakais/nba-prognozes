@@ -293,7 +293,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -303,8 +303,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)",
      "top": true
     },
     {
@@ -315,8 +315,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.34,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     },
     {
@@ -327,8 +327,8 @@
      "fair_odds": 2.84,
      "est_odds": 2.64,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     }
    ]
@@ -391,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
-  "hits": 10,
+  "settled": 21,
+  "hits": 12,
   "pushes": 0,
-  "expected_hits": 7.36,
-  "profit_units": 5.13
+  "expected_hits": 8.55,
+  "profit_units": 7.11
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -436,27 +436,27 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)",
    "away_short": "Djurgården",
    "home_short": "Björklöven"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.59,
-  "profit_units": 2.67
+  "expected_hits": 3.03,
+  "profit_units": 1.67
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -471,8 +471,8 @@
    "p_model": 0.539,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)",
    "away_short": "Djurgården",
    "home_short": "Björklöven"
   },
@@ -511,11 +511,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 1.05,
-  "profit_units": -2
+  "expected_hits": 1.59,
+  "profit_units": -3
  },
  "safe_all": [
   {
@@ -531,10 +531,10 @@
    "p_market": null,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Djurgården",
    "home_short": "Björklöven",
-   "score": null
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "joln4zkr5i",
@@ -647,10 +647,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 2.98,
-  "profit_units": -6
+  "expected_hits": 3.52,
+  "profit_units": -7
  }
 }

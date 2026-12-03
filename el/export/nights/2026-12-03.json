@@ -238,7 +238,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "BAR 77 - 89 MAD",
    "picks": [
     {
      "category": "starpība",
@@ -248,8 +248,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BAR 77 - 89 MAD",
      "top": true
     },
     {
@@ -260,8 +260,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BAR 77 - 89 MAD",
      "top": false
     },
     {
@@ -272,8 +272,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BAR 77 - 89 MAD",
      "top": false
     }
    ]
@@ -293,7 +293,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "TEL 64 - 89 BAS",
    "picks": [
     {
      "category": "komandas punkti",
@@ -303,8 +303,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TEL 64 - 89 BAS",
      "top": true
     },
     {
@@ -315,8 +315,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TEL 64 - 89 BAS",
      "top": false
     },
     {
@@ -327,8 +327,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TEL 64 - 89 BAS",
      "top": false
     }
    ]
@@ -348,7 +348,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PAR 89 - 83 VIR",
    "picks": [
     {
      "category": "kopā",
@@ -358,8 +358,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PAR 89 - 83 VIR",
      "top": true
     },
     {
@@ -370,8 +370,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PAR 89 - 83 VIR",
      "top": false
     },
     {
@@ -382,8 +382,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PAR 89 - 83 VIR",
      "top": false
     }
    ]
@@ -391,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 12,
-  "hits": 5,
+  "settled": 21,
+  "hits": 9,
   "pushes": 0,
-  "expected_hits": 5.2,
-  "profit_units": -1.28
+  "expected_hits": 9.12,
+  "profit_units": -1.74
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -422,8 +422,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "PAR 89 - 83 VIR",
    "away_short": "Partizan",
    "home_short": "Virtus Bologna"
   },
@@ -444,19 +444,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": 2.02
+  "expected_hits": 0.7,
+  "profit_units": 1.02
  },
  "top_summary": {
   "picks": 7,
-  "settled": 4,
-  "hits": 2,
+  "settled": 7,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 1.76,
-  "profit_units": 0.24
+  "expected_hits": 3.09,
+  "profit_units": 1.46
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -487,8 +487,8 @@
    "p_model": 0.5299,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "TEL 64 - 89 BAS",
    "away_short": "Maccabi",
    "home_short": "Baskonia"
   },
@@ -511,11 +511,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.06,
-  "profit_units": -0.24
+  "expected_hits": 1.59,
+  "profit_units": 0.52
  },
  "safe_all": [
   {
@@ -549,10 +549,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Maccabi",
    "home_short": "Baskonia",
-   "score": null
+   "score": "TEL 64 - 89 BAS"
   },
   {
    "game_id": "E2026_141",
@@ -585,10 +585,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "FC Barcelona",
    "home_short": "Real Madrid",
-   "score": null
+   "score": "BAR 77 - 89 MAD"
   },
   {
    "game_id": "E2026_144",
@@ -639,18 +639,18 @@
    "p_market": null,
    "fair_odds": 1.91,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Partizan",
    "home_short": "Virtus Bologna",
-   "score": null
+   "score": "PAR 89 - 83 VIR"
   }
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 4,
-  "hits": 3,
+  "settled": 7,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 2.11,
-  "profit_units": 1.3
+  "expected_hits": 3.69,
+  "profit_units": 1.83
  }
 }

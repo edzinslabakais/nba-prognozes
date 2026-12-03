@@ -370,7 +370,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "ottev8m4yn",
@@ -385,7 +386,8 @@
    "fair_odds": 2.52,
    "est_odds": 2.34,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "ottev8m4yn",
@@ -400,7 +402,8 @@
    "fair_odds": 2.84,
    "est_odds": 2.64,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "udfvrbco71",
@@ -491,7 +494,8 @@
    "fair_odds": 4.37,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   }
  ],
  "safe": [
@@ -509,7 +513,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "joln4zkr5i",
@@ -561,9 +566,10 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Djurgården",
-   "home_short": "Björklöven"
+   "home_short": "Björklöven",
+   "score": "DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "joln4zkr5i",
