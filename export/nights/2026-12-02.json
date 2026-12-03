@@ -612,7 +612,7 @@
    "injuries": [
     "MIN: LaMelo Ball (Out) -1.0"
    ],
-   "score": null,
+   "score": "MIN 124 - 122 LAC",
    "picks": [
     {
      "category": "kopā",
@@ -622,8 +622,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 124 - 122 LAC",
      "top": true
     },
     {
@@ -634,8 +634,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 124 - 122 LAC",
      "top": false
     },
     {
@@ -646,8 +646,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 124 - 122 LAC",
      "top": false
     }
    ]
@@ -655,11 +655,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 30,
+  "settled": 33,
   "hits": 11,
   "pushes": 0,
-  "expected_hits": 13.03,
-  "profit_units": -6.42
+  "expected_hits": 14.33,
+  "profit_units": -9.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -710,11 +710,11 @@
  },
  "top_summary": {
   "picks": 11,
-  "settled": 10,
+  "settled": 11,
   "hits": 3,
   "pushes": 0,
-  "expected_hits": 4.35,
-  "profit_units": -3.58
+  "expected_hits": 4.79,
+  "profit_units": -4.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -757,17 +757,17 @@
    "p_model": 0.6193,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MIN 124 - 122 LAC"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 1.6,
+  "profit_units": 0.49
  },
  "safe_all": [
   {
@@ -819,10 +819,10 @@
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 124 - 122 LAC"
   },
   {
    "game_id": "401910085",
@@ -971,10 +971,10 @@
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 10,
-  "hits": 3,
+  "settled": 11,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 5.32,
-  "profit_units": -4.76
+  "expected_hits": 5.86,
+  "profit_units": -4.01
  }
 }
