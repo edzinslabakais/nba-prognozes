@@ -678,7 +678,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 6 VGK"
   },
   {
    "game_id": "401892853",
@@ -693,7 +694,8 @@
    "fair_odds": 2.58,
    "est_odds": 2.4,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 6 VGK"
   },
   {
    "game_id": "401892853",
@@ -708,7 +710,8 @@
    "fair_odds": 3.13,
    "est_odds": 2.91,
    "confidence": 32,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 6 VGK"
   },
   {
    "game_id": "401892852",
@@ -771,7 +774,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 5 - 3 LA"
   },
   {
    "game_id": "401892854",
@@ -786,7 +790,8 @@
    "fair_odds": 2.52,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 5 - 3 LA"
   },
   {
    "game_id": "401892854",
@@ -801,7 +806,8 @@
    "fair_odds": 2.71,
    "est_odds": 2.52,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 5 - 3 LA"
   }
  ],
  "crazy": [
@@ -844,7 +850,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 6 VGK"
   }
  ],
  "safe": [
@@ -879,7 +886,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 5 - 3 LA"
   },
   {
    "game_id": "401892845",
@@ -931,7 +939,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 5 - 3 LA"
   },
   {
    "game_id": "401892845",
@@ -964,7 +973,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 6 VGK"
   },
   {
    "game_id": "401892847",

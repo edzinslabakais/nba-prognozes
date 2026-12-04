@@ -543,7 +543,7 @@
     "VGK: vārtsargs Adin Hill (apstiprināts) +0.07",
     "UTA: vārtsargs Sebastian Cossa (gaidāms) +0.02"
    ],
-   "score": null,
+   "score": "UTA 1 - 6 VGK",
    "picks": [
     {
      "category": "kopā",
@@ -553,8 +553,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 1 - 6 VGK",
      "top": true
     },
     {
@@ -565,8 +565,8 @@
      "fair_odds": 2.58,
      "est_odds": 2.4,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 1 - 6 VGK",
      "top": false
     },
     {
@@ -577,8 +577,8 @@
      "fair_odds": 3.13,
      "est_odds": 2.91,
      "confidence": 32,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 1 - 6 VGK",
      "top": false
     }
    ]
@@ -659,7 +659,7 @@
     "LA: vārtsargs Darcy Kuemper (apstiprināts) +0.02",
     "MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.06"
    ],
-   "score": null,
+   "score": "MIN 5 - 3 LA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -669,8 +669,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 5 - 3 LA",
      "top": true
     },
     {
@@ -681,8 +681,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 5 - 3 LA",
      "top": false
     },
     {
@@ -693,8 +693,8 @@
      "fair_odds": 2.71,
      "est_odds": 2.52,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 5 - 3 LA",
      "top": false
     }
    ]
@@ -702,11 +702,11 @@
  ],
  "summary": {
   "picks": 36,
-  "settled": 30,
-  "hits": 12,
+  "settled": 36,
+  "hits": 15,
   "pushes": 0,
-  "expected_hits": 11.77,
-  "profit_units": -2.53
+  "expected_hits": 14.08,
+  "profit_units": -1.48
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -743,25 +743,25 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.05,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "UTA 1 - 6 VGK"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": 2.09
+  "expected_hits": 0.69,
+  "profit_units": 5.14
  },
  "top_summary": {
   "picks": 12,
-  "settled": 10,
-  "hits": 7,
+  "settled": 12,
+  "hits": 8,
   "pushes": 0,
-  "expected_hits": 4.13,
-  "profit_units": 5.82
+  "expected_hits": 4.97,
+  "profit_units": 6.0
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -790,8 +790,8 @@
    "p_model": 0.5109,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MIN 5 - 3 LA"
   },
   {
    "game_id": "401892845",
@@ -810,11 +810,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -2
+  "expected_hits": 1.61,
+  "profit_units": -1.29
  },
  "safe_all": [
   {
@@ -848,10 +848,10 @@
    "p_market": 0.5514,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 5 - 3 LA"
   },
   {
    "game_id": "401892845",
@@ -884,10 +884,10 @@
    "p_market": 0.5381,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTA 1 - 6 VGK"
   },
   {
    "game_id": "401892847",
@@ -1036,10 +1036,10 @@
  ],
  "safe_all_summary": {
   "picks": 12,
-  "settled": 10,
-  "hits": 4,
+  "settled": 12,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 5.2,
-  "profit_units": -2.71
+  "expected_hits": 6.29,
+  "profit_units": -3.0
  }
 }
