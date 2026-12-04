@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-04",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-04T19:18+00:00",
+ "games": [
+  {
+   "game_id": "401909450",
+   "away": "PHI",
+   "home": "ATL",
+   "away_name": "Philadelphia 76ers",
+   "home_name": "Atlanta Hawks",
+   "away_record": "18-5",
+   "home_record": "13-8",
+   "start_utc": "2026-12-05 00:00:00+00:00",
+   "riga_time": "05.12 02:00",
+   "robot_line": "PHI -1.5",
+   "robot_total": 227.5,
+   "market_line": "PHI -1.5",
+   "market_total": 227.5,
+   "injuries": [
+    "PHI: Jaylen Brown (Out) -0.8",
+    "PHI: LeBron James (spēlēja 7/10 pēdējās) +0.6",
+    "PHI: Dominick Barlow (spēlēja 5/10 pēdējās) +0.6"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 229.5",
+     "p_model": 0.4072,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "ATL -0.5",
+     "p_model": 0.5002,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "ATL virs 114.5",
+     "p_model": 0.4477,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401909451",
+   "away": "SA",
+   "home": "DAL",
+   "away_name": "San Antonio Spurs",
+   "home_name": "Dallas Mavericks",
+   "away_record": "18-5",
+   "home_record": "12-9",
+   "start_utc": "2026-12-05 02:30:00+00:00",
+   "riga_time": "05.12 04:30",
+   "robot_line": "SA -8.5",
+   "robot_total": 223.5,
+   "market_line": "SA -8.5",
+   "market_total": 223.5,
+   "injuries": [
+    "DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4",
+    "SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0",
+    "SA: Dylan Harper (spēlēja 5/10 pēdējās) +1.0"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 225.5",
+     "p_model": 0.4443,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "SA -10.5",
+     "p_model": 0.4689,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "SA zem 113.5",
+     "p_model": 0.4122,
+     "p_market": 0.4333,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 6,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401909450",
+   "game": "PHI@ATL",
+   "riga_time": "05.12 02:00",
+   "category": "kombinācija",
+   "bet": "ATL uzvar & zem 227.5",
+   "confidence": 23,
+   "fair_odds": 4.35,
+   "est_odds": 4.05,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401909451",
+   "game": "SA@DAL",
+   "riga_time": "05.12 04:30",
+   "category": "handikaps",
+   "bet": "SA -18.5",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 2,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 2,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401909450",
+   "game": "PHI@ATL",
+   "riga_time": "05.12 02:00",
+   "category": "komandas punkti",
+   "bet": "ATL virs 111.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.548,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401909451",
+   "game": "SA@DAL",
+   "riga_time": "05.12 04:30",
+   "category": "komandas punkti",
+   "bet": "SA virs 114.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5548,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 2,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401909450",
+   "game": "PHI@ATL",
+   "start_utc": "2026-12-05 00:00:00+00:00",
+   "riga_time": "05.12 02:00",
+   "category": "komandas punkti",
+   "bet": "ATL virs 111.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.548,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401909451",
+   "game": "SA@DAL",
+   "start_utc": "2026-12-05 02:30:00+00:00",
+   "riga_time": "05.12 04:30",
+   "category": "komandas punkti",
+   "bet": "SA virs 114.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5548,
+   "p_market": 0.532,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 2,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}

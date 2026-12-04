@@ -1,43 +1,32 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 04.12.2026 12:41 (Rīgas laiks)_
+_Atjaunināts 04.12.2026 21:18 (Rīgas laiks)_
 
-## Nakts uz 04.12. — 3 spēles, koef. ≥ 2.1 — izgāja 3/9
+## Nakts uz 05.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### WSH @ MIA · 02:30
-Robots: **MIA -10.5**, kopā 231.5 · bukmeikeri: MIA -10.5, kopā 231.5 · gala rezultāts: **WSH 121 - 125 MIA**
+### PHI @ ATL · 02:00
+Robots: **PHI -1.5**, kopā 227.5 · bukmeikeri: PHI -1.5, kopā 227.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MIA -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 3 | **MIA zem 118.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **ATL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **ATL virs 114.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4
+Savainojumi/sastāvs: PHI: Jaylen Brown (Out) -0.8; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.6; PHI: Dominick Barlow (spēlēja 5/10 pēdējās) +0.6
 
-### CLE @ CHI · 03:00
-Robots: **CLE -4.5**, kopā 236.5 · bukmeikeri: CLE -4.5, kopā 236.5 · gala rezultāts: **CLE 116 - 104 CHI**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 232.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **CLE -6.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
-| 3 | **CHI virs 117.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-
-Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.8; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5
-
-### UTAH @ POR · 05:00
-Robots: **POR -10.5**, kopā 225.5 · bukmeikeri: POR -10.5, kopā 225.5 · gala rezultāts: **UTAH 109 - 118 POR**
+### SA @ DAL · 04:30
+Robots: **SA -8.5**, kopā 223.5 · bukmeikeri: SA -8.5, kopā 223.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **POR -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **POR zem 115.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **SA -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **SA zem 113.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.4; POR: Robert Williams III (Out) -0.8; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.5; UTAH: Jusuf Nurkic (spēlēja 3/10 pēdējās) +0.7
+Savainojumi/sastāvs: DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4; SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0; SA: Dylan Harper (spēlēja 5/10 pēdējās) +1.0
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -45,9 +34,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| CLE@CHI | **CHI zem 116.5** | 53/100 | 1.74 | ✅ izgāja |
-| UTAH@POR | **POR virs 116.5** | 53/100 | 1.75 | ✅ izgāja |
-| WSH@MIA | **MIA virs 119.5** | 53/100 | 1.75 | ✅ izgāja |
+| PHI@ATL | **ATL virs 111.5** | 54/100 | 1.74 | ⏳ gaida |
+| SA@DAL | **SA virs 114.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -55,9 +43,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| WSH@MIA | **MIA 21+** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
-| CLE@CHI | **CHI zem 107.5** | 23/100 | 4.01 | 4.31 | ✅ izgāja |
-| UTAH@POR | **UTAH virs 115.5** | 23/100 | 4.02 | 4.32 | ❌ neizgāja |
+| PHI@ATL | **ATL uzvar & zem 227.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
+| SA@DAL | **SA -18.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 
 ## Statistika
 
