@@ -162,7 +162,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ASV 81 - 97 OLY"
   },
   {
    "game_id": "E2026_150",
@@ -177,7 +178,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ASV 81 - 97 OLY"
   },
   {
    "game_id": "E2026_150",
@@ -192,7 +194,8 @@
    "fair_odds": 2.42,
    "est_odds": 2.25,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "ASV 81 - 97 OLY"
   }
  ],
  "crazy": [
@@ -235,7 +238,8 @@
    "fair_odds": 4.4,
    "est_odds": 4.09,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "ASV 81 - 97 OLY"
   }
  ],
  "safe": [
@@ -253,7 +257,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ASV 81 - 97 OLY"
   },
   {
    "game_id": "E2026_147",
@@ -305,9 +310,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "LDLC ASVEL",
-   "home_short": "Olympiacos"
+   "home_short": "Olympiacos",
+   "score": "ASV 81 - 97 OLY"
   },
   {
    "game_id": "E2026_147",

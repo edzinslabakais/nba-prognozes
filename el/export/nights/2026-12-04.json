@@ -128,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "ASV 81 - 97 OLY",
    "picks": [
     {
      "category": "komandas punkti",
@@ -138,8 +138,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ASV 81 - 97 OLY",
      "top": true
     },
     {
@@ -150,8 +150,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ASV 81 - 97 OLY",
      "top": false
     },
     {
@@ -162,8 +162,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ASV 81 - 97 OLY",
      "top": false
     }
    ]
@@ -171,11 +171,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 6,
-  "hits": 3,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.59,
-  "profit_units": 0.41
+  "expected_hits": 3.87,
+  "profit_units": -0.43
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -216,27 +216,27 @@
    "confidence": 23,
    "fair_odds": 4.4,
    "est_odds": 4.09,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "ASV 81 - 97 OLY",
    "away_short": "LDLC ASVEL",
    "home_short": "Olympiacos"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.88,
-  "profit_units": 0.14
+  "expected_hits": 1.31,
+  "profit_units": -0.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -251,8 +251,8 @@
    "p_model": 0.5296,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "ASV 81 - 97 OLY",
    "away_short": "LDLC ASVEL",
    "home_short": "Olympiacos"
   },
@@ -291,11 +291,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 2,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.05,
-  "profit_units": 1.55
+  "expected_hits": 1.58,
+  "profit_units": 2.31
  },
  "safe_all": [
   {
@@ -311,10 +311,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "LDLC ASVEL",
    "home_short": "Olympiacos",
-   "score": null
+   "score": "ASV 81 - 97 OLY"
   },
   {
    "game_id": "E2026_147",
@@ -355,10 +355,10 @@
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 2,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.05,
-  "profit_units": 1.55
+  "expected_hits": 1.58,
+  "profit_units": 2.31
  }
 }
