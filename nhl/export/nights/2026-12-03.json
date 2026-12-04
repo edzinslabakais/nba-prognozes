@@ -369,7 +369,7 @@
     "NSH: vārtsargs Juuse Saros (apstiprināts) +0.06",
     "CHI: vārtsargs Spencer Knight (apstiprināts) +0.01"
    ],
-   "score": null,
+   "score": "CHI 0 - 6 NSH",
    "picks": [
     {
      "category": "komandas vārti",
@@ -379,8 +379,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "CHI 0 - 6 NSH",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.68,
      "est_odds": 2.49,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CHI 0 - 6 NSH",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.68,
      "est_odds": 2.49,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CHI 0 - 6 NSH",
      "top": false
     }
    ]
@@ -427,7 +427,7 @@
     "CGY: vārtsargs Dustin Wolf (apstiprināts) -0.09",
     "BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) -0.07"
    ],
-   "score": null,
+   "score": "BUF 4 - 0 CGY",
    "picks": [
     {
      "category": "kopā",
@@ -437,8 +437,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BUF 4 - 0 CGY",
      "top": true
     },
     {
@@ -449,8 +449,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BUF 4 - 0 CGY",
      "top": false
     },
     {
@@ -461,8 +461,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BUF 4 - 0 CGY",
      "top": false
     }
    ]
@@ -485,7 +485,7 @@
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.04",
     "WSH: vārtsargs Logan Thompson (apstiprināts) +0.04"
    ],
-   "score": null,
+   "score": "WSH 2 - 4 EDM",
    "picks": [
     {
      "category": "kopā",
@@ -495,8 +495,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 2 - 4 EDM",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.32,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WSH 2 - 4 EDM",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.53,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WSH 2 - 4 EDM",
      "top": false
     }
    ]
@@ -702,11 +702,11 @@
  ],
  "summary": {
   "picks": 36,
-  "settled": 18,
-  "hits": 6,
+  "settled": 27,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 7.02,
-  "profit_units": -4.29
+  "expected_hits": 10.68,
+  "profit_units": -1.99
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -757,11 +757,11 @@
  },
  "top_summary": {
   "picks": 12,
-  "settled": 6,
-  "hits": 5,
+  "settled": 9,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 2.47,
-  "profit_units": 5.45
+  "expected_hits": 3.75,
+  "profit_units": 6.82
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -938,10 +938,10 @@
    "p_market": 0.5311,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BUF 4 - 0 CGY"
   },
   {
    "game_id": "401892843",
@@ -974,10 +974,10 @@
    "p_market": 0.518,
    "fair_odds": 1.97,
    "est_odds": 1.84,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CHI 0 - 6 NSH"
   },
   {
    "game_id": "401892851",
@@ -992,10 +992,10 @@
    "p_market": 0.5174,
    "fair_odds": 1.93,
    "est_odds": 1.79,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WSH 2 - 4 EDM"
   },
   {
    "game_id": "401892844",
@@ -1036,10 +1036,10 @@
  ],
  "safe_all_summary": {
   "picks": 12,
-  "settled": 6,
-  "hits": 2,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 3.11,
-  "profit_units": -2.34
+  "expected_hits": 4.67,
+  "profit_units": -1.71
  }
 }

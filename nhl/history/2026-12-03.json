@@ -534,7 +534,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 0 - 6 NSH"
   },
   {
    "game_id": "401892849",
@@ -549,7 +550,8 @@
    "fair_odds": 2.68,
    "est_odds": 2.49,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 0 - 6 NSH"
   },
   {
    "game_id": "401892849",
@@ -564,7 +566,8 @@
    "fair_odds": 2.68,
    "est_odds": 2.49,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 0 - 6 NSH"
   },
   {
    "game_id": "401892850",
@@ -579,7 +582,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 4 - 0 CGY"
   },
   {
    "game_id": "401892850",
@@ -594,7 +598,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 4 - 0 CGY"
   },
   {
    "game_id": "401892850",
@@ -609,7 +614,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 4 - 0 CGY"
   },
   {
    "game_id": "401892851",
@@ -624,7 +630,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 2 - 4 EDM"
   },
   {
    "game_id": "401892851",
@@ -639,7 +646,8 @@
    "fair_odds": 2.49,
    "est_odds": 2.32,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 2 - 4 EDM"
   },
   {
    "game_id": "401892851",
@@ -654,7 +662,8 @@
    "fair_odds": 2.53,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 2 - 4 EDM"
   },
   {
    "game_id": "401892853",
@@ -1000,7 +1009,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 4 - 0 CGY"
   },
   {
    "game_id": "401892843",
@@ -1033,7 +1043,8 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 0 - 6 NSH"
   },
   {
    "game_id": "401892851",
@@ -1049,7 +1060,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 2 - 4 EDM"
   },
   {
    "game_id": "401892844",

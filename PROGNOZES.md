@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 04.12.2026 05:11 (Rīgas laiks)_
+_Atjaunināts 04.12.2026 06:30 (Rīgas laiks)_
 
-## Nakts uz 04.12. — 3 spēles, koef. ≥ 2.1 — izgāja 1/3
+## Nakts uz 04.12. — 3 spēles, koef. ≥ 2.1 — izgāja 3/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,13 +18,13 @@ Robots: **MIA -10.5**, kopā 231.5 · bukmeikeri: MIA -10.5, kopā 231.5 · gala
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4
 
 ### CLE @ CHI · 03:00
-Robots: **CLE -4.5**, kopā 236.5 · bukmeikeri: CLE -4.5, kopā 236.5
+Robots: **CLE -4.5**, kopā 236.5 · bukmeikeri: CLE -4.5, kopā 236.5 · gala rezultāts: **CLE 116 - 104 CHI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 232.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **CLE -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **CHI virs 117.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 232.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **CLE -6.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 3 | **CHI virs 117.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.8; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5
 
@@ -45,7 +45,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| CLE@CHI | **CHI zem 116.5** | 53/100 | 1.74 | ⏳ gaida |
+| CLE@CHI | **CHI zem 116.5** | 53/100 | 1.74 | ✅ izgāja |
 | UTAH@POR | **POR virs 116.5** | 53/100 | 1.75 | ⏳ gaida |
 | WSH@MIA | **MIA virs 119.5** | 53/100 | 1.75 | ✅ izgāja |
 
@@ -56,27 +56,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | WSH@MIA | **MIA 21+** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
-| CLE@CHI | **CHI zem 107.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| CLE@CHI | **CHI zem 107.5** | 23/100 | 4.01 | 4.31 | ✅ izgāja |
 | UTAH@POR | **UTAH virs 115.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 47/113, vienības -12.46
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 48/114, vienības -11.32
 
-2.1+ kopā: izgāja 134/339 (40%), robots gaidīja ~147.1, vienības -51.75
-1.7+ kopā: izgāja 23/45 (51%), robots gaidīja ~24.0, vienības -4.90
-Crazy Dazy kopā: izgāja 8/43 (19%), robots gaidīja ~9.8, vienības -10.84
+2.1+ kopā: izgāja 136/342 (40%), robots gaidīja ~148.4, vienības -50.47
+1.7+ kopā: izgāja 24/46 (52%), robots gaidīja ~24.6, vienības -4.16
+Crazy Dazy kopā: izgāja 9/44 (20%), robots gaidīja ~10.0, vienības -7.83
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 21/60 | -14.95 | 6/20 | -7.16 | 3/7 | -1.76 | 0/7 | -7.00 |
+| Decembris 2026 (1.–31.12.) | 23/63 | -13.67 | 7/21 | -6.02 | 4/8 | -1.02 | 1/8 | -3.99 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 04.12. | 1/3 | 1.3 | -0.86 |
+| 04.12. | 3/6 | 2.6 | +0.42 |
 | 03.12. | 11/33 | 14.3 | -9.42 |
 | 02.12. | 9/24 | 10.4 | -4.67 |
 | 01.12. | 8/21 | 9.1 | -3.85 |
@@ -95,4 +95,4 @@ Crazy Dazy kopā: izgāja 8/43 (19%), robots gaidīja ~9.8, vienības -10.84
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 339 | 40% | 43% |
+| 40-44 | 342 | 40% | 43% |
