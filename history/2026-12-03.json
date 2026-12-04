@@ -172,7 +172,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 109 - 118 POR"
   },
   {
    "game_id": "401910089",
@@ -187,7 +188,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 109 - 118 POR"
   },
   {
    "game_id": "401910089",
@@ -202,7 +204,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 109 - 118 POR"
   }
  ],
  "crazy": [
@@ -245,7 +248,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTAH 109 - 118 POR"
   }
  ],
  "safe": [
@@ -280,7 +284,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "UTAH 109 - 118 POR"
   },
   {
    "game_id": "401910086",
@@ -332,7 +337,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "UTAH 109 - 118 POR"
   },
   {
    "game_id": "401910086",
