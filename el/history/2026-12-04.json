@@ -66,7 +66,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "PAN 84 - 72 BES"
   },
   {
    "game_id": "E2026_146",
@@ -81,7 +82,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PAN 84 - 72 BES"
   },
   {
    "game_id": "E2026_146",
@@ -96,7 +98,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PAN 84 - 72 BES"
   },
   {
    "game_id": "E2026_147",
@@ -111,7 +114,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DUB 109 - 90 ZAL"
   },
   {
    "game_id": "E2026_147",
@@ -126,7 +130,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DUB 109 - 90 ZAL"
   },
   {
    "game_id": "E2026_147",
@@ -141,7 +146,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "DUB 109 - 90 ZAL"
   },
   {
    "game_id": "E2026_150",
@@ -201,7 +207,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "PAN 84 - 72 BES"
   },
   {
    "game_id": "E2026_147",
@@ -214,7 +221,8 @@
    "fair_odds": 4.38,
    "est_odds": 4.07,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DUB 109 - 90 ZAL"
   },
   {
    "game_id": "E2026_150",
@@ -261,7 +269,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DUB 109 - 90 ZAL"
   },
   {
    "game_id": "E2026_146",
@@ -277,7 +286,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "PAN 84 - 72 BES"
   }
  ],
  "safe_all": [
@@ -313,9 +323,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Dubai",
-   "home_short": "Zalgiris"
+   "home_short": "Zalgiris",
+   "score": "DUB 109 - 90 ZAL"
   },
   {
    "game_id": "E2026_146",
@@ -331,9 +342,10 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Panathinaikos",
-   "home_short": "Besiktas"
+   "home_short": "Besiktas",
+   "score": "PAN 84 - 72 BES"
   }
  ]
 }
