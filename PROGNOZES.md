@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 04.12.2026 21:18 (Rīgas laiks)_
+_Atjaunināts 04.12.2026 22:16 (Rīgas laiks)_
 
 ## Nakts uz 05.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### PHI @ ATL · 02:00
-Robots: **PHI -1.5**, kopā 227.5 · bukmeikeri: PHI -1.5, kopā 227.5
+Robots: **PHI -1.5**, kopā 226.5 · bukmeikeri: PHI -1.5, kopā 226.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **ATL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **ATL virs 114.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 | **PHI zem 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: PHI: Jaylen Brown (Out) -0.8; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.6; PHI: Dominick Barlow (spēlēja 5/10 pēdējās) +0.6
 
@@ -34,7 +34,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| PHI@ATL | **ATL virs 111.5** | 54/100 | 1.74 | ⏳ gaida |
+| PHI@ATL | **PHI zem 114.5** | 54/100 | 1.74 | ⏳ gaida |
 | SA@DAL | **SA virs 114.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -43,7 +43,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| PHI@ATL | **ATL uzvar & zem 227.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
+| PHI@ATL | **ATL uzvar & zem 226.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
 | SA@DAL | **SA -18.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 
 ## Statistika

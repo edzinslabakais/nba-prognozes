@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
  "min_odds": 2.1,
- "generated_at": "2026-12-04T19:18+00:00",
+ "generated_at": "2026-12-04T20:16+00:00",
  "games": [
   {
    "game_id": "401892855",
@@ -37,7 +37,7 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "SJ uzvar (ieskaitot papildlaiku)",
-     "p_model": 0.4028,
+     "p_model": 0.4032,
      "p_market": 0.417,
      "fair_odds": 2.41,
      "est_odds": 2.25,
@@ -48,7 +48,7 @@
     {
      "category": "komandas vārti",
      "bet": "NYI zem 2.5",
-     "p_model": 0.3263,
+     "p_model": 0.3265,
      "p_market": 0.3269,
      "fair_odds": 3.06,
      "est_odds": 2.85,
@@ -123,34 +123,34 @@
    "home_record": "6-22-2",
    "start_utc": "2026-12-05 02:00:00+00:00",
    "riga_time": "05.12 04:00",
-   "robot_line": "VAN 24% · X 23% · BUF 53%",
-   "robot_total": "vārti 2.7–3.8",
+   "robot_line": "VAN 25% · X 23% · BUF 52%",
+   "robot_total": "vārti 2.7–3.7",
    "market_line": "BUF 64% ar papildl.",
    "market_total": "kopā 6.5",
    "injuries": [
     "VAN: vārtsargs Leevi Merilainen (gaidāms) +0.05",
-    "BUF: vārtsargs Alex Lyon (gaidāms) +0.03"
+    "BUF: vārtsargs Colten Ellis (apstiprināts) -0.06"
    ],
    "score": null,
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
      "bet": "BUF -1.5",
-     "p_model": 0.3927,
-     "p_market": 0.3862,
-     "fair_odds": 2.58,
-     "est_odds": 2.4,
-     "confidence": 39,
+     "p_model": 0.3808,
+     "p_market": 0.3775,
+     "fair_odds": 2.64,
+     "est_odds": 2.46,
+     "confidence": 38,
      "result": null,
      "top": true
     },
     {
      "category": "kopā",
      "bet": "zem 5.5",
-     "p_model": 0.3986,
-     "p_market": 0.3722,
-     "fair_odds": 2.65,
-     "est_odds": 2.46,
+     "p_model": 0.3853,
+     "p_market": 0.3726,
+     "fair_odds": 2.67,
+     "est_odds": 2.48,
      "confidence": 38,
      "result": null,
      "top": false
@@ -158,10 +158,10 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "BUF -2.5",
-     "p_model": 0.2572,
-     "p_market": 0.2533,
-     "fair_odds": 3.94,
-     "est_odds": 3.66,
+     "p_model": 0.248,
+     "p_market": 0.246,
+     "fair_odds": 4.06,
+     "est_odds": 3.77,
      "confidence": 25,
      "result": null,
      "top": false
@@ -235,6 +235,18 @@
  "crazy_min_odds": 4.0,
  "crazy": [
   {
+   "game_id": "401892857",
+   "game": "BUF@VAN",
+   "riga_time": "05.12 04:00",
+   "category": "komandas vārti",
+   "bet": "VAN zem 1.5",
+   "confidence": 23,
+   "fair_odds": 4.32,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
    "game_id": "401892855",
    "game": "SJ@NYI",
    "riga_time": "05.12 02:00",
@@ -243,18 +255,6 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
-  },
-  {
-   "game_id": "401892857",
-   "game": "BUF@VAN",
-   "riga_time": "05.12 04:00",
-   "category": "neizšķirts",
-   "bet": "neizšķirts",
-   "confidence": 23,
-   "fair_odds": 4.4,
-   "est_odds": 4.09,
    "result": null,
    "score": null
   },
@@ -295,11 +295,11 @@
    "riga_time": "05.12 04:00",
    "category": "komandas vārti",
    "bet": "VAN virs 2.5",
-   "confidence": 51,
-   "data_conf": 52,
-   "p_model": 0.4903,
-   "fair_odds": 1.95,
-   "est_odds": 1.81,
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.5115,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
    "result": null,
    "score": null
   },
@@ -348,12 +348,12 @@
    "riga_time": "05.12 04:00",
    "category": "komandas vārti",
    "bet": "VAN virs 2.5",
-   "confidence": 51,
-   "data_conf": 52,
-   "p_model": 0.4903,
-   "p_market": 0.5189,
-   "fair_odds": 1.95,
-   "est_odds": 1.81,
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.5115,
+   "p_market": 0.5252,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
    "result": null,
    "away_short": null,
    "home_short": null,
