@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -28,7 +28,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.72,
      "est_odds": 2.53,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 3.06,
      "est_odds": 2.84,
      "confidence": 33,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "LIT 1 - 4 KVA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -80,7 +83,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "LIT 1 - 4 KVA",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.32,
      "confidence": 40,
-     "result": null,
+     "result": "izgāja",
+     "score": "LIT 1 - 4 KVA",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.53,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LIT 1 - 4 KVA",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "MBL 1 - 0 MHK",
    "picks": [
     {
      "category": "komandas vārti",
@@ -132,7 +138,8 @@
      "fair_odds": 2.46,
      "est_odds": 2.28,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "MBL 1 - 0 MHK",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.67,
      "est_odds": 2.49,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MBL 1 - 0 MHK",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.73,
      "est_odds": 2.54,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MBL 1 - 0 MHK",
      "top": false
     }
    ]
@@ -174,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "CEB 2 - 1 KLA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -184,7 +193,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "CEB 2 - 1 KLA",
      "top": true
     },
     {
@@ -195,7 +205,8 @@
      "fair_odds": 2.79,
      "est_odds": 2.6,
      "confidence": 36,
-     "result": null,
+     "result": "izgāja",
+     "score": "CEB 2 - 1 KLA",
      "top": false
     },
     {
@@ -206,7 +217,8 @@
      "fair_odds": 2.95,
      "est_odds": 2.74,
      "confidence": 34,
-     "result": null,
+     "result": "izgāja",
+     "score": "CEB 2 - 1 KLA",
      "top": false
     }
    ]
@@ -226,7 +238,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "KOM 2 - 2 LIB",
    "picks": [
     {
      "category": "kopā",
@@ -236,7 +248,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "KOM 2 - 2 LIB",
      "top": true
     },
     {
@@ -247,7 +260,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "KOM 2 - 2 LIB",
      "top": false
     },
     {
@@ -258,7 +272,8 @@
      "fair_odds": 2.59,
      "est_odds": 2.41,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "KOM 2 - 2 LIB",
      "top": false
     }
    ]
@@ -278,7 +293,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "OLO 1 - 2 PCE",
    "picks": [
     {
      "category": "komandas vārti",
@@ -288,7 +303,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "OLO 1 - 2 PCE",
      "top": true
     },
     {
@@ -299,7 +315,8 @@
      "fair_odds": 2.58,
      "est_odds": 2.4,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "OLO 1 - 2 PCE",
      "top": false
     },
     {
@@ -310,7 +327,8 @@
      "fair_odds": 2.86,
      "est_odds": 2.66,
      "confidence": 35,
-     "result": null,
+     "result": "neizgāja",
+     "score": "OLO 1 - 2 PCE",
      "top": false
     }
    ]
@@ -318,11 +336,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
-  "hits": 0,
+  "settled": 18,
+  "hits": 8,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 7.04,
+  "profit_units": 0.62
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -335,8 +353,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "KOM 2 - 2 LIB",
    "away_short": "Kometa",
    "home_short": "Liberec"
   },
@@ -349,8 +367,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "CEB 2 - 1 KLA",
    "away_short": "Č. Budějovice",
    "home_short": "Kladno"
   },
@@ -363,27 +381,27 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.04,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)",
    "away_short": "Plzeň",
    "home_short": "Vítkovice"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": 1.04
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.56,
+  "profit_units": 2.8
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -398,8 +416,8 @@
    "p_model": 0.5422,
    "fair_odds": 1.84,
    "est_odds": 1.72,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "LIT 1 - 4 KVA",
    "away_short": "Litvínov",
    "home_short": "Karlovy Vary"
   },
@@ -414,8 +432,8 @@
    "p_model": 0.5411,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)",
    "away_short": "Plzeň",
    "home_short": "Vítkovice"
   },
@@ -430,19 +448,19 @@
    "p_model": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "MBL 1 - 0 MHK",
    "away_short": "Ml. Boleslav",
    "home_short": "Hr. Králové"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.62,
+  "profit_units": -1.28
  },
  "safe_all": [
   {
@@ -458,10 +476,10 @@
    "p_market": null,
    "fair_odds": 1.84,
    "est_odds": 1.72,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Litvínov",
    "home_short": "Karlovy Vary",
-   "score": null
+   "score": "LIT 1 - 4 KVA"
   },
   {
    "game_id": "2928429",
@@ -476,10 +494,10 @@
    "p_market": null,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Plzeň",
    "home_short": "Vítkovice",
-   "score": null
+   "score": "PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "2928425",
@@ -494,10 +512,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Ml. Boleslav",
    "home_short": "Hr. Králové",
-   "score": null
+   "score": "MBL 1 - 0 MHK"
   },
   {
    "game_id": "2928426",
@@ -512,10 +530,10 @@
    "p_market": null,
    "fair_odds": 1.93,
    "est_odds": 1.8,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Č. Budějovice",
    "home_short": "Kladno",
-   "score": null
+   "score": "CEB 2 - 1 KLA"
   },
   {
    "game_id": "2928424",
@@ -530,10 +548,10 @@
    "p_market": null,
    "fair_odds": 1.94,
    "est_odds": 1.81,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Olomouc",
    "home_short": "Pardubice",
-   "score": null
+   "score": "OLO 1 - 2 PCE"
   },
   {
    "game_id": "2928428",
@@ -548,18 +566,18 @@
    "p_market": null,
    "fair_odds": 1.97,
    "est_odds": 1.83,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Kometa",
    "home_short": "Liberec",
-   "score": null
+   "score": "KOM 2 - 2 LIB"
   }
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.16,
+  "profit_units": -2.48
  }
 }
