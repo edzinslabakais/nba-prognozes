@@ -76,7 +76,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 121 - 125 MIA"
   },
   {
    "game_id": "401910086",
@@ -91,7 +92,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 121 - 125 MIA"
   },
   {
    "game_id": "401910086",
@@ -106,7 +108,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 121 - 125 MIA"
   },
   {
    "game_id": "401910087",
@@ -211,7 +214,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 121 - 125 MIA"
   },
   {
    "game_id": "401910087",
@@ -287,7 +291,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 121 - 125 MIA"
   }
  ],
  "safe_all": [
@@ -337,7 +342,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 121 - 125 MIA"
   }
  ]
 }

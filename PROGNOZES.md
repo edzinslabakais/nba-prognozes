@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 03.12.2026 23:12 (Rīgas laiks)_
+_Atjaunināts 04.12.2026 05:11 (Rīgas laiks)_
 
-## Nakts uz 04.12. — 3 spēles, koef. ≥ 2.1
+## Nakts uz 04.12. — 3 spēles, koef. ≥ 2.1 — izgāja 1/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### WSH @ MIA · 02:30
-Robots: **MIA -10.5**, kopā 231.5 · bukmeikeri: MIA -10.5, kopā 231.5
+Robots: **MIA -10.5**, kopā 231.5 · bukmeikeri: MIA -10.5, kopā 231.5 · gala rezultāts: **WSH 121 - 125 MIA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MIA -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIA zem 118.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **MIA -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **MIA zem 118.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4
 
@@ -47,7 +47,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | CLE@CHI | **CHI zem 116.5** | 53/100 | 1.74 | ⏳ gaida |
 | UTAH@POR | **POR virs 116.5** | 53/100 | 1.75 | ⏳ gaida |
-| WSH@MIA | **MIA virs 119.5** | 53/100 | 1.75 | ⏳ gaida |
+| WSH@MIA | **MIA virs 119.5** | 53/100 | 1.75 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -55,27 +55,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| WSH@MIA | **MIA 21+** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| WSH@MIA | **MIA 21+** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
 | CLE@CHI | **CHI zem 107.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 | UTAH@POR | **UTAH virs 115.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 47/112, vienības -11.46
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 47/113, vienības -12.46
 
-2.1+ kopā: izgāja 133/336 (40%), robots gaidīja ~145.8, vienības -50.89
-1.7+ kopā: izgāja 22/44 (50%), robots gaidīja ~23.5, vienības -5.65
-Crazy Dazy kopā: izgāja 8/42 (19%), robots gaidīja ~9.6, vienības -9.84
+2.1+ kopā: izgāja 134/339 (40%), robots gaidīja ~147.1, vienības -51.75
+1.7+ kopā: izgāja 23/45 (51%), robots gaidīja ~24.0, vienības -4.90
+Crazy Dazy kopā: izgāja 8/43 (19%), robots gaidīja ~9.8, vienības -10.84
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 20/57 | -14.09 | 6/19 | -6.16 | 2/6 | -2.51 | 0/6 | -6.00 |
+| Decembris 2026 (1.–31.12.) | 21/60 | -14.95 | 6/20 | -7.16 | 3/7 | -1.76 | 0/7 | -7.00 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 04.12. | 1/3 | 1.3 | -0.86 |
 | 03.12. | 11/33 | 14.3 | -9.42 |
 | 02.12. | 9/24 | 10.4 | -4.67 |
 | 01.12. | 8/21 | 9.1 | -3.85 |
@@ -89,10 +90,9 @@ Crazy Dazy kopā: izgāja 8/42 (19%), robots gaidīja ~9.6, vienības -9.84
 | 22.11. | 6/18 | 7.8 | -5.18 |
 | 21.11. | 10/27 | 11.7 | -5.56 |
 | 20.11. | 3/12 | 5.2 | -5.56 |
-| 19.11. | 14/36 | 15.6 | -6.05 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 336 | 40% | 43% |
+| 40-44 | 339 | 40% | 43% |
