@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 04.12.2026 07:40 (Rīgas laiks)_
+_Atjaunināts 04.12.2026 07:45 (Rīgas laiks)_
 
-## Nakts uz 04.12. — 12 spēles, koef. ≥ 2.1 — izgāja 11/27
+## Nakts uz 04.12. — 12 spēles, koef. ≥ 2.1 — izgāja 12/30
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -117,13 +117,13 @@ Robots: **VGK 49% · X 24% · UTA 27%**, vārti 3.6–2.7 · bukmeikeri: VGK 62%
 Savainojumi/sastāvs: VGK: vārtsargs Adin Hill (apstiprināts) +0.07; UTA: vārtsargs Sebastian Cossa (gaidāms) +0.02
 
 ### DAL @ SEA · 05:00
-Robots: **SEA 24% · X 24% · DAL 53%**, vārti 2.5–3.5 · bukmeikeri: DAL 67% ar papildl., kopā 6.5
+Robots: **SEA 24% · X 24% · DAL 53%**, vārti 2.5–3.5 · bukmeikeri: DAL 67% ar papildl., kopā 6.5 · gala rezultāts: **DAL 3 - 4 SEA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DAL -1.5** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
-| 2 | **virs 6.5** | 38/100 | 2.46 | 2.65 | ⏳ gaida |
-| 3 | **DAL zem 2.5** | 33/100 | 2.81 | 3.02 | ⏳ gaida |
+| 1 ★ | **DAL -1.5** | 38/100 | 2.46 | 2.64 | ❌ neizgāja |
+| 2 | **virs 6.5** | 38/100 | 2.46 | 2.65 | ✅ izgāja |
+| 3 | **DAL zem 2.5** | 33/100 | 2.81 | 3.02 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SEA: vārtsargs Nikke Kokko (gaidāms) -0.12; DAL: vārtsargs Casey DeSmith (apstiprināts) -0.13
 
@@ -144,7 +144,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| DAL@SEA | **DAL uzvar** | 55/100 | 1.76 | ⏳ gaida |
+| DAL@SEA | **DAL uzvar** | 55/100 | 1.76 | ❌ neizgāja |
 | MIN@LA | **virs 5.5** | 55/100 | 1.71 | ⏳ gaida |
 | COL@DET | **virs 5.5** | 54/100 | 1.72 | ❌ neizgāja |
 
@@ -160,22 +160,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 46/110, vienības -8.83
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 46/111, vienības -9.83
 
-2.1+ kopā: izgāja 134/330 (41%), robots gaidīja ~132.4, vienības -19.72
-1.7+ kopā: izgāja 23/36 (64%), robots gaidīja ~19.0, vienības +4.43
+2.1+ kopā: izgāja 135/333 (41%), robots gaidīja ~133.5, vienības -20.26
+1.7+ kopā: izgāja 23/37 (62%), robots gaidīja ~19.6, vienības +3.43
 Crazy Dazy kopā: izgāja 11/37 (30%), robots gaidīja ~8.5, vienības +7.83
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 25/63 | -5.07 | 11/21 | +3.47 | 4/7 | -0.08 | 2/8 | +0.13 |
+| Decembris 2026 (1.–31.12.) | 26/66 | -5.61 | 11/22 | +2.47 | 4/8 | -1.08 | 2/8 | +0.13 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 04.12. | 11/27 | 10.7 | -1.99 |
+| 04.12. | 12/30 | 11.8 | -2.53 |
 | 03.12. | 1/9 | 3.8 | -6.76 |
 | 02.12. | 13/27 | 10.8 | +3.68 |
 | 01.12. | 7/15 | 6.1 | +0.84 |
@@ -194,6 +194,6 @@ Crazy Dazy kopā: izgāja 11/37 (30%), robots gaidīja ~8.5, vienības +7.83
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 26 | 35% | 32% |
-| 35-39 | 91 | 36% | 38% |
+| 0-34 | 27 | 33% | 32% |
+| 35-39 | 93 | 37% | 38% |
 | 40-44 | 213 | 43% | 42% |

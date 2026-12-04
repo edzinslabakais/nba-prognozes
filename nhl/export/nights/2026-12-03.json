@@ -601,7 +601,7 @@
     "SEA: vārtsargs Nikke Kokko (gaidāms) -0.12",
     "DAL: vārtsargs Casey DeSmith (apstiprināts) -0.13"
    ],
-   "score": null,
+   "score": "DAL 3 - 4 SEA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -611,8 +611,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 3 - 4 SEA",
      "top": true
     },
     {
@@ -623,8 +623,8 @@
      "fair_odds": 2.65,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DAL 3 - 4 SEA",
      "top": false
     },
     {
@@ -635,8 +635,8 @@
      "fair_odds": 3.02,
      "est_odds": 2.81,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 3 - 4 SEA",
      "top": false
     }
    ]
@@ -702,11 +702,11 @@
  ],
  "summary": {
   "picks": 36,
-  "settled": 27,
-  "hits": 11,
+  "settled": 30,
+  "hits": 12,
   "pushes": 0,
-  "expected_hits": 10.68,
-  "profit_units": -1.99
+  "expected_hits": 11.77,
+  "profit_units": -2.53
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -757,11 +757,11 @@
  },
  "top_summary": {
   "picks": 12,
-  "settled": 9,
+  "settled": 10,
   "hits": 7,
   "pushes": 0,
-  "expected_hits": 3.75,
-  "profit_units": 6.82
+  "expected_hits": 4.13,
+  "profit_units": 5.82
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -776,8 +776,8 @@
    "p_model": 0.4277,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892854",
@@ -810,11 +810,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": -1
+  "expected_hits": 1.07,
+  "profit_units": -2
  },
  "safe_all": [
   {
@@ -830,10 +830,10 @@
    "p_market": 0.5545,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892854",
@@ -1036,10 +1036,10 @@
  ],
  "safe_all_summary": {
   "picks": 12,
-  "settled": 9,
+  "settled": 10,
   "hits": 4,
   "pushes": 0,
-  "expected_hits": 4.67,
-  "profit_units": -1.71
+  "expected_hits": 5.2,
+  "profit_units": -2.71
  }
 }

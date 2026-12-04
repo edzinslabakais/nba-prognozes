@@ -723,7 +723,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892852",
@@ -738,7 +739,8 @@
    "fair_odds": 2.65,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892852",
@@ -753,7 +755,8 @@
    "fair_odds": 3.02,
    "est_odds": 2.81,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892854",
@@ -859,7 +862,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892854",
@@ -910,7 +914,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 3 - 4 SEA"
   },
   {
    "game_id": "401892854",

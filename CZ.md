@@ -1,6 +1,6 @@
 # 🏒 Extraliga prognozes
 
-_Atjaunināts 03.12.2026 23:22 (Rīgas laiks)_
+_Atjaunināts 04.12.2026 07:45 (Rīgas laiks)_
 
 ## Spēles 03.12. — 1 spēles, koef. ≥ 2.1 — izgāja 1/3
 
