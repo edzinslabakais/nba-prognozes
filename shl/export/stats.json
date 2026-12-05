@@ -1,6 +1,6 @@
 {
  "overall": {
-  "picks": 60,
+  "picks": 81,
   "settled": 60,
   "hits": 31,
   "pushes": 0,
@@ -8,7 +8,7 @@
   "profit_units": 15.63
  },
  "crazy_overall": {
-  "picks": 9,
+  "picks": 12,
   "settled": 9,
   "hits": 3,
   "pushes": 0,
@@ -16,7 +16,7 @@
   "profit_units": 3.13
  },
  "top_overall": {
-  "picks": 20,
+  "picks": 27,
   "settled": 20,
   "hits": 10,
   "pushes": 0,
@@ -24,7 +24,7 @@
   "profit_units": 1.95
  },
  "safe_all_overall": {
-  "picks": 20,
+  "picks": 27,
   "settled": 20,
   "hits": 8,
   "pushes": 0,
@@ -32,7 +32,7 @@
   "profit_units": -5.74
  },
  "safe_overall": {
-  "picks": 9,
+  "picks": 12,
   "settled": 9,
   "hits": 3,
   "pushes": 0,
@@ -162,6 +162,47 @@
     "expected_hits": 3.52,
     "profit_units": -7
    }
+  },
+  {
+   "date": "2026-12-05",
+   "picks": 21,
+   "settled": 0,
+   "hits": 0,
+   "pushes": 0,
+   "expected_hits": 0,
+   "profit_units": 0,
+   "crazy": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "top": {
+    "picks": 7,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe_all": {
+    "picks": 7,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   }
   }
  ],
  "calibration": [
@@ -190,7 +231,7 @@
    "label": "Decembris 2026",
    "days": "1.–31.12.",
    "all": {
-    "picks": 21,
+    "picks": 42,
     "settled": 21,
     "hits": 12,
     "pushes": 0,
@@ -198,7 +239,7 @@
     "profit_units": 7.11
    },
    "top": {
-    "picks": 7,
+    "picks": 14,
     "settled": 7,
     "hits": 4,
     "pushes": 0,
@@ -206,7 +247,7 @@
     "profit_units": 1.67
    },
    "safe": {
-    "picks": 3,
+    "picks": 6,
     "settled": 3,
     "hits": 0,
     "pushes": 0,
@@ -214,7 +255,7 @@
     "profit_units": -3
    },
    "crazy": {
-    "picks": 3,
+    "picks": 6,
     "settled": 3,
     "hits": 0,
     "pushes": 0,
@@ -260,5 +301,5 @@
    }
   }
  ],
- "updated_at": "2026-12-05T09:14+00:00"
+ "updated_at": "2026-12-05T10:35+00:00"
 }

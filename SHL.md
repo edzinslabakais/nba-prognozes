@@ -1,73 +1,73 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 05.12.2026 11:14 (Rīgas laiks)_
+_Atjaunināts 05.12.2026 12:35 (Rīgas laiks)_
 
-## Spēles 03.12. — 7 spēles, koef. ≥ 2.1 — izgāja 12/21
+## Spēles 05.12. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### VLH @ RBK · 20:00
-Robots: **RBK 52% · X 20% · VLH 28%**, vārti 3.0–2.3 · gala rezultāts: **VLH 3 - 1 RBK**
+### MIF @ OHK · 16:15
+Robots: **OHK 45% · X 21% · MIF 34%**, vārti 2.7–2.4
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **RBK zem 2.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **virs 5.5** | 42/100 | 2.19 | 2.36 | ❌ neizgāja |
-| 3 | **VLH uzvar (ieskaitot papildlaiku)** | 38/100 | 2.42 | 2.61 | ✅ izgāja |
+| 1 ★ | **MIF virs 2.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
+| 2 | **virs 5.5** | 38/100 | 2.42 | 2.60 | ⏳ gaida |
+| 3 | **MIF uzvar** | 34/100 | 2.70 | 2.91 | ⏳ gaida |
 
-### SAIK @ HV71 · 20:00
-Robots: **HV71 35% · X 20% · SAIK 45%**, vārti 2.7–3.0 · gala rezultāts: **SAIK 2 - 2 HV71 (pamatlaikā; papildlaikā 3 - 2)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **SAIK zem 2.5** | 43/100 | 2.17 | 2.34 | ✅ izgāja |
-| 2 | **HV71 uzvar** | 35/100 | 2.67 | 2.87 | ❌ neizgāja |
-| 3 | **zem 4.5** | 34/100 | 2.73 | 2.94 | ✅ izgāja |
-
-### FBK @ LHC · 20:00
-Robots: **LHC 28% · X 19% · FBK 53%**, vārti 2.3–3.1 · gala rezultāts: **FBK 2 - 5 LHC**
+### LHF @ IFB · 16:15
+Robots: **IFB 38% · X 21% · LHF 40%**, vārti 2.5–2.6
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **FBK zem 2.5** | 41/100 | 2.25 | 2.42 | ✅ izgāja |
-| 2 | **zem 4.5** | 39/100 | 2.41 | 2.59 | ❌ neizgāja |
-| 3 | **LHC uzvar (ieskaitot papildlaiku)** | 37/100 | 2.49 | 2.68 | ✅ izgāja |
+| 1 ★ | **zem 4.5** | 44/100 | 2.12 | 2.27 | ⏳ gaida |
+| 2 | **LHF uzvar** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
+| 3 | **IFB zem 1.5** | 29/100 | 3.23 | 3.47 | ⏳ gaida |
 
-### TIK @ FHC · 20:00
-Robots: **FHC 57% · X 19% · TIK 24%**, vārti 3.0–2.0 · gala rezultāts: **TIK 1 - 4 FHC**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 2 | **FHC zem 2.5** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
-| 3 | **FHC -1.5** | 39/100 | 2.37 | 2.54 | ✅ izgāja |
-
-### BIF @ MIF · 20:00
-Robots: **MIF 46% · X 21% · BIF 34%**, vārti 2.8–2.4 · gala rezultāts: **BIF 1 - 1 MIF (pamatlaikā; bullīšos 2 - 1)**
+### TIK @ DIF · 16:15
+Robots: **DIF 43% · X 21% · TIK 36%**, vārti 2.5–2.3
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BIF uzvar (ieskaitot papildlaiku)** | 44/100 | 2.11 | 2.27 | ✅ izgāja |
-| 2 | **BIF virs 2.5** | 43/100 | 2.17 | 2.33 | ❌ neizgāja |
-| 3 | **zem 4.5** | 42/100 | 2.22 | 2.39 | ✅ izgāja |
+| 1 ★ | **DIF uzvar** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
+| 2 | **TIK virs 2.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
+| 3 | **virs 5.5** | 36/100 | 2.59 | 2.79 | ⏳ gaida |
 
-### DIF @ IFB · 20:00
-Robots: **IFB 44% · X 22% · DIF 35%**, vārti 2.5–2.3 · gala rezultāts: **DIF 3 - 3 IFB (pamatlaikā; bullīšos 3 - 4)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **IFB uzvar** | 44/100 | 2.13 | 2.30 | ❌ neizgāja |
-| 2 | **DIF virs 2.5** | 40/100 | 2.34 | 2.52 | ✅ izgāja |
-| 3 | **virs 5.5** | 35/100 | 2.64 | 2.84 | ✅ izgāja |
-
-### LHF @ OHK · 20:00
-Robots: **OHK 45% · X 21% · LHF 34%**, vārti 2.7–2.4 · gala rezultāts: **LHF 3 - 6 OHK**
+### FHC @ SAIK · 16:15
+Robots: **SAIK 47% · X 20% · FHC 33%**, vārti 2.9–2.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LHF uzvar (ieskaitot papildlaiku)** | 44/100 | 2.10 | 2.26 | ❌ neizgāja |
-| 2 | **zem 4.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 3 | **LHF virs 2.5** | 42/100 | 2.23 | 2.40 | ✅ izgāja |
+| 1 ★ | **SAIK zem 2.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **FHC uzvar (ieskaitot papildlaiku)** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
+| 3 | **zem 4.5** | 37/100 | 2.50 | 2.68 | ⏳ gaida |
+
+### BIF @ RBK · 19:00
+Robots: **RBK 45% · X 20% · BIF 34%**, vārti 2.8–2.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 5.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **BIF uzvar** | 34/100 | 2.72 | 2.93 | ⏳ gaida |
+| 3 | **RBK virs 3.5** | 31/100 | 3.00 | 3.23 | ⏳ gaida |
+
+### LHC @ VLH · 19:00
+Robots: **VLH 56% · X 19% · LHC 25%**, vārti 3.2–2.2
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 5.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **VLH zem 2.5** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
+| 3 | **VLH -1.5** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
+
+### HV71 @ FBK · 19:00
+Robots: **FBK 66% · X 16% · HV71 18%**, vārti 3.6–2.0
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **HV71 zem 1.5** | 41/100 | 2.25 | 2.42 | ⏳ gaida |
+| 2 | **zem 4.5** | 36/100 | 2.57 | 2.76 | ⏳ gaida |
+| 3 | **FBK -2.5** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -75,9 +75,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| DIF@IFB | **IFB zem 2.5** | 54/100 | 1.73 | ❌ neizgāja |
-| FBK@LHC | **FBK uzvar** | 53/100 | 1.76 | ❌ neizgāja |
-| BIF@MIF | **MIF virs 2.5** | 52/100 | 1.80 | ❌ neizgāja |
+| FHC@SAIK | **zem 5.5** | 54/100 | 1.73 | ⏳ gaida |
+| BIF@RBK | **RBK virs 2.5** | 53/100 | 1.74 | ⏳ gaida |
+| LHF@IFB | **LHF zem 2.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -85,9 +85,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| VLH@RBK | **RBK uzvar & virs 5.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
-| SAIK@HV71 | **SAIK uzvar & virs 5.5** | 23/100 | 4.04 | 4.35 | ❌ neizgāja |
-| DIF@IFB | **DIF uzvar & zem 5.5** | 23/100 | 4.06 | 4.37 | ❌ neizgāja |
+| TIK@DIF | **TIK uzvar & zem 5.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| LHF@IFB | **IFB -1.5** | 23/100 | 4.07 | 4.38 | ⏳ gaida |
+| BIF@RBK | **RBK zem 1.5** | 23/100 | 4.12 | 4.43 | ⏳ gaida |
 
 ## Statistika
 
