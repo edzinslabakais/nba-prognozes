@@ -178,7 +178,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "ne5t8dh7um",
@@ -193,7 +194,8 @@
    "fair_odds": 2.47,
    "est_odds": 2.3,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "ne5t8dh7um",
@@ -208,7 +210,8 @@
    "fair_odds": 3.47,
    "est_odds": 3.23,
    "confidence": 29,
-   "result": null
+   "result": "izgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "cfxg0rj7w6",
@@ -468,7 +471,8 @@
    "fair_odds": 4.38,
    "est_odds": 4.07,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "otqf3dkijf",
@@ -532,7 +536,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   }
  ],
  "safe_all": [
@@ -587,9 +592,10 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Luleå",
-   "home_short": "Björklöven"
+   "home_short": "Björklöven",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "zyt3yj9ebd",

@@ -73,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)",
    "picks": [
     {
      "category": "kopā",
@@ -83,8 +83,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)",
      "top": true
     },
     {
@@ -95,8 +95,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.3,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)",
      "top": false
     },
     {
@@ -107,8 +107,8 @@
      "fair_odds": 3.47,
      "est_odds": 3.23,
      "confidence": 29,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)",
      "top": false
     }
    ]
@@ -391,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 9,
-  "hits": 1,
+  "settled": 12,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 3.58,
-  "profit_units": -6.82
+  "expected_hits": 4.71,
+  "profit_units": -4.47
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -422,8 +422,8 @@
    "confidence": 23,
    "fair_odds": 4.38,
    "est_odds": 4.07,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)",
    "away_short": "Luleå",
    "home_short": "Björklöven"
   },
@@ -444,19 +444,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.46,
+  "profit_units": -2
  },
  "top_summary": {
   "picks": 7,
-  "settled": 3,
-  "hits": 1,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.28,
-  "profit_units": -0.82
+  "expected_hits": 1.72,
+  "profit_units": 0.3
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -503,19 +503,19 @@
    "p_model": 0.5338,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)",
    "away_short": "Luleå",
    "home_short": "Björklöven"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 1,
+  "settled": 2,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": 0.73
+  "expected_hits": 1.07,
+  "profit_units": 1.47
  },
  "safe_all": [
   {
@@ -567,10 +567,10 @@
    "p_market": null,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Luleå",
    "home_short": "Björklöven",
-   "score": null
+   "score": "LHF 1 - 1 IFB (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "zyt3yj9ebd",
@@ -647,10 +647,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 3,
-  "hits": 1,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.56,
-  "profit_units": -1.27
+  "expected_hits": 2.09,
+  "profit_units": -0.53
  }
 }
