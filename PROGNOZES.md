@@ -1,32 +1,32 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 05.12.2026 11:14 (Rīgas laiks)_
+_Atjaunināts 05.12.2026 21:30 (Rīgas laiks)_
 
-## Nakts uz 05.12. — 2 spēles, koef. ≥ 2.1 — izgāja 4/6
+## Nakts uz 06.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### PHI @ ATL · 02:00
-Robots: **PHI -1.5**, kopā 226.5 · bukmeikeri: PHI -1.5, kopā 226.5 · gala rezultāts: **PHI 98 - 107 ATL**
+### BOS @ DET · 02:30
+Robots: **BOS -5.5**, kopā 206.5 · bukmeikeri: BOS -5.5, kopā 206.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **ATL -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **PHI zem 111.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
+| 1 ★ | **zem 202.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **BOS zem 103.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: PHI: Jaylen Brown (Out) -0.8; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.6; PHI: Dominick Barlow (spēlēja 5/10 pēdējās) +0.6
+Savainojumi/sastāvs: DET: Cade Cunningham (Out) -1.1; DET: Duncan Robinson (spēlēja 3/10 pēdējās) +0.9
 
-### SA @ DAL · 04:30
-Robots: **SA -8.5**, kopā 223.5 · bukmeikeri: SA -8.5, kopā 223.5 · gala rezultāts: **SA 129 - 122 DAL**
+### MEM @ POR · 05:00
+Robots: **POR -4.5**, kopā 223.5 · bukmeikeri: POR -4.5, kopā 223.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **SA -10.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **SA zem 113.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **POR -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **POR zem 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4; SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0; SA: Dylan Harper (spēlēja 5/10 pēdējās) +1.0
+Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.2; POR: Jrue Holiday (Day-To-Day) -0.6; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.6; MEM: Cameron Boozer (Out) -0.5; MEM: Ty Jerome (spēlēja 7/10 pēdējās) +0.7
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -34,8 +34,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| PHI@ATL | **PHI zem 114.5** | 54/100 | 1.74 | ✅ izgāja |
-| SA@DAL | **SA virs 114.5** | 53/100 | 1.75 | ✅ izgāja |
+| MEM@POR | **POR virs 112.5** | 53/100 | 1.74 | ⏳ gaida |
+| BOS@DET | **BOS virs 104.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -43,8 +43,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| PHI@ATL | **ATL uzvar & zem 226.5** | 23/100 | 4.05 | 4.36 | ✅ izgāja |
-| SA@DAL | **SA -18.5** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
+| MEM@POR | **MEM virs 117.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| BOS@DET | **BOS zem 96.5** | 22/100 | 4.19 | 4.51 | ⏳ gaida |
 
 ## Statistika
 
