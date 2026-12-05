@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 05.12.2026 07:32 (Rīgas laiks)_
+_Atjaunināts 05.12.2026 07:42 (Rīgas laiks)_
 
-## Nakts uz 05.12. — 4 spēles, koef. ≥ 2.1 — izgāja 5/9
+## Nakts uz 05.12. — 4 spēles, koef. ≥ 2.1 — izgāja 7/12
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -40,13 +40,13 @@ Robots: **VAN 25% · X 23% · BUF 52%**, vārti 2.7–3.7 · bukmeikeri: BUF 64%
 Savainojumi/sastāvs: VAN: vārtsargs Leevi Merilainen (gaidāms) +0.05; BUF: vārtsargs Colten Ellis (apstiprināts) -0.06
 
 ### SEA @ ANA · 05:00
-Robots: **ANA 51% · X 23% · SEA 26%**, vārti 3.8–2.9 · bukmeikeri: ANA 64% ar papildl., kopā 6.5
+Robots: **ANA 51% · X 23% · SEA 26%**, vārti 3.8–2.9 · bukmeikeri: ANA 64% ar papildl., kopā 6.5 · gala rezultāts: **SEA 4 - 7 ANA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **SEA uzvar (ieskaitot papildlaiku)** | 38/100 | 2.47 | 2.66 | ⏳ gaida |
-| 2 | **virs 7.5** | 35/100 | 2.66 | 2.86 | ⏳ gaida |
-| 3 | **SEA virs 3.5** | 33/100 | 2.86 | 3.08 | ⏳ gaida |
+| 1 ★ | **SEA uzvar (ieskaitot papildlaiku)** | 38/100 | 2.47 | 2.66 | ❌ neizgāja |
+| 2 | **virs 7.5** | 35/100 | 2.66 | 2.86 | ✅ izgāja |
+| 3 | **SEA virs 3.5** | 33/100 | 2.86 | 3.08 | ✅ izgāja |
 
 Savainojumi/sastāvs: ANA: vārtsargs Lukas Dostal (apstiprināts) -0.08; SEA: vārtsargs Joey Daccord (gaidāms) -0.03
 
@@ -57,7 +57,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | BUF@VAN | **VAN virs 2.5** | 53/100 | 1.78 | ✅ izgāja |
-| SEA@ANA | **ANA virs 3.5** | 51/100 | 1.84 | ⏳ gaida |
+| SEA@ANA | **ANA virs 3.5** | 51/100 | 1.84 | ✅ izgāja |
 | CHI@STL | **STL virs 3.5** | 51/100 | 1.89 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -68,26 +68,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | BUF@VAN | **VAN zem 1.5** | 23/100 | 4.01 | 4.32 | ❌ neizgāja |
 | SJ@NYI | **NYI uzvar & virs 6.5** | 23/100 | 4.03 | 4.33 | ❌ neizgāja |
-| SEA@ANA | **neizšķirts** | 23/100 | 4.06 | 4.36 | ⏳ gaida |
+| SEA@ANA | **neizšķirts** | 23/100 | 4.06 | 4.36 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 49/116, vienības -8.07
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 49/117, vienības -9.07
 
-2.1+ kopā: izgāja 143/348 (41%), robots gaidīja ~139.3, vienības -16.40
-1.7+ kopā: izgāja 25/40 (62%), robots gaidīja ~21.1, vienības +3.92
-Crazy Dazy kopā: izgāja 12/40 (30%), robots gaidīja ~9.2, vienības +8.88
+2.1+ kopā: izgāja 145/351 (41%), robots gaidīja ~140.4, vienības -13.88
+1.7+ kopā: izgāja 26/41 (63%), robots gaidīja ~21.6, vienības +4.76
+Crazy Dazy kopā: izgāja 12/41 (29%), robots gaidīja ~9.4, vienības +7.88
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 34/81 | -1.75 | 14/27 | +4.23 | 6/11 | -0.59 | 3/11 | +1.18 |
+| Decembris 2026 (1.–31.12.) | 36/84 | +0.77 | 14/28 | +3.23 | 7/12 | +0.25 | 3/12 | +0.18 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 05.12. | 5/9 | 3.5 | +2.81 |
+| 05.12. | 7/12 | 4.5 | +5.33 |
 | 04.12. | 15/36 | 14.1 | -1.48 |
 | 03.12. | 1/9 | 3.8 | -6.76 |
 | 02.12. | 13/27 | 10.8 | +3.68 |
@@ -106,6 +106,6 @@ Crazy Dazy kopā: izgāja 12/40 (30%), robots gaidīja ~9.2, vienības +8.88
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 30 | 33% | 32% |
-| 35-39 | 97 | 37% | 38% |
+| 0-34 | 31 | 36% | 32% |
+| 35-39 | 99 | 37% | 38% |
 | 40-44 | 221 | 44% | 42% |

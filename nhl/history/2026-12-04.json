@@ -238,7 +238,8 @@
    "fair_odds": 2.66,
    "est_odds": 2.47,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 7 ANA"
   },
   {
    "game_id": "401892858",
@@ -253,7 +254,8 @@
    "fair_odds": 2.86,
    "est_odds": 2.66,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 7 ANA"
   },
   {
    "game_id": "401892858",
@@ -268,7 +270,8 @@
    "fair_odds": 3.08,
    "est_odds": 2.86,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 7 ANA"
   }
  ],
  "crazy": [
@@ -311,7 +314,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 7 ANA"
   }
  ],
  "safe": [
@@ -346,7 +350,8 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 7 ANA"
   },
   {
    "game_id": "401892856",
@@ -398,7 +403,8 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 7 ANA"
   },
   {
    "game_id": "401892856",

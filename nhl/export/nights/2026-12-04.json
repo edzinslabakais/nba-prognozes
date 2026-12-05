@@ -195,7 +195,7 @@
     "ANA: vārtsargs Lukas Dostal (apstiprināts) -0.08",
     "SEA: vārtsargs Joey Daccord (gaidāms) -0.03"
    ],
-   "score": null,
+   "score": "SEA 4 - 7 ANA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -205,8 +205,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SEA 4 - 7 ANA",
      "top": true
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 2.86,
      "est_odds": 2.66,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SEA 4 - 7 ANA",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "fair_odds": 3.08,
      "est_odds": 2.86,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SEA 4 - 7 ANA",
      "top": false
     }
    ]
@@ -238,11 +238,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 9,
-  "hits": 5,
+  "settled": 12,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 3.48,
-  "profit_units": 2.81
+  "expected_hits": 4.53,
+  "profit_units": 5.33
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -279,25 +279,25 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 7 ANA"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 4,
-  "settled": 3,
+  "settled": 4,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.26,
-  "profit_units": 1.58
+  "expected_hits": 1.63,
+  "profit_units": 0.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -326,8 +326,8 @@
    "p_model": 0.4989,
    "fair_odds": 1.98,
    "est_odds": 1.84,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "SEA 4 - 7 ANA"
   },
   {
    "game_id": "401892856",
@@ -346,11 +346,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.01,
-  "profit_units": -0.22
+  "expected_hits": 1.52,
+  "profit_units": 0.62
  },
  "safe_all": [
   {
@@ -384,10 +384,10 @@
    "p_market": 0.5082,
    "fair_odds": 1.98,
    "est_odds": 1.84,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SEA 4 - 7 ANA"
   },
   {
    "game_id": "401892856",
@@ -428,10 +428,10 @@
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 3,
-  "hits": 1,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.45,
-  "profit_units": -1.22
+  "expected_hits": 1.96,
+  "profit_units": -0.38
  }
 }
