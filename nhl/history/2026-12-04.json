@@ -190,7 +190,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892857",
@@ -205,7 +206,8 @@
    "fair_odds": 2.67,
    "est_odds": 2.48,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892857",
@@ -220,7 +222,8 @@
    "fair_odds": 4.06,
    "est_odds": 3.77,
    "confidence": 25,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892858",
@@ -280,7 +283,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892855",
@@ -325,7 +329,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892858",
@@ -376,7 +381,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892858",

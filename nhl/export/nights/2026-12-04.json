@@ -137,7 +137,7 @@
     "VAN: vārtsargs Leevi Merilainen (gaidāms) +0.05",
     "BUF: vārtsargs Colten Ellis (apstiprināts) -0.06"
    ],
-   "score": null,
+   "score": "BUF 6 - 4 VAN",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -147,8 +147,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BUF 6 - 4 VAN",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.67,
      "est_odds": 2.48,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BUF 6 - 4 VAN",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 4.06,
      "est_odds": 3.77,
      "confidence": 25,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BUF 6 - 4 VAN",
      "top": false
     }
    ]
@@ -238,11 +238,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 6,
-  "hits": 4,
+  "settled": 9,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 2.48,
-  "profit_units": 3.35
+  "expected_hits": 3.48,
+  "profit_units": 2.81
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -255,8 +255,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.01,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892855",
@@ -285,19 +285,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.46,
+  "profit_units": -2
  },
  "top_summary": {
   "picks": 4,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.88,
-  "profit_units": 0.12
+  "expected_hits": 1.26,
+  "profit_units": 1.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -312,8 +312,8 @@
    "p_model": 0.5115,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892858",
@@ -346,11 +346,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.49,
-  "profit_units": -1
+  "expected_hits": 1.01,
+  "profit_units": -0.22
  },
  "safe_all": [
   {
@@ -366,10 +366,10 @@
    "p_market": 0.5252,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BUF 6 - 4 VAN"
   },
   {
    "game_id": "401892858",
@@ -428,10 +428,10 @@
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 2,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.93,
-  "profit_units": -2
+  "expected_hits": 1.45,
+  "profit_units": -1.22
  }
 }
