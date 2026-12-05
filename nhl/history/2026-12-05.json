@@ -189,7 +189,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "NJ 7 - 4 PIT"
   },
   {
    "game_id": "401892862",
@@ -204,7 +205,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "NJ 7 - 4 PIT"
   },
   {
    "game_id": "401892862",
@@ -219,7 +221,8 @@
    "fair_odds": 2.73,
    "est_odds": 2.54,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "NJ 7 - 4 PIT"
   },
   {
    "game_id": "401892863",
@@ -234,7 +237,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 10 - 3 CGY"
   },
   {
    "game_id": "401892863",
@@ -249,7 +253,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 10 - 3 CGY"
   },
   {
    "game_id": "401892863",
@@ -264,7 +269,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 10 - 3 CGY"
   },
   {
    "game_id": "401892864",
@@ -620,7 +626,8 @@
    "fair_odds": 4.47,
    "est_odds": 4.16,
    "confidence": 22,
-   "result": null
+   "result": "izgāja",
+   "score": "NJ 7 - 4 PIT"
   }
  ],
  "safe": [
@@ -638,7 +645,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "NJ 7 - 4 PIT"
   },
   {
    "game_id": "401892864",
@@ -688,7 +696,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "NJ 7 - 4 PIT"
   },
   {
    "game_id": "401892870",
@@ -752,7 +761,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 10 - 3 CGY"
   },
   {
    "game_id": "401892867",

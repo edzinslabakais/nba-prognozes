@@ -1,30 +1,30 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 06.12.2026 00:48 (Rīgas laiks)_
+_Atjaunināts 06.12.2026 01:29 (Rīgas laiks)_
 
-## Nakts uz 06.12. — 9 spēles, koef. ≥ 2.1
+## Nakts uz 06.12. — 9 spēles, koef. ≥ 2.1 — izgāja 3/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### NJ @ PIT · 22:00
-Robots: **PIT 32% · X 24% · NJ 44%**, vārti 3.1–3.5 · bukmeikeri: NJ 55% ar papildl., kopā 6.5
+Robots: **PIT 32% · X 24% · NJ 44%**, vārti 3.1–3.5 · bukmeikeri: NJ 55% ar papildl., kopā 6.5 · gala rezultāts: **NJ 7 - 4 PIT**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NJ virs 3.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
-| 2 | **NJ uzvar** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **zem 5.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
+| 1 ★ | **NJ virs 3.5** | 44/100 | 2.10 | 2.26 | ✅ izgāja |
+| 2 | **NJ uzvar** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **zem 5.5** | 37/100 | 2.54 | 2.73 | ❌ neizgāja |
 
 Savainojumi/sastāvs: PIT: vārtsargs Arturs Silovs (apstiprināts) -0.07; NJ: vārtsargs Jake Allen (apstiprināts) -0.20
 
 ### WSH @ CGY · 22:30
-Robots: **CGY 30% · X 25% · WSH 46%**, vārti 2.8–3.4 · bukmeikeri: WSH 59% ar papildl., kopā 6.5
+Robots: **CGY 30% · X 25% · WSH 46%**, vārti 2.8–3.4 · bukmeikeri: WSH 59% ar papildl., kopā 6.5 · gala rezultāts: **WSH 10 - 3 CGY**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **zem 5.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 2 | **CGY uzvar (ieskaitot papildlaiku)** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
-| 3 ★ | **WSH virs 3.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 1 | **zem 5.5** | 42/100 | 2.21 | 2.38 | ❌ neizgāja |
+| 2 | **CGY uzvar (ieskaitot papildlaiku)** | 42/100 | 2.22 | 2.38 | ❌ neizgāja |
+| 3 ★ | **WSH virs 3.5** | 42/100 | 2.22 | 2.39 | ✅ izgāja |
 
 Savainojumi/sastāvs: CGY: vārtsargs Devin Cooley (apstiprināts) +0.15; WSH: vārtsargs Logan Thompson (apstiprināts) +0.04
 
@@ -111,7 +111,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| NJ@PIT | **zem 6.5** | 55/100 | 1.73 | ⏳ gaida |
+| NJ@PIT | **zem 6.5** | 55/100 | 1.73 | ❌ neizgāja |
 | TB@OTT | **TB zem 2.5** | 54/100 | 1.76 | ⏳ gaida |
 | TOR@CAR | **CAR virs 3.5** | 53/100 | 1.78 | ⏳ gaida |
 
@@ -123,25 +123,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | TOR@CAR | **TOR virs 3.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
 | UTA@LA | **LA uzvar & virs 5.5** | 23/100 | 4.09 | 4.40 | ⏳ gaida |
-| NJ@PIT | **NJ uzvar & virs 6.5** | 22/100 | 4.16 | 4.47 | ⏳ gaida |
+| NJ@PIT | **NJ uzvar & virs 6.5** | 22/100 | 4.16 | 4.47 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 49/117, vienības -9.07
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 51/119, vienības -6.75
 
-2.1+ kopā: izgāja 145/351 (41%), robots gaidīja ~140.4, vienības -13.88
-1.7+ kopā: izgāja 26/41 (63%), robots gaidīja ~21.6, vienības +4.76
-Crazy Dazy kopā: izgāja 12/41 (29%), robots gaidīja ~9.4, vienības +7.88
+2.1+ kopā: izgāja 148/357 (41%), robots gaidīja ~142.9, vienības -13.42
+1.7+ kopā: izgāja 26/42 (62%), robots gaidīja ~22.1, vienības +3.76
+Crazy Dazy kopā: izgāja 13/42 (31%), robots gaidīja ~9.6, vienības +11.04
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 36/84 | +0.77 | 14/28 | +3.23 | 7/12 | +0.25 | 3/12 | +0.18 |
+| Decembris 2026 (1.–31.12.) | 39/90 | +1.23 | 16/30 | +5.55 | 7/13 | -0.75 | 4/13 | +3.34 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 06.12. | 3/6 | 2.5 | +0.46 |
 | 05.12. | 7/12 | 4.5 | +5.33 |
 | 04.12. | 15/36 | 14.1 | -1.48 |
 | 03.12. | 1/9 | 3.8 | -6.76 |
@@ -155,12 +156,11 @@ Crazy Dazy kopā: izgāja 12/41 (29%), robots gaidīja ~9.4, vienības +7.88
 | 24.11. | 7/21 | 8.5 | -5.02 |
 | 23.11. | 7/12 | 4.7 | +5.74 |
 | 22.11. | 17/42 | 16.9 | -3.03 |
-| 20.11. | 11/36 | 14.5 | -10.94 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 31 | 36% | 32% |
-| 35-39 | 99 | 37% | 38% |
-| 40-44 | 221 | 44% | 42% |
+| 35-39 | 100 | 37% | 38% |
+| 40-44 | 226 | 44% | 42% |
