@@ -94,7 +94,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 2 NYI"
   },
   {
    "game_id": "401892855",
@@ -109,7 +110,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.25,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 2 NYI"
   },
   {
    "game_id": "401892855",
@@ -124,7 +126,8 @@
    "fair_odds": 3.06,
    "est_odds": 2.85,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 2 NYI"
   },
   {
    "game_id": "401892856",
@@ -287,7 +290,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 2 NYI"
   },
   {
    "game_id": "401892858",
@@ -416,7 +420,8 @@
    "est_odds": 2.11,
    "confidence": 44,
    "data_conf": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 2 NYI"
   }
  ]
 }

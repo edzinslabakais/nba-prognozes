@@ -21,7 +21,7 @@
     "NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.16",
     "SJ: vārtsargs Yaroslav Askarov (gaidāms) +0.06"
    ],
-   "score": null,
+   "score": "SJ 3 - 2 NYI",
    "picks": [
     {
      "category": "kopā",
@@ -31,7 +31,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 3 - 2 NYI",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 3 - 2 NYI",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 3.06,
      "est_odds": 2.85,
      "confidence": 33,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 3 - 2 NYI",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.12,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.22,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.46,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.48,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 3.77,
      "confidence": 25,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -197,6 +206,7 @@
      "est_odds": 2.47,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -208,6 +218,7 @@
      "est_odds": 2.66,
      "confidence": 35,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -219,6 +230,7 @@
      "est_odds": 2.86,
      "confidence": 33,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -226,11 +238,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.18,
+  "profit_units": 2.1
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -255,8 +267,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 2 NYI"
   },
   {
    "game_id": "401892858",
@@ -273,19 +285,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.44,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -408,18 +420,18 @@
    "p_market": 0.4435,
    "fair_odds": 2.27,
    "est_odds": 2.11,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 3 - 2 NYI"
   }
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.44,
+  "profit_units": -1
  }
 }
