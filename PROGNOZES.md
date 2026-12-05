@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 05.12.2026 21:30 (Rīgas laiks)_
+_Atjaunināts 05.12.2026 22:02 (Rīgas laiks)_
 
 ## Nakts uz 06.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### BOS @ DET · 02:30
-Robots: **BOS -5.5**, kopā 206.5 · bukmeikeri: BOS -5.5, kopā 206.5
+Robots: **BOS -5.5**, kopā 205.5 · bukmeikeri: BOS -5.5, kopā 205.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 202.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 207.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BOS zem 103.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **DET virs 101.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: DET: Cade Cunningham (Out) -1.1; DET: Duncan Robinson (spēlēja 3/10 pēdējās) +0.9
 
@@ -35,7 +35,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | MEM@POR | **POR virs 112.5** | 53/100 | 1.74 | ⏳ gaida |
-| BOS@DET | **BOS virs 104.5** | 53/100 | 1.75 | ⏳ gaida |
+| BOS@DET | **DET zem 100.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -44,7 +44,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | MEM@POR | **MEM virs 117.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
-| BOS@DET | **BOS zem 96.5** | 22/100 | 4.19 | 4.51 | ⏳ gaida |
+| BOS@DET | **DET virs 108.5** | 22/100 | 4.19 | 4.51 | ⏳ gaida |
 
 ## Statistika
 

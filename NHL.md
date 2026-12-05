@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 05.12.2026 21:30 (Rīgas laiks)_
+_Atjaunināts 05.12.2026 22:02 (Rīgas laiks)_
 
 ## Nakts uz 06.12. — 9 spēles, koef. ≥ 2.1
 
@@ -59,7 +59,7 @@ Robots: **CAR 59% · X 21% · TOR 19%**, vārti 3.9–2.4 · bukmeikeri: CAR 71%
 | 2 | **CAR virs 4.5** | 33/100 | 2.83 | 3.04 | ⏳ gaida |
 | 3 | **CAR -2.5** | 30/100 | 3.06 | 3.29 | ⏳ gaida |
 
-Savainojumi/sastāvs: CAR: vārtsargs Brandon Bussi (gaidāms) -0.06; TOR: vārtsargs Anthony Stolarz (apstiprināts) +0.05
+Savainojumi/sastāvs: CAR: vārtsargs Brandon Bussi (apstiprināts) -0.06; TOR: vārtsargs Anthony Stolarz (apstiprināts) +0.05
 
 ### WPG @ VGK · 02:00
 Robots: **VGK 46% · X 24% · WPG 29%**, vārti 3.4–2.8 · bukmeikeri: VGK 59% ar papildl., kopā 6.5
@@ -95,13 +95,13 @@ Robots: **LA 39% · X 25% · UTA 36%**, vārti 3.1–3.0 · bukmeikeri: LA 51% a
 Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (gaidāms) -0.02; UTA: vārtsargs Karel Vejmelka (gaidāms) -0.00
 
 ### DAL @ VAN · 05:00
-Robots: **VAN 15% · X 20% · DAL 65%**, vārti 2.2–4.1 · bukmeikeri: DAL 76% ar papildl., kopā 6.5
+Robots: **VAN 16% · X 20% · DAL 64%**, vārti 2.2–4.0 · bukmeikeri: DAL 75% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 42/100 | 2.23 | 2.39 | ⏳ gaida |
-| 2 | **VAN virs 2.5** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
-| 3 | **DAL -2.5** | 36/100 | 2.60 | 2.79 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
+| 2 | **VAN virs 2.5** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
+| 3 | **DAL -2.5** | 35/100 | 2.64 | 2.84 | ⏳ gaida |
 
 Savainojumi/sastāvs: VAN: vārtsargs Kevin Lankinen (gaidāms) -0.19; DAL: vārtsargs Jake Oettinger (gaidāms) +0.05
 
