@@ -1,32 +1,87 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 06.12.2026 15:47 (Rīgas laiks)_
+_Atjaunināts 06.12.2026 21:27 (Rīgas laiks)_
 
-## Nakts uz 06.12. — 2 spēles, koef. ≥ 2.1 — izgāja 4/6
+## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### BOS @ DET · 02:30
-Robots: **BOS -5.5**, kopā 205.5 · bukmeikeri: BOS -5.5, kopā 205.5 · gala rezultāts: **BOS 117 - 103 DET**
+### PHX @ HOU · 22:30
+Robots: **HOU -9.5**, kopā 220.5 · bukmeikeri: HOU -9.5, kopā 220.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 207.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 3 | **DET virs 101.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 1 ★ | **HOU -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **HOU zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: DET: Cade Cunningham (Out) -1.1; DET: Duncan Robinson (spēlēja 3/10 pēdējās) +0.9
+Savainojumi/sastāvs: HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4; PHX: Jalen Green (vairs nav komandā) -0.7
 
-### MEM @ POR · 05:00
-Robots: **POR -4.5**, kopā 223.5 · bukmeikeri: POR -4.5, kopā 223.5 · gala rezultāts: **MEM 102 - 88 POR**
+### MIL @ UTAH · 00:00
+Robots: **UTAH -2.5**, kopā 231.5 · bukmeikeri: UTAH -2.5, kopā 231.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **POR -6.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-| 3 | **POR zem 111.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 1 ★ | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **UTAH -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **UTAH zem 114.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: POR: Damian Lillard (Out) -1.2; POR: Jrue Holiday (Day-To-Day) -0.6; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.6; MEM: Cameron Boozer (Out) -0.5; MEM: Ty Jerome (spēlēja 7/10 pēdējās) +0.7
+Savainojumi/sastāvs: UTAH: Jusuf Nurkic (spēlēja 4/10 pēdējās) +0.5
+
+### ORL @ CLE · 01:00
+Robots: **CLE -1.5**, kopā 221.5 · bukmeikeri: CLE -1.5, kopā 221.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **ORL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **ORL virs 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+
+Savainojumi/sastāvs: CLE: Jarrett Allen (Day-To-Day) -0.6; CLE: Meleek Thomas (Day-To-Day) -0.4
+
+### WSH @ NY · 01:00
+Robots: **NY -10.5**, kopā 216.5 · bukmeikeri: NY -10.5, kopā 216.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **NY -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **WSH virs 104.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+
+Savainojumi/sastāvs: NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6
+
+### LAC @ MIN · 02:00
+Robots: **MIN -7.5**, kopā 217.5 · bukmeikeri: MIN -7.5, kopā 217.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **MIN -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **LAC virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+
+Savainojumi/sastāvs: MIN: LaMelo Ball (Out) -0.8; MIN: Jaden McDaniels (Day-To-Day) -0.8
+
+### LAL @ OKC · 02:00
+Robots: **OKC -1.5**, kopā 224.5 · bukmeikeri: OKC -1.5, kopā 224.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **LAL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **OKC zem 110.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+
+Savainojumi/sastāvs: OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.6; LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1
+
+### SAC @ DEN · 04:00
+Robots: **DEN -14.5**, kopā 230.5 · bukmeikeri: DEN -14.5, kopā 230.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **DEN -16.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **SAC virs 109.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+
+Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.9
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -34,8 +89,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| MEM@POR | **POR virs 112.5** | 53/100 | 1.74 | ❌ neizgāja |
-| BOS@DET | **DET zem 100.5** | 53/100 | 1.75 | ❌ neizgāja |
+| LAL@OKC | **OKC zem 113.5** | 54/100 | 1.74 | ⏳ gaida |
+| ORL@CLE | **ORL virs 108.5** | 54/100 | 1.74 | ⏳ gaida |
+| MIL@UTAH | **UTAH virs 115.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -43,8 +99,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| MEM@POR | **MEM virs 117.5** | 23/100 | 4.02 | 4.32 | ❌ neizgāja |
-| BOS@DET | **DET virs 108.5** | 22/100 | 4.19 | 4.51 | ❌ neizgāja |
+| LAL@OKC | **LAL uzvar & zem 224.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| MIL@UTAH | **UTAH -12.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
+| LAC@MIN | **MIN virs 120.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 
 ## Statistika
 
