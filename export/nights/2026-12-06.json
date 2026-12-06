@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
  "min_odds": 2.1,
- "generated_at": "2026-12-06T19:27+00:00",
+ "generated_at": "2026-12-06T20:02+00:00",
  "games": [
   {
    "game_id": "401937096",
@@ -14,9 +14,9 @@
    "start_utc": "2026-12-06 20:30:00+00:00",
    "riga_time": "06.12 22:30",
    "robot_line": "HOU -9.5",
-   "robot_total": 220.5,
+   "robot_total": 218.5,
    "market_line": "HOU -9.5",
-   "market_total": 220.5,
+   "market_total": 218.5,
    "injuries": [
     "HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4",
     "PHX: Jalen Green (vairs nav komandā) -0.7"
@@ -36,8 +36,8 @@
     },
     {
      "category": "kopā",
-     "bet": "zem 216.5",
-     "p_model": 0.3313,
+     "bet": "zem 214.5",
+     "p_model": 0.294,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -47,8 +47,8 @@
     },
     {
      "category": "komandas punkti",
-     "bet": "HOU zem 112.5",
-     "p_model": 0.3151,
+     "bet": "HOU zem 111.5",
+     "p_model": 0.286,
      "p_market": 0.4335,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -581,10 +581,10 @@
    "start_utc": "2026-12-06 20:30:00+00:00",
    "riga_time": "06.12 22:30",
    "category": "komandas punkti",
-   "bet": "HOU virs 113.5",
+   "bet": "HOU virs 112.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.6545,
+   "p_model": 0.6849,
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,

@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 06.12.2026 21:27 (Rīgas laiks)_
+_Atjaunināts 06.12.2026 22:02 (Rīgas laiks)_
 
 ## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### PHX @ HOU · 22:30
-Robots: **HOU -9.5**, kopā 220.5 · bukmeikeri: HOU -9.5, kopā 220.5
+Robots: **HOU -9.5**, kopā 218.5 · bukmeikeri: HOU -9.5, kopā 218.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **HOU -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **HOU zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **HOU zem 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4; PHX: Jalen Green (vairs nav komandā) -0.7
 

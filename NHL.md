@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 06.12.2026 21:27 (Rīgas laiks)_
+_Atjaunināts 06.12.2026 22:02 (Rīgas laiks)_
 
 ## Nakts uz 07.12. — 6 spēles, koef. ≥ 2.1
 
@@ -18,12 +18,12 @@ Robots: **PIT 43% · X 24% · SJ 33%**, vārti 3.5–3.2 · bukmeikeri: PIT 55% 
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.10; SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.07
 
 ### NSH @ STL · 00:00
-Robots: **STL 47% · X 25% · NSH 29%**, vārti 3.3–2.7 · bukmeikeri: STL 59% ar papildl., kopā 6.5
+Robots: **STL 47% · X 25% · NSH 28%**, vārti 3.3–2.7 · bukmeikeri: STL 59% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **NSH uzvar (ieskaitot papildlaiku)** | 41/100 | 2.28 | 2.45 | ⏳ gaida |
-| 2 | **STL virs 3.5** | 41/100 | 2.30 | 2.47 | ⏳ gaida |
+| 2 | **STL virs 3.5** | 41/100 | 2.29 | 2.47 | ⏳ gaida |
 | 3 | **virs 6.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
 
 Savainojumi/sastāvs: STL: vārtsargs Joel Hofer (gaidāms) +0.16; NSH: vārtsargs Justus Annunen (gaidāms) -0.30
@@ -34,8 +34,8 @@ Robots: **MTL 38% · X 25% · OTT 37%**, vārti 3.0–3.0 · bukmeikeri: MTL 52%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **OTT zem 2.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **virs 6.5** | 38/100 | 2.45 | 2.64 | ⏳ gaida |
-| 3 | **MTL uzvar** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
+| 2 | **virs 6.5** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
+| 3 | **MTL uzvar** | 38/100 | 2.45 | 2.64 | ⏳ gaida |
 
 Savainojumi/sastāvs: MTL: vārtsargs Jakub Dobes (apstiprināts) -0.31; OTT: vārtsargs Samuel Ersson (apstiprināts) -0.35
 
@@ -55,7 +55,7 @@ Robots: **ANA 45% · X 24% · WPG 32%**, vārti 3.6–3.1 · bukmeikeri: ANA 57%
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WPG uzvar (ieskaitot papildlaiku)** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **WPG uzvar (ieskaitot papildlaiku)** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **WPG zem 2.5** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
 | 3 | **virs 7.5** | 36/100 | 2.59 | 2.79 | ⏳ gaida |
 
@@ -67,8 +67,8 @@ Robots: **SEA 29% · X 24% · BUF 47%**, vārti 2.9–3.5 · bukmeikeri: BUF 60%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 6.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
-| 2 | **SEA uzvar (ieskaitot papildlaiku)** | 41/100 | 2.29 | 2.46 | ⏳ gaida |
-| 3 | **BUF zem 2.5** | 32/100 | 2.89 | 3.11 | ⏳ gaida |
+| 2 | **SEA uzvar (ieskaitot papildlaiku)** | 41/100 | 2.28 | 2.45 | ⏳ gaida |
+| 3 | **BUF zem 2.5** | 32/100 | 2.89 | 3.10 | ⏳ gaida |
 
 Savainojumi/sastāvs: SEA: vārtsargs Nikke Kokko (gaidāms) +0.06; BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) -0.01
 
