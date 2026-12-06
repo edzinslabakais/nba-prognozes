@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 06.12.2026 05:37 (Rīgas laiks)_
+_Atjaunināts 06.12.2026 07:40 (Rīgas laiks)_
 
-## Nakts uz 06.12. — 9 spēles, koef. ≥ 2.1 — izgāja 5/21
+## Nakts uz 06.12. — 9 spēles, koef. ≥ 2.1 — izgāja 10/27
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -84,24 +84,24 @@ Robots: **MIN 51% · X 24% · PHI 25%**, vārti 3.5–2.6 · bukmeikeri: MIN 64%
 Savainojumi/sastāvs: MIN: vārtsargs Filip Gustavsson (gaidāms) -0.22; PHI: vārtsargs Joseph Woll (apstiprināts) +0.00
 
 ### UTA @ LA · 05:00
-Robots: **LA 39% · X 25% · UTA 36%**, vārti 3.1–3.0 · bukmeikeri: LA 51% ar papildl., kopā 6.5
+Robots: **LA 39% · X 25% · UTA 36%**, vārti 3.1–3.0 · bukmeikeri: LA 51% ar papildl., kopā 6.5 · gala rezultāts: **UTA 1 - 4 LA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
-| 2 | **UTA zem 2.5** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
-| 3 | **LA uzvar** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 42/100 | 2.22 | 2.39 | ✅ izgāja |
+| 2 | **UTA zem 2.5** | 42/100 | 2.24 | 2.41 | ✅ izgāja |
+| 3 | **LA uzvar** | 39/100 | 2.40 | 2.58 | ✅ izgāja |
 
 Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (gaidāms) -0.02; UTA: vārtsargs Karel Vejmelka (gaidāms) -0.00
 
 ### DAL @ VAN · 05:00
-Robots: **VAN 16% · X 20% · DAL 64%**, vārti 2.2–4.0 · bukmeikeri: DAL 75% ar papildl., kopā 6.5
+Robots: **VAN 16% · X 20% · DAL 64%**, vārti 2.2–4.0 · bukmeikeri: DAL 75% ar papildl., kopā 6.5 · gala rezultāts: **DAL 5 - 2 VAN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 2 | **VAN virs 2.5** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
-| 3 | **DAL -2.5** | 35/100 | 2.64 | 2.84 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 42/100 | 2.23 | 2.40 | ✅ izgāja |
+| 2 | **VAN virs 2.5** | 39/100 | 2.36 | 2.54 | ❌ neizgāja |
+| 3 | **DAL -2.5** | 35/100 | 2.64 | 2.84 | ✅ izgāja |
 
 Savainojumi/sastāvs: VAN: vārtsargs Kevin Lankinen (gaidāms) -0.19; DAL: vārtsargs Jake Oettinger (gaidāms) +0.05
 
@@ -122,27 +122,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | TOR@CAR | **TOR virs 3.5** | 23/100 | 4.04 | 4.35 | ❌ neizgāja |
-| UTA@LA | **LA uzvar & virs 5.5** | 23/100 | 4.09 | 4.40 | ⏳ gaida |
+| UTA@LA | **LA uzvar & virs 5.5** | 23/100 | 4.09 | 4.40 | ❌ neizgāja |
 | NJ@PIT | **NJ uzvar & virs 6.5** | 22/100 | 4.16 | 4.47 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 52/124, vienības -9.65
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 54/126, vienības -7.20
 
-2.1+ kopā: izgāja 150/372 (40%), robots gaidīja ~148.8, vienības -23.73
+2.1+ kopā: izgāja 155/378 (41%), robots gaidīja ~151.2, vienības -18.00
 1.7+ kopā: izgāja 27/44 (61%), robots gaidīja ~23.2, vienības +3.52
-Crazy Dazy kopā: izgāja 13/43 (30%), robots gaidīja ~9.8, vienības +10.04
+Crazy Dazy kopā: izgāja 13/44 (30%), robots gaidīja ~10.1, vienības +9.04
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 41/105 | -9.08 | 17/35 | +2.65 | 8/15 | -0.99 | 4/14 | +2.34 |
+| Decembris 2026 (1.–31.12.) | 46/111 | -3.35 | 19/37 | +5.10 | 8/15 | -0.99 | 4/15 | +1.34 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 06.12. | 5/21 | 8.5 | -9.85 |
+| 06.12. | 10/27 | 10.8 | -4.12 |
 | 05.12. | 7/12 | 4.5 | +5.33 |
 | 04.12. | 15/36 | 14.1 | -1.48 |
 | 03.12. | 1/9 | 3.8 | -6.76 |
@@ -162,5 +162,5 @@ Crazy Dazy kopā: izgāja 13/43 (30%), robots gaidīja ~9.8, vienības +10.04
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 33 | 33% | 32% |
-| 35-39 | 103 | 37% | 38% |
-| 40-44 | 236 | 43% | 42% |
+| 35-39 | 106 | 38% | 38% |
+| 40-44 | 239 | 44% | 42% |

@@ -427,7 +427,7 @@
     "LA: vārtsargs Anton Forsberg (gaidāms) -0.02",
     "UTA: vārtsargs Karel Vejmelka (gaidāms) -0.00"
    ],
-   "score": null,
+   "score": "UTA 1 - 4 LA",
    "picks": [
     {
      "category": "kopā",
@@ -437,8 +437,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 1 - 4 LA",
      "top": true
     },
     {
@@ -449,8 +449,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 1 - 4 LA",
      "top": false
     },
     {
@@ -461,8 +461,8 @@
      "fair_odds": 2.58,
      "est_odds": 2.4,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 1 - 4 LA",
      "top": false
     }
    ]
@@ -485,7 +485,7 @@
     "VAN: vārtsargs Kevin Lankinen (gaidāms) -0.19",
     "DAL: vārtsargs Jake Oettinger (gaidāms) +0.05"
    ],
-   "score": null,
+   "score": "DAL 5 - 2 VAN",
    "picks": [
     {
      "category": "kopā",
@@ -495,8 +495,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DAL 5 - 2 VAN",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.36,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 5 - 2 VAN",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.84,
      "est_odds": 2.64,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DAL 5 - 2 VAN",
      "top": false
     }
    ]
@@ -528,11 +528,11 @@
  ],
  "summary": {
   "picks": 27,
-  "settled": 21,
-  "hits": 5,
+  "settled": 27,
+  "hits": 10,
   "pushes": 0,
-  "expected_hits": 8.47,
-  "profit_units": -9.85
+  "expected_hits": 10.85,
+  "profit_units": -4.12
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -557,8 +557,8 @@
    "confidence": 23,
    "fair_odds": 4.4,
    "est_odds": 4.09,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 4 LA"
   },
   {
    "game_id": "401892862",
@@ -575,19 +575,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.45,
-  "profit_units": 2.16
+  "expected_hits": 0.68,
+  "profit_units": 1.16
  },
  "top_summary": {
   "picks": 9,
-  "settled": 7,
-  "hits": 3,
+  "settled": 9,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 3.0,
-  "profit_units": -0.58
+  "expected_hits": 3.83,
+  "profit_units": 1.87
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -674,10 +674,10 @@
    "p_market": 0.5507,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 5 - 2 VAN"
   },
   {
    "game_id": "401892864",
@@ -800,18 +800,18 @@
    "p_market": 0.5108,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTA 1 - 4 LA"
   }
  ],
  "safe_all_summary": {
   "picks": 9,
-  "settled": 7,
-  "hits": 4,
+  "settled": 9,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 3.68,
-  "profit_units": 0.14
+  "expected_hits": 4.74,
+  "profit_units": 1.65
  }
 }

@@ -525,7 +525,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 4 LA"
   },
   {
    "game_id": "401892869",
@@ -540,7 +541,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 4 LA"
   },
   {
    "game_id": "401892869",
@@ -555,7 +557,8 @@
    "fair_odds": 2.58,
    "est_odds": 2.4,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 4 LA"
   },
   {
    "game_id": "401892870",
@@ -570,7 +573,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 5 - 2 VAN"
   },
   {
    "game_id": "401892870",
@@ -585,7 +589,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 5 - 2 VAN"
   },
   {
    "game_id": "401892870",
@@ -600,7 +605,8 @@
    "fair_odds": 2.84,
    "est_odds": 2.64,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 5 - 2 VAN"
   }
  ],
  "crazy": [
@@ -629,7 +635,8 @@
    "fair_odds": 4.4,
    "est_odds": 4.09,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 4 LA"
   },
   {
    "game_id": "401892862",
@@ -731,7 +738,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 5 - 2 VAN"
   },
   {
    "game_id": "401892864",
@@ -849,7 +857,8 @@
    "est_odds": 1.81,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 4 LA"
   }
  ]
 }
