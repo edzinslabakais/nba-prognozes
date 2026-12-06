@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 07.12.2026 00:50 (Rīgas laiks)_
+_Atjaunināts 07.12.2026 01:29 (Rīgas laiks)_
 
-## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1
+## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1 — izgāja 0/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### PHX @ HOU · 22:30
-Robots: **HOU -9.5**, kopā 218.5 · bukmeikeri: HOU -9.5, kopā 218.5
+Robots: **HOU -9.5**, kopā 218.5 · bukmeikeri: HOU -9.5, kopā 218.5 · gala rezultāts: **PHX 110 - 121 HOU**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **HOU -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **HOU zem 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **HOU -11.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **zem 214.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **HOU zem 111.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4; PHX: Jalen Green (vairs nav komandā) -0.7
 
@@ -105,9 +105,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 51/119, vienības -9.90
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 51/120, vienības -10.90
 
-2.1+ kopā: izgāja 144/357 (40%), robots gaidīja ~154.9, vienības -48.30
+2.1+ kopā: izgāja 144/360 (40%), robots gaidīja ~156.2, vienības -51.30
 1.7+ kopā: izgāja 27/51 (53%), robots gaidīja ~27.2, vienības -3.92
 Crazy Dazy kopā: izgāja 10/49 (20%), robots gaidīja ~11.2, vienības -8.78
 
@@ -115,11 +115,12 @@ Crazy Dazy kopā: izgāja 10/49 (20%), robots gaidīja ~11.2, vienības -8.78
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 31/78 | -11.50 | 10/26 | -4.60 | 7/13 | -0.78 | 2/13 | -4.94 |
+| Decembris 2026 (1.–31.12.) | 31/81 | -14.50 | 10/27 | -5.60 | 7/13 | -0.78 | 2/13 | -4.94 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 07.12. | 0/3 | 1.3 | -3.00 |
 | 06.12. | 4/6 | 2.6 | +2.58 |
 | 05.12. | 4/6 | 2.6 | +2.59 |
 | 04.12. | 3/9 | 3.9 | -2.58 |
@@ -133,10 +134,9 @@ Crazy Dazy kopā: izgāja 10/49 (20%), robots gaidīja ~11.2, vienības -8.78
 | 25.11. | 5/9 | 3.9 | +1.71 |
 | 24.11. | 14/30 | 13.0 | +0.01 |
 | 23.11. | 10/21 | 9.1 | +0.44 |
-| 22.11. | 6/18 | 7.8 | -5.18 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 357 | 40% | 43% |
+| 40-44 | 360 | 40% | 43% |
