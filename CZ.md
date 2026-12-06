@@ -1,64 +1,73 @@
 # 🏒 Extraliga prognozes
 
-_Atjaunināts 06.12.2026 09:38 (Rīgas laiks)_
+_Atjaunināts 06.12.2026 12:34 (Rīgas laiks)_
 
-## Spēles 04.12. — 6 spēles, koef. ≥ 2.1 — izgāja 8/18
+## Spēles 06.12. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### PLZ @ VIT · 18:30
-Robots: **VIT 32% · X 23% · PLZ 45%**, vārti 2.1–2.5 · gala rezultāts: **PLZ 2 - 2 VIT (pamatlaikā; bullīšos 3 - 2)**
+### KLA @ PCE · 16:00
+Robots: **PCE 58% · X 19% · KLA 23%**, vārti 3.6–2.4
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VIT uzvar (ieskaitot papildlaiku)** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
-| 2 | **VIT zem 1.5** | 37/100 | 2.53 | 2.72 | ❌ neizgāja |
-| 3 | **virs 5.5** | 33/100 | 2.84 | 3.06 | ❌ neizgāja |
+| 1 ★ | **zem 5.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
+| 2 | **KLA virs 2.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 3 | **PCE -1.5** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
 
-### LIT @ KVA · 19:00
-Robots: **KVA 49% · X 24% · LIT 28%**, vārti 2.4–1.8 · gala rezultāts: **LIT 1 - 4 KVA**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **KVA virs 2.5** | 42/100 | 2.22 | 2.38 | ✅ izgāja |
-| 2 | **virs 4.5** | 40/100 | 2.32 | 2.49 | ✅ izgāja |
-| 3 | **LIT uzvar (ieskaitot papildlaiku)** | 40/100 | 2.35 | 2.53 | ❌ neizgāja |
-
-### MBL @ MHK · 19:00
-Robots: **MHK 55% · X 21% · MBL 24%**, vārti 2.9–2.0 · gala rezultāts: **MBL 1 - 0 MHK**
+### LIB @ SPA · 17:00
+Robots: **SPA 41% · X 22% · LIB 37%**, vārti 2.7–2.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MBL zem 1.5** | 41/100 | 2.28 | 2.46 | ✅ izgāja |
-| 2 | **MHK -1.5** | 37/100 | 2.49 | 2.67 | ❌ neizgāja |
-| 3 | **virs 5.5** | 37/100 | 2.54 | 2.73 | ❌ neizgāja |
+| 1 ★ | **virs 5.5** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
+| 2 | **SPA uzvar** | 41/100 | 2.28 | 2.46 | ⏳ gaida |
+| 3 | **LIB zem 1.5** | 28/100 | 3.37 | 3.63 | ⏳ gaida |
 
-### CEB @ KLA · 19:00
-Robots: **KLA 45% · X 21% · CEB 34%**, vārti 2.9–2.6 · gala rezultāts: **CEB 2 - 1 KLA**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **KLA zem 2.5** | 44/100 | 2.12 | 2.28 | ✅ izgāja |
-| 2 | **zem 4.5** | 36/100 | 2.60 | 2.79 | ✅ izgāja |
-| 3 | **CEB uzvar** | 34/100 | 2.74 | 2.95 | ✅ izgāja |
-
-### KOM @ LIB · 19:00
-Robots: **LIB 51% · X 21% · KOM 28%**, vārti 3.0–2.3 · gala rezultāts: **KOM 2 - 2 LIB**
+### TRI @ CEB · 17:00
+Robots: **CEB 35% · X 20% · TRI 45%**, vārti 2.8–3.2
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 5.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-| 2 | **LIB zem 2.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
-| 3 | **KOM uzvar (ieskaitot papildlaiku)** | 39/100 | 2.41 | 2.59 | ❌ neizgāja |
+| 1 ★ | **TRI zem 2.5** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
+| 2 | **virs 6.5** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 3 | **CEB uzvar** | 35/100 | 2.68 | 2.88 | ⏳ gaida |
 
-### OLO @ PCE · 19:30
-Robots: **PCE 70% · X 16% · OLO 14%**, vārti 3.9–1.9 · gala rezultāts: **OLO 1 - 2 PCE**
+### MHK @ KVA · 17:00
+Robots: **KVA 39% · X 25% · MHK 36%**, vārti 2.1–2.1
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **OLO zem 1.5** | 43/100 | 2.18 | 2.35 | ✅ izgāja |
-| 2 | **PCE -2.5** | 39/100 | 2.40 | 2.58 | ❌ neizgāja |
-| 3 | **virs 6.5** | 35/100 | 2.66 | 2.86 | ❌ neizgāja |
+| 1 ★ | **virs 4.5** | 41/100 | 2.29 | 2.47 | ⏳ gaida |
+| 2 | **KVA uzvar** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
+| 3 | **MHK zem 1.5** | 39/100 | 2.41 | 2.59 | ⏳ gaida |
+
+### OLO @ MBL · 17:00
+Robots: **MBL 43% · X 23% · OLO 34%**, vārti 2.5–2.2
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **MBL uzvar** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 2 | **OLO virs 2.5** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
+| 3 | **virs 5.5** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
+
+### VIT @ KOM · 18:00
+Robots: **KOM 51% · X 22% · VIT 27%**, vārti 2.9–2.1
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 5.5** | 38/100 | 2.43 | 2.62 | ⏳ gaida |
+| 2 | **VIT uzvar (ieskaitot papildlaiku)** | 38/100 | 2.46 | 2.65 | ⏳ gaida |
+| 3 | **VIT zem 1.5** | 37/100 | 2.52 | 2.71 | ⏳ gaida |
+
+### LIT @ PLZ · 18:30
+Robots: **PLZ 50% · X 23% · LIT 27%**, vārti 2.6–1.9
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 4.5** | 44/100 | 2.11 | 2.26 | ⏳ gaida |
+| 2 | **LIT zem 1.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 3 | **LIT uzvar (ieskaitot papildlaiku)** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -66,9 +75,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| LIT@KVA | **LIT virs 1.5** | 54/100 | 1.72 | ❌ neizgāja |
-| PLZ@VIT | **PLZ zem 2.5** | 54/100 | 1.72 | ✅ izgāja |
-| MBL@MHK | **virs 4.5** | 53/100 | 1.75 | ❌ neizgāja |
+| OLO@MBL | **MBL uzvar (ieskaitot papildlaiku)** | 54/100 | 1.71 | ⏳ gaida |
+| LIT@PLZ | **PLZ zem 2.5** | 54/100 | 1.72 | ⏳ gaida |
+| TRI@CEB | **CEB virs 2.5** | 54/100 | 1.72 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -76,9 +85,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| KOM@LIB | **LIB uzvar & virs 5.5** | 23/100 | 4.02 | 4.32 | ❌ neizgāja |
-| CEB@KLA | **CEB uzvar & virs 4.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
-| PLZ@VIT | **neizšķirts** | 23/100 | 4.04 | 4.34 | ✅ izgāja |
+| OLO@MBL | **neizšķirts** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| KLA@PCE | **KLA uzvar** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| VIT@KOM | **virs 6.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 
 ## Statistika
 
