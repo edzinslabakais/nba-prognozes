@@ -130,7 +130,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_schwenninger-wild-wings_nuernberg-ice-tigers",
@@ -145,7 +146,8 @@
    "fair_odds": 2.74,
    "est_odds": 2.55,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_schwenninger-wild-wings_nuernberg-ice-tigers",
@@ -160,7 +162,8 @@
    "fair_odds": 2.88,
    "est_odds": 2.68,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_augsburger-panther_erc-ingolstadt",
@@ -175,7 +178,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.41,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "ING 0 - 1 AEV"
   },
   {
    "game_id": "20261206_augsburger-panther_erc-ingolstadt",
@@ -190,7 +194,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 0 - 1 AEV"
   },
   {
    "game_id": "20261206_augsburger-panther_erc-ingolstadt",
@@ -205,7 +210,8 @@
    "fair_odds": 3.16,
    "est_odds": 2.94,
    "confidence": 32,
-   "result": null
+   "result": "neizgāja",
+   "score": "ING 0 - 1 AEV"
   },
   {
    "game_id": "20261206_eisbaeren-berlin_koelner-haie",
@@ -445,7 +451,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 0 - 1 AEV"
   },
   {
    "game_id": "20261206_schwenninger-wild-wings_nuernberg-ice-tigers",
@@ -458,7 +465,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_grizzlys-wolfsburg_loewen-frankfurt",
@@ -489,7 +497,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_eisbaeren-berlin_koelner-haie",
@@ -521,7 +530,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 0 - 1 AEV"
   }
  ],
  "safe_all": [
@@ -539,9 +549,10 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Nürnberg",
-   "home_short": "Schwenningen"
+   "home_short": "Schwenningen",
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_eisbaeren-berlin_koelner-haie",
@@ -575,9 +586,10 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Ingolstadt",
-   "home_short": "Augsburg"
+   "home_short": "Augsburg",
+   "score": "ING 0 - 1 AEV"
   },
   {
    "game_id": "20261206_iserlohn-roosters_straubing-tigers",

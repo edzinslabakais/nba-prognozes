@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "NIT 2 - 2 SWW",
    "picks": [
     {
      "category": "komandas vārti",
@@ -28,7 +28,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "NIT 2 - 2 SWW",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.74,
      "est_odds": 2.55,
      "confidence": 36,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NIT 2 - 2 SWW",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.88,
      "est_odds": 2.68,
      "confidence": 35,
-     "result": null,
+     "result": "izgāja",
+     "score": "NIT 2 - 2 SWW",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "ING 0 - 1 AEV",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -80,7 +83,8 @@
      "fair_odds": 2.6,
      "est_odds": 2.41,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "ING 0 - 1 AEV",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "ING 0 - 1 AEV",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 3.16,
      "est_odds": 2.94,
      "confidence": 32,
-     "result": null,
+     "result": "neizgāja",
+     "score": "ING 0 - 1 AEV",
      "top": false
     }
    ]
@@ -133,6 +139,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -144,6 +151,7 @@
      "est_odds": 2.19,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -155,6 +163,7 @@
      "est_odds": 3.05,
      "confidence": 30,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -185,6 +194,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -196,6 +206,7 @@
      "est_odds": 2.62,
      "confidence": 35,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -207,6 +218,7 @@
      "est_odds": 3.46,
      "confidence": 27,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -237,6 +249,7 @@
      "est_odds": 2.21,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -248,6 +261,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -259,6 +273,7 @@
      "est_odds": 2.25,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -289,6 +304,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -300,6 +316,7 @@
      "est_odds": 2.32,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -311,6 +328,7 @@
      "est_odds": 2.58,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -341,6 +359,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -352,6 +371,7 @@
      "est_odds": 2.2,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -363,6 +383,7 @@
      "est_odds": 2.5,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -370,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.23,
+  "profit_units": 1.25
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -387,8 +408,8 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.01,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "ING 0 - 1 AEV",
    "away_short": "Ingolstadt",
    "home_short": "Augsburg"
   },
@@ -401,8 +422,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "NIT 2 - 2 SWW",
    "away_short": "Nürnberg",
    "home_short": "Schwenningen"
   },
@@ -423,19 +444,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.46,
+  "profit_units": 2.01
  },
  "top_summary": {
   "picks": 7,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.83,
+  "profit_units": 0.11
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -450,8 +471,8 @@
    "p_model": 0.5456,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "NIT 2 - 2 SWW",
    "away_short": "Nürnberg",
    "home_short": "Schwenningen"
   },
@@ -482,19 +503,19 @@
    "p_model": 0.5346,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "ING 0 - 1 AEV",
    "away_short": "Ingolstadt",
    "home_short": "Augsburg"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.08,
+  "profit_units": -0.26
  },
  "safe_all": [
   {
@@ -510,10 +531,10 @@
    "p_market": null,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Nürnberg",
    "home_short": "Schwenningen",
-   "score": null
+   "score": "NIT 2 - 2 SWW"
   },
   {
    "game_id": "20261206_eisbaeren-berlin_koelner-haie",
@@ -546,10 +567,10 @@
    "p_market": null,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Ingolstadt",
    "home_short": "Augsburg",
-   "score": null
+   "score": "ING 0 - 1 AEV"
   },
   {
    "game_id": "20261206_iserlohn-roosters_straubing-tigers",
@@ -626,10 +647,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.08,
+  "profit_units": -0.26
  }
 }
