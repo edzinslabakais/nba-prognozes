@@ -21,7 +21,7 @@
     "PIT: vārtsargs Sergei Murashov (apstiprināts) +0.10",
     "SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.07"
    ],
-   "score": null,
+   "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -31,7 +31,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.6,
      "est_odds": 2.42,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.83,
      "est_odds": 2.63,
      "confidence": 35,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.28,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.29,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.47,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.17,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.45,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.45,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -197,6 +206,7 @@
      "est_odds": 2.44,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -208,6 +218,7 @@
      "est_odds": 2.45,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -219,6 +230,7 @@
      "est_odds": 3.32,
      "confidence": 28,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -252,6 +264,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -263,6 +276,7 @@
      "est_odds": 2.37,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -274,6 +288,7 @@
      "est_odds": 2.59,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -307,6 +322,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -318,6 +334,7 @@
      "est_odds": 2.28,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -329,6 +346,7 @@
      "est_odds": 2.89,
      "confidence": 32,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -336,11 +354,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.17,
+  "profit_units": -0.58
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -353,8 +371,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892875",
@@ -383,19 +401,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -424,8 +442,8 @@
    "p_model": 0.5592,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892876",
@@ -444,11 +462,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": 0.71
  },
  "safe_all": [
   {
@@ -464,10 +482,10 @@
    "p_market": 0.5397,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 2 - 2 PIT (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892874",
@@ -562,10 +580,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": 0.71
  }
 }
