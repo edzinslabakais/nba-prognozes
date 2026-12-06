@@ -21,7 +21,7 @@
     "DET: Cade Cunningham (Out) -1.1",
     "DET: Duncan Robinson (spēlēja 3/10 pēdējās) +0.9"
    ],
-   "score": null,
+   "score": "BOS 117 - 103 DET",
    "picks": [
     {
      "category": "kopā",
@@ -31,7 +31,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 117 - 103 DET",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 117 - 103 DET",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 117 - 103 DET",
      "top": false
     }
    ]
@@ -90,6 +93,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -101,6 +105,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -112,6 +117,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -119,11 +125,11 @@
  ],
  "summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.3,
+  "profit_units": 3.43
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -148,25 +154,25 @@
    "confidence": 22,
    "fair_odds": 4.51,
    "est_odds": 4.19,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BOS 117 - 103 DET"
   }
  ],
  "crazy_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.22,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 2,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": 1.14
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -195,17 +201,17 @@
    "p_model": 0.4368,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BOS 117 - 103 DET"
   }
  ],
  "safe_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -239,18 +245,18 @@
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BOS 117 - 103 DET"
   }
  ],
  "safe_all_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  }
 }

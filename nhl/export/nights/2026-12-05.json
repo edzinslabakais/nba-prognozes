@@ -137,7 +137,7 @@
     "OTT: vārtsargs Linus Ullmark (apstiprināts) +0.08",
     "TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.06"
    ],
-   "score": null,
+   "score": "TB 0 - 4 OTT",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -147,8 +147,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TB 0 - 4 OTT",
      "top": false
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TB 0 - 4 OTT",
      "top": true
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 2.79,
      "est_odds": 2.59,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TB 0 - 4 OTT",
      "top": false
     }
    ]
@@ -195,7 +195,7 @@
     "NYR: vārtsargs Joonas Korpisalo (gaidāms) -0.01",
     "COL: vārtsargs Mackenzie Blackwood (gaidāms) +0.05"
    ],
-   "score": null,
+   "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -205,8 +205,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)",
      "top": true
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 2.51,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "fair_odds": 2.65,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)",
      "top": false
     }
    ]
@@ -253,7 +253,7 @@
     "CAR: vārtsargs Brandon Bussi (apstiprināts) -0.06",
     "TOR: vārtsargs Anthony Stolarz (apstiprināts) +0.05"
    ],
-   "score": null,
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)",
    "picks": [
     {
      "category": "kopā",
@@ -263,8 +263,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)",
      "top": true
     },
     {
@@ -275,8 +275,8 @@
      "fair_odds": 3.04,
      "est_odds": 2.83,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     },
     {
@@ -287,8 +287,8 @@
      "fair_odds": 3.29,
      "est_odds": 3.06,
      "confidence": 30,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     }
    ]
@@ -311,7 +311,7 @@
     "VGK: vārtsargs Carter Hart (gaidāms) -0.07",
     "WPG: vārtsargs Stuart Skinner (gaidāms) -0.03"
    ],
-   "score": null,
+   "score": "WPG 2 - 3 VGK",
    "picks": [
     {
      "category": "komandas vārti",
@@ -321,8 +321,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 2 - 3 VGK",
      "top": true
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 2 - 3 VGK",
      "top": false
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 2 - 3 VGK",
      "top": false
     }
    ]
@@ -369,7 +369,7 @@
     "MIN: vārtsargs Filip Gustavsson (gaidāms) -0.22",
     "PHI: vārtsargs Joseph Woll (apstiprināts) +0.00"
    ],
-   "score": null,
+   "score": "PHI 1 - 2 MIN",
    "picks": [
     {
      "category": "kopā",
@@ -379,8 +379,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHI 1 - 2 MIN",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHI 1 - 2 MIN",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.69,
      "est_odds": 2.5,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHI 1 - 2 MIN",
      "top": false
     }
    ]
@@ -528,11 +528,11 @@
  ],
  "summary": {
   "picks": 27,
-  "settled": 6,
-  "hits": 3,
+  "settled": 21,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 2.5,
-  "profit_units": 0.46
+  "expected_hits": 8.47,
+  "profit_units": -9.85
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -545,8 +545,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892869",
@@ -575,19 +575,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.22,
-  "profit_units": 3.16
+  "expected_hits": 0.45,
+  "profit_units": 2.16
  },
  "top_summary": {
   "picks": 9,
-  "settled": 2,
-  "hits": 2,
+  "settled": 7,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0.86,
-  "profit_units": 2.32
+  "expected_hits": 3.0,
+  "profit_units": -0.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -616,8 +616,8 @@
    "p_model": 0.4826,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892866",
@@ -630,17 +630,17 @@
    "p_model": 0.4758,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": -1
+  "expected_hits": 1.59,
+  "profit_units": -1.24
  },
  "safe_all": [
   {
@@ -692,10 +692,10 @@
    "p_market": 0.5412,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892866",
@@ -710,10 +710,10 @@
    "p_market": 0.5342,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892863",
@@ -746,10 +746,10 @@
    "p_market": 0.5266,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WPG 2 - 3 VGK"
   },
   {
    "game_id": "401892868",
@@ -764,10 +764,10 @@
    "p_market": 0.518,
    "fair_odds": 1.97,
    "est_odds": 1.83,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 1 - 2 MIN"
   },
   {
    "game_id": "401892865",
@@ -782,10 +782,10 @@
    "p_market": 0.5169,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892869",
@@ -808,10 +808,10 @@
  ],
  "safe_all_summary": {
   "picks": 9,
-  "settled": 2,
-  "hits": 1,
+  "settled": 7,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 3.68,
+  "profit_units": 0.14
  }
 }

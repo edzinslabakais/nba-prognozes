@@ -59,7 +59,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 117 - 103 DET"
   },
   {
    "game_id": "401909452",
@@ -74,7 +75,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 117 - 103 DET"
   },
   {
    "game_id": "401909452",
@@ -89,7 +91,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 117 - 103 DET"
   },
   {
    "game_id": "401909453",
@@ -162,7 +165,8 @@
    "fair_odds": 4.51,
    "est_odds": 4.19,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 117 - 103 DET"
   }
  ],
  "safe": [
@@ -196,7 +200,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 117 - 103 DET"
   }
  ],
  "safe_all": [
@@ -230,7 +235,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 117 - 103 DET"
   }
  ]
 }

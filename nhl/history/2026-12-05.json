@@ -285,7 +285,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892864",
@@ -300,7 +301,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892864",
@@ -315,7 +317,8 @@
    "fair_odds": 2.79,
    "est_odds": 2.59,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892865",
@@ -330,7 +333,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892865",
@@ -345,7 +349,8 @@
    "fair_odds": 2.51,
    "est_odds": 2.33,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892865",
@@ -360,7 +365,8 @@
    "fair_odds": 2.65,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892866",
@@ -375,7 +381,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892866",
@@ -390,7 +397,8 @@
    "fair_odds": 3.04,
    "est_odds": 2.83,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892866",
@@ -405,7 +413,8 @@
    "fair_odds": 3.29,
    "est_odds": 3.06,
    "confidence": 30,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892867",
@@ -420,7 +429,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 3 VGK"
   },
   {
    "game_id": "401892867",
@@ -435,7 +445,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 3 VGK"
   },
   {
    "game_id": "401892867",
@@ -450,7 +461,8 @@
    "fair_odds": 2.42,
    "est_odds": 2.25,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 3 VGK"
   },
   {
    "game_id": "401892868",
@@ -465,7 +477,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 1 - 2 MIN"
   },
   {
    "game_id": "401892868",
@@ -480,7 +493,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 2 MIN"
   },
   {
    "game_id": "401892868",
@@ -495,7 +509,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 2 MIN"
   },
   {
    "game_id": "401892869",
@@ -600,7 +615,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892869",
@@ -662,7 +678,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892866",
@@ -678,7 +695,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "safe_all": [
@@ -729,7 +747,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 0 - 4 OTT"
   },
   {
    "game_id": "401892866",
@@ -745,7 +764,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 3 - 3 CAR (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892863",
@@ -778,7 +798,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 3 VGK"
   },
   {
    "game_id": "401892868",
@@ -794,7 +815,8 @@
    "est_odds": 1.83,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 1 - 2 MIN"
   },
   {
    "game_id": "401892865",
@@ -810,7 +832,8 @@
    "est_odds": 1.81,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 3 - 3 NYR (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892869",
