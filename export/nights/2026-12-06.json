@@ -251,7 +251,7 @@
     "MIN: LaMelo Ball (Out) -0.8",
     "MIN: Jaden McDaniels (Day-To-Day) -0.8"
    ],
-   "score": null,
+   "score": "LAC 104 - 105 MIN",
    "picks": [
     {
      "category": "kopā",
@@ -261,8 +261,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 104 - 105 MIN",
      "top": true
     },
     {
@@ -273,8 +273,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 104 - 105 MIN",
      "top": false
     },
     {
@@ -285,8 +285,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAC 104 - 105 MIN",
      "top": false
     }
    ]
@@ -309,7 +309,7 @@
     "OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.6",
     "LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1"
    ],
-   "score": null,
+   "score": "LAL 117 - 113 OKC",
    "picks": [
     {
      "category": "kopā",
@@ -319,8 +319,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAL 117 - 113 OKC",
      "top": true
     },
     {
@@ -331,8 +331,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LAL 117 - 113 OKC",
      "top": false
     },
     {
@@ -343,8 +343,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LAL 117 - 113 OKC",
      "top": false
     }
    ]
@@ -409,11 +409,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 12,
-  "hits": 5,
+  "settled": 18,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 5.21,
-  "profit_units": -1.26
+  "expected_hits": 7.81,
+  "profit_units": -5.11
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -426,8 +426,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937097",
@@ -450,25 +450,25 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 105 MIN"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": 3.03
+  "expected_hits": 0.69,
+  "profit_units": 1.03
  },
  "top_summary": {
   "picks": 7,
-  "settled": 4,
+  "settled": 6,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.74,
-  "profit_units": -1.86
+  "expected_hits": 2.61,
+  "profit_units": -3.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -483,8 +483,8 @@
    "p_model": 0.5847,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937098",
@@ -517,11 +517,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 2,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": 1.48
+  "expected_hits": 1.61,
+  "profit_units": 2.22
  },
  "safe_all": [
   {
@@ -537,10 +537,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937098",
@@ -591,10 +591,10 @@
    "p_market": 0.5322,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAC 104 - 105 MIN"
   },
   {
    "game_id": "401937096",
@@ -653,10 +653,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 4,
-  "hits": 3,
+  "settled": 6,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 2.13,
-  "profit_units": 1.23
+  "expected_hits": 3.2,
+  "profit_units": 2.72
  }
 }

@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 07.12.2026 03:47 (Rīgas laiks)_
+_Atjaunināts 07.12.2026 04:46 (Rīgas laiks)_
 
-## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1 — izgāja 5/12
+## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1 — izgāja 6/18
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -51,24 +51,24 @@ Robots: **NY -10.5**, kopā 216.5 · bukmeikeri: NY -10.5, kopā 216.5 · gala r
 Savainojumi/sastāvs: NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6
 
 ### LAC @ MIN · 02:00
-Robots: **MIN -7.5**, kopā 217.5 · bukmeikeri: MIN -7.5, kopā 217.5
+Robots: **MIN -7.5**, kopā 217.5 · bukmeikeri: MIN -7.5, kopā 217.5 · gala rezultāts: **LAC 104 - 105 MIN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **MIN -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAC virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **MIN -9.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **LAC virs 106.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: MIN: LaMelo Ball (Out) -0.8; MIN: Jaden McDaniels (Day-To-Day) -0.8
 
 ### LAL @ OKC · 02:00
-Robots: **OKC -1.5**, kopā 224.5 · bukmeikeri: OKC -1.5, kopā 224.5
+Robots: **OKC -1.5**, kopā 224.5 · bukmeikeri: OKC -1.5, kopā 224.5 · gala rezultāts: **LAL 117 - 113 OKC**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **LAL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **OKC zem 110.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **LAL -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 3 | **OKC zem 110.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.6; LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1
 
@@ -89,7 +89,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| LAL@OKC | **OKC zem 113.5** | 54/100 | 1.74 | ⏳ gaida |
+| LAL@OKC | **OKC zem 113.5** | 54/100 | 1.74 | ✅ izgāja |
 | ORL@CLE | **ORL virs 108.5** | 54/100 | 1.74 | ✅ izgāja |
 | MIL@UTAH | **UTAH virs 115.5** | 53/100 | 1.74 | ✅ izgāja |
 
@@ -99,28 +99,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| LAL@OKC | **LAL uzvar & zem 224.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| LAL@OKC | **LAL uzvar & zem 224.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
 | MIL@UTAH | **UTAH -12.5** | 23/100 | 4.03 | 4.33 | ✅ izgāja |
-| LAC@MIN | **MIN virs 120.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| LAC@MIN | **MIN virs 120.5** | 23/100 | 4.04 | 4.34 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 52/123, vienības -11.76
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 52/125, vienības -13.76
 
-2.1+ kopā: izgāja 149/369 (40%), robots gaidīja ~160.1, vienības -49.56
-1.7+ kopā: izgāja 29/53 (55%), robots gaidīja ~28.3, vienības -2.44
-Crazy Dazy kopā: izgāja 11/50 (22%), robots gaidīja ~11.4, vienības -5.75
+2.1+ kopā: izgāja 150/375 (40%), robots gaidīja ~162.7, vienības -53.41
+1.7+ kopā: izgāja 30/54 (56%), robots gaidīja ~28.8, vienības -1.70
+Crazy Dazy kopā: izgāja 11/52 (21%), robots gaidīja ~11.9, vienības -7.75
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 36/90 | -12.76 | 11/30 | -6.46 | 9/15 | +0.70 | 3/14 | -1.91 |
+| Decembris 2026 (1.–31.12.) | 37/96 | -16.61 | 11/32 | -8.46 | 10/16 | +1.44 | 3/16 | -3.91 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 07.12. | 5/12 | 5.2 | -1.26 |
+| 07.12. | 6/18 | 7.8 | -5.11 |
 | 06.12. | 4/6 | 2.6 | +2.58 |
 | 05.12. | 4/6 | 2.6 | +2.59 |
 | 04.12. | 3/9 | 3.9 | -2.58 |
@@ -139,4 +139,4 @@ Crazy Dazy kopā: izgāja 11/50 (22%), robots gaidīja ~11.4, vienības -5.75
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 369 | 40% | 43% |
+| 40-44 | 375 | 40% | 43% |

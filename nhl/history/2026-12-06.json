@@ -273,7 +273,8 @@
    "fair_odds": 2.62,
    "est_odds": 2.44,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 4 - 2 CHI"
   },
   {
    "game_id": "401892874",
@@ -288,7 +289,8 @@
    "fair_odds": 2.63,
    "est_odds": 2.45,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 2 CHI"
   },
   {
    "game_id": "401892874",
@@ -303,7 +305,8 @@
    "fair_odds": 3.57,
    "est_odds": 3.32,
    "confidence": 28,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 2 CHI"
   },
   {
    "game_id": "401892875",
@@ -454,7 +457,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 4 - 2 CHI"
   },
   {
    "game_id": "401892871",
@@ -522,7 +526,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 4 - 2 CHI"
   },
   {
    "game_id": "401892876",

@@ -340,7 +340,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 105 MIN"
   },
   {
    "game_id": "401937100",
@@ -355,7 +356,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 105 MIN"
   },
   {
    "game_id": "401937100",
@@ -370,7 +372,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 105 MIN"
   },
   {
    "game_id": "401937101",
@@ -385,7 +388,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937101",
@@ -400,7 +404,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937101",
@@ -415,7 +420,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937102",
@@ -475,7 +481,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937097",
@@ -502,7 +509,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 104 - 105 MIN"
   }
  ],
  "safe": [
@@ -520,7 +528,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937098",
@@ -572,7 +581,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 117 - 113 OKC"
   },
   {
    "game_id": "401937098",
@@ -622,7 +632,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 104 - 105 MIN"
   },
   {
    "game_id": "401937096",
