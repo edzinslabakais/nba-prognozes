@@ -1,87 +1,54 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 07.12.2026 10:00 (Rīgas laiks)_
+_Atjaunināts 07.12.2026 21:34 (Rīgas laiks)_
 
-## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1 — izgāja 7/21
+## Nakts uz 08.12. — 4 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### PHX @ HOU · 22:30
-Robots: **HOU -9.5**, kopā 218.5 · bukmeikeri: HOU -9.5, kopā 218.5 · gala rezultāts: **PHX 110 - 121 HOU**
+### MIA @ IND · 02:00
+Robots: **IND -2.5**, kopā 235.5 · bukmeikeri: IND -2.5, kopā 235.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **HOU -11.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **zem 214.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **HOU zem 111.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 1 ★ | **virs 237.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **IND -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **IND zem 116.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4; PHX: Jalen Green (vairs nav komandā) -0.7
+Savainojumi/sastāvs: IND: Quenton Jackson (Out) -0.8; IND: T.J. McConnell (spēlēja 6/10 pēdējās) +0.4; IND: Tyrese Haliburton (spēlēja 1/10 pēdējās) +2.0; MIA: Giannis Antetokounmpo (Day-To-Day) -1.2
 
-### MIL @ UTAH · 00:00
-Robots: **UTAH -2.5**, kopā 231.5 · bukmeikeri: UTAH -2.5, kopā 231.5 · gala rezultāts: **MIL 109 - 136 UTAH**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 233.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **UTAH -4.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **UTAH zem 114.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
-
-Savainojumi/sastāvs: UTAH: Jusuf Nurkic (spēlēja 4/10 pēdējās) +0.5
-
-### ORL @ CLE · 01:00
-Robots: **CLE -1.5**, kopā 221.5 · bukmeikeri: CLE -1.5, kopā 221.5 · gala rezultāts: **ORL 118 - 105 CLE**
+### CHA @ TOR · 02:30
+Robots: **TOR -6.5**, kopā 207.5 · bukmeikeri: TOR -6.5, kopā 207.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **ORL -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **ORL virs 111.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
+| 1 ★ | **virs 209.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **TOR -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **TOR zem 104.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: CLE: Jarrett Allen (Day-To-Day) -0.6; CLE: Meleek Thomas (Day-To-Day) -0.4
+Savainojumi/sastāvs: TOR: RJ Barrett (Out) +0.5; TOR: Scottie Barnes (spēlēja 7/10 pēdējās) +0.9; CHA: Coby White (Day-To-Day) -0.6; CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5
 
-### WSH @ NY · 01:00
-Robots: **NY -10.5**, kopā 216.5 · bukmeikeri: NY -10.5, kopā 216.5 · gala rezultāts: **WSH 115 - 112 NY**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **NY -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **zem 212.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **WSH virs 104.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
-
-Savainojumi/sastāvs: NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6
-
-### LAC @ MIN · 02:00
-Robots: **MIN -7.5**, kopā 217.5 · bukmeikeri: MIN -7.5, kopā 217.5 · gala rezultāts: **LAC 104 - 105 MIN**
+### BKN @ CHI · 03:00
+Robots: **CHI -3.5**, kopā 229.5 · bukmeikeri: CHI -3.5, kopā 229.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **MIN -9.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **LAC virs 106.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 1 ★ | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **CHI -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **BKN virs 114.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIN: LaMelo Ball (Out) -0.8; MIN: Jaden McDaniels (Day-To-Day) -0.8
+Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.7; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5; BKN: Moritz Wagner (Out) -0.6; BKN: Nolan Traore (Out) -0.5
 
-### LAL @ OKC · 02:00
-Robots: **OKC -1.5**, kopā 224.5 · bukmeikeri: OKC -1.5, kopā 224.5 · gala rezultāts: **LAL 117 - 113 OKC**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **LAL -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **OKC zem 110.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
-
-Savainojumi/sastāvs: OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.6; LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1
-
-### SAC @ DEN · 04:00
-Robots: **DEN -14.5**, kopā 230.5 · bukmeikeri: DEN -14.5, kopā 230.5 · gala rezultāts: **SAC 102 - 115 DEN**
+### GS @ NO · 03:00
+Robots: **GS -3.5**, kopā 232.5 · bukmeikeri: GS -3.5, kopā 232.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DEN -16.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 2 | **zem 226.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 3 | **SAC virs 109.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 1 ★ | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **GS -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **GS zem 115.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.9
+Savainojumi/sastāvs: NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6; NO: Jalen Green (jauns komandā / atgriežas) +0.8; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.6; GS: Stephen Curry (Out) +1.7
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -89,9 +56,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| LAL@OKC | **OKC zem 113.5** | 54/100 | 1.74 | ✅ izgāja |
-| ORL@CLE | **ORL virs 108.5** | 54/100 | 1.74 | ✅ izgāja |
-| MIL@UTAH | **UTAH virs 115.5** | 53/100 | 1.74 | ✅ izgāja |
+| MIA@IND | **IND virs 117.5** | 53/100 | 1.74 | ⏳ gaida |
+| BKN@CHI | **BKN zem 113.5** | 53/100 | 1.74 | ⏳ gaida |
+| GS@NO | **GS virs 116.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -99,9 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| LAL@OKC | **LAL uzvar & zem 224.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
-| MIL@UTAH | **UTAH -12.5** | 23/100 | 4.03 | 4.33 | ✅ izgāja |
-| LAC@MIN | **MIN virs 120.5** | 23/100 | 4.04 | 4.34 | ❌ neizgāja |
+| GS@NO | **NO -6.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| MIA@IND | **MIA virs 124.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| BKN@CHI | **CHI virs 124.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 
 ## Statistika
 
