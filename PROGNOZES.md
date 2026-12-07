@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 07.12.2026 04:46 (Rīgas laiks)_
+_Atjaunināts 07.12.2026 06:58 (Rīgas laiks)_
 
-## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1 — izgāja 6/18
+## Nakts uz 07.12. — 7 spēles, koef. ≥ 2.1 — izgāja 7/21
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -73,13 +73,13 @@ Robots: **OKC -1.5**, kopā 224.5 · bukmeikeri: OKC -1.5, kopā 224.5 · gala r
 Savainojumi/sastāvs: OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.6; LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1
 
 ### SAC @ DEN · 04:00
-Robots: **DEN -14.5**, kopā 230.5 · bukmeikeri: DEN -14.5, kopā 230.5
+Robots: **DEN -14.5**, kopā 230.5 · bukmeikeri: DEN -14.5, kopā 230.5 · gala rezultāts: **SAC 102 - 115 DEN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DEN -16.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SAC virs 109.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **DEN -16.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
+| 2 | **zem 226.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **SAC virs 109.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.9
 
@@ -105,9 +105,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 52/125, vienības -13.76
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 52/126, vienības -14.76
 
-2.1+ kopā: izgāja 150/375 (40%), robots gaidīja ~162.7, vienības -53.41
+2.1+ kopā: izgāja 151/378 (40%), robots gaidīja ~164.0, vienības -54.27
 1.7+ kopā: izgāja 30/54 (56%), robots gaidīja ~28.8, vienības -1.70
 Crazy Dazy kopā: izgāja 11/52 (21%), robots gaidīja ~11.9, vienības -7.75
 
@@ -115,12 +115,12 @@ Crazy Dazy kopā: izgāja 11/52 (21%), robots gaidīja ~11.9, vienības -7.75
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 37/96 | -16.61 | 11/32 | -8.46 | 10/16 | +1.44 | 3/16 | -3.91 |
+| Decembris 2026 (1.–31.12.) | 38/99 | -17.47 | 11/33 | -9.46 | 10/16 | +1.44 | 3/16 | -3.91 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 07.12. | 6/18 | 7.8 | -5.11 |
+| 07.12. | 7/21 | 9.1 | -5.97 |
 | 06.12. | 4/6 | 2.6 | +2.58 |
 | 05.12. | 4/6 | 2.6 | +2.59 |
 | 04.12. | 3/9 | 3.9 | -2.58 |
@@ -139,4 +139,4 @@ Crazy Dazy kopā: izgāja 11/52 (21%), robots gaidīja ~11.9, vienības -7.75
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 375 | 40% | 43% |
+| 40-44 | 378 | 40% | 43% |

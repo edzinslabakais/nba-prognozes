@@ -366,7 +366,7 @@
    "injuries": [
     "SAC: Zach LaVine (Out) -0.9"
    ],
-   "score": null,
+   "score": "SAC 102 - 115 DEN",
    "picks": [
     {
      "category": "starpība",
@@ -376,8 +376,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SAC 102 - 115 DEN",
      "top": true
     },
     {
@@ -388,8 +388,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SAC 102 - 115 DEN",
      "top": false
     },
     {
@@ -400,8 +400,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SAC 102 - 115 DEN",
      "top": false
     }
    ]
@@ -409,11 +409,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
-  "hits": 6,
+  "settled": 21,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 7.81,
-  "profit_units": -5.11
+  "expected_hits": 9.11,
+  "profit_units": -5.97
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -464,11 +464,11 @@
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 2.61,
-  "profit_units": -3.86
+  "expected_hits": 3.05,
+  "profit_units": -4.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -645,18 +645,18 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SAC 102 - 115 DEN"
   }
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
-  "hits": 5,
+  "settled": 7,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 3.2,
-  "profit_units": 2.72
+  "expected_hits": 3.73,
+  "profit_units": 3.47
  }
 }
