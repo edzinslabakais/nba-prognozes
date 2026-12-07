@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 07.12.2026 21:34 (Rīgas laiks)_
+_Atjaunināts 07.12.2026 22:37 (Rīgas laiks)_
 
 ## Nakts uz 08.12. — 4 spēles, koef. ≥ 2.1
 
@@ -29,24 +29,24 @@ Robots: **TOR -6.5**, kopā 207.5 · bukmeikeri: TOR -6.5, kopā 207.5
 Savainojumi/sastāvs: TOR: RJ Barrett (Out) +0.5; TOR: Scottie Barnes (spēlēja 7/10 pēdējās) +0.9; CHA: Coby White (Day-To-Day) -0.6; CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5
 
 ### BKN @ CHI · 03:00
-Robots: **CHI -3.5**, kopā 229.5 · bukmeikeri: CHI -3.5, kopā 229.5
+Robots: **CHI -2.5**, kopā 228.5 · bukmeikeri: CHI -2.5, kopā 228.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **CHI -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **BKN virs 114.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **CHI -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **BKN virs 114.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.7; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5; BKN: Moritz Wagner (Out) -0.6; BKN: Nolan Traore (Out) -0.5
 
 ### GS @ NO · 03:00
-Robots: **GS -3.5**, kopā 232.5 · bukmeikeri: GS -3.5, kopā 232.5
+Robots: **GS -3.5**, kopā 235.5 · bukmeikeri: GS -3.5, kopā 235.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 237.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **GS -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **GS zem 115.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 3 | **NO virs 117.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6; NO: Jalen Green (jauns komandā / atgriežas) +0.8; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.6; GS: Stephen Curry (Out) +1.7
 
@@ -56,9 +56,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| MIA@IND | **IND virs 117.5** | 53/100 | 1.74 | ⏳ gaida |
 | BKN@CHI | **BKN zem 113.5** | 53/100 | 1.74 | ⏳ gaida |
-| GS@NO | **GS virs 116.5** | 53/100 | 1.74 | ⏳ gaida |
+| MIA@IND | **IND virs 117.5** | 53/100 | 1.74 | ⏳ gaida |
+| GS@NO | **NO zem 116.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -66,9 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
+| BKN@CHI | **CHI virs 123.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 | GS@NO | **NO -6.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 | MIA@IND | **MIA virs 124.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
-| BKN@CHI | **CHI virs 124.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 
 ## Statistika
 

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
  "min_odds": 2.1,
- "generated_at": "2026-12-07T19:34+00:00",
+ "generated_at": "2026-12-07T20:37+00:00",
  "games": [
   {
    "game_id": "401937103",
@@ -127,10 +127,10 @@
    "home_record": "8-13",
    "start_utc": "2026-12-08 01:00:00+00:00",
    "riga_time": "08.12 03:00",
-   "robot_line": "CHI -3.5",
-   "robot_total": 229.5,
-   "market_line": "CHI -3.5",
-   "market_total": 229.5,
+   "robot_line": "CHI -2.5",
+   "robot_total": 228.5,
+   "market_line": "CHI -2.5",
+   "market_total": 228.5,
    "injuries": [
     "CHI: Norman Powell (Out) -0.7",
     "CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5",
@@ -141,8 +141,8 @@
    "picks": [
     {
      "category": "kopā",
-     "bet": "virs 231.5",
-     "p_model": 0.6377,
+     "bet": "zem 224.5",
+     "p_model": 0.2358,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -152,11 +152,11 @@
     },
     {
      "category": "starpība",
-     "bet": "CHI -5.5",
-     "p_model": 0.5164,
-     "p_market": 0.4337,
+     "bet": "CHI -4.5",
+     "p_model": 0.5433,
+     "p_market": 0.4335,
      "fair_odds": 2.31,
-     "est_odds": 2.14,
+     "est_odds": 2.15,
      "confidence": 43,
      "result": null,
      "top": false
@@ -165,9 +165,9 @@
      "category": "komandas punkti",
      "bet": "BKN virs 114.5",
      "p_model": 0.5484,
-     "p_market": 0.4316,
+     "p_market": 0.4312,
      "fair_odds": 2.32,
-     "est_odds": 2.15,
+     "est_odds": 2.16,
      "confidence": 43,
      "result": null,
      "top": false
@@ -185,9 +185,9 @@
    "start_utc": "2026-12-08 01:00:00+00:00",
    "riga_time": "08.12 03:00",
    "robot_line": "GS -3.5",
-   "robot_total": 232.5,
+   "robot_total": 235.5,
    "market_line": "GS -3.5",
-   "market_total": 232.5,
+   "market_total": 235.5,
    "injuries": [
     "NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5",
     "NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6",
@@ -199,8 +199,8 @@
    "picks": [
     {
      "category": "kopā",
-     "bet": "zem 228.5",
-     "p_model": 0.4933,
+     "bet": "virs 237.5",
+     "p_model": 0.3242,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -221,8 +221,8 @@
     },
     {
      "category": "komandas punkti",
-     "bet": "GS zem 115.5",
-     "p_model": 0.4999,
+     "bet": "NO virs 117.5",
+     "p_model": 0.3627,
      "p_market": 0.4316,
      "fair_odds": 2.32,
      "est_odds": 2.15,
@@ -243,6 +243,18 @@
  },
  "crazy_min_odds": 4.0,
  "crazy": [
+  {
+   "game_id": "401937105",
+   "game": "BKN@CHI",
+   "riga_time": "08.12 03:00",
+   "category": "komandas punkti",
+   "bet": "CHI virs 123.5",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
   {
    "game_id": "401937106",
    "game": "GS@NO",
@@ -266,18 +278,6 @@
    "est_odds": 4.03,
    "result": null,
    "score": null
-  },
-  {
-   "game_id": "401937105",
-   "game": "BKN@CHI",
-   "riga_time": "08.12 03:00",
-   "category": "komandas punkti",
-   "bet": "CHI virs 124.5",
-   "confidence": 23,
-   "fair_odds": 4.34,
-   "est_odds": 4.04,
-   "result": null,
-   "score": null
   }
  ],
  "crazy_summary": {
@@ -299,20 +299,6 @@
  "safe_min_odds": 1.7,
  "safe": [
   {
-   "game_id": "401937103",
-   "game": "MIA@IND",
-   "riga_time": "08.12 02:00",
-   "category": "komandas punkti",
-   "bet": "IND virs 117.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.5078,
-   "fair_odds": 1.87,
-   "est_odds": 1.74,
-   "result": null,
-   "score": null
-  },
-  {
    "game_id": "401937105",
    "game": "BKN@CHI",
    "riga_time": "08.12 03:00",
@@ -327,14 +313,28 @@
    "score": null
   },
   {
+   "game_id": "401937103",
+   "game": "MIA@IND",
+   "riga_time": "08.12 02:00",
+   "category": "komandas punkti",
+   "bet": "IND virs 117.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5078,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
    "game_id": "401937106",
    "game": "GS@NO",
    "riga_time": "08.12 03:00",
    "category": "komandas punkti",
-   "bet": "GS virs 116.5",
+   "bet": "NO zem 116.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.4666,
+   "p_model": 0.6053,
    "fair_odds": 1.87,
    "est_odds": 1.74,
    "result": null,
@@ -350,6 +350,24 @@
   "profit_units": 0
  },
  "safe_all": [
+  {
+   "game_id": "401937105",
+   "game": "BKN@CHI",
+   "start_utc": "2026-12-08 01:00:00+00:00",
+   "riga_time": "08.12 03:00",
+   "category": "komandas punkti",
+   "bet": "BKN zem 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4186,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
   {
    "game_id": "401937103",
    "game": "MIA@IND",
@@ -369,33 +387,15 @@
    "score": null
   },
   {
-   "game_id": "401937105",
-   "game": "BKN@CHI",
-   "start_utc": "2026-12-08 01:00:00+00:00",
-   "riga_time": "08.12 03:00",
-   "category": "komandas punkti",
-   "bet": "BKN zem 113.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.4186,
-   "p_market": 0.5336,
-   "fair_odds": 1.87,
-   "est_odds": 1.74,
-   "result": null,
-   "away_short": null,
-   "home_short": null,
-   "score": null
-  },
-  {
    "game_id": "401937106",
    "game": "GS@NO",
    "start_utc": "2026-12-08 01:00:00+00:00",
    "riga_time": "08.12 03:00",
    "category": "komandas punkti",
-   "bet": "GS virs 116.5",
+   "bet": "NO zem 116.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.4666,
+   "p_model": 0.6053,
    "p_market": 0.5336,
    "fair_odds": 1.87,
    "est_odds": 1.74,

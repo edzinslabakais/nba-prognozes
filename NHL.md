@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 07.12.2026 21:34 (Rīgas laiks)_
+_Atjaunināts 07.12.2026 22:37 (Rīgas laiks)_
 
 ## Nakts uz 08.12. — 3 spēles, koef. ≥ 2.1
 
@@ -18,12 +18,12 @@ Robots: **NYR 30% · X 25% · NJ 45%**, vārti 2.8–3.3 · bukmeikeri: NJ 57% a
 Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.01; NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.08
 
 ### CBJ @ TB · 02:00
-Robots: **TB 43% · X 26% · CBJ 31%**, vārti 3.0–2.6 · bukmeikeri: TB 56% ar papildl., kopā 5.5
+Robots: **TB 42% · X 26% · CBJ 32%**, vārti 3.0–2.6 · bukmeikeri: TB 55% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CBJ uzvar (ieskaitot papildlaiku)** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **TB zem 2.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **TB zem 2.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **TB uzvar** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
 | 3 | **zem 4.5** | 36/100 | 2.59 | 2.78 | ⏳ gaida |
 
 Savainojumi/sastāvs: TB: vārtsargs Andrei Vasilevskiy (apstiprināts) +0.05; CBJ: vārtsargs Jet Greaves (apstiprināts) -0.12
@@ -47,7 +47,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | WSH@VAN | **VAN zem 2.5** | 54/100 | 1.79 | ⏳ gaida |
 | NJ@NYR | **NYR virs 2.5** | 52/100 | 1.76 | ⏳ gaida |
-| CBJ@TB | **zem 5.5** | 51/100 | 1.82 | ⏳ gaida |
+| CBJ@TB | **CBJ zem 2.5** | 51/100 | 1.82 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -57,7 +57,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | NJ@NYR | **NYR zem 1.5** | 22/100 | 4.14 | 4.45 | ⏳ gaida |
 | WSH@VAN | **zem 4.5** | 23/100 | 4.12 | 4.43 | ⏳ gaida |
-| CBJ@TB | **CBJ uzvar & virs 4.5** | 21/100 | 4.35 | 4.67 | ⏳ gaida |
+| CBJ@TB | **CBJ uzvar & virs 4.5** | 22/100 | 4.21 | 4.53 | ⏳ gaida |
 
 ## Statistika
 
