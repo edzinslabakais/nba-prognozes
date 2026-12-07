@@ -137,7 +137,7 @@
     "MTL: vārtsargs Jakub Dobes (apstiprināts) -0.31",
     "OTT: vārtsargs Samuel Ersson (apstiprināts) -0.35"
    ],
-   "score": null,
+   "score": "OTT 2 - 1 MTL",
    "picks": [
     {
      "category": "komandas vārti",
@@ -147,8 +147,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "OTT 2 - 1 MTL",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.63,
      "est_odds": 2.45,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OTT 2 - 1 MTL",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.45,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OTT 2 - 1 MTL",
      "top": false
     }
    ]
@@ -253,7 +253,7 @@
     "ANA: vārtsargs Lukas Dostal (gaidāms) -0.11",
     "WPG: vārtsargs Stuart Skinner (apstiprināts) -0.03"
    ],
-   "score": null,
+   "score": "WPG 3 - 4 ANA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -263,8 +263,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 3 - 4 ANA",
      "top": true
     },
     {
@@ -275,8 +275,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 3 - 4 ANA",
      "top": false
     },
     {
@@ -287,8 +287,8 @@
      "fair_odds": 2.79,
      "est_odds": 2.59,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 3 - 4 ANA",
      "top": false
     }
    ]
@@ -311,7 +311,7 @@
     "SEA: vārtsargs Nikke Kokko (gaidāms) +0.06",
     "BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) -0.01"
    ],
-   "score": null,
+   "score": "BUF 3 - 5 SEA",
    "picks": [
     {
      "category": "kopā",
@@ -321,8 +321,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BUF 3 - 5 SEA",
      "top": true
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.45,
      "est_odds": 2.28,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BUF 3 - 5 SEA",
      "top": false
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 3.1,
      "est_odds": 2.89,
      "confidence": 32,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BUF 3 - 5 SEA",
      "top": false
     }
    ]
@@ -354,11 +354,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 9,
-  "hits": 4,
+  "settled": 18,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 3.4,
-  "profit_units": 0.62
+  "expected_hits": 6.94,
+  "profit_units": -1.83
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -383,8 +383,8 @@
    "confidence": 23,
    "fair_odds": 4.44,
    "est_odds": 4.13,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "WPG 3 - 4 ANA"
   },
   {
    "game_id": "401892872",
@@ -401,19 +401,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.45,
-  "profit_units": -2
+  "expected_hits": 0.68,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 6,
-  "settled": 3,
-  "hits": 1,
+  "settled": 6,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.22,
-  "profit_units": -0.56
+  "expected_hits": 2.53,
+  "profit_units": 0.71
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -456,17 +456,17 @@
    "p_model": 0.5687,
    "fair_odds": 1.83,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "BUF 3 - 5 SEA"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 2,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.08,
-  "profit_units": 1.46
+  "expected_hits": 1.62,
+  "profit_units": 2.17
  },
  "safe_all": [
   {
@@ -518,10 +518,10 @@
    "p_market": 0.5392,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BUF 3 - 5 SEA"
   },
   {
    "game_id": "401892875",
@@ -536,10 +536,10 @@
    "p_market": 0.5218,
    "fair_odds": 1.97,
    "est_odds": 1.83,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WPG 3 - 4 ANA"
   },
   {
    "game_id": "401892873",
@@ -554,10 +554,10 @@
    "p_market": 0.5174,
    "fair_odds": 1.98,
    "est_odds": 1.84,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "OTT 2 - 1 MTL"
   },
   {
    "game_id": "401892872",
@@ -580,10 +580,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 3,
-  "hits": 2,
+  "settled": 6,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.57,
-  "profit_units": 0.46
+  "expected_hits": 3.13,
+  "profit_units": -0.84
  }
 }
