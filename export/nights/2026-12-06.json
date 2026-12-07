@@ -78,7 +78,7 @@
    "injuries": [
     "UTAH: Jusuf Nurkic (spēlēja 4/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "MIL 109 - 136 UTAH",
    "picks": [
     {
      "category": "kopā",
@@ -88,8 +88,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIL 109 - 136 UTAH",
      "top": true
     },
     {
@@ -100,8 +100,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIL 109 - 136 UTAH",
      "top": false
     },
     {
@@ -112,8 +112,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIL 109 - 136 UTAH",
      "top": false
     }
    ]
@@ -136,7 +136,7 @@
     "CLE: Jarrett Allen (Day-To-Day) -0.6",
     "CLE: Meleek Thomas (Day-To-Day) -0.4"
    ],
-   "score": null,
+   "score": "ORL 118 - 105 CLE",
    "picks": [
     {
      "category": "kopā",
@@ -146,8 +146,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ORL 118 - 105 CLE",
      "top": true
     },
     {
@@ -158,8 +158,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ORL 118 - 105 CLE",
      "top": false
     },
     {
@@ -170,8 +170,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ORL 118 - 105 CLE",
      "top": false
     }
    ]
@@ -193,7 +193,7 @@
    "injuries": [
     "NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "WSH 115 - 112 NY",
    "picks": [
     {
      "category": "starpība",
@@ -203,8 +203,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 115 - 112 NY",
      "top": true
     },
     {
@@ -215,8 +215,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 115 - 112 NY",
      "top": false
     },
     {
@@ -227,8 +227,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WSH 115 - 112 NY",
      "top": false
     }
    ]
@@ -409,11 +409,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 3,
-  "hits": 0,
+  "settled": 12,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 1.3,
-  "profit_units": -3
+  "expected_hits": 5.21,
+  "profit_units": -1.26
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -438,8 +438,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MIL 109 - 136 UTAH"
   },
   {
    "game_id": "401937100",
@@ -456,19 +456,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": 3.03
  },
  "top_summary": {
   "picks": 7,
-  "settled": 1,
-  "hits": 0,
+  "settled": 4,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.44,
-  "profit_units": -1
+  "expected_hits": 1.74,
+  "profit_units": -1.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -497,8 +497,8 @@
    "p_model": 0.6068,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "ORL 118 - 105 CLE"
   },
   {
    "game_id": "401937097",
@@ -511,17 +511,17 @@
    "p_model": 0.4809,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MIL 109 - 136 UTAH"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": 1.48
  },
  "safe_all": [
   {
@@ -555,10 +555,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "ORL 118 - 105 CLE"
   },
   {
    "game_id": "401937097",
@@ -573,10 +573,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIL 109 - 136 UTAH"
   },
   {
    "game_id": "401937100",
@@ -627,10 +627,10 @@
    "p_market": 0.5317,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WSH 115 - 112 NY"
   },
   {
    "game_id": "401937102",
@@ -653,10 +653,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 1,
-  "hits": 1,
+  "settled": 4,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0.53,
-  "profit_units": 0.75
+  "expected_hits": 2.13,
+  "profit_units": 1.23
  }
 }
