@@ -123,7 +123,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "401892878",
@@ -138,7 +139,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "401892878",
@@ -153,7 +155,8 @@
    "fair_odds": 2.78,
    "est_odds": 2.59,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "401892880",
@@ -240,7 +243,8 @@
    "fair_odds": 4.53,
    "est_odds": 4.21,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)"
   }
  ],
  "safe": [
@@ -291,7 +295,8 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)"
   }
  ],
  "safe_all": [
@@ -342,7 +347,8 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)"
   }
  ]
 }

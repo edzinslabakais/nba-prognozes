@@ -151,7 +151,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CHA 111 - 117 TOR"
   },
   {
    "game_id": "401937104",
@@ -166,7 +167,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 111 - 117 TOR"
   },
   {
    "game_id": "401937104",
@@ -181,7 +183,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 111 - 117 TOR"
   },
   {
    "game_id": "401937105",
@@ -196,7 +199,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BKN 118 - 91 CHI"
   },
   {
    "game_id": "401937105",
@@ -211,7 +215,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 118 - 91 CHI"
   },
   {
    "game_id": "401937105",
@@ -226,7 +231,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BKN 118 - 91 CHI"
   },
   {
    "game_id": "401937106",
@@ -241,7 +247,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 120 - 119 NO"
   },
   {
    "game_id": "401937106",
@@ -256,7 +263,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 120 - 119 NO"
   },
   {
    "game_id": "401937106",
@@ -271,7 +279,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 120 - 119 NO"
   }
  ],
  "crazy": [
@@ -286,7 +295,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 118 - 91 CHI"
   },
   {
    "game_id": "401937106",
@@ -299,7 +309,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 120 - 119 NO"
   },
   {
    "game_id": "401937103",
@@ -331,7 +342,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 118 - 91 CHI"
   },
   {
    "game_id": "401937103",
@@ -364,7 +376,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 120 - 119 NO"
   }
  ],
  "safe_all": [
@@ -382,7 +395,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 118 - 91 CHI"
   },
   {
    "game_id": "401937103",
@@ -415,7 +429,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 120 - 119 NO"
   },
   {
    "game_id": "401937104",
@@ -431,7 +446,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CHA 111 - 117 TOR"
   }
  ]
 }

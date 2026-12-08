@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 08.12.2026 04:57 (Rīgas laiks)_
+_Atjaunināts 08.12.2026 05:57 (Rīgas laiks)_
 
-## Nakts uz 08.12. — 3 spēles, koef. ≥ 2.1 — izgāja 1/3
+## Nakts uz 08.12. — 3 spēles, koef. ≥ 2.1 — izgāja 3/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,13 +18,13 @@ Robots: **NYR 30% · X 25% · NJ 45%**, vārti 2.8–3.3 · bukmeikeri: NJ 57% a
 Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.01; NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.08
 
 ### CBJ @ TB · 02:00
-Robots: **TB 42% · X 26% · CBJ 32%**, vārti 3.0–2.6 · bukmeikeri: TB 55% ar papildl., kopā 5.5
+Robots: **TB 42% · X 26% · CBJ 32%**, vārti 3.0–2.6 · bukmeikeri: TB 55% ar papildl., kopā 5.5 · gala rezultāts: **CBJ 2 - 2 TB (pamatlaikā; bullīšos 3 - 2)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **TB zem 2.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 2 | **TB uzvar** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
-| 3 | **zem 4.5** | 36/100 | 2.59 | 2.78 | ⏳ gaida |
+| 1 ★ | **TB zem 2.5** | 44/100 | 2.12 | 2.28 | ✅ izgāja |
+| 2 | **TB uzvar** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
+| 3 | **zem 4.5** | 36/100 | 2.59 | 2.78 | ✅ izgāja |
 
 Savainojumi/sastāvs: TB: vārtsargs Andrei Vasilevskiy (apstiprināts) +0.05; CBJ: vārtsargs Jet Greaves (apstiprināts) -0.12
 
@@ -47,7 +47,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | WSH@VAN | **VAN zem 2.5** | 54/100 | 1.79 | ⏳ gaida |
 | NJ@NYR | **NYR virs 2.5** | 52/100 | 1.76 | ❌ neizgāja |
-| CBJ@TB | **CBJ zem 2.5** | 51/100 | 1.82 | ⏳ gaida |
+| CBJ@TB | **CBJ zem 2.5** | 51/100 | 1.82 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -57,26 +57,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | NJ@NYR | **NYR zem 1.5** | 22/100 | 4.14 | 4.45 | ❌ neizgāja |
 | WSH@VAN | **zem 4.5** | 23/100 | 4.12 | 4.43 | ⏳ gaida |
-| CBJ@TB | **CBJ uzvar & virs 4.5** | 22/100 | 4.21 | 4.53 | ⏳ gaida |
+| CBJ@TB | **CBJ uzvar & virs 4.5** | 22/100 | 4.21 | 4.53 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 57/133, vienības -7.49
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 58/134, vienības -6.37
 
-2.1+ kopā: izgāja 163/399 (41%), robots gaidīja ~159.4, vienības -20.50
-1.7+ kopā: izgāja 30/48 (62%), robots gaidīja ~25.4, vienības +4.69
-Crazy Dazy kopā: izgāja 13/48 (27%), robots gaidīja ~11.0, vienības +5.04
+2.1+ kopā: izgāja 165/402 (41%), robots gaidīja ~160.7, vienības -18.79
+1.7+ kopā: izgāja 31/49 (63%), robots gaidīja ~25.9, vienības +5.51
+Crazy Dazy kopā: izgāja 13/49 (27%), robots gaidīja ~11.2, vienības +4.04
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 54/132 | -5.85 | 22/44 | +4.81 | 11/19 | +0.18 | 4/19 | -2.66 |
+| Decembris 2026 (1.–31.12.) | 56/135 | -4.14 | 23/45 | +5.93 | 12/20 | +1.00 | 4/20 | -3.66 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 08.12. | 1/3 | 1.3 | -0.67 |
+| 08.12. | 3/6 | 2.5 | +1.04 |
 | 07.12. | 7/18 | 6.9 | -1.83 |
 | 06.12. | 10/27 | 10.8 | -4.12 |
 | 05.12. | 7/12 | 4.5 | +5.33 |
@@ -96,5 +96,5 @@ Crazy Dazy kopā: izgāja 13/48 (27%), robots gaidīja ~11.0, vienības +5.04
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 35 | 31% | 32% |
-| 35-39 | 115 | 37% | 38% |
-| 40-44 | 249 | 44% | 42% |
+| 35-39 | 116 | 38% | 38% |
+| 40-44 | 251 | 44% | 42% |
