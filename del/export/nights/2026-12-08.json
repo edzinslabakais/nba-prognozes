@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "SWW 2 - 5 ING",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -28,7 +28,8 @@
      "fair_odds": 2.37,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SWW 2 - 5 ING",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.46,
      "est_odds": 2.29,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "SWW 2 - 5 ING",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
+     "result": "izgāja",
+     "score": "SWW 2 - 5 ING",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "NIT 2 - 4 STR",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -80,7 +83,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NIT 2 - 4 STR",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.9,
      "est_odds": 2.7,
      "confidence": 34,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NIT 2 - 4 STR",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 3.06,
      "est_odds": 2.84,
      "confidence": 33,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NIT 2 - 4 STR",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "WOB 1 - 1 BHV (pamatlaikā; bullīšos 2 - 1)",
    "picks": [
     {
      "category": "kopā",
@@ -132,7 +138,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WOB 1 - 1 BHV (pamatlaikā; bullīšos 2 - 1)",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.45,
      "est_odds": 2.28,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "WOB 1 - 1 BHV (pamatlaikā; bullīšos 2 - 1)",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.65,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WOB 1 - 1 BHV (pamatlaikā; bullīšos 2 - 1)",
      "top": false
     }
    ]
@@ -174,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "KEV 4 - 1 KEC",
    "picks": [
     {
      "category": "komandas vārti",
@@ -184,7 +193,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "KEV 4 - 1 KEC",
      "top": true
     },
     {
@@ -195,7 +205,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.45,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "KEV 4 - 1 KEC",
      "top": false
     },
     {
@@ -206,7 +217,8 @@
      "fair_odds": 2.77,
      "est_odds": 2.58,
      "confidence": 36,
-     "result": null,
+     "result": "neizgāja",
+     "score": "KEV 4 - 1 KEC",
      "top": false
     }
    ]
@@ -214,11 +226,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 0,
-  "hits": 0,
+  "settled": 12,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 4.69,
+  "profit_units": -2.61
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -231,8 +243,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "NIT 2 - 4 STR",
    "away_short": "Nürnberg",
    "home_short": "Straubing"
   },
@@ -245,8 +257,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "KEV 4 - 1 KEC",
    "away_short": "Krefeld",
    "home_short": "Köln"
   },
@@ -259,27 +271,27 @@
    "confidence": 23,
    "fair_odds": 4.41,
    "est_odds": 4.1,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "WOB 1 - 1 BHV (pamatlaikā; bullīšos 2 - 1)",
    "away_short": "Wolfsburg",
    "home_short": "Bremerhaven"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.68,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 4,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.7,
+  "profit_units": -4
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -294,8 +306,8 @@
    "p_model": 0.5218,
    "fair_odds": 1.92,
    "est_odds": 1.78,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "KEV 4 - 1 KEC",
    "away_short": "Krefeld",
    "home_short": "Köln"
   },
@@ -310,8 +322,8 @@
    "p_model": 0.5188,
    "fair_odds": 1.93,
    "est_odds": 1.79,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "SWW 2 - 5 ING",
    "away_short": "Schwenningen",
    "home_short": "Ingolstadt"
   },
@@ -326,19 +338,19 @@
    "p_model": 0.513,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "NIT 2 - 4 STR",
    "away_short": "Nürnberg",
    "home_short": "Straubing"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.55,
+  "profit_units": -3
  },
  "safe_all": [
   {
@@ -354,10 +366,10 @@
    "p_market": null,
    "fair_odds": 1.92,
    "est_odds": 1.78,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Krefeld",
    "home_short": "Köln",
-   "score": null
+   "score": "KEV 4 - 1 KEC"
   },
   {
    "game_id": "20261208_erc-ingolstadt_schwenninger-wild-wings",
@@ -372,10 +384,10 @@
    "p_market": null,
    "fair_odds": 1.93,
    "est_odds": 1.79,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Schwenningen",
    "home_short": "Ingolstadt",
-   "score": null
+   "score": "SWW 2 - 5 ING"
   },
   {
    "game_id": "20261208_straubing-tigers_nuernberg-ice-tigers",
@@ -390,10 +402,10 @@
    "p_market": null,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Nürnberg",
    "home_short": "Straubing",
-   "score": null
+   "score": "NIT 2 - 4 STR"
   },
   {
    "game_id": "20261208_pinguins-bremerhaven_grizzlys-wolfsburg",
@@ -408,18 +420,18 @@
    "p_market": null,
    "fair_odds": 2.29,
    "est_odds": 2.13,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Wolfsburg",
    "home_short": "Bremerhaven",
-   "score": null
+   "score": "WOB 1 - 1 BHV (pamatlaikā; bullīšos 2 - 1)"
   }
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 4,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.99,
+  "profit_units": -4
  }
 }
