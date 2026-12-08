@@ -1,43 +1,43 @@
 {
  "overall": {
   "picks": 81,
-  "settled": 60,
-  "hits": 19,
+  "settled": 81,
+  "hits": 23,
   "pushes": 0,
-  "expected_hits": 23.11,
-  "profit_units": -15.87
+  "expected_hits": 31.17,
+  "profit_units": -27.62
  },
  "crazy_overall": {
   "picks": 9,
-  "settled": 6,
+  "settled": 9,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 1.39,
-  "profit_units": -6
+  "expected_hits": 2.08,
+  "profit_units": -9
  },
  "top_overall": {
   "picks": 27,
-  "settled": 20,
-  "hits": 9,
+  "settled": 27,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 8.34,
-  "profit_units": -0.53
+  "expected_hits": 11.21,
+  "profit_units": -2.95
  },
  "safe_all_overall": {
   "picks": 27,
-  "settled": 20,
-  "hits": 10,
+  "settled": 27,
+  "hits": 14,
   "pushes": 0,
-  "expected_hits": 10.38,
-  "profit_units": -2.26
+  "expected_hits": 13.94,
+  "profit_units": -2.11
  },
  "safe_overall": {
   "picks": 9,
-  "settled": 6,
-  "hits": 3,
+  "settled": 9,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 3.25,
-  "profit_units": -0.87
+  "expected_hits": 4.85,
+  "profit_units": -0.36
  },
  "nights": [
   {
@@ -125,63 +125,63 @@
   {
    "date": "2026-12-08",
    "picks": 27,
-   "settled": 6,
-   "hits": 1,
+   "settled": 27,
+   "hits": 5,
    "pushes": 0,
-   "expected_hits": 2.33,
-   "profit_units": -3.17,
+   "expected_hits": 10.39,
+   "profit_units": -14.92,
    "crazy": {
     "picks": 3,
-    "settled": 0,
+    "settled": 3,
     "hits": 0,
     "pushes": 0,
-    "expected_hits": 0,
-    "profit_units": 0
+    "expected_hits": 0.69,
+    "profit_units": -3
    },
    "top": {
     "picks": 9,
-    "settled": 2,
-    "hits": 0,
+    "settled": 9,
+    "hits": 2,
     "pushes": 0,
-    "expected_hits": 0.83,
-    "profit_units": -2
+    "expected_hits": 3.71,
+    "profit_units": -4.42
    },
    "safe": {
     "picks": 3,
-    "settled": 0,
-    "hits": 0,
+    "settled": 3,
+    "hits": 2,
     "pushes": 0,
-    "expected_hits": 0,
-    "profit_units": 0
+    "expected_hits": 1.6,
+    "profit_units": 0.51
    },
    "safe_all": {
     "picks": 9,
-    "settled": 2,
-    "hits": 1,
+    "settled": 9,
+    "hits": 5,
     "pushes": 0,
-    "expected_hits": 0.94,
-    "profit_units": -0.21
+    "expected_hits": 4.51,
+    "profit_units": -0.06
    }
   }
  ],
  "calibration": [
   {
    "range": "0-34",
-   "n": 14,
-   "hit_rate": 0.214,
-   "expected": 0.324
+   "n": 20,
+   "hit_rate": 0.15,
+   "expected": 0.323
   },
   {
    "range": "35-39",
-   "n": 17,
-   "hit_rate": 0.118,
-   "expected": 0.373
+   "n": 21,
+   "hit_rate": 0.19,
+   "expected": 0.374
   },
   {
    "range": "40-44",
-   "n": 29,
-   "hit_rate": 0.483,
-   "expected": 0.422
+   "n": 40,
+   "hit_rate": 0.4,
+   "expected": 0.421
   }
  ],
  "months": [
@@ -191,35 +191,35 @@
    "days": "1.–31.12.",
    "all": {
     "picks": 27,
-    "settled": 6,
-    "hits": 1,
+    "settled": 27,
+    "hits": 5,
     "pushes": 0,
-    "expected_hits": 2.33,
-    "profit_units": -3.17
+    "expected_hits": 10.39,
+    "profit_units": -14.92
    },
    "top": {
     "picks": 9,
-    "settled": 2,
-    "hits": 0,
+    "settled": 9,
+    "hits": 2,
     "pushes": 0,
-    "expected_hits": 0.83,
-    "profit_units": -2
+    "expected_hits": 3.71,
+    "profit_units": -4.42
    },
    "safe": {
     "picks": 3,
-    "settled": 0,
-    "hits": 0,
+    "settled": 3,
+    "hits": 2,
     "pushes": 0,
-    "expected_hits": 0,
-    "profit_units": 0
+    "expected_hits": 1.6,
+    "profit_units": 0.51
    },
    "crazy": {
     "picks": 3,
-    "settled": 0,
+    "settled": 3,
     "hits": 0,
     "pushes": 0,
-    "expected_hits": 0,
-    "profit_units": 0
+    "expected_hits": 0.69,
+    "profit_units": -3
    }
   },
   {
@@ -260,5 +260,5 @@
    }
   }
  ],
- "updated_at": "2026-12-08T20:27+00:00"
+ "updated_at": "2026-12-08T22:22+00:00"
 }
