@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "min_odds": 2.1,
- "generated_at": "2026-12-08T19:28+00:00",
+ "generated_at": "2026-12-08T20:16+00:00",
  "games": [
   {
    "game_id": "401937079",
@@ -14,9 +14,9 @@
    "start_utc": "2026-12-09 00:00:00+00:00",
    "riga_time": "09.12 02:00",
    "robot_line": "BOS -5.5",
-   "robot_total": 217.5,
+   "robot_total": 216.5,
    "market_line": "BOS -5.5",
-   "market_total": 217.5,
+   "market_total": 216.5,
    "injuries": [
     "ATL: Luguentz Dort (Out) -0.5"
    ],
@@ -24,8 +24,8 @@
    "picks": [
     {
      "category": "kopā",
-     "bet": "virs 219.5",
-     "p_model": 0.3867,
+     "bet": "zem 212.5",
+     "p_model": 0.4683,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -46,8 +46,8 @@
     },
     {
      "category": "komandas punkti",
-     "bet": "ATL virs 107.5",
-     "p_model": 0.4165,
+     "bet": "BOS zem 108.5",
+     "p_model": 0.4823,
      "p_market": 0.4324,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -174,10 +174,10 @@
    "game": "BOS@ATL",
    "riga_time": "09.12 02:00",
    "category": "komandas punkti",
-   "bet": "ATL zem 106.5",
+   "bet": "BOS virs 109.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5504,
+   "p_model": 0.4841,
    "fair_odds": 1.88,
    "est_odds": 1.75,
    "result": null,
@@ -213,10 +213,10 @@
    "start_utc": "2026-12-09 00:00:00+00:00",
    "riga_time": "09.12 02:00",
    "category": "komandas punkti",
-   "bet": "ATL zem 106.5",
+   "bet": "BOS virs 109.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5504,
+   "p_model": 0.4841,
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,

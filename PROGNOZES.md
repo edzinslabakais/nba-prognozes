@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 08.12.2026 21:28 (Rīgas laiks)_
+_Atjaunināts 08.12.2026 22:16 (Rīgas laiks)_
 
 ## Nakts uz 09.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### BOS @ ATL · 02:00
-Robots: **BOS -5.5**, kopā 217.5 · bukmeikeri: BOS -5.5, kopā 217.5
+Robots: **BOS -5.5**, kopā 216.5 · bukmeikeri: BOS -5.5, kopā 216.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **ATL virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **BOS zem 108.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: ATL: Luguentz Dort (Out) -0.5
 
@@ -34,7 +34,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| BOS@ATL | **ATL zem 106.5** | 53/100 | 1.75 | ⏳ gaida |
+| BOS@ATL | **BOS virs 109.5** | 53/100 | 1.75 | ⏳ gaida |
 | SA@MEM | **MEM zem 104.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4

@@ -1,18 +1,18 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 08.12.2026 21:28 (Rīgas laiks)_
+_Atjaunināts 08.12.2026 22:16 (Rīgas laiks)_
 
 ## Nakts uz 09.12. — 10 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### VGK @ MTL · 02:00
-Robots: **MTL 36% · X 26% · VGK 38%**, vārti 2.9–3.0 · bukmeikeri: VGK 50% ar papildl., kopā 6.5
+Robots: **MTL 36% · X 26% · VGK 39%**, vārti 2.9–3.0 · bukmeikeri: VGK 50% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VGK zem 2.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 2 | **VGK uzvar** | 38/100 | 2.42 | 2.60 | ⏳ gaida |
+| 1 ★ | **VGK zem 2.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **VGK uzvar** | 39/100 | 2.42 | 2.60 | ⏳ gaida |
 | 3 | **virs 6.5** | 35/100 | 2.65 | 2.85 | ⏳ gaida |
 
 Savainojumi/sastāvs: MTL: vārtsargs Jacob Fowler (apstiprināts) +0.18; VGK: vārtsargs Adin Hill (apstiprināts) +0.08
@@ -45,8 +45,8 @@ Robots: **CAR 65% · X 20% · NYR 15%**, vārti 4.0–2.2 · bukmeikeri: CAR 76%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 5.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
-| 2 | **NYR virs 2.5** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
-| 3 | **CAR -2.5** | 35/100 | 2.62 | 2.82 | ⏳ gaida |
+| 2 | **NYR virs 2.5** | 38/100 | 2.45 | 2.64 | ⏳ gaida |
+| 3 | **CAR -2.5** | 36/100 | 2.62 | 2.81 | ⏳ gaida |
 
 Savainojumi/sastāvs: CAR: vārtsargs Pyotr Kochetkov (gaidāms) +0.05; NYR: vārtsargs Dylan Garand (apstiprināts) +0.05
 
@@ -67,8 +67,8 @@ Robots: **PIT 52% · X 23% · CHI 25%**, vārti 3.6–2.6 · bukmeikeri: PIT 66%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 5.5** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
-| 2 | **PIT -1.5** | 37/100 | 2.49 | 2.67 | ⏳ gaida |
-| 3 | **zem 4.5** | 27/100 | 3.41 | 3.67 | ⏳ gaida |
+| 2 | **CHI uzvar (ieskaitot papildlaiku)** | 36/100 | 2.57 | 2.76 | ⏳ gaida |
+| 3 | **PIT zem 2.5** | 31/100 | 2.97 | 3.19 | ⏳ gaida |
 
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.12; CHI: vārtsargs Spencer Knight (gaidāms) -0.03
 
@@ -101,7 +101,7 @@ Robots: **STL 36% · X 25% · COL 39%**, vārti 3.0–3.1 · bukmeikeri: COL 51%
 |---|---|---|---|---|---|
 | 1 ★ | **zem 5.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
 | 2 | **STL zem 2.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 3 | **COL uzvar** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
+| 3 | **COL uzvar** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
 
 Savainojumi/sastāvs: STL: vārtsargs Joel Hofer (apstiprināts) +0.22; COL: vārtsargs Scott Wedgewood (apstiprināts) -0.07
 
@@ -112,7 +112,7 @@ Robots: **SJ 40% · X 25% · SEA 35%**, vārti 3.3–3.1 · bukmeikeri: SJ 55% a
 |---|---|---|---|---|---|
 | 1 ★ | **virs 6.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
 | 2 | **SEA zem 2.5** | 41/100 | 2.28 | 2.45 | ⏳ gaida |
-| 3 | **SJ uzvar** | 40/100 | 2.31 | 2.49 | ⏳ gaida |
+| 3 | **SJ uzvar** | 40/100 | 2.31 | 2.48 | ⏳ gaida |
 
 Savainojumi/sastāvs: SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.06; SEA: vārtsargs Nikke Kokko (gaidāms) +0.07
 
@@ -132,8 +132,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| VGK@MTL | **VGK uzvar & zem 6.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| SEA@SJ | **SEA -1.5** | 22/100 | 4.21 | 4.52 | ⏳ gaida |
+| VGK@MTL | **VGK uzvar & zem 6.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| SEA@SJ | **SEA -1.5** | 22/100 | 4.22 | 4.53 | ⏳ gaida |
 | ANA@OTT | **ANA zem 1.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
 
 ## Statistika
