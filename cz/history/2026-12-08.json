@@ -34,7 +34,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "VIT 1 - 4 KVA"
   },
   {
    "game_id": "2928574",
@@ -49,7 +50,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIT 1 - 4 KVA"
   },
   {
    "game_id": "2928574",
@@ -64,7 +66,8 @@
    "fair_odds": 2.99,
    "est_odds": 2.78,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIT 1 - 4 KVA"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.44,
    "est_odds": 4.13,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIT 1 - 4 KVA"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.81,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "VIT 1 - 4 KVA"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.81,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Vítkovice",
-   "home_short": "Karlovy Vary"
+   "home_short": "Karlovy Vary",
+   "score": "VIT 1 - 4 KVA"
   }
  ]
 }

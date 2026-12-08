@@ -162,7 +162,8 @@
    "fair_odds": 2.55,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "FEY 2 - 3 VFK"
   },
   {
    "game_id": "401915290",
@@ -177,7 +178,8 @@
    "fair_odds": 3.04,
    "est_odds": 2.83,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "FEY 2 - 3 VFK"
   },
   {
    "game_id": "401915290",
@@ -192,7 +194,8 @@
    "fair_odds": 3.08,
    "est_odds": 2.86,
    "confidence": 32,
-   "result": null
+   "result": "neizgāja",
+   "score": "FEY 2 - 3 VFK"
   },
   {
    "game_id": "401915372",
@@ -207,7 +210,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAB 2 - 4 VIL"
   },
   {
    "game_id": "401915372",
@@ -222,7 +226,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAB 2 - 4 VIL"
   },
   {
    "game_id": "401915372",
@@ -237,7 +242,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAB 2 - 4 VIL"
   },
   {
    "game_id": "401915289",
@@ -733,9 +739,10 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Feyenoord",
-   "home_short": "Viking FK"
+   "home_short": "Viking FK",
+   "score": "FEY 2 - 3 VFK"
   },
   {
    "game_id": "401915286",
@@ -787,9 +794,10 @@
    "est_odds": 2.19,
    "confidence": 42,
    "data_conf": 42,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Sabah",
-   "home_short": "Villarreal"
+   "home_short": "Villarreal",
+   "score": "SAB 2 - 4 VIL"
   },
   {
    "game_id": "401915284",
