@@ -21,7 +21,7 @@
     "NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.01",
     "NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.08"
    ],
-   "score": null,
+   "score": "NJ 9 - 2 NYR",
    "picks": [
     {
      "category": "kopā",
@@ -31,7 +31,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NJ 9 - 2 NYR",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NJ 9 - 2 NYR",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.5,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
+     "result": "izgāja",
+     "score": "NJ 9 - 2 NYR",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.12,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.22,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.59,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.57,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.62,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.96,
      "confidence": 31,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -171,11 +180,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.26,
+  "profit_units": -0.67
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -188,8 +197,8 @@
    "confidence": 22,
    "fair_odds": 4.45,
    "est_odds": 4.14,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NJ 9 - 2 NYR"
   },
   {
    "game_id": "401892880",
@@ -218,19 +227,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.22,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.44,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -259,8 +268,8 @@
    "p_model": 0.554,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NJ 9 - 2 NYR"
   },
   {
    "game_id": "401892878",
@@ -279,11 +288,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -317,10 +326,10 @@
    "p_market": 0.5235,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NJ 9 - 2 NYR"
   },
   {
    "game_id": "401892878",
@@ -343,10 +352,10 @@
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  }
 }

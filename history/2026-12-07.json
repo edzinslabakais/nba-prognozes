@@ -103,7 +103,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 110 - 138 IND"
   },
   {
    "game_id": "401937103",
@@ -118,7 +119,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 110 - 138 IND"
   },
   {
    "game_id": "401937103",
@@ -133,7 +135,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 110 - 138 IND"
   },
   {
    "game_id": "401937104",
@@ -309,7 +312,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 110 - 138 IND"
   }
  ],
  "safe": [
@@ -343,7 +347,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 110 - 138 IND"
   },
   {
    "game_id": "401937106",
@@ -393,7 +398,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 110 - 138 IND"
   },
   {
    "game_id": "401937106",
