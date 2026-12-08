@@ -1,6 +1,6 @@
 # ⚽ Čempionu līga prognozes
 
-_Atjaunināts 08.12.2026 12:18 (Rīgas laiks)_
+_Atjaunināts 08.12.2026 13:16 (Rīgas laiks)_
 
 ## Spēles 08.12. — 9 spēles, koef. ≥ 2.1
 
@@ -43,49 +43,49 @@ Robots: **ROMA 63% · X 20% · SCP 17%**, vārti 2.4–1.2
 | 3 | **abas komandas negūst vārtus** | 37/100 | 2.49 | 2.68 | ⏳ gaida |
 
 ### PSG @ AVL · 22:00
-Robots: **AVL 28% · X 25% · PSG 47%**, vārti 1.5–1.9
+Robots: **AVL 27% · X 25% · PSG 48%**, vārti 1.4–1.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **AVL virs 1.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 3 | **PSG zem 1.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
+| 1 ★ | **virs 3.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **PSG zem 1.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
+| 3 | **AVL virs 1.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
 
 ### MNC @ BAR · 22:00
-Robots: **BAR 47% · X 23% · MNC 30%**, vārti 2.2–1.7
+Robots: **BAR 47% · X 23% · MNC 30%**, vārti 2.1–1.7
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BAR zem 1.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
-| 2 | **virs 4.5** | 34/100 | 2.73 | 2.94 | ⏳ gaida |
-| 3 | **MNC uzvar** | 30/100 | 3.09 | 3.32 | ⏳ gaida |
+| 1 ★ | **BAR zem 1.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
+| 2 | **virs 4.5** | 33/100 | 2.83 | 3.04 | ⏳ gaida |
+| 3 | **MNC uzvar** | 30/100 | 3.07 | 3.30 | ⏳ gaida |
 
 ### SLP @ MUN · 22:00
-Robots: **MUN 80% · X 12% · SLP 8%**, vārti 3.2–1.0
+Robots: **MUN 80% · X 12% · SLP 8%**, vārti 3.1–0.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MUN -2.5** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
-| 2 | **abas komandas negūst vārtus** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
-| 3 | **MUN virs 3.5** | 39/100 | 2.37 | 2.54 | ⏳ gaida |
+| 1 ★ | **zem 3.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
+| 2 | **MUN -2.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 3 | **MUN zem 2.5** | 40/100 | 2.34 | 2.51 | ⏳ gaida |
 
 ### RBL @ MAN · 22:00
-Robots: **MAN 47% · X 23% · RBL 30%**, vārti 2.2–1.7
+Robots: **MAN 47% · X 23% · RBL 30%**, vārti 2.1–1.7
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MAN zem 1.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
-| 2 | **virs 4.5** | 34/100 | 2.73 | 2.94 | ⏳ gaida |
-| 3 | **RBL uzvar** | 30/100 | 3.09 | 3.32 | ⏳ gaida |
+| 1 ★ | **MAN zem 1.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
+| 2 | **virs 4.5** | 32/100 | 2.86 | 3.08 | ⏳ gaida |
+| 3 | **RBL uzvar** | 30/100 | 3.11 | 3.34 | ⏳ gaida |
 
 ### BRU @ NAP · 22:00
-Robots: **NAP 53% · X 22% · BRU 25%**, vārti 2.3–1.5
+Robots: **NAP 53% · X 22% · BRU 25%**, vārti 2.3–1.6
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NAP virs 2.5** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
-| 2 | **virs 4.5** | 33/100 | 2.83 | 3.04 | ⏳ gaida |
-| 3 | **NAP -1.5** | 33/100 | 2.86 | 3.07 | ⏳ gaida |
+| 1 ★ | **NAP virs 2.5** | 40/100 | 2.33 | 2.50 | ⏳ gaida |
+| 2 | **virs 4.5** | 34/100 | 2.73 | 2.94 | ⏳ gaida |
+| 3 | **NAP -1.5** | 33/100 | 2.81 | 3.02 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -94,8 +94,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | GAL@AEK | **AEK zem 1.5** | 53/100 | 1.74 | ⏳ gaida |
+| BRU@NAP | **NAP uzvar** | 53/100 | 1.75 | ⏳ gaida |
 | SCP@ROMA | **zem 3.5** | 53/100 | 1.76 | ⏳ gaida |
-| BRU@NAP | **virs 3.5** | 53/100 | 1.77 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -103,9 +103,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
+| PSG@AVL | **AVL uzvar & virs 1.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| RBL@MAN | **RBL uzvar & virs 2.5** | 23/100 | 4.02 | 4.33 | ⏳ gaida |
 | SCP@ROMA | **ROMA -2.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
-| PSG@AVL | **AVL zem 0.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
-| FEY@VFK | **neizšķirts** | 23/100 | 4.10 | 4.41 | ⏳ gaida |
 
 ## Statistika
 
