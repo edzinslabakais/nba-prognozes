@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-08",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-08T10:18+00:00",
+ "games": {
+  "2928574": {
+   "game_id": "2928574",
+   "away": "VIT",
+   "home": "KVA",
+   "away_name": "HC VÍTKOVICE RIDERA",
+   "home_name": "BYD Energie Karlovy Vary",
+   "away_short": "Vítkovice",
+   "home_short": "Karlovy Vary",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "riga_time": "08.12 18:00",
+   "robot_line": "KVA 52% · X 23% · VIT 26%",
+   "robot_total": "vārti 2.7–1.9",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": []
+  }
+ },
+ "picks": [
+  {
+   "game_id": "2928574",
+   "game": "VIT@KVA",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "category": "komandas vārti",
+   "bet": "VIT zem 1.5",
+   "p": 0.4298280316008595,
+   "p_model": 0.4298,
+   "p_market": null,
+   "data_score": 0.4298,
+   "fair_odds": 2.33,
+   "est_odds": 2.16,
+   "confidence": 43,
+   "result": null
+  },
+  {
+   "game_id": "2928574",
+   "game": "VIT@KVA",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "VIT uzvar (ieskaitot papildlaiku)",
+   "p": 0.3723498000801396,
+   "p_model": 0.3723,
+   "p_market": null,
+   "data_score": 0.3723,
+   "fair_odds": 2.69,
+   "est_odds": 2.5,
+   "confidence": 37,
+   "result": null
+  },
+  {
+   "game_id": "2928574",
+   "game": "VIT@KVA",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "category": "kopā",
+   "bet": "zem 3.5",
+   "p": 0.3347097831980436,
+   "p_model": 0.3347,
+   "p_market": null,
+   "data_score": 0.3347,
+   "fair_odds": 2.99,
+   "est_odds": 2.78,
+   "confidence": 33,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "2928574",
+   "game": "VIT@KVA",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "riga_time": "08.12 18:00",
+   "category": "neizšķirts",
+   "bet": "neizšķirts",
+   "p": 0.22511089595424646,
+   "fair_odds": 4.44,
+   "est_odds": 4.13,
+   "confidence": 23,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "2928574",
+   "game": "VIT@KVA",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "riga_time": "08.12 18:00",
+   "category": "uzvarētājs",
+   "bet": "KVA uzvar",
+   "p": 0.5150947519427373,
+   "p_model": 0.5151,
+   "p_market": null,
+   "fair_odds": 1.94,
+   "est_odds": 1.81,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "2928574",
+   "game": "VIT@KVA",
+   "start_utc": "2026-12-08 16:00:00+00:00",
+   "riga_time": "08.12 18:00",
+   "category": "uzvarētājs",
+   "bet": "KVA uzvar",
+   "p": 0.5150947519427373,
+   "p_model": 0.5151,
+   "p_market": null,
+   "fair_odds": 1.94,
+   "est_odds": 1.81,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null,
+   "away_short": "Vítkovice",
+   "home_short": "Karlovy Vary"
+  }
+ ]
+}
