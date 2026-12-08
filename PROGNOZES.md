@@ -1,54 +1,32 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 08.12.2026 09:45 (Rīgas laiks)_
+_Atjaunināts 08.12.2026 21:28 (Rīgas laiks)_
 
-## Nakts uz 08.12. — 4 spēles, koef. ≥ 2.1 — izgāja 7/12
+## Nakts uz 09.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### MIA @ IND · 02:00
-Robots: **IND -2.5**, kopā 235.5 · bukmeikeri: IND -2.5, kopā 235.5 · gala rezultāts: **MIA 110 - 138 IND**
+### BOS @ ATL · 02:00
+Robots: **BOS -5.5**, kopā 217.5 · bukmeikeri: BOS -5.5, kopā 217.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 237.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **IND -4.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **IND zem 116.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
+| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **ATL virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: IND: Quenton Jackson (Out) -0.8; IND: T.J. McConnell (spēlēja 6/10 pēdējās) +0.4; IND: Tyrese Haliburton (spēlēja 1/10 pēdējās) +2.0; MIA: Giannis Antetokounmpo (Day-To-Day) -1.2
+Savainojumi/sastāvs: ATL: Luguentz Dort (Out) -0.5
 
-### CHA @ TOR · 02:30
-Robots: **TOR -6.5**, kopā 207.5 · bukmeikeri: TOR -6.5, kopā 207.5 · gala rezultāts: **CHA 111 - 117 TOR**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 209.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **TOR -8.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **TOR zem 104.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-
-Savainojumi/sastāvs: TOR: RJ Barrett (Out) +0.5; TOR: Scottie Barnes (spēlēja 7/10 pēdējās) +0.9; CHA: Coby White (Day-To-Day) -0.6; CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5
-
-### BKN @ CHI · 03:00
-Robots: **CHI -2.5**, kopā 228.5 · bukmeikeri: CHI -2.5, kopā 228.5 · gala rezultāts: **BKN 118 - 91 CHI**
+### SA @ MEM · 04:30
+Robots: **SA -9.5**, kopā 217.5 · bukmeikeri: SA -9.5, kopā 217.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **CHI -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 3 | **BKN virs 114.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
+| 1 ★ | **SA -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **MEM virs 105.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: CHI: Norman Powell (Out) -0.7; CHI: Jalen Smith (spēlēja 7/10 pēdējās) +0.5; BKN: Moritz Wagner (Out) -0.6; BKN: Nolan Traore (Out) -0.5
-
-### GS @ NO · 03:00
-Robots: **GS -3.5**, kopā 235.5 · bukmeikeri: GS -3.5, kopā 235.5 · gala rezultāts: **GS 120 - 119 NO**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 237.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **GS -5.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-| 3 | **NO virs 117.5** | 43/100 | 2.15 | 2.32 | ✅ izgāja |
-
-Savainojumi/sastāvs: NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6; NO: Jalen Green (jauns komandā / atgriežas) +0.8; GS: Brandon Williams (spēlēja 4/10 pēdējās) +0.6; GS: Stephen Curry (Out) +1.7
+Savainojumi/sastāvs: MEM: Ty Jerome (Out) -1.7; MEM: Cedric Coward (Day-To-Day) -0.7; SA: Luke Kornet (Out) -0.5; SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0; SA: Dylan Harper (spēlēja 5/10 pēdējās) +1.1
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -56,9 +34,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| BKN@CHI | **BKN zem 113.5** | 53/100 | 1.74 | ❌ neizgāja |
-| MIA@IND | **IND virs 117.5** | 53/100 | 1.74 | ✅ izgāja |
-| GS@NO | **NO zem 116.5** | 53/100 | 1.74 | ❌ neizgāja |
+| BOS@ATL | **ATL zem 106.5** | 53/100 | 1.75 | ⏳ gaida |
+| SA@MEM | **MEM zem 104.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -66,9 +43,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| BKN@CHI | **CHI virs 123.5** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
-| GS@NO | **NO -6.5** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
-| MIA@IND | **MIA virs 124.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
+| BOS@ATL | **ATL -4.5** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
+| SA@MEM | **MEM virs 112.5** | 22/100 | 4.19 | 4.51 | ⏳ gaida |
 
 ## Statistika
 
