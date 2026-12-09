@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-09",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-09T20:22+00:00",
+ "games": [
+  {
+   "game_id": "401892891",
+   "away": "DET",
+   "home": "NJ",
+   "away_name": "Detroit Red Wings",
+   "home_name": "New Jersey Devils",
+   "away_record": "10-16-3",
+   "home_record": "23-8-0",
+   "start_utc": "2026-12-10 00:00:00+00:00",
+   "riga_time": "10.12 02:00",
+   "robot_line": "NJ 52% · X 24% · DET 24%",
+   "robot_total": "vārti 3.5–2.5",
+   "market_line": "NJ 64% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.08",
+    "DET: vārtsargs Daniil Tarasov (apstiprināts) +0.21"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "NJ virs 3.5",
+     "p_model": 0.4274,
+     "p_market": 0.4315,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3693,
+     "p_market": 0.3687,
+     "fair_odds": 2.71,
+     "est_odds": 2.52,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "NJ -1.5",
+     "p_model": 0.3602,
+     "p_market": 0.3667,
+     "fair_odds": 2.74,
+     "est_odds": 2.55,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892892",
+   "away": "TOR",
+   "home": "DAL",
+   "away_name": "Toronto Maple Leafs",
+   "home_name": "Dallas Stars",
+   "away_record": "11-15-5",
+   "home_record": "18-9-2",
+   "start_utc": "2026-12-10 00:30:00+00:00",
+   "riga_time": "10.12 02:30",
+   "robot_line": "DAL 49% · X 24% · TOR 26%",
+   "robot_total": "vārti 3.4–2.6",
+   "market_line": "DAL 62% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05",
+    "TOR: vārtsargs Sergei Bobrovsky (apstiprināts) -0.13"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "DAL virs 3.5",
+     "p_model": 0.3946,
+     "p_market": 0.4209,
+     "fair_odds": 2.41,
+     "est_odds": 2.24,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "TOR uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4209,
+     "p_market": 0.3775,
+     "fair_odds": 2.59,
+     "est_odds": 2.41,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3745,
+     "p_market": 0.3685,
+     "fair_odds": 2.71,
+     "est_odds": 2.52,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892893",
+   "away": "SJ",
+   "home": "LA",
+   "away_name": "San Jose Sharks",
+   "home_name": "Los Angeles Kings",
+   "away_record": "14-17-3",
+   "home_record": "12-13-2",
+   "start_utc": "2026-12-10 02:30:00+00:00",
+   "riga_time": "10.12 04:30",
+   "robot_line": "LA 54% · X 23% · SJ 23%",
+   "robot_total": "vārti 3.7–2.5",
+   "market_line": "LA 66% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "LA: vārtsargs Darcy Kuemper (apstiprināts) -0.00",
+    "SJ: vārtsargs Alex Nedeljkovic (gaidāms) -0.05"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4108,
+     "p_market": 0.4176,
+     "fair_odds": 2.4,
+     "est_odds": 2.23,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "LA -1.5",
+     "p_model": 0.3969,
+     "p_market": 0.3946,
+     "fair_odds": 2.53,
+     "est_odds": 2.35,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "zem 4.5",
+     "p_model": 0.2713,
+     "p_market": 0.277,
+     "fair_odds": 3.63,
+     "est_odds": 3.37,
+     "confidence": 28,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 9,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401892891",
+   "game": "DET@NJ",
+   "riga_time": "10.12 02:00",
+   "category": "handikaps",
+   "bet": "NJ -2.5",
+   "confidence": 23,
+   "fair_odds": 4.33,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892893",
+   "game": "SJ@LA",
+   "riga_time": "10.12 04:30",
+   "category": "neizšķirts",
+   "bet": "neizšķirts",
+   "confidence": 23,
+   "fair_odds": 4.37,
+   "est_odds": 4.06,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892892",
+   "game": "TOR@DAL",
+   "riga_time": "10.12 02:30",
+   "category": "kombinācija",
+   "bet": "DAL uzvar & zem 5.5",
+   "confidence": 21,
+   "fair_odds": 4.68,
+   "est_odds": 4.35,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401892891",
+   "game": "DET@NJ",
+   "riga_time": "10.12 02:00",
+   "category": "komandas vārti",
+   "bet": "DET zem 2.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5346,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892892",
+   "game": "TOR@DAL",
+   "riga_time": "10.12 02:30",
+   "category": "komandas vārti",
+   "bet": "TOR zem 2.5",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.4879,
+   "fair_odds": 1.92,
+   "est_odds": 1.79,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892893",
+   "game": "SJ@LA",
+   "riga_time": "10.12 04:30",
+   "category": "komandas vārti",
+   "bet": "LA zem 3.5",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5178,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401892891",
+   "game": "DET@NJ",
+   "start_utc": "2026-12-10 00:00:00+00:00",
+   "riga_time": "10.12 02:00",
+   "category": "komandas vārti",
+   "bet": "DET zem 2.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5346,
+   "p_market": 0.5404,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892892",
+   "game": "TOR@DAL",
+   "start_utc": "2026-12-10 00:30:00+00:00",
+   "riga_time": "10.12 02:30",
+   "category": "komandas vārti",
+   "bet": "TOR zem 2.5",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.4879,
+   "p_market": 0.5281,
+   "fair_odds": 1.92,
+   "est_odds": 1.79,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892893",
+   "game": "SJ@LA",
+   "start_utc": "2026-12-10 02:30:00+00:00",
+   "riga_time": "10.12 04:30",
+   "category": "komandas vārti",
+   "bet": "LA zem 3.5",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5178,
+   "p_market": 0.5238,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
