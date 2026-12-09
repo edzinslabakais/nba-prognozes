@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 08.12.2026 22:16 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 04:58 (Rīgas laiks)_
 
-## Nakts uz 09.12. — 2 spēles, koef. ≥ 2.1
+## Nakts uz 09.12. — 2 spēles, koef. ≥ 2.1 — izgāja 2/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### BOS @ ATL · 02:00
-Robots: **BOS -5.5**, kopā 216.5 · bukmeikeri: BOS -5.5, kopā 216.5
+Robots: **BOS -5.5**, kopā 216.5 · bukmeikeri: BOS -5.5, kopā 216.5 · gala rezultāts: **BOS 111 - 97 ATL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BOS zem 108.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **BOS -7.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **BOS zem 108.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: ATL: Luguentz Dort (Out) -0.5
 
@@ -34,7 +34,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| BOS@ATL | **BOS virs 109.5** | 53/100 | 1.75 | ⏳ gaida |
+| BOS@ATL | **BOS virs 109.5** | 53/100 | 1.75 | ✅ izgāja |
 | SA@MEM | **MEM zem 104.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -43,26 +43,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| BOS@ATL | **ATL -4.5** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
+| BOS@ATL | **ATL -4.5** | 23/100 | 4.00 | 4.31 | ❌ neizgāja |
 | SA@MEM | **MEM virs 112.5** | 22/100 | 4.19 | 4.51 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 56/130, vienības -10.20
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 57/131, vienības -9.06
 
-2.1+ kopā: izgāja 158/390 (41%), robots gaidīja ~169.2, vienības -51.25
-1.7+ kopā: izgāja 31/57 (54%), robots gaidīja ~30.4, vienības -2.96
-Crazy Dazy kopā: izgāja 11/55 (20%), robots gaidīja ~12.6, vienības -10.75
+2.1+ kopā: izgāja 160/393 (41%), robots gaidīja ~170.5, vienības -49.97
+1.7+ kopā: izgāja 32/58 (55%), robots gaidīja ~30.9, vienības -2.21
+Crazy Dazy kopā: izgāja 11/56 (20%), robots gaidīja ~12.8, vienības -11.75
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 45/111 | -14.45 | 15/37 | -4.90 | 11/19 | +0.18 | 3/19 | -6.91 |
+| Decembris 2026 (1.–31.12.) | 47/114 | -13.17 | 16/38 | -3.76 | 12/20 | +0.93 | 3/20 | -7.91 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 09.12. | 2/3 | 1.3 | +1.28 |
 | 08.12. | 7/12 | 5.2 | +3.02 |
 | 07.12. | 7/21 | 9.1 | -5.97 |
 | 06.12. | 4/6 | 2.6 | +2.58 |
@@ -76,10 +77,9 @@ Crazy Dazy kopā: izgāja 11/55 (20%), robots gaidīja ~12.6, vienības -10.75
 | 28.11. | 14/33 | 14.3 | -3.02 |
 | 26.11. | 10/27 | 11.7 | -5.52 |
 | 25.11. | 5/9 | 3.9 | +1.71 |
-| 24.11. | 14/30 | 13.0 | +0.01 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 390 | 40% | 43% |
+| 40-44 | 393 | 41% | 43% |
