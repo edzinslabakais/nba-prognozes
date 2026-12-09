@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 09.12.2026 06:25 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 08:05 (Rīgas laiks)_
 
-## Nakts uz 09.12. — 10 spēles, koef. ≥ 2.1 — izgāja 10/27
+## Nakts uz 09.12. — 10 spēles, koef. ≥ 2.1 — izgāja 11/30
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -106,13 +106,13 @@ Robots: **STL 36% · X 25% · COL 39%**, vārti 3.0–3.1 · bukmeikeri: COL 51%
 Savainojumi/sastāvs: STL: vārtsargs Joel Hofer (apstiprināts) +0.22; COL: vārtsargs Scott Wedgewood (apstiprināts) -0.07
 
 ### SEA @ SJ · 05:00
-Robots: **SJ 40% · X 25% · SEA 35%**, vārti 3.3–3.1 · bukmeikeri: SJ 55% ar papildl., kopā 6.5
+Robots: **SJ 40% · X 25% · SEA 35%**, vārti 3.3–3.1 · bukmeikeri: SJ 55% ar papildl., kopā 6.5 · gala rezultāts: **SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **SEA zem 2.5** | 41/100 | 2.28 | 2.45 | ⏳ gaida |
-| 3 | **SJ uzvar** | 40/100 | 2.31 | 2.48 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 43/100 | 2.17 | 2.33 | ✅ izgāja |
+| 2 | **SEA zem 2.5** | 41/100 | 2.28 | 2.45 | ❌ neizgāja |
+| 3 | **SJ uzvar** | 40/100 | 2.31 | 2.48 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.06; SEA: vārtsargs Nikke Kokko (gaidāms) +0.07
 
@@ -123,7 +123,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | NYR@CAR | **CAR virs 3.5** | 55/100 | 1.72 | ✅ izgāja |
-| SEA@SJ | **SJ uzvar (ieskaitot papildlaiku)** | 55/100 | 1.77 | ⏳ gaida |
+| SEA@SJ | **SJ uzvar (ieskaitot papildlaiku)** | 55/100 | 1.77 | ✅ izgāja |
 | BOS@FLA | **FLA uzvar (ieskaitot papildlaiku)** | 55/100 | 1.71 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -133,27 +133,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | VGK@MTL | **VGK uzvar & zem 6.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
-| SEA@SJ | **SEA -1.5** | 22/100 | 4.22 | 4.53 | ⏳ gaida |
+| SEA@SJ | **SEA -1.5** | 22/100 | 4.22 | 4.53 | ❌ neizgāja |
 | ANA@OTT | **ANA zem 1.5** | 23/100 | 4.03 | 4.33 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 62/144, vienības -7.48
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 63/145, vienības -6.31
 
-2.1+ kopā: izgāja 175/432 (41%), robots gaidīja ~172.3, vienības -24.85
-1.7+ kopā: izgāja 34/52 (65%), robots gaidīja ~27.5, vienības +7.73
-Crazy Dazy kopā: izgāja 14/52 (27%), robots gaidīja ~11.9, vienības +5.07
+2.1+ kopā: izgāja 176/435 (40%), robots gaidīja ~173.5, vienības -25.68
+1.7+ kopā: izgāja 35/53 (66%), robots gaidīja ~28.0, vienības +8.50
+Crazy Dazy kopā: izgāja 14/53 (26%), robots gaidīja ~12.1, vienības +4.07
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 66/165 | -10.20 | 27/55 | +4.82 | 15/23 | +3.22 | 5/23 | -2.63 |
+| Decembris 2026 (1.–31.12.) | 67/168 | -11.03 | 28/56 | +5.99 | 16/24 | +3.99 | 5/24 | -3.63 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 09.12. | 10/27 | 10.6 | -3.06 |
+| 09.12. | 11/30 | 11.8 | -3.89 |
 | 08.12. | 3/9 | 3.5 | -1.96 |
 | 07.12. | 7/18 | 6.9 | -1.83 |
 | 06.12. | 10/27 | 10.8 | -4.12 |
@@ -174,4 +174,4 @@ Crazy Dazy kopā: izgāja 14/52 (27%), robots gaidīja ~11.9, vienības +5.07
 |---|---|---|---|
 | 0-34 | 38 | 29% | 32% |
 | 35-39 | 130 | 38% | 38% |
-| 40-44 | 264 | 44% | 42% |
+| 40-44 | 267 | 43% | 42% |

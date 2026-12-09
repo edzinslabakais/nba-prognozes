@@ -106,7 +106,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "SA 109 - 91 MEM"
   },
   {
    "game_id": "401937080",
@@ -121,7 +122,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SA 109 - 91 MEM"
   },
   {
    "game_id": "401937080",
@@ -136,7 +138,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SA 109 - 91 MEM"
   }
  ],
  "crazy": [
@@ -165,7 +168,8 @@
    "fair_odds": 4.51,
    "est_odds": 4.19,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "SA 109 - 91 MEM"
   }
  ],
  "safe": [
@@ -200,7 +204,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "SA 109 - 91 MEM"
   }
  ],
  "safe_all": [
@@ -235,7 +240,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "SA 109 - 91 MEM"
   }
  ]
 }

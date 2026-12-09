@@ -640,7 +640,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892890",
@@ -655,7 +656,8 @@
    "fair_odds": 2.45,
    "est_odds": 2.28,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892890",
@@ -670,7 +672,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)"
   }
  ],
  "crazy": [
@@ -699,7 +702,8 @@
    "fair_odds": 4.53,
    "est_odds": 4.22,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892882",
@@ -748,7 +752,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892883",
@@ -800,7 +805,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 4 - 4 SJ (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892883",
