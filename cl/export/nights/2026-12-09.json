@@ -128,7 +128,7 @@
    "market_line": "—",
    "market_total": "kopā 2.5",
    "injuries": [],
-   "score": null,
+   "score": "RMA 4 - 2 ARS",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -138,8 +138,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "RMA 4 - 2 ARS",
      "top": true
     },
     {
@@ -150,8 +150,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "RMA 4 - 2 ARS",
      "top": false
     },
     {
@@ -162,8 +162,8 @@
      "fair_odds": 2.59,
      "est_odds": 2.41,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "RMA 4 - 2 ARS",
      "top": false
     }
    ]
@@ -183,7 +183,7 @@
    "market_line": "—",
    "market_total": "kopā 3.5",
    "injuries": [],
-   "score": null,
+   "score": "INT 1 - 2 DOR",
    "picks": [
     {
      "category": "kopā",
@@ -193,8 +193,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "INT 1 - 2 DOR",
      "top": true
     },
     {
@@ -205,8 +205,8 @@
      "fair_odds": 2.48,
      "est_odds": 2.31,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "INT 1 - 2 DOR",
      "top": false
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 3.04,
      "est_odds": 2.83,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "INT 1 - 2 DOR",
      "top": false
     }
    ]
@@ -238,7 +238,7 @@
    "market_line": "—",
    "market_total": "kopā 3.5",
    "injuries": [],
-   "score": null,
+   "score": "FEN 2 - 2 LAS",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -248,8 +248,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FEN 2 - 2 LAS",
      "top": true
     },
     {
@@ -260,8 +260,8 @@
      "fair_odds": 2.93,
      "est_odds": 2.73,
      "confidence": 34,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FEN 2 - 2 LAS",
      "top": false
     },
     {
@@ -272,8 +272,8 @@
      "fair_odds": 3.06,
      "est_odds": 2.84,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FEN 2 - 2 LAS",
      "top": false
     }
    ]
@@ -293,7 +293,7 @@
    "market_line": "—",
    "market_total": "kopā 3.5",
    "injuries": [],
-   "score": null,
+   "score": "BODO 0 - 4 RCL",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -303,8 +303,8 @@
      "fair_odds": 2.58,
      "est_odds": 2.4,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BODO 0 - 4 RCL",
      "top": true
     },
     {
@@ -315,8 +315,8 @@
      "fair_odds": 2.97,
      "est_odds": 2.76,
      "confidence": 34,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "BODO 0 - 4 RCL",
      "top": false
     },
     {
@@ -327,8 +327,8 @@
      "fair_odds": 3.1,
      "est_odds": 2.89,
      "confidence": 32,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "BODO 0 - 4 RCL",
      "top": false
     }
    ]
@@ -348,7 +348,7 @@
    "market_line": "—",
    "market_total": "kopā 3.5",
    "injuries": [],
-   "score": null,
+   "score": "FCP 2 - 1 LIV",
    "picks": [
     {
      "category": "kopā",
@@ -358,8 +358,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FCP 2 - 1 LIV",
      "top": true
     },
     {
@@ -370,8 +370,8 @@
      "fair_odds": 2.46,
      "est_odds": 2.29,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FCP 2 - 1 LIV",
      "top": false
     },
     {
@@ -382,8 +382,8 @@
      "fair_odds": 2.69,
      "est_odds": 2.5,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FCP 2 - 1 LIV",
      "top": false
     }
    ]
@@ -403,7 +403,7 @@
    "market_line": "—",
    "market_total": "kopā 3.5",
    "injuries": [],
-   "score": null,
+   "score": "ATM 1 - 1 PSV",
    "picks": [
     {
      "category": "komandas vārti",
@@ -413,8 +413,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.32,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ATM 1 - 1 PSV",
      "top": true
     },
     {
@@ -425,8 +425,8 @@
      "fair_odds": 2.5,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ATM 1 - 1 PSV",
      "top": false
     },
     {
@@ -437,8 +437,8 @@
      "fair_odds": 2.9,
      "est_odds": 2.7,
      "confidence": 34,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ATM 1 - 1 PSV",
      "top": false
     }
    ]
@@ -458,7 +458,7 @@
    "market_line": "—",
    "market_total": "kopā 3.5",
    "injuries": [],
-   "score": null,
+   "score": "LILL 1 - 0 VFB",
    "picks": [
     {
      "category": "komandas vārti",
@@ -468,8 +468,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LILL 1 - 0 VFB",
      "top": true
     },
     {
@@ -480,8 +480,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LILL 1 - 0 VFB",
      "top": false
     },
     {
@@ -492,8 +492,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LILL 1 - 0 VFB",
      "top": false
     }
    ]
@@ -501,11 +501,11 @@
  ],
  "summary": {
   "picks": 27,
-  "settled": 6,
-  "hits": 2,
+  "settled": 27,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 2.38,
-  "profit_units": -0.79
+  "expected_hits": 10.56,
+  "profit_units": -9.63
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -532,8 +532,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "BODO 0 - 4 RCL",
    "away_short": "Bodo/Glimt",
    "home_short": "Lens"
   },
@@ -546,27 +546,27 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "LILL 1 - 0 VFB",
    "away_short": "Lille",
    "home_short": "Stuttgart"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 9,
-  "settled": 2,
-  "hits": 0,
+  "settled": 9,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.85,
-  "profit_units": -2
+  "expected_hits": 3.79,
+  "profit_units": -4.47
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -581,8 +581,8 @@
    "p_model": 0.5416,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "RMA 4 - 2 ARS",
    "away_short": "Real Madrid",
    "home_short": "Arsenal"
   },
@@ -613,19 +613,19 @@
    "p_model": 0.5304,
    "fair_odds": 1.89,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "LILL 1 - 0 VFB",
    "away_short": "Lille",
    "home_short": "Stuttgart"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": -1
+  "expected_hits": 1.61,
+  "profit_units": -1.25
  },
  "safe_all": [
   {
@@ -641,10 +641,10 @@
    "p_market": 0.5416,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Real Madrid",
    "home_short": "Arsenal",
-   "score": null
+   "score": "RMA 4 - 2 ARS"
   },
   {
    "game_id": "401915282",
@@ -677,10 +677,10 @@
    "p_market": 0.5304,
    "fair_odds": 1.89,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Lille",
    "home_short": "Stuttgart",
-   "score": null
+   "score": "LILL 1 - 0 VFB"
   },
   {
    "game_id": "401915281",
@@ -695,10 +695,10 @@
    "p_market": 0.5259,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Fenerbahce",
    "home_short": "LASK Linz",
-   "score": null
+   "score": "FEN 2 - 2 LAS"
   },
   {
    "game_id": "401915366",
@@ -713,10 +713,10 @@
    "p_market": 0.5167,
    "fair_odds": 1.94,
    "est_odds": 1.8,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Atlético",
    "home_short": "PSV",
-   "score": null
+   "score": "ATM 1 - 1 PSV"
   },
   {
    "game_id": "401915368",
@@ -731,10 +731,10 @@
    "p_market": 0.5135,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Inter Milan",
    "home_short": "Dortmund",
-   "score": null
+   "score": "INT 1 - 2 DOR"
   },
   {
    "game_id": "401915370",
@@ -749,10 +749,10 @@
    "p_market": 0.5052,
    "fair_odds": 1.98,
    "est_odds": 1.84,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Bodo/Glimt",
    "home_short": "Lens",
-   "score": null
+   "score": "BODO 0 - 4 RCL"
   },
   {
    "game_id": "401915283",
@@ -785,18 +785,18 @@
    "p_market": 0.4336,
    "fair_odds": 2.31,
    "est_odds": 2.14,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "FC Porto",
    "home_short": "Liverpool",
-   "score": null
+   "score": "FCP 2 - 1 LIV"
   }
  ],
  "safe_all_summary": {
   "picks": 9,
-  "settled": 2,
-  "hits": 1,
+  "settled": 9,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.04,
-  "profit_units": -0.15
+  "expected_hits": 4.61,
+  "profit_units": -5.4
  }
 }
