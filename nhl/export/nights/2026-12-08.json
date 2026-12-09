@@ -311,7 +311,7 @@
     "PIT: vārtsargs Sergei Murashov (apstiprināts) +0.12",
     "CHI: vārtsargs Spencer Knight (gaidāms) -0.03"
    ],
-   "score": null,
+   "score": "CHI 3 - 5 PIT",
    "picks": [
     {
      "category": "kopā",
@@ -321,8 +321,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CHI 3 - 5 PIT",
      "top": true
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.57,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CHI 3 - 5 PIT",
      "top": false
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 3.19,
      "est_odds": 2.97,
      "confidence": 31,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CHI 3 - 5 PIT",
      "top": false
     }
    ]
@@ -369,7 +369,7 @@
     "CGY: vārtsargs Devin Cooley (apstiprināts) +0.19",
     "NSH: vārtsargs Juuse Saros (apstiprināts) +0.08"
    ],
-   "score": null,
+   "score": "NSH 5 - 6 CGY",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -379,8 +379,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NSH 5 - 6 CGY",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.59,
      "est_odds": 2.41,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NSH 5 - 6 CGY",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.77,
      "est_odds": 2.58,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NSH 5 - 6 CGY",
      "top": false
     }
    ]
@@ -427,7 +427,7 @@
     "MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.08",
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.02"
    ],
-   "score": null,
+   "score": "EDM 5 - 1 MIN",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -437,8 +437,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "EDM 5 - 1 MIN",
      "top": true
     },
     {
@@ -449,8 +449,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.31,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "EDM 5 - 1 MIN",
      "top": false
     },
     {
@@ -461,8 +461,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.48,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "EDM 5 - 1 MIN",
      "top": false
     }
    ]
@@ -485,7 +485,7 @@
     "STL: vārtsargs Joel Hofer (apstiprināts) +0.22",
     "COL: vārtsargs Scott Wedgewood (apstiprināts) -0.07"
    ],
-   "score": null,
+   "score": "COL 2 - 5 STL",
    "picks": [
     {
      "category": "kopā",
@@ -495,8 +495,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 2 - 5 STL",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 2 - 5 STL",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.58,
      "est_odds": 2.4,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 2 - 5 STL",
      "top": false
     }
    ]
@@ -586,11 +586,11 @@
  ],
  "summary": {
   "picks": 30,
-  "settled": 15,
-  "hits": 7,
+  "settled": 27,
+  "hits": 10,
   "pushes": 0,
-  "expected_hits": 5.89,
-  "profit_units": 1.89
+  "expected_hits": 10.57,
+  "profit_units": -3.06
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -641,11 +641,11 @@
  },
  "top_summary": {
   "picks": 10,
-  "settled": 5,
-  "hits": 2,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.14,
-  "profit_units": -0.58
+  "expected_hits": 3.81,
+  "profit_units": -0.11
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -768,10 +768,10 @@
    "p_market": 0.5514,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NSH 5 - 6 CGY"
   },
   {
    "game_id": "401892881",
@@ -804,10 +804,10 @@
    "p_market": 0.5435,
    "fair_odds": 1.92,
    "est_odds": 1.78,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CHI 3 - 5 PIT"
   },
   {
    "game_id": "401892882",
@@ -858,10 +858,10 @@
    "p_market": 0.5108,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "COL 2 - 5 STL"
   },
   {
    "game_id": "401892889",
@@ -876,18 +876,18 @@
    "p_market": 0.4992,
    "fair_odds": 2.02,
    "est_odds": 1.88,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "EDM 5 - 1 MIN"
   }
  ],
  "safe_all_summary": {
   "picks": 10,
-  "settled": 5,
-  "hits": 4,
+  "settled": 9,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 2.68,
-  "profit_units": 1.94
+  "expected_hits": 4.75,
+  "profit_units": 1.46
  }
 }
