@@ -162,7 +162,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "COMO 0 - 0 BET"
   },
   {
    "game_id": "401915283",
@@ -177,7 +178,8 @@
    "fair_odds": 2.57,
    "est_odds": 2.39,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "COMO 0 - 0 BET"
   },
   {
    "game_id": "401915283",
@@ -192,7 +194,8 @@
    "fair_odds": 2.91,
    "est_odds": 2.71,
    "confidence": 34,
-   "result": null
+   "result": "izgāja",
+   "score": "COMO 0 - 0 BET"
   },
   {
    "game_id": "401915282",
@@ -207,7 +210,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SHK 3 - 0 SLB"
   },
   {
    "game_id": "401915282",
@@ -222,7 +226,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SHK 3 - 0 SLB"
   },
   {
    "game_id": "401915282",
@@ -237,7 +242,8 @@
    "fair_odds": 2.68,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "SHK 3 - 0 SLB"
   },
   {
    "game_id": "401915367",
@@ -567,7 +573,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "COMO 0 - 0 BET"
   },
   {
    "game_id": "401915370",
@@ -627,7 +634,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "SHK 3 - 0 SLB"
   },
   {
    "game_id": "401915365",
@@ -679,9 +687,10 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Shakhtar",
-   "home_short": "S Bratislava"
+   "home_short": "S Bratislava",
+   "score": "SHK 3 - 0 SLB"
   },
   {
    "game_id": "401915365",
@@ -787,9 +796,10 @@
    "est_odds": 1.85,
    "confidence": 50,
    "data_conf": 50,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Como",
-   "home_short": "Betis"
+   "home_short": "Betis",
+   "score": "COMO 0 - 0 BET"
   },
   {
    "game_id": "401915369",

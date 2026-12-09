@@ -66,7 +66,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_loewen-frankfurt_augsburger-panther",
@@ -81,7 +82,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_loewen-frankfurt_augsburger-panther",
@@ -96,7 +98,8 @@
    "fair_odds": 3.84,
    "est_odds": 3.57,
    "confidence": 26,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_eisbaeren-berlin_iserlohn-roosters",
@@ -111,7 +114,8 @@
    "fair_odds": 2.66,
    "est_odds": 2.47,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_eisbaeren-berlin_iserlohn-roosters",
@@ -126,7 +130,8 @@
    "fair_odds": 2.79,
    "est_odds": 2.6,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_eisbaeren-berlin_iserlohn-roosters",
@@ -141,7 +146,8 @@
    "fair_odds": 3.21,
    "est_odds": 2.99,
    "confidence": 31,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -156,7 +162,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "RBM 4 - 3 MAN"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -171,7 +178,8 @@
    "fair_odds": 2.49,
    "est_odds": 2.32,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "RBM 4 - 3 MAN"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -186,7 +194,8 @@
    "fair_odds": 2.73,
    "est_odds": 2.54,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "RBM 4 - 3 MAN"
   }
  ],
  "crazy": [
@@ -201,7 +210,8 @@
    "fair_odds": 4.41,
    "est_odds": 4.1,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_loewen-frankfurt_augsburger-panther",
@@ -214,7 +224,8 @@
    "fair_odds": 4.52,
    "est_odds": 4.2,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -227,7 +238,8 @@
    "fair_odds": 4.61,
    "est_odds": 4.29,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "RBM 4 - 3 MAN"
   }
  ],
  "safe": [
@@ -245,7 +257,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_eisbaeren-berlin_iserlohn-roosters",
@@ -261,7 +274,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -277,7 +291,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "RBM 4 - 3 MAN"
   }
  ],
  "safe_all": [
@@ -295,9 +310,10 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Augsburg",
-   "home_short": "Frankfurt"
+   "home_short": "Frankfurt",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_eisbaeren-berlin_iserlohn-roosters",
@@ -313,9 +329,10 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Iserlohn",
-   "home_short": "Berlin"
+   "home_short": "Berlin",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -331,9 +348,10 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "München",
-   "home_short": "Mannheim"
+   "home_short": "Mannheim",
+   "score": "RBM 4 - 3 MAN"
   }
  ]
 }

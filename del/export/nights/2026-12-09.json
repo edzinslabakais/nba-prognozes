@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -28,7 +28,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.57,
      "confidence": 36,
-     "result": null,
+     "result": "neizgāja",
+     "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 3.84,
      "est_odds": 3.57,
      "confidence": 26,
-     "result": null,
+     "result": "neizgāja",
+     "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -80,7 +83,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.79,
      "est_odds": 2.6,
      "confidence": 36,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 3.21,
      "est_odds": 2.99,
      "confidence": 31,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "RBM 4 - 3 MAN",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -132,7 +138,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "RBM 4 - 3 MAN",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.32,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "RBM 4 - 3 MAN",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.73,
      "est_odds": 2.54,
      "confidence": 37,
-     "result": null,
+     "result": "izgāja",
+     "score": "RBM 4 - 3 MAN",
      "top": false
     }
    ]
@@ -162,11 +171,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 9,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.3,
+  "profit_units": -4.36
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -179,8 +188,8 @@
    "confidence": 23,
    "fair_odds": 4.41,
    "est_odds": 4.1,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)",
    "away_short": "Iserlohn",
    "home_short": "Berlin"
   },
@@ -193,8 +202,8 @@
    "confidence": 22,
    "fair_odds": 4.52,
    "est_odds": 4.2,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)",
    "away_short": "Augsburg",
    "home_short": "Frankfurt"
   },
@@ -207,27 +216,27 @@
    "confidence": 22,
    "fair_odds": 4.61,
    "est_odds": 4.29,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "RBM 4 - 3 MAN",
    "away_short": "München",
    "home_short": "Mannheim"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.66,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.24,
+  "profit_units": -0.9
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -242,8 +251,8 @@
    "p_model": 0.5228,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)",
    "away_short": "Augsburg",
    "home_short": "Frankfurt"
   },
@@ -258,8 +267,8 @@
    "p_model": 0.5193,
    "fair_odds": 1.93,
    "est_odds": 1.79,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)",
    "away_short": "Iserlohn",
    "home_short": "Berlin"
   },
@@ -274,19 +283,19 @@
    "p_model": 0.5159,
    "fair_odds": 1.94,
    "est_odds": 1.8,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "RBM 4 - 3 MAN",
    "away_short": "München",
    "home_short": "Mannheim"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.56,
+  "profit_units": 2.37
  },
  "safe_all": [
   {
@@ -302,10 +311,10 @@
    "p_market": null,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Augsburg",
    "home_short": "Frankfurt",
-   "score": null
+   "score": "AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "20261209_eisbaeren-berlin_iserlohn-roosters",
@@ -320,10 +329,10 @@
    "p_market": null,
    "fair_odds": 1.93,
    "est_odds": 1.79,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Iserlohn",
    "home_short": "Berlin",
-   "score": null
+   "score": "IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261209_adler-mannheim_ehc-red-bull-muenchen",
@@ -338,18 +347,18 @@
    "p_market": null,
    "fair_odds": 1.94,
    "est_odds": 1.8,
-   "result": null,
+   "result": "izgāja",
    "away_short": "München",
    "home_short": "Mannheim",
-   "score": null
+   "score": "RBM 4 - 3 MAN"
   }
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.56,
+  "profit_units": 2.37
  }
 }
