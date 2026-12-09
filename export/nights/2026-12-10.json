@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "min_odds": 2.1,
- "generated_at": "2026-12-09T20:22+00:00",
+ "generated_at": "2026-12-09T20:32+00:00",
  "games": [
   {
    "game_id": "401938680",
@@ -467,7 +467,7 @@
    "market_total": 221.5,
    "injuries": [
     "PHX: Jalen Green (vairs nav komandā) -0.7",
-    "PHX: Dejounte Murray (Out) +0.6",
+    "PHX: Dejounte Murray (jauns komandā / atgriežas) +1.0",
     "OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7"
    ],
    "score": null,
@@ -486,7 +486,7 @@
     {
      "category": "starpība",
      "bet": "OKC -4.5",
-     "p_model": 0.4116,
+     "p_model": 0.401,
      "p_market": 0.4335,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -497,7 +497,7 @@
     {
      "category": "komandas punkti",
      "bet": "OKC zem 109.5",
-     "p_model": 0.4235,
+     "p_model": 0.4299,
      "p_market": 0.4312,
      "fair_odds": 2.32,
      "est_odds": 2.16,
@@ -764,14 +764,14 @@
    "score": null
   },
   {
-   "game_id": "401937109",
-   "game": "IND@WSH",
-   "riga_time": "11.12 02:00",
+   "game_id": "401937113",
+   "game": "OKC@PHX",
+   "riga_time": "11.12 04:00",
    "category": "handikaps",
-   "bet": "IND -14.5",
+   "bet": "PHX -7.5",
    "confidence": 23,
-   "fair_odds": 4.32,
-   "est_odds": 4.02,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
    "result": null,
    "score": null
   }
@@ -816,7 +816,7 @@
    "bet": "OKC virs 110.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5434,
+   "p_model": 0.5368,
    "fair_odds": 1.87,
    "est_odds": 1.74,
    "result": null,
@@ -873,7 +873,7 @@
    "bet": "OKC virs 110.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5434,
+   "p_model": 0.5368,
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,

@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 09.12.2026 22:22 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 22:32 (Rīgas laiks)_
 
 ## Nakts uz 10.12. — 3 spēles, koef. ≥ 2.1
 

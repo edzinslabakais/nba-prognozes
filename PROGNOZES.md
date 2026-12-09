@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 09.12.2026 22:22 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 22:32 (Rīgas laiks)_
 
 ## Nakts uz 11.12. — 13 spēles, koef. ≥ 2.1
 
@@ -103,7 +103,7 @@ Robots: **OKC -2.5**, kopā 221.5 · bukmeikeri: OKC -2.5, kopā 221.5
 | 2 | **OKC -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 | 3 | **OKC zem 109.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: PHX: Jalen Green (vairs nav komandā) -0.7; PHX: Dejounte Murray (Out) +0.6; OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7
+Savainojumi/sastāvs: PHX: Jalen Green (vairs nav komandā) -0.7; PHX: Dejounte Murray (jauns komandā / atgriežas) +1.0; OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7
 
 ### UTAH @ LAL · 05:00
 Robots: **LAL -5.8**, kopā 226.3
@@ -167,7 +167,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | NO@BKN | **NO uzvar & virs 231.5** | 21/100 | 4.42 | 4.75 | ⏳ gaida |
 | DEN@GS | **zem 210.5** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
-| IND@WSH | **IND -14.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| OKC@PHX | **PHX -7.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 
 ## Statistika
 
