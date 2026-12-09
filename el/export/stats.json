@@ -1,6 +1,6 @@
 {
  "overall": {
-  "picks": 90,
+  "picks": 108,
   "settled": 90,
   "hits": 47,
   "pushes": 0,
@@ -8,7 +8,7 @@
   "profit_units": 11.33
  },
  "crazy_overall": {
-  "picks": 18,
+  "picks": 21,
   "settled": 18,
   "hits": 6,
   "pushes": 0,
@@ -16,7 +16,7 @@
   "profit_units": 6.24
  },
  "top_overall": {
-  "picks": 30,
+  "picks": 36,
   "settled": 30,
   "hits": 12,
   "pushes": 0,
@@ -24,7 +24,7 @@
   "profit_units": -4.49
  },
  "safe_all_overall": {
-  "picks": 23,
+  "picks": 29,
   "settled": 23,
   "hits": 14,
   "pushes": 0,
@@ -32,7 +32,7 @@
   "profit_units": 1.74
  },
  "safe_overall": {
-  "picks": 18,
+  "picks": 21,
   "settled": 18,
   "hits": 10,
   "pushes": 0,
@@ -285,6 +285,47 @@
     "expected_hits": 1.58,
     "profit_units": 2.31
    }
+  },
+  {
+   "date": "2026-12-10",
+   "picks": 18,
+   "settled": 0,
+   "hits": 0,
+   "pushes": 0,
+   "expected_hits": 0,
+   "profit_units": 0,
+   "crazy": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "top": {
+    "picks": 6,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe_all": {
+    "picks": 6,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   }
   }
  ],
  "calibration": [
@@ -301,7 +342,7 @@
    "label": "Decembris 2026",
    "days": "1.–31.12.",
    "all": {
-    "picks": 30,
+    "picks": 48,
     "settled": 30,
     "hits": 13,
     "pushes": 0,
@@ -309,7 +350,7 @@
     "profit_units": -2.17
    },
    "top": {
-    "picks": 10,
+    "picks": 16,
     "settled": 10,
     "hits": 5,
     "pushes": 0,
@@ -317,7 +358,7 @@
     "profit_units": 0.6
    },
    "safe": {
-    "picks": 6,
+    "picks": 9,
     "settled": 6,
     "hits": 5,
     "pushes": 0,
@@ -325,7 +366,7 @@
     "profit_units": 2.83
    },
    "crazy": {
-    "picks": 6,
+    "picks": 9,
     "settled": 6,
     "hits": 1,
     "pushes": 0,
@@ -371,5 +412,5 @@
    }
   }
  ],
- "updated_at": "2026-12-09T08:19+00:00"
+ "updated_at": "2026-12-09T10:55+00:00"
 }

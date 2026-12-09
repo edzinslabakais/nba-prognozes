@@ -1,91 +1,91 @@
 # ⚽ Čempionu līga prognozes
 
-_Atjaunināts 09.12.2026 10:19 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 12:55 (Rīgas laiks)_
 
-## Spēles 08.12. — 9 spēles, koef. ≥ 2.1 — izgāja 5/27
+## Spēles 09.12. — 9 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### FEY @ VFK · 19:45
-Robots: **VFK 44% · X 24% · FEY 32%**, vārti 2.1–1.7 · gala rezultāts: **FEY 2 - 3 VFK**
+### COMO @ BET · 19:45
+Robots: **BET 36% · X 26% · COMO 38%**, vārti 1.6–1.7
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VFK zem 1.5** | 39/100 | 2.37 | 2.55 | ❌ neizgāja |
-| 2 | **virs 4.5** | 33/100 | 2.83 | 3.04 | ✅ izgāja |
-| 3 | **FEY uzvar** | 32/100 | 2.86 | 3.08 | ❌ neizgāja |
+| 1 ★ | **virs 3.5** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
+| 2 | **COMO uzvar** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
+| 3 | **abas komandas negūst vārtus** | 34/100 | 2.71 | 2.91 | ⏳ gaida |
 
-### SAB @ VIL · 19:45
-Robots: **VIL 82% · X 11% · SAB 7%**, vārti 3.2–0.9 · gala rezultāts: **SAB 2 - 4 VIL**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **VIL -2.5** | 44/100 | 2.11 | 2.26 | ❌ neizgāja |
-| 2 | **zem 3.5** | 42/100 | 2.19 | 2.36 | ❌ neizgāja |
-| 3 | **SAB zem 0.5** | 42/100 | 2.21 | 2.38 | ❌ neizgāja |
-
-### GAL @ AEK · 22:00
-Robots: **AEK 38% · X 27% · GAL 35%**, vārti 1.6–1.5 · gala rezultāts: **GAL 3 - 3 AEK**
+### SHK @ SLB · 19:45
+Robots: **SLB 18% · X 23% · SHK 58%**, vārti 1.0–1.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **GAL virs 1.5** | 44/100 | 2.11 | 2.27 | ✅ izgāja |
-| 2 | **zem 2.5** | 41/100 | 2.26 | 2.43 | ❌ neizgāja |
-| 3 | **AEK uzvar** | 39/100 | 2.39 | 2.57 | ❌ neizgāja |
+| 1 ★ | **SHK zem 1.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **SLB vai neizšķirts** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
+| 3 | **SLB zem 0.5** | 37/100 | 2.50 | 2.68 | ⏳ gaida |
 
-### SCP @ ROMA · 22:00
-Robots: **ROMA 63% · X 20% · SCP 17%**, vārti 2.4–1.2 · gala rezultāts: **SCP 0 - 0 ROMA**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **ROMA virs 2.5** | 42/100 | 2.22 | 2.38 | ❌ neizgāja |
-| 2 | **ROMA -1.5** | 42/100 | 2.23 | 2.40 | ❌ neizgāja |
-| 3 | **abas komandas negūst vārtus** | 37/100 | 2.49 | 2.68 | ✅ izgāja |
-
-### PSG @ AVL · 22:00
-Robots: **AVL 27% · X 25% · PSG 48%**, vārti 1.4–1.9 · gala rezultāts: **PSG 1 - 1 AVL**
+### RMA @ ARS · 22:00
+Robots: **ARS 43% · X 26% · RMA 32%**, vārti 1.6–1.3
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 3.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 2 | **PSG zem 1.5** | 43/100 | 2.18 | 2.35 | ✅ izgāja |
-| 3 | **AVL virs 1.5** | 42/100 | 2.21 | 2.37 | ❌ neizgāja |
+| 1 ★ | **ARS uzvar** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
+| 2 | **abas komandas negūst vārtus** | 41/100 | 2.25 | 2.42 | ⏳ gaida |
+| 3 | **RMA virs 1.5** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
 
-### MNC @ BAR · 22:00
-Robots: **BAR 47% · X 23% · MNC 30%**, vārti 2.1–1.7 · gala rezultāts: **MNC 1 - 2 BAR**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **BAR zem 1.5** | 38/100 | 2.47 | 2.65 | ❌ neizgāja |
-| 2 | **virs 4.5** | 33/100 | 2.83 | 3.04 | ❌ neizgāja |
-| 3 | **MNC uzvar** | 30/100 | 3.07 | 3.30 | ❌ neizgāja |
-
-### SLP @ MUN · 22:00
-Robots: **MUN 80% · X 12% · SLP 8%**, vārti 3.1–0.9 · gala rezultāts: **SLP 5 - 3 MUN**
+### INT @ DOR · 22:00
+Robots: **DOR 35% · X 26% · INT 40%**, vārti 1.6–1.8
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 3.5** | 42/100 | 2.20 | 2.36 | ❌ neizgāja |
-| 2 | **MUN -2.5** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
-| 3 | **MUN zem 2.5** | 40/100 | 2.34 | 2.51 | ❌ neizgāja |
+| 1 ★ | **virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **INT uzvar** | 40/100 | 2.31 | 2.48 | ⏳ gaida |
+| 3 | **abas komandas negūst vārtus** | 33/100 | 2.83 | 3.04 | ⏳ gaida |
 
-### RBL @ MAN · 22:00
-Robots: **MAN 47% · X 23% · RBL 30%**, vārti 2.1–1.7 · gala rezultāts: **RBL 1 - 1 MAN**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **MAN zem 1.5** | 38/100 | 2.47 | 2.65 | ✅ izgāja |
-| 2 | **virs 4.5** | 32/100 | 2.86 | 3.08 | ❌ neizgāja |
-| 3 | **RBL uzvar** | 30/100 | 3.11 | 3.34 | ❌ neizgāja |
-
-### BRU @ NAP · 22:00
-Robots: **NAP 53% · X 22% · BRU 25%**, vārti 2.3–1.6 · gala rezultāts: **BRU 1 - 2 NAP**
+### FEN @ LAS · 22:00
+Robots: **LAS 33% · X 25% · FEN 42%**, vārti 1.6–1.8
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NAP virs 2.5** | 40/100 | 2.33 | 2.50 | ❌ neizgāja |
-| 2 | **virs 4.5** | 34/100 | 2.73 | 2.94 | ❌ neizgāja |
-| 3 | **NAP -1.5** | 33/100 | 2.81 | 3.02 | ❌ neizgāja |
+| 1 ★ | **virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **FEN uzvar** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
+| 3 | **abas komandas negūst vārtus** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
+
+### BODO @ RCL · 22:00
+Robots: **RCL 38% · X 25% · BODO 37%**, vārti 1.7–1.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **RCL uzvar** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 2 | **zem 2.5** | 34/100 | 2.76 | 2.97 | ⏳ gaida |
+| 3 | **abas komandas negūst vārtus** | 32/100 | 2.89 | 3.10 | ⏳ gaida |
+
+### FCP @ LIV · 22:00
+Robots: **LIV 64% · X 21% · FCP 16%**, vārti 2.2–1.0
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **abas komandas negūst vārtus** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 2 | **LIV -1.5** | 41/100 | 2.29 | 2.46 | ⏳ gaida |
+| 3 | **LIV virs 2.5** | 37/100 | 2.50 | 2.69 | ⏳ gaida |
+
+### ATM @ PSV · 22:00
+Robots: **PSV 25% · X 23% · ATM 51%**, vārti 1.4–2.0
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **PSV virs 1.5** | 40/100 | 2.32 | 2.49 | ⏳ gaida |
+| 2 | **ATM zem 1.5** | 40/100 | 2.33 | 2.50 | ⏳ gaida |
+| 3 | **abas komandas negūst vārtus** | 34/100 | 2.70 | 2.90 | ⏳ gaida |
+
+### LILL @ VFB · 22:00
+Robots: **VFB 48% · X 25% · LILL 28%**, vārti 1.9–1.4
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **VFB zem 1.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 2 | **virs 3.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 3 | **LILL virs 1.5** | 41/100 | 2.24 | 2.41 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -93,9 +93,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| GAL@AEK | **AEK zem 1.5** | 53/100 | 1.74 | ❌ neizgāja |
-| BRU@NAP | **NAP uzvar** | 53/100 | 1.75 | ✅ izgāja |
-| SCP@ROMA | **zem 3.5** | 53/100 | 1.76 | ✅ izgāja |
+| SHK@SLB | **abas komandas gūst vārtus** | 54/100 | 1.73 | ⏳ gaida |
+| RMA@ARS | **ARS zem 1.5** | 54/100 | 1.74 | ⏳ gaida |
+| FEN@LAS | **LAS zem 1.5** | 53/100 | 1.77 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -103,9 +103,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| PSG@AVL | **AVL uzvar & virs 1.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
-| RBL@MAN | **RBL uzvar & virs 2.5** | 23/100 | 4.02 | 4.33 | ❌ neizgāja |
-| SCP@ROMA | **ROMA -2.5** | 23/100 | 4.03 | 4.33 | ❌ neizgāja |
+| COMO@BET | **COMO uzvar & abas komandas gūst vārtus** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| BODO@RCL | **BODO uzvar & abas komandas gūst vārtus** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| ATM@PSV | **neizšķirts** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 
 ## Statistika
 

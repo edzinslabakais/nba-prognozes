@@ -1,37 +1,64 @@
 # 🏀 EuroLeague prognozes
 
-_Atjaunināts 09.12.2026 10:19 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 12:55 (Rīgas laiks)_
 
-## Spēles 04.12. — 3 spēles, koef. ≥ 2.1 — izgāja 4/9
+## Spēles 10.12. — 6 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### PAN @ BES · 19:00
-Robots: **PAN -1.8**, kopā 169.5 · gala rezultāts: **PAN 84 - 72 BES**
+### IST @ ULK · 19:45
+Robots: **ULK -7.4**, kopā 162.4
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **PAN zem 83.5** | 44/100 | 2.10 | 2.26 | ❌ neizgāja |
-| 2 | **zem 165.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
-| 3 | **PAN -3.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 1 ★ | **zem 158.5** | 44/100 | 2.12 | 2.27 | ⏳ gaida |
+| 2 | **IST +5.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 3 | **IST virs 78.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
 
-### DUB @ ZAL · 20:00
-Robots: **ZAL -4.2**, kopā 174.0 · gala rezultāts: **DUB 109 - 90 ZAL**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 175.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **DUB zem 82.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
-| 3 | **ZAL -6.5** | 42/100 | 2.24 | 2.41 | ❌ neizgāja |
-
-### ASV @ OLY · 21:15
-Robots: **OLY -17.0**, kopā 174.9 · gala rezultāts: **ASV 81 - 97 OLY**
+### BAS @ ZAL · 20:00
+Robots: **ZAL -7.9**, kopā 177.6
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **OLY zem 93.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
-| 2 | **virs 176.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
-| 3 | **ASV +14.5** | 41/100 | 2.25 | 2.42 | ❌ neizgāja |
+| 1 ★ | **ZAL virs 93.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
+| 2 | **ZAL -9.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 3 | **zem 173.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+
+### ASV @ HTA · 20:45
+Robots: **HTA -9.3**, kopā 177.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **ASV +7.5** | 44/100 | 2.12 | 2.27 | ⏳ gaida |
+| 2 | **HTA virs 94.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **zem 173.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+
+### MUN @ MIL · 21:30
+Robots: **MIL -5.4**, kopā 173.8
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **MUN +3.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **MIL virs 90.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 3 | **zem 169.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+
+### RED @ PAM · 21:30
+Robots: **PAM -6.5**, kopā 176.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **PAM virs 92.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **RED +4.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **zem 172.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+
+### MAD @ PRS · 21:45
+Robots: **MAD -2.2**, kopā 185.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **PRS zem 89.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **zem 181.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 3 | **MAD -4.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -39,9 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| ASV@OLY | **OLY virs 94.5** | 53/100 | 1.76 | ✅ izgāja |
-| DUB@ZAL | **virs 171.5** | 53/100 | 1.76 | ✅ izgāja |
-| PAN@BES | **PAN zem 85.5** | 52/100 | 1.79 | ✅ izgāja |
+| MAD@PRS | **MAD virs 92.5** | 53/100 | 1.75 | ⏳ gaida |
+| ASV@HTA | **HTA zem 93.5** | 53/100 | 1.77 | ⏳ gaida |
+| MUN@MIL | **MIL -4.5** | 53/100 | 1.77 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -49,9 +76,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| PAN@BES | **PAN zem 77.5** | 23/100 | 4.03 | 4.33 | ❌ neizgāja |
-| DUB@ZAL | **ZAL -12.5** | 23/100 | 4.07 | 4.38 | ❌ neizgāja |
-| ASV@OLY | **ASV +8.5** | 23/100 | 4.09 | 4.40 | ❌ neizgāja |
+| ASV@HTA | **HTA -17.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| BAS@ZAL | **ZAL virs 99.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| IST@ULK | **zem 148.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
 
 ## Statistika
 
