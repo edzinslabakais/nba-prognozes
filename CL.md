@@ -1,6 +1,6 @@
 # ⚽ Čempionu līga prognozes
 
-_Atjaunināts 09.12.2026 12:55 (Rīgas laiks)_
+_Atjaunināts 09.12.2026 13:55 (Rīgas laiks)_
 
 ## Spēles 09.12. — 9 spēles, koef. ≥ 2.1
 
@@ -25,13 +25,13 @@ Robots: **SLB 18% · X 23% · SHK 58%**, vārti 1.0–1.9
 | 3 | **SLB zem 0.5** | 37/100 | 2.50 | 2.68 | ⏳ gaida |
 
 ### RMA @ ARS · 22:00
-Robots: **ARS 43% · X 26% · RMA 32%**, vārti 1.6–1.3
+Robots: **ARS 42% · X 25% · RMA 32%**, vārti 1.6–1.3
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **ARS uzvar** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
-| 2 | **abas komandas negūst vārtus** | 41/100 | 2.25 | 2.42 | ⏳ gaida |
-| 3 | **RMA virs 1.5** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
+| 1 ★ | **ARS uzvar** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
+| 2 | **abas komandas negūst vārtus** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
+| 3 | **RMA virs 1.5** | 39/100 | 2.41 | 2.59 | ⏳ gaida |
 
 ### INT @ DOR · 22:00
 Robots: **DOR 35% · X 26% · INT 40%**, vārti 1.6–1.8
@@ -47,9 +47,9 @@ Robots: **LAS 33% · X 25% · FEN 42%**, vārti 1.6–1.8
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **FEN uzvar** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
-| 3 | **abas komandas negūst vārtus** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
+| 1 ★ | **FEN uzvar** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
+| 2 | **zem 2.5** | 34/100 | 2.73 | 2.93 | ⏳ gaida |
+| 3 | **abas komandas negūst vārtus** | 33/100 | 2.84 | 3.06 | ⏳ gaida |
 
 ### BODO @ RCL · 22:00
 Robots: **RCL 38% · X 25% · BODO 37%**, vārti 1.7–1.7
@@ -61,7 +61,7 @@ Robots: **RCL 38% · X 25% · BODO 37%**, vārti 1.7–1.7
 | 3 | **abas komandas negūst vārtus** | 32/100 | 2.89 | 3.10 | ⏳ gaida |
 
 ### FCP @ LIV · 22:00
-Robots: **LIV 64% · X 21% · FCP 16%**, vārti 2.2–1.0
+Robots: **LIV 63% · X 21% · FCP 16%**, vārti 2.2–1.0
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
@@ -79,13 +79,13 @@ Robots: **PSV 25% · X 23% · ATM 51%**, vārti 1.4–2.0
 | 3 | **abas komandas negūst vārtus** | 34/100 | 2.70 | 2.90 | ⏳ gaida |
 
 ### LILL @ VFB · 22:00
-Robots: **VFB 48% · X 25% · LILL 28%**, vārti 1.9–1.4
+Robots: **VFB 46% · X 25% · LILL 28%**, vārti 1.9–1.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VFB zem 1.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
-| 2 | **virs 3.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
-| 3 | **LILL virs 1.5** | 41/100 | 2.24 | 2.41 | ⏳ gaida |
+| 1 ★ | **VFB zem 1.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **LILL virs 1.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -93,9 +93,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
+| RMA@ARS | **ARS zem 1.5** | 54/100 | 1.72 | ⏳ gaida |
 | SHK@SLB | **abas komandas gūst vārtus** | 54/100 | 1.73 | ⏳ gaida |
-| RMA@ARS | **ARS zem 1.5** | 54/100 | 1.74 | ⏳ gaida |
-| FEN@LAS | **LAS zem 1.5** | 53/100 | 1.77 | ⏳ gaida |
+| LILL@VFB | **LILL vai neizšķirts** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -105,7 +105,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | COMO@BET | **COMO uzvar & abas komandas gūst vārtus** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 | BODO@RCL | **BODO uzvar & abas komandas gūst vārtus** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
-| ATM@PSV | **neizšķirts** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| LILL@VFB | **LILL zem 0.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
 
 ## Statistika
 
