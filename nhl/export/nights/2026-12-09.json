@@ -21,7 +21,7 @@
     "NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.08",
     "DET: vārtsargs Daniil Tarasov (apstiprināts) +0.21"
    ],
-   "score": null,
+   "score": "DET 1 - 7 NJ",
    "picks": [
     {
      "category": "komandas vārti",
@@ -31,7 +31,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 1 - 7 NJ",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.71,
      "est_odds": 2.52,
      "confidence": 37,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 1 - 7 NJ",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.74,
      "est_odds": 2.55,
      "confidence": 37,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 1 - 7 NJ",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.24,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.41,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.52,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.35,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 3.37,
      "confidence": 28,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -171,11 +180,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.16,
+  "profit_units": 4.23
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -188,8 +197,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DET 1 - 7 NJ"
   },
   {
    "game_id": "401892893",
@@ -218,19 +227,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": 3.03
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": 1.16
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -245,8 +254,8 @@
    "p_model": 0.5346,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DET 1 - 7 NJ"
   },
   {
    "game_id": "401892892",
@@ -279,11 +288,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": 0.72
  },
  "safe_all": [
   {
@@ -299,10 +308,10 @@
    "p_market": 0.5404,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 1 - 7 NJ"
   },
   {
    "game_id": "401892892",
@@ -343,10 +352,10 @@
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": 0.72
  }
 }
