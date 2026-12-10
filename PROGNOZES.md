@@ -1,41 +1,41 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 10.12.2026 10:31 (Rīgas laiks)_
+_Atjaunināts 10.12.2026 21:39 (Rīgas laiks)_
 
 ## Nakts uz 11.12. — 13 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### DET @ PHI · 02:00
-Robots: **DET -0.2**, kopā 216.9
+Robots: **PHI -4.5**, kopā 213.5 · bukmeikeri: PHI -4.5, kopā 213.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 212.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
-| 2 | **DET -2.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
-| 3 | **PHI zem 105.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
+| 1 ★ | **virs 215.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **PHI -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **PHI zem 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: PHI: Dominick Barlow (spēlēja 6/10 pēdējās) +0.5; PHI: Jaylen Brown (Out) +0.6; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.7; DET: Paul Reed (Day-To-Day) -0.4; DET: Jalen Duren (Out) +0.6; DET: Cade Cunningham (Out) +0.8
+Savainojumi/sastāvs: PHI: Jaylen Brown (Out) -0.6; PHI: Dominick Barlow (spēlēja 6/10 pēdējās) +0.5; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.7; DET: Paul Reed (Out) -1.3; DET: Cade Cunningham (Out) -0.8; DET: Javonte Green (Out) -0.5
 
 ### IND @ WSH · 02:00
-Robots: **IND -4.5**, kopā 232.5 · bukmeikeri: IND -4.5, kopā 232.5
+Robots: **IND -5.5**, kopā 233.5 · bukmeikeri: IND -5.5, kopā 233.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **IND -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 235.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **IND -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **WSH virs 115.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: IND: Quenton Jackson (Out) -0.8; IND: Tyrese Haliburton (spēlēja 2/10 pēdējās) +2.1
+Savainojumi/sastāvs: WSH: AJ Dybantsa (Day-To-Day) -0.5; IND: Quenton Jackson (Out) -0.8; IND: Tyrese Haliburton (spēlēja 2/10 pēdējās) +2.1
 
 ### NY @ CHA · 02:00
-Robots: **NY -5.5**, kopā 207.5 · bukmeikeri: NY -5.5, kopā 207.5
+Robots: **NY -4.5**, kopā 207.5 · bukmeikeri: NY -4.5, kopā 207.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 209.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NY -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **CHA virs 102.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **NY -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **NY zem 103.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5; NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6
 
@@ -51,101 +51,101 @@ Robots: **ORL -8.5**, kopā 221.5 · bukmeikeri: ORL -8.5, kopā 221.5
 Savainojumi/sastāvs: CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.4; CHI: Norman Powell (spēlēja 3/10 pēdējās) +1.2
 
 ### NO @ BKN · 02:30
-Robots: **BKN -1.5**, kopā 231.5 · bukmeikeri: BKN -1.5, kopā 231.5
+Robots: **NO -1.5**, kopā 229.5 · bukmeikeri: NO -1.5, kopā 229.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NO -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **NO virs 116.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **BKN -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **BKN virs 115.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6; NO: Trey Murphy III (spēlēja 6/10 pēdējās) +0.7
+Savainojumi/sastāvs: BKN: Moritz Wagner (Out) -0.5; NO: Zion Williamson (spēlēja 8/10 pēdējās) +0.6; NO: Trey Murphy III (spēlēja 6/10 pēdējās) +0.7; NO: Jalen Green (spēlēja 1/10 pēdējās) +0.7
 
 ### CLE @ MIA · 02:30
-Robots: **MIA -1.0**, kopā 241.9
+Robots: **MIA -1.5**, kopā 233.5 · bukmeikeri: MIA -1.5, kopā 233.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 237.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **CLE -1.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
-| 3 | **MIA zem 118.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 1 ★ | **virs 235.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **CLE -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **CLE virs 117.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (Day-To-Day) -0.8; MIA: Klay Thompson (Day-To-Day) -0.5; CLE: Evan Mobley (Out) +1.2
+Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (Day-To-Day) -0.8; CLE: Evan Mobley (Out) +1.2
 
 ### TOR @ MIL · 03:00
-Robots: **TOR -6.5**, kopā 224.5 · bukmeikeri: TOR -6.5, kopā 224.5
+Robots: **TOR -6.5**, kopā 227.5 · bukmeikeri: TOR -6.5, kopā 227.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **TOR -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIL virs 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **TOR zem 114.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: TOR: Scottie Barnes (spēlēja 8/10 pēdējās) +0.6; TOR: RJ Barrett (Out) +0.7
 
 ### POR @ DAL · 03:00
-Robots: **POR -4.5**, kopā 224.0
+Robots: **DAL -1.5**, kopā 226.5 · bukmeikeri: DAL -1.5, kopā 226.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **POR virs 115.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **POR -6.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 3 | **virs 226.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **POR -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **DAL zem 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4; POR: Jrue Holiday (Day-To-Day) -0.4; POR: Robert Williams III (spēlēja 6/10 pēdējās) +0.4; POR: Deni Avdija (spēlēja 8/10 pēdējās) +0.6
+Savainojumi/sastāvs: DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4; POR: Jrue Holiday (Out) -1.3; POR: Damian Lillard (Out) -1.0; POR: Robert Williams III (spēlēja 6/10 pēdējās) +0.4
 
 ### OKC @ PHX · 04:00
-Robots: **OKC -2.5**, kopā 221.5 · bukmeikeri: OKC -2.5, kopā 221.5
+Robots: **OKC -3.5**, kopā 222.5 · bukmeikeri: OKC -3.5, kopā 222.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **OKC -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **OKC zem 109.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **OKC -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **OKC zem 110.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: PHX: Jalen Green (vairs nav komandā) -0.7; PHX: Dejounte Murray (jauns komandā / atgriežas) +1.0; OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7
 
 ### UTAH @ LAL · 05:00
-Robots: **LAL -5.8**, kopā 226.3
+Robots: **LAL -6.5**, kopā 222.5 · bukmeikeri: LAL -6.5, kopā 222.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 222.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **LAL zem 113.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **UTAH +2.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **LAL -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **UTAH virs 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: LAL: Luka Doncic (Day-To-Day) -1.7; UTAH: Jusuf Nurkic (spēlēja 5/10 pēdējās) +0.5
+Savainojumi/sastāvs: LAL: Luka Doncic (Out) -4.2; LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1; UTAH: Jusuf Nurkic (spēlēja 5/10 pēdējās) +0.5; UTAH: Lauri Markkanen (Out) +0.8
 
 ### MIN @ SAC · 05:00
-Robots: **MIN -15.1**, kopā 221.1
+Robots: **MIN -9.5**, kopā 215.5 · bukmeikeri: MIN -9.5, kopā 215.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **SAC virs 104.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **SAC +12.5** | 44/100 | 2.13 | 2.30 | ⏳ gaida |
-| 3 | **virs 223.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 1 ★ | **MIN -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **virs 217.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **SAC virs 104.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.7; MIN: Jaden McDaniels (Day-To-Day) -0.6
+Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.7; MIN: LaMelo Ball (Out) -0.7; MIN: Terrence Shannon Jr. (Day-To-Day) -0.5
 
 ### DEN @ GS · 05:00
-Robots: **GS -4.5**, kopā 225.4
+Robots: **DEN -1.5**, kopā 232.5 · bukmeikeri: DEN -1.5, kopā 232.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 221.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 2 | **GS -6.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 3 | **GS zem 112.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 1 ★ | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **GS -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **DEN zem 114.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: GS: Brandon Williams (spēlēja 5/10 pēdējās) +0.5; GS: Stephen Curry (spēlēja 1/10 pēdējās) +3.3; DEN: Jamal Murray (Day-To-Day) -0.9
+Savainojumi/sastāvs: GS: Brandon Williams (spēlēja 5/10 pēdējās) +0.5; GS: Stephen Curry (spēlēja 1/10 pēdējās) +3.3
 
 ### HOU @ LAC · 05:30
-Robots: **HOU -9.5**, kopā 221.5 · bukmeikeri: HOU -9.5, kopā 221.5
+Robots: **HOU -9.5**, kopā 220.5 · bukmeikeri: HOU -9.5, kopā 220.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **HOU -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAC virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **HOU zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: LAC: Brandon Ingram (spēlēja 6/10 pēdējās) +0.5; HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4
 
@@ -155,9 +155,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| NO@BKN | **NO virs 113.5** | 54/100 | 1.74 | ⏳ gaida |
-| OKC@PHX | **OKC virs 110.5** | 53/100 | 1.74 | ⏳ gaida |
-| IND@WSH | **WSH zem 114.5** | 53/100 | 1.74 | ⏳ gaida |
+| DEN@GS | **DEN zem 117.5** | 54/100 | 1.74 | ⏳ gaida |
+| POR@DAL | **DAL zem 114.5** | 54/100 | 1.74 | ⏳ gaida |
+| NO@BKN | **BKN virs 112.5** | 54/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -165,9 +165,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| NO@BKN | **NO uzvar & virs 231.5** | 21/100 | 4.42 | 4.75 | ⏳ gaida |
-| DEN@GS | **zem 210.5** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
-| OKC@PHX | **PHX -7.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| POR@DAL | **POR uzvar & zem 226.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| CLE@MIA | **CLE uzvar & virs 233.5** | 21/100 | 4.49 | 4.83 | ⏳ gaida |
+| MIN@SAC | **MIN 21+** | 22/100 | 4.27 | 4.59 | ⏳ gaida |
 
 ## Statistika
 
