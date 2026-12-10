@@ -34,7 +34,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 1 - 3 NIT"
   },
   {
    "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
@@ -49,7 +50,8 @@
    "fair_odds": 2.42,
    "est_odds": 2.25,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 1 - 3 NIT"
   },
   {
    "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
@@ -64,7 +66,8 @@
    "fair_odds": 3.56,
    "est_odds": 3.31,
    "confidence": 28,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 1 - 3 NIT"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 5.18,
    "est_odds": 4.82,
    "confidence": 19,
-   "result": null
+   "result": "neizgāja",
+   "score": "ING 1 - 3 NIT"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 1 - 3 NIT"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Ingolstadt",
-   "home_short": "Nürnberg"
+   "home_short": "Nürnberg",
+   "score": "ING 1 - 3 NIT"
   }
  ]
 }

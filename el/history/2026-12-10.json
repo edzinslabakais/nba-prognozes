@@ -210,7 +210,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "ASV 81 - 110 HTA"
   },
   {
    "game_id": "E2026_151",
@@ -225,7 +226,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ASV 81 - 110 HTA"
   },
   {
    "game_id": "E2026_151",
@@ -240,7 +242,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ASV 81 - 110 HTA"
   },
   {
    "game_id": "E2026_153",
@@ -255,7 +258,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "MUN 66 - 81 MIL"
   },
   {
    "game_id": "E2026_153",
@@ -270,7 +274,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "MUN 66 - 81 MIL"
   },
   {
    "game_id": "E2026_153",
@@ -285,7 +290,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MUN 66 - 81 MIL"
   },
   {
    "game_id": "E2026_157",
@@ -390,7 +396,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "ASV 81 - 110 HTA"
   },
   {
    "game_id": "E2026_152",
@@ -452,7 +459,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "ASV 81 - 110 HTA"
   },
   {
    "game_id": "E2026_153",
@@ -468,7 +476,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MUN 66 - 81 MIL"
   }
  ],
  "safe_all": [
@@ -504,9 +513,10 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "LDLC ASVEL",
-   "home_short": "Hapoel TLV"
+   "home_short": "Hapoel TLV",
+   "score": "ASV 81 - 110 HTA"
   },
   {
    "game_id": "E2026_153",
@@ -522,9 +532,10 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Bayern Munich",
-   "home_short": "Milan"
+   "home_short": "Milan",
+   "score": "MUN 66 - 81 MIL"
   },
   {
    "game_id": "E2026_155",
