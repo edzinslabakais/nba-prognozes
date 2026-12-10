@@ -1,6 +1,6 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 10.12.2026 12:29 (Rīgas laiks)_
+_Atjaunināts 10.12.2026 13:57 (Rīgas laiks)_
 
 ## Spēles 10.12. — 1 spēles, koef. ≥ 2.1
 
