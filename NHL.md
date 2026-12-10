@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 10.12.2026 04:44 (Rīgas laiks)_
+_Atjaunināts 10.12.2026 06:30 (Rīgas laiks)_
 
-## Nakts uz 10.12. — 3 spēles, koef. ≥ 2.1 — izgāja 3/3
+## Nakts uz 10.12. — 3 spēles, koef. ≥ 2.1 — izgāja 3/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,13 +18,13 @@ Robots: **NJ 52% · X 24% · DET 24%**, vārti 3.5–2.5 · bukmeikeri: NJ 64% a
 Savainojumi/sastāvs: NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.08; DET: vārtsargs Daniil Tarasov (apstiprināts) +0.21
 
 ### TOR @ DAL · 02:30
-Robots: **DAL 49% · X 24% · TOR 26%**, vārti 3.4–2.6 · bukmeikeri: DAL 62% ar papildl., kopā 5.5
+Robots: **DAL 49% · X 24% · TOR 26%**, vārti 3.4–2.6 · bukmeikeri: DAL 62% ar papildl., kopā 5.5 · gala rezultāts: **TOR 0 - 3 DAL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DAL virs 3.5** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
-| 2 | **TOR uzvar (ieskaitot papildlaiku)** | 39/100 | 2.41 | 2.59 | ⏳ gaida |
-| 3 | **virs 6.5** | 37/100 | 2.52 | 2.71 | ⏳ gaida |
+| 1 ★ | **DAL virs 3.5** | 42/100 | 2.24 | 2.41 | ❌ neizgāja |
+| 2 | **TOR uzvar (ieskaitot papildlaiku)** | 39/100 | 2.41 | 2.59 | ❌ neizgāja |
+| 3 | **virs 6.5** | 37/100 | 2.52 | 2.71 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05; TOR: vārtsargs Sergei Bobrovsky (apstiprināts) -0.13
 
@@ -46,7 +46,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | DET@NJ | **DET zem 2.5** | 54/100 | 1.72 | ✅ izgāja |
-| TOR@DAL | **TOR zem 2.5** | 53/100 | 1.79 | ⏳ gaida |
+| TOR@DAL | **TOR zem 2.5** | 53/100 | 1.79 | ✅ izgāja |
 | SJ@LA | **LA zem 3.5** | 52/100 | 1.78 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -57,26 +57,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | DET@NJ | **NJ -2.5** | 23/100 | 4.03 | 4.33 | ✅ izgāja |
 | SJ@LA | **neizšķirts** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
-| TOR@DAL | **DAL uzvar & zem 5.5** | 21/100 | 4.35 | 4.68 | ⏳ gaida |
+| TOR@DAL | **DAL uzvar & zem 5.5** | 21/100 | 4.35 | 4.68 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 64/146, vienības -5.15
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 64/147, vienības -6.15
 
-2.1+ kopā: izgāja 179/438 (41%), robots gaidīja ~174.7, vienības -21.45
-1.7+ kopā: izgāja 36/54 (67%), robots gaidīja ~28.5, vienības +9.22
-Crazy Dazy kopā: izgāja 15/54 (28%), robots gaidīja ~12.3, vienības +7.10
+2.1+ kopā: izgāja 179/441 (41%), robots gaidīja ~175.8, vienības -24.45
+1.7+ kopā: izgāja 37/55 (67%), robots gaidīja ~29.1, vienības +10.01
+Crazy Dazy kopā: izgāja 16/55 (29%), robots gaidīja ~12.6, vienības +10.45
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 70/171 | -6.80 | 29/57 | +7.15 | 17/25 | +4.71 | 6/25 | -0.60 |
+| Decembris 2026 (1.–31.12.) | 70/174 | -9.80 | 29/58 | +6.15 | 18/26 | +5.50 | 7/26 | +2.75 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 10.12. | 3/3 | 1.2 | +4.23 |
+| 10.12. | 3/6 | 2.3 | +1.23 |
 | 09.12. | 11/30 | 11.8 | -3.89 |
 | 08.12. | 3/9 | 3.5 | -1.96 |
 | 07.12. | 7/18 | 6.9 | -1.83 |
@@ -96,5 +96,5 @@ Crazy Dazy kopā: izgāja 15/54 (28%), robots gaidīja ~12.3, vienības +7.10
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 38 | 29% | 32% |
-| 35-39 | 132 | 39% | 38% |
-| 40-44 | 268 | 44% | 42% |
+| 35-39 | 134 | 38% | 38% |
+| 40-44 | 269 | 44% | 42% |
