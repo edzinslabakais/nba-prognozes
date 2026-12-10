@@ -137,7 +137,7 @@
     "LA: vārtsargs Darcy Kuemper (apstiprināts) -0.00",
     "SJ: vārtsargs Alex Nedeljkovic (gaidāms) -0.05"
    ],
-   "score": null,
+   "score": "SJ 3 - 6 LA",
    "picks": [
     {
      "category": "kopā",
@@ -147,8 +147,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SJ 3 - 6 LA",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.53,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 3 - 6 LA",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 3.63,
      "est_odds": 3.37,
      "confidence": 28,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SJ 3 - 6 LA",
      "top": false
     }
    ]
@@ -180,11 +180,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 6,
-  "hits": 3,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.34,
-  "profit_units": 1.23
+  "expected_hits": 3.42,
+  "profit_units": 0.58
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -209,8 +209,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   },
   {
    "game_id": "401892892",
@@ -227,19 +227,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.44,
-  "profit_units": 6.38
+  "expected_hits": 0.67,
+  "profit_units": 5.38
  },
  "top_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.85,
-  "profit_units": 0.16
+  "expected_hits": 1.26,
+  "profit_units": -0.84
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -282,17 +282,17 @@
    "p_model": 0.5178,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.06,
-  "profit_units": 1.51
+  "expected_hits": 1.58,
+  "profit_units": 0.51
  },
  "safe_all": [
   {
@@ -344,18 +344,18 @@
    "p_market": 0.5238,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 3 - 6 LA"
   }
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.06,
-  "profit_units": 1.51
+  "expected_hits": 1.58,
+  "profit_units": 0.51
  }
 }

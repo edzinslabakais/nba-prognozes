@@ -171,7 +171,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   },
   {
    "game_id": "401892893",
@@ -186,7 +187,8 @@
    "fair_odds": 2.53,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 6 LA"
   },
   {
    "game_id": "401892893",
@@ -201,7 +203,8 @@
    "fair_odds": 3.63,
    "est_odds": 3.37,
    "confidence": 28,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   }
  ],
  "crazy": [
@@ -230,7 +233,8 @@
    "fair_odds": 4.37,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   },
   {
    "game_id": "401892892",
@@ -296,7 +300,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   }
  ],
  "safe_all": [
@@ -348,7 +353,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 6 LA"
   }
  ]
 }
