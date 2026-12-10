@@ -238,7 +238,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "RED 117 - 104 PAM",
    "picks": [
     {
      "category": "komandas punkti",
@@ -248,8 +248,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "RED 117 - 104 PAM",
      "top": true
     },
     {
@@ -260,8 +260,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "RED 117 - 104 PAM",
      "top": false
     },
     {
@@ -272,8 +272,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "RED 117 - 104 PAM",
      "top": false
     }
    ]
@@ -293,7 +293,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "MAD 75 - 80 PRS",
    "picks": [
     {
      "category": "komandas punkti",
@@ -303,8 +303,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MAD 75 - 80 PRS",
      "top": true
     },
     {
@@ -315,8 +315,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MAD 75 - 80 PRS",
      "top": false
     },
     {
@@ -327,8 +327,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MAD 75 - 80 PRS",
      "top": false
     }
    ]
@@ -336,11 +336,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 12,
-  "hits": 3,
+  "settled": 18,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 5.25,
-  "profit_units": -5.57
+  "expected_hits": 7.84,
+  "profit_units": -3.03
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -397,11 +397,11 @@
  },
  "top_summary": {
   "picks": 6,
-  "settled": 4,
-  "hits": 0,
+  "settled": 6,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.76,
-  "profit_units": -4
+  "expected_hits": 2.64,
+  "profit_units": -1.75
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -416,8 +416,8 @@
    "p_model": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "MAD 75 - 80 PRS",
    "away_short": "Real Madrid",
    "home_short": "Paris"
   },
@@ -456,11 +456,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.05,
-  "profit_units": -0.23
+  "expected_hits": 1.58,
+  "profit_units": -1.23
  },
  "safe_all": [
   {
@@ -476,10 +476,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Real Madrid",
    "home_short": "Paris",
-   "score": null
+   "score": "MAD 75 - 80 PRS"
   },
   {
    "game_id": "E2026_151",
@@ -566,18 +566,18 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Crvena Zvezda",
    "home_short": "Valencia",
-   "score": null
+   "score": "RED 117 - 104 PAM"
   }
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 4,
+  "settled": 6,
   "hits": 3,
   "pushes": 0,
-  "expected_hits": 2.1,
-  "profit_units": 1.31
+  "expected_hits": 3.16,
+  "profit_units": -0.69
  }
 }

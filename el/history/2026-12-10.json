@@ -306,7 +306,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "RED 117 - 104 PAM"
   },
   {
    "game_id": "E2026_157",
@@ -321,7 +322,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "RED 117 - 104 PAM"
   },
   {
    "game_id": "E2026_157",
@@ -336,7 +338,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "RED 117 - 104 PAM"
   },
   {
    "game_id": "E2026_154",
@@ -351,7 +354,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "MAD 75 - 80 PRS"
   },
   {
    "game_id": "E2026_154",
@@ -366,7 +370,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MAD 75 - 80 PRS"
   },
   {
    "game_id": "E2026_154",
@@ -381,7 +386,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAD 75 - 80 PRS"
   }
  ],
  "crazy": [
@@ -443,7 +449,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAD 75 - 80 PRS"
   },
   {
    "game_id": "E2026_151",
@@ -495,9 +502,10 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Real Madrid",
-   "home_short": "Paris"
+   "home_short": "Paris",
+   "score": "MAD 75 - 80 PRS"
   },
   {
    "game_id": "E2026_151",
@@ -589,9 +597,10 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Crvena Zvezda",
-   "home_short": "Valencia"
+   "home_short": "Valencia",
+   "score": "RED 117 - 104 PAM"
   }
  ]
 }
