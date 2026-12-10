@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 10.12.2026 21:39 (Rīgas laiks)_
+_Atjaunināts 10.12.2026 22:36 (Rīgas laiks)_
 
 ## Nakts uz 11.12. — 13 spēles, koef. ≥ 2.1
 
@@ -117,15 +117,15 @@ Robots: **LAL -6.5**, kopā 222.5 · bukmeikeri: LAL -6.5, kopā 222.5
 Savainojumi/sastāvs: LAL: Luka Doncic (Out) -4.2; LAL: Austin Reaves (spēlēja 5/10 pēdējās) +1.1; UTAH: Jusuf Nurkic (spēlēja 5/10 pēdējās) +0.5; UTAH: Lauri Markkanen (Out) +0.8
 
 ### MIN @ SAC · 05:00
-Robots: **MIN -9.5**, kopā 215.5 · bukmeikeri: MIN -9.5, kopā 215.5
+Robots: **MIN -10.5**, kopā 216.5 · bukmeikeri: MIN -10.5, kopā 216.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MIN -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 217.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SAC virs 104.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **MIN -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **SAC virs 104.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.7; MIN: LaMelo Ball (Out) -0.7; MIN: Terrence Shannon Jr. (Day-To-Day) -0.5
+Savainojumi/sastāvs: SAC: Zach LaVine (Out) -0.7; MIN: Joan Beringer (Out) -1.0; MIN: LaMelo Ball (Out) -0.7
 
 ### DEN @ GS · 05:00
 Robots: **DEN -1.5**, kopā 232.5 · bukmeikeri: DEN -1.5, kopā 232.5
@@ -167,7 +167,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | POR@DAL | **POR uzvar & zem 226.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
 | CLE@MIA | **CLE uzvar & virs 233.5** | 21/100 | 4.49 | 4.83 | ⏳ gaida |
-| MIN@SAC | **MIN 21+** | 22/100 | 4.27 | 4.59 | ⏳ gaida |
+| NO@BKN | **BKN uzvar & virs 229.5** | 21/100 | 4.49 | 4.83 | ⏳ gaida |
 
 ## Statistika
 

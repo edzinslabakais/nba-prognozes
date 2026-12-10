@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "min_odds": 2.1,
- "generated_at": "2026-12-10T19:39+00:00",
+ "generated_at": "2026-12-10T20:36+00:00",
  "games": [
   {
    "game_id": "401938680",
@@ -544,7 +544,7 @@
     {
      "category": "starpība",
      "bet": "LAL -8.5",
-     "p_model": 0.3579,
+     "p_model": 0.3586,
      "p_market": 0.4343,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -555,7 +555,7 @@
     {
      "category": "komandas punkti",
      "bet": "UTAH virs 109.5",
-     "p_model": 0.5488,
+     "p_model": 0.5483,
      "p_market": 0.4327,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -575,22 +575,22 @@
    "home_record": "2-20",
    "start_utc": "2026-12-11 03:00:00+00:00",
    "riga_time": "11.12 05:00",
-   "robot_line": "MIN -9.5",
-   "robot_total": 215.5,
-   "market_line": "MIN -9.5",
-   "market_total": 215.5,
+   "robot_line": "MIN -10.5",
+   "robot_total": 216.5,
+   "market_line": "MIN -10.5",
+   "market_total": 216.5,
    "injuries": [
     "SAC: Zach LaVine (Out) -0.7",
-    "MIN: LaMelo Ball (Out) -0.7",
-    "MIN: Terrence Shannon Jr. (Day-To-Day) -0.5"
+    "MIN: Joan Beringer (Out) -1.0",
+    "MIN: LaMelo Ball (Out) -0.7"
    ],
    "score": null,
    "picks": [
     {
      "category": "starpība",
-     "bet": "MIN -11.5",
-     "p_model": 0.5601,
-     "p_market": 0.4352,
+     "bet": "MIN -12.5",
+     "p_model": 0.5313,
+     "p_market": 0.4356,
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
@@ -599,8 +599,8 @@
     },
     {
      "category": "kopā",
-     "bet": "virs 217.5",
-     "p_model": 0.5544,
+     "bet": "zem 212.5",
+     "p_model": 0.3448,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -611,10 +611,10 @@
     {
      "category": "komandas punkti",
      "bet": "SAC virs 104.5",
-     "p_model": 0.4558,
-     "p_market": 0.4335,
+     "p_model": 0.4569,
+     "p_market": 0.4336,
      "fair_odds": 2.31,
-     "est_odds": 2.15,
+     "est_odds": 2.14,
      "confidence": 43,
      "result": null,
      "top": false
@@ -767,14 +767,14 @@
    "score": null
   },
   {
-   "game_id": "401937116",
-   "game": "MIN@SAC",
-   "riga_time": "11.12 05:00",
-   "category": "uzvaras starpība",
-   "bet": "MIN 21+",
-   "confidence": 22,
-   "fair_odds": 4.59,
-   "est_odds": 4.27,
+   "game_id": "401937110",
+   "game": "NO@BKN",
+   "riga_time": "11.12 02:30",
+   "category": "kombinācija",
+   "bet": "BKN uzvar & virs 229.5",
+   "confidence": 21,
+   "fair_odds": 4.83,
+   "est_odds": 4.49,
    "result": null,
    "score": null
   }
@@ -1002,7 +1002,7 @@
    "bet": "UTAH zem 108.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.4181,
+   "p_model": 0.4186,
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
@@ -1048,24 +1048,6 @@
    "score": null
   },
   {
-   "game_id": "401937116",
-   "game": "MIN@SAC",
-   "start_utc": "2026-12-11 03:00:00+00:00",
-   "riga_time": "11.12 05:00",
-   "category": "komandas punkti",
-   "bet": "SAC zem 103.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.5109,
-   "p_market": 0.5318,
-   "fair_odds": 1.88,
-   "est_odds": 1.75,
-   "result": null,
-   "away_short": null,
-   "home_short": null,
-   "score": null
-  },
-  {
    "game_id": "401937117",
    "game": "HOU@LAC",
    "start_utc": "2026-12-11 03:30:00+00:00",
@@ -1076,6 +1058,24 @@
    "data_conf": 53,
    "p_model": 0.6061,
    "p_market": 0.5318,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401937116",
+   "game": "MIN@SAC",
+   "start_utc": "2026-12-11 03:00:00+00:00",
+   "riga_time": "11.12 05:00",
+   "category": "komandas punkti",
+   "bet": "SAC zem 103.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5098,
+   "p_market": 0.5317,
    "fair_odds": 1.88,
    "est_odds": 1.75,
    "result": null,
