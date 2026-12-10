@@ -1,37 +1,19 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 10.12.2026 10:31 (Rīgas laiks)_
+_Atjaunināts 10.12.2026 12:29 (Rīgas laiks)_
 
-## Spēles 09.12. — 3 spēles, koef. ≥ 2.1 — izgāja 2/9
+## Spēles 10.12. — 1 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### AEV @ FRA · 20:30
-Robots: **FRA 40% · X 18% · AEV 42%**, vārti 2.7–2.8 · gala rezultāts: **AEV 4 - 4 FRA (pamatlaikā; papildlaikā 4 - 5)**
+### ING @ NIT · 20:30
+Robots: **NIT 58% · X 16% · ING 26%**, vārti 3.5–2.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **AEV uzvar** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
-| 2 | **zem 4.5** | 36/100 | 2.57 | 2.76 | ❌ neizgāja |
-| 3 | **AEV -1.5** | 26/100 | 3.57 | 3.84 | ❌ neizgāja |
-
-### IEC @ EBB · 20:30
-Robots: **EBB 64% · X 15% · IEC 21%**, vārti 3.6–2.2 · gala rezultāts: **IEC 2 - 2 EBB (pamatlaikā; papildlaikā 2 - 3)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **IEC virs 2.5** | 38/100 | 2.47 | 2.66 | ❌ neizgāja |
-| 2 | **virs 6.5** | 36/100 | 2.60 | 2.79 | ❌ neizgāja |
-| 3 | **EBB -2.5** | 31/100 | 2.99 | 3.21 | ❌ neizgāja |
-
-### RBM @ MAN · 20:30
-Robots: **MAN 47% · X 17% · RBM 36%**, vārti 3.1–2.7 · gala rezultāts: **RBM 4 - 3 MAN**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **RBM uzvar (ieskaitot papildlaiku)** | 44/100 | 2.10 | 2.26 | ✅ izgāja |
-| 2 | **MAN zem 2.5** | 40/100 | 2.32 | 2.49 | ❌ neizgāja |
-| 3 | **virs 6.5** | 37/100 | 2.54 | 2.73 | ✅ izgāja |
+| 1 ★ | **zem 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **NIT -1.5** | 41/100 | 2.25 | 2.42 | ⏳ gaida |
+| 3 | **ING zem 1.5** | 28/100 | 3.31 | 3.56 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -39,9 +21,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| AEV@FRA | **AEV virs 2.5** | 52/100 | 1.78 | ✅ izgāja |
-| IEC@EBB | **EBB zem 3.5** | 52/100 | 1.79 | ✅ izgāja |
-| RBM@MAN | **RBM virs 2.5** | 52/100 | 1.80 | ✅ izgāja |
+| ING@NIT | **NIT zem 3.5** | 53/100 | 1.76 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -49,9 +29,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| IEC@EBB | **virs 7.5** | 23/100 | 4.10 | 4.41 | ❌ neizgāja |
-| AEV@FRA | **AEV uzvar & zem 5.5** | 22/100 | 4.20 | 4.52 | ❌ neizgāja |
-| RBM@MAN | **MAN uzvar & zem 5.5** | 22/100 | 4.29 | 4.61 | ❌ neizgāja |
+| ING@NIT | **ING uzvar & virs 4.5** | 19/100 | 4.82 | 5.18 | ⏳ gaida |
 
 ## Statistika
 

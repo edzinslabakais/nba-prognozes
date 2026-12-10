@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-10",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-10T10:29+00:00",
+ "games": {
+  "20261210_nuernberg-ice-tigers_erc-ingolstadt": {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "away": "ING",
+   "home": "NIT",
+   "away_name": "ERC Ingolstadt",
+   "home_name": "Nürnberg Ice Tigers",
+   "away_short": "Ingolstadt",
+   "home_short": "Nürnberg",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "riga_time": "10.12 20:30",
+   "robot_line": "NIT 58% · X 16% · ING 26%",
+   "robot_total": "vārti 3.5–2.5",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": []
+  }
+ },
+ "picks": [
+  {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "game": "ING@NIT",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "category": "kopā",
+   "bet": "zem 5.5",
+   "p": 0.4344181624824947,
+   "p_model": 0.4344,
+   "p_market": null,
+   "data_score": 0.4344,
+   "fair_odds": 2.3,
+   "est_odds": 2.14,
+   "confidence": 43,
+   "result": null
+  },
+  {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "game": "ING@NIT",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "NIT -1.5",
+   "p": 0.4124368528376504,
+   "p_model": 0.4124,
+   "p_market": null,
+   "data_score": 0.4124,
+   "fair_odds": 2.42,
+   "est_odds": 2.25,
+   "confidence": 41,
+   "result": null
+  },
+  {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "game": "ING@NIT",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "category": "komandas vārti",
+   "bet": "ING zem 1.5",
+   "p": 0.28091743151637005,
+   "p_model": 0.2809,
+   "p_market": null,
+   "data_score": 0.2809,
+   "fair_odds": 3.56,
+   "est_odds": 3.31,
+   "confidence": 28,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "game": "ING@NIT",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "riga_time": "10.12 20:30",
+   "category": "kombinācija",
+   "bet": "ING uzvar & virs 4.5",
+   "p": 0.19295526305358623,
+   "fair_odds": 5.18,
+   "est_odds": 4.82,
+   "confidence": 19,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "game": "ING@NIT",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "riga_time": "10.12 20:30",
+   "category": "komandas vārti",
+   "bet": "NIT zem 3.5",
+   "p": 0.528671183205247,
+   "p_model": 0.5287,
+   "p_market": null,
+   "fair_odds": 1.89,
+   "est_odds": 1.76,
+   "confidence": 53,
+   "data_conf": 53,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "20261210_nuernberg-ice-tigers_erc-ingolstadt",
+   "game": "ING@NIT",
+   "start_utc": "2026-12-10 18:30:00+00:00",
+   "riga_time": "10.12 20:30",
+   "category": "komandas vārti",
+   "bet": "NIT zem 3.5",
+   "p": 0.528671183205247,
+   "p_model": 0.5287,
+   "p_market": null,
+   "fair_odds": 1.89,
+   "est_odds": 1.76,
+   "confidence": 53,
+   "data_conf": 53,
+   "result": null,
+   "away_short": "Ingolstadt",
+   "home_short": "Nürnberg"
+  }
+ ]
+}
