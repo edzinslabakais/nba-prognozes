@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-11",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-11T19:36+00:00",
+ "games": [
+  {
+   "game_id": "401892905",
+   "away": "NYR",
+   "home": "DET",
+   "away_name": "New York Rangers",
+   "home_name": "Detroit Red Wings",
+   "away_record": "15-14-2",
+   "home_record": "10-17-3",
+   "start_utc": "2026-12-12 00:00:00+00:00",
+   "riga_time": "12.12 02:00",
+   "robot_line": "DET 40% · X 26% · NYR 35%",
+   "robot_total": "vārti 3.0–2.9",
+   "market_line": "DET 53% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "DET: vārtsargs Daniil Tarasov (apstiprināts) +0.19",
+    "NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.03"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "DET zem 2.5",
+     "p_model": 0.4617,
+     "p_market": 0.4125,
+     "fair_odds": 2.37,
+     "est_odds": 2.2,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "DET uzvar",
+     "p_model": 0.3799,
+     "p_market": 0.3991,
+     "fair_odds": 2.53,
+     "est_odds": 2.35,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3222,
+     "p_market": 0.3724,
+     "fair_odds": 2.76,
+     "est_odds": 2.57,
+     "confidence": 36,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892906",
+   "away": "CGY",
+   "home": "PHI",
+   "away_name": "Calgary Flames",
+   "home_name": "Philadelphia Flyers",
+   "away_record": "14-17-2",
+   "home_record": "10-17-6",
+   "start_utc": "2026-12-12 00:00:00+00:00",
+   "riga_time": "12.12 02:00",
+   "robot_line": "PHI 51% · X 24% · CGY 25%",
+   "robot_total": "vārti 3.4–2.5",
+   "market_line": "PHI 64% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "PHI: vārtsargs Joseph Woll (apstiprināts) -0.01",
+    "CGY: vārtsargs Devin Cooley (apstiprināts) +0.11"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "PHI virs 3.5",
+     "p_model": 0.3696,
+     "p_market": 0.4372,
+     "fair_odds": 2.36,
+     "est_odds": 2.2,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "CGY uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4132,
+     "p_market": 0.3553,
+     "fair_odds": 2.73,
+     "est_odds": 2.54,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.334,
+     "p_market": 0.3689,
+     "fair_odds": 2.77,
+     "est_odds": 2.57,
+     "confidence": 36,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892907",
+   "away": "NYI",
+   "home": "CAR",
+   "away_name": "New York Islanders",
+   "home_name": "Carolina Hurricanes",
+   "away_record": "14-11-6",
+   "home_record": "23-4-3",
+   "start_utc": "2026-12-12 00:00:00+00:00",
+   "riga_time": "12.12 02:00",
+   "robot_line": "CAR 66% · X 19% · NYI 14%",
+   "robot_total": "vārti 4.1–2.1",
+   "market_line": "CAR 77% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "CAR: vārtsargs Brandon Bussi (gaidāms) -0.08",
+    "NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.21"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "CAR zem 3.5",
+     "p_model": 0.4806,
+     "p_market": 0.4298,
+     "fair_odds": 2.27,
+     "est_odds": 2.11,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3862,
+     "p_market": 0.4263,
+     "fair_odds": 2.39,
+     "est_odds": 2.22,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "CAR -2.5",
+     "p_model": 0.339,
+     "p_market": 0.3821,
+     "fair_odds": 2.68,
+     "est_odds": 2.49,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892908",
+   "away": "LA",
+   "home": "SJ",
+   "away_name": "Los Angeles Kings",
+   "home_name": "San Jose Sharks",
+   "away_record": "13-13-2",
+   "home_record": "14-18-3",
+   "start_utc": "2026-12-12 03:00:00+00:00",
+   "riga_time": "12.12 05:00",
+   "robot_line": "SJ 32% · X 25% · LA 44%",
+   "robot_total": "vārti 2.9–3.3",
+   "market_line": "LA 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "SJ: vārtsargs Yaroslav Askarov (gaidāms) +0.02",
+    "LA: vārtsargs Darcy Kuemper (gaidāms) +0.00"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "SJ zem 2.5",
+     "p_model": 0.4646,
+     "p_market": 0.4374,
+     "fair_odds": 2.26,
+     "est_odds": 2.1,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "LA uzvar",
+     "p_model": 0.485,
+     "p_market": 0.4278,
+     "fair_odds": 2.28,
+     "est_odds": 2.12,
+     "confidence": 44,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4324,
+     "p_market": 0.4136,
+     "fair_odds": 2.4,
+     "est_odds": 2.23,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 12,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401892908",
+   "game": "LA@SJ",
+   "riga_time": "12.12 05:00",
+   "category": "komandas vārti",
+   "bet": "LA virs 4.5",
+   "confidence": 23,
+   "fair_odds": 4.35,
+   "est_odds": 4.04,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892906",
+   "game": "CGY@PHI",
+   "riga_time": "12.12 02:00",
+   "category": "handikaps",
+   "bet": "PHI -2.5",
+   "confidence": 23,
+   "fair_odds": 4.4,
+   "est_odds": 4.09,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892905",
+   "game": "NYR@DET",
+   "riga_time": "12.12 02:00",
+   "category": "handikaps",
+   "bet": "NYR -1.5",
+   "confidence": 22,
+   "fair_odds": 4.62,
+   "est_odds": 4.3,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 4,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401892905",
+   "game": "NYR@DET",
+   "riga_time": "12.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.495,
+   "fair_odds": 1.86,
+   "est_odds": 1.73,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892906",
+   "game": "CGY@PHI",
+   "riga_time": "12.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5072,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892907",
+   "game": "NYI@CAR",
+   "riga_time": "12.12 02:00",
+   "category": "handikaps",
+   "bet": "CAR -1.5",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.4886,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401892905",
+   "game": "NYR@DET",
+   "start_utc": "2026-12-12 00:00:00+00:00",
+   "riga_time": "12.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.495,
+   "p_market": 0.5476,
+   "fair_odds": 1.86,
+   "est_odds": 1.73,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892906",
+   "game": "CGY@PHI",
+   "start_utc": "2026-12-12 00:00:00+00:00",
+   "riga_time": "12.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5072,
+   "p_market": 0.5427,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892907",
+   "game": "NYI@CAR",
+   "start_utc": "2026-12-12 00:00:00+00:00",
+   "riga_time": "12.12 02:00",
+   "category": "handikaps",
+   "bet": "CAR -1.5",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.4886,
+   "p_market": 0.5315,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892908",
+   "game": "LA@SJ",
+   "start_utc": "2026-12-12 03:00:00+00:00",
+   "riga_time": "12.12 05:00",
+   "category": "uzvarētājs",
+   "bet": "SJ uzvar (ieskaitot papildlaiku)",
+   "confidence": 44,
+   "data_conf": 45,
+   "p_model": 0.3958,
+   "p_market": 0.4486,
+   "fair_odds": 2.28,
+   "est_odds": 2.12,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 4,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
