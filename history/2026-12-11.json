@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "min_odds": 2.1,
- "generated_at": "2026-12-11T19:36+00:00",
+ "generated_at": "2026-12-11T20:35+00:00",
  "games": {
   "401909456": {
    "game_id": "401909456",
@@ -79,7 +79,7 @@
    "riga_time": "12.12 03:00",
    "category": "kombinācija",
    "bet": "BOS uzvar & zem 213.5",
-   "p": 0.2301279821565491,
+   "p": 0.23012798215654937,
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,

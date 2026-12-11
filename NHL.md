@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 11.12.2026 21:36 (Rīgas laiks)_
+_Atjaunināts 11.12.2026 22:35 (Rīgas laiks)_
 
 ## Nakts uz 12.12. — 4 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### NYR @ DET · 02:00
-Robots: **DET 40% · X 26% · NYR 35%**, vārti 3.0–2.9 · bukmeikeri: DET 53% ar papildl., kopā 6.5
+Robots: **DET 41% · X 25% · NYR 34%**, vārti 3.1–2.8 · bukmeikeri: DET 54% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DET zem 2.5** | 42/100 | 2.20 | 2.37 | ⏳ gaida |
-| 2 | **DET uzvar** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.57 | 2.76 | ⏳ gaida |
+| 1 ★ | **DET uzvar** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
+| 2 | **DET zem 2.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
+| 3 | **virs 6.5** | 37/100 | 2.55 | 2.74 | ⏳ gaida |
 
 Savainojumi/sastāvs: DET: vārtsargs Daniil Tarasov (apstiprināts) +0.19; NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.03
 
@@ -23,7 +23,7 @@ Robots: **PHI 51% · X 24% · CGY 25%**, vārti 3.4–2.5 · bukmeikeri: PHI 64%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **PHI virs 3.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
-| 2 | **CGY uzvar (ieskaitot papildlaiku)** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
+| 2 | **CGY uzvar (ieskaitot papildlaiku)** | 37/100 | 2.53 | 2.73 | ⏳ gaida |
 | 3 | **virs 6.5** | 36/100 | 2.57 | 2.77 | ⏳ gaida |
 
 Savainojumi/sastāvs: PHI: vārtsargs Joseph Woll (apstiprināts) -0.01; CGY: vārtsargs Devin Cooley (apstiprināts) +0.11
@@ -40,15 +40,15 @@ Robots: **CAR 66% · X 19% · NYI 14%**, vārti 4.1–2.1 · bukmeikeri: CAR 77%
 Savainojumi/sastāvs: CAR: vārtsargs Brandon Bussi (gaidāms) -0.08; NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.21
 
 ### LA @ SJ · 05:00
-Robots: **SJ 32% · X 25% · LA 44%**, vārti 2.9–3.3 · bukmeikeri: LA 55% ar papildl., kopā 6.5
+Robots: **SJ 32% · X 24% · LA 44%**, vārti 3.0–3.4 · bukmeikeri: LA 55% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **SJ zem 2.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
-| 2 | **LA uzvar** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 3 | **virs 6.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
+| 1 | **LA uzvar** | 44/100 | 2.11 | 2.26 | ⏳ gaida |
+| 2 ★ | **virs 6.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 3 | **LA virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: SJ: vārtsargs Yaroslav Askarov (gaidāms) +0.02; LA: vārtsargs Darcy Kuemper (gaidāms) +0.00
+Savainojumi/sastāvs: SJ: vārtsargs Alex Nedeljkovic (apstiprināts) -0.03; LA: vārtsargs Darcy Kuemper (apstiprināts) +0.00
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -56,8 +56,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| NYR@DET | **virs 5.5** | 55/100 | 1.73 | ⏳ gaida |
 | CGY@PHI | **virs 5.5** | 54/100 | 1.74 | ⏳ gaida |
+| NYR@DET | **DET uzvar (ieskaitot papildlaiku)** | 54/100 | 1.73 | ⏳ gaida |
 | NYI@CAR | **CAR -1.5** | 53/100 | 1.78 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -66,9 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| LA@SJ | **LA virs 4.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
+| LA@SJ | **LA uzvar & zem 6.5** | 22/100 | 4.16 | 4.47 | ⏳ gaida |
 | CGY@PHI | **PHI -2.5** | 23/100 | 4.09 | 4.40 | ⏳ gaida |
-| NYR@DET | **NYR -1.5** | 22/100 | 4.30 | 4.62 | ⏳ gaida |
+| NYR@DET | **DET uzvar & virs 5.5** | 23/100 | 4.13 | 4.44 | ⏳ gaida |
 
 ## Statistika
 
