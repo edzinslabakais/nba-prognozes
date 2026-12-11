@@ -485,7 +485,7 @@
     "UTA: vārtsargs Karel Vejmelka (apstiprināts) -0.00",
     "STL: vārtsargs Joel Hofer (apstiprināts) +0.18"
    ],
-   "score": null,
+   "score": "STL 1 - 3 UTA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -495,8 +495,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "STL 1 - 3 UTA",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "STL 1 - 3 UTA",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.44,
      "est_odds": 2.27,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "STL 1 - 3 UTA",
      "top": false
     }
    ]
@@ -601,7 +601,7 @@
     "SEA: vārtsargs Joey Daccord (apstiprināts) -0.06",
     "WSH: vārtsargs Logan Thompson (gaidāms) +0.03"
    ],
-   "score": null,
+   "score": "WSH 6 - 3 SEA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -611,8 +611,8 @@
      "fair_odds": 2.63,
      "est_odds": 2.44,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 6 - 3 SEA",
      "top": true
     },
     {
@@ -623,8 +623,8 @@
      "fair_odds": 2.81,
      "est_odds": 2.61,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 6 - 3 SEA",
      "top": false
     },
     {
@@ -635,8 +635,8 @@
      "fair_odds": 3.49,
      "est_odds": 3.24,
      "confidence": 29,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 6 - 3 SEA",
      "top": false
     }
    ]
@@ -644,11 +644,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 27,
-  "hits": 12,
+  "settled": 33,
+  "hits": 15,
   "pushes": 0,
-  "expected_hits": 10.45,
-  "profit_units": 2.25
+  "expected_hits": 12.73,
+  "profit_units": 2.92
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -699,11 +699,11 @@
  },
  "top_summary": {
   "picks": 11,
-  "settled": 9,
-  "hits": 2,
+  "settled": 11,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 3.83,
-  "profit_units": -4.64
+  "expected_hits": 4.64,
+  "profit_units": -4.47
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -718,8 +718,8 @@
    "p_model": 0.4195,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892901",
@@ -752,11 +752,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 2,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.08,
-  "profit_units": 1.46
+  "expected_hits": 1.61,
+  "profit_units": 2.2
  },
  "safe_all": [
   {
@@ -772,10 +772,10 @@
    "p_market": 0.5635,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892901",
@@ -844,10 +844,10 @@
    "p_market": 0.5383,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WSH 6 - 3 SEA"
   },
   {
    "game_id": "401892903",
@@ -960,10 +960,10 @@
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 9,
-  "hits": 6,
+  "settled": 11,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 4.66,
-  "profit_units": 1.59
+  "expected_hits": 5.72,
+  "profit_units": 1.33
  }
 }

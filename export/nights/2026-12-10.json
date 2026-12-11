@@ -555,7 +555,7 @@
     "UTAH: Jusuf Nurkic (spēlēja 5/10 pēdējās) +0.5",
     "UTAH: Lauri Markkanen (Out) +0.8"
    ],
-   "score": null,
+   "score": "UTAH 120 - 119 LAL",
    "picks": [
     {
      "category": "kopā",
@@ -565,8 +565,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTAH 120 - 119 LAL",
      "top": true
     },
     {
@@ -577,8 +577,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTAH 120 - 119 LAL",
      "top": false
     },
     {
@@ -589,8 +589,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTAH 120 - 119 LAL",
      "top": false
     }
    ]
@@ -614,7 +614,7 @@
     "MIN: Joan Beringer (Out) -1.0",
     "MIN: LaMelo Ball (Out) -0.7"
    ],
-   "score": null,
+   "score": "MIN 106 - 109 SAC",
    "picks": [
     {
      "category": "starpība",
@@ -624,8 +624,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 106 - 109 SAC",
      "top": true
     },
     {
@@ -636,8 +636,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MIN 106 - 109 SAC",
      "top": false
     },
     {
@@ -648,8 +648,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 106 - 109 SAC",
      "top": false
     }
    ]
@@ -672,7 +672,7 @@
     "GS: Brandon Williams (spēlēja 5/10 pēdējās) +0.5",
     "GS: Stephen Curry (spēlēja 1/10 pēdējās) +3.3"
    ],
-   "score": null,
+   "score": "DEN 117 - 142 GS",
    "picks": [
     {
      "category": "kopā",
@@ -682,8 +682,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DEN 117 - 142 GS",
      "top": true
     },
     {
@@ -694,8 +694,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DEN 117 - 142 GS",
      "top": false
     },
     {
@@ -706,8 +706,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DEN 117 - 142 GS",
      "top": false
     }
    ]
@@ -730,7 +730,7 @@
     "LAC: Brandon Ingram (spēlēja 6/10 pēdējās) +0.5",
     "HOU: Clint Capela (spēlēja 2/10 pēdējās) +0.4"
    ],
-   "score": null,
+   "score": "HOU 127 - 113 LAC",
    "picks": [
     {
      "category": "starpība",
@@ -740,8 +740,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "HOU 127 - 113 LAC",
      "top": true
     },
     {
@@ -752,8 +752,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "HOU 127 - 113 LAC",
      "top": false
     },
     {
@@ -764,8 +764,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "HOU 127 - 113 LAC",
      "top": false
     }
    ]
@@ -773,11 +773,11 @@
  ],
  "summary": {
   "picks": 39,
-  "settled": 27,
-  "hits": 7,
+  "settled": 39,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 11.71,
-  "profit_units": -12.0
+  "expected_hits": 16.91,
+  "profit_units": -15.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -828,11 +828,11 @@
  },
  "top_summary": {
   "picks": 13,
-  "settled": 9,
-  "hits": 2,
+  "settled": 13,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 3.91,
-  "profit_units": -4.72
+  "expected_hits": 5.65,
+  "profit_units": -6.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -847,8 +847,8 @@
    "p_model": 0.7192,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DEN 117 - 142 GS"
   },
   {
    "game_id": "401938765",
@@ -881,11 +881,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -2
+  "expected_hits": 1.61,
+  "profit_units": -1.26
  },
  "safe_all": [
   {
@@ -901,10 +901,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DEN 117 - 142 GS"
   },
   {
    "game_id": "401938765",
@@ -1045,10 +1045,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTAH 120 - 119 LAL"
   },
   {
    "game_id": "401937112",
@@ -1099,10 +1099,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "HOU 127 - 113 LAC"
   },
   {
    "game_id": "401937116",
@@ -1117,18 +1117,18 @@
    "p_market": 0.5317,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 106 - 109 SAC"
   }
  ],
  "safe_all_summary": {
   "picks": 13,
-  "settled": 9,
-  "hits": 4,
+  "settled": 13,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 4.8,
-  "profit_units": -2.02
+  "expected_hits": 6.94,
+  "profit_units": -2.53
  }
 }

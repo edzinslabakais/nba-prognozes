@@ -611,7 +611,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892902",
@@ -626,7 +627,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892902",
@@ -641,7 +643,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892903",
@@ -704,7 +707,8 @@
    "fair_odds": 2.63,
    "est_odds": 2.44,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 6 - 3 SEA"
   },
   {
    "game_id": "401892904",
@@ -719,7 +723,8 @@
    "fair_odds": 2.81,
    "est_odds": 2.61,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 6 - 3 SEA"
   },
   {
    "game_id": "401892904",
@@ -734,7 +739,8 @@
    "fair_odds": 3.49,
    "est_odds": 3.24,
    "confidence": 29,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 6 - 3 SEA"
   }
  ],
  "crazy": [
@@ -796,7 +802,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 56,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892901",
@@ -848,7 +855,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 56,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 1 - 3 UTA"
   },
   {
    "game_id": "401892901",
@@ -915,7 +923,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 6 - 3 SEA"
   },
   {
    "game_id": "401892903",
