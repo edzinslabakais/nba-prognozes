@@ -260,7 +260,7 @@
     "NO: Trey Murphy III (spēlēja 6/10 pēdējās) +0.7",
     "NO: Jalen Green (spēlēja 1/10 pēdējās) +0.7"
    ],
-   "score": null,
+   "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)",
    "picks": [
     {
      "category": "kopā",
@@ -270,8 +270,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)",
      "top": true
     },
     {
@@ -282,8 +282,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)",
      "top": false
     },
     {
@@ -294,8 +294,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)",
      "top": false
     }
    ]
@@ -376,7 +376,7 @@
     "TOR: Scottie Barnes (spēlēja 8/10 pēdējās) +0.6",
     "TOR: RJ Barrett (Out) +0.7"
    ],
-   "score": null,
+   "score": "TOR 130 - 119 MIL",
    "picks": [
     {
      "category": "kopā",
@@ -386,8 +386,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 130 - 119 MIL",
      "top": true
     },
     {
@@ -398,8 +398,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 130 - 119 MIL",
      "top": false
     },
     {
@@ -410,8 +410,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 130 - 119 MIL",
      "top": false
     }
    ]
@@ -436,7 +436,7 @@
     "POR: Damian Lillard (Out) -1.0",
     "POR: Robert Williams III (spēlēja 6/10 pēdējās) +0.4"
    ],
-   "score": null,
+   "score": "POR 95 - 129 DAL",
    "picks": [
     {
      "category": "kopā",
@@ -446,8 +446,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "POR 95 - 129 DAL",
      "top": true
     },
     {
@@ -458,8 +458,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "POR 95 - 129 DAL",
      "top": false
     },
     {
@@ -470,8 +470,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "POR 95 - 129 DAL",
      "top": false
     }
    ]
@@ -495,7 +495,7 @@
     "PHX: Dejounte Murray (jauns komandā / atgriežas) +1.0",
     "OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7"
    ],
-   "score": null,
+   "score": "OKC 123 - 104 PHX",
    "picks": [
     {
      "category": "kopā",
@@ -505,8 +505,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 123 - 104 PHX",
      "top": true
     },
     {
@@ -517,8 +517,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "OKC 123 - 104 PHX",
      "top": false
     },
     {
@@ -529,8 +529,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 123 - 104 PHX",
      "top": false
     }
    ]
@@ -773,11 +773,11 @@
  ],
  "summary": {
   "picks": 39,
-  "settled": 15,
-  "hits": 4,
+  "settled": 27,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 6.51,
-  "profit_units": -6.42
+  "expected_hits": 11.71,
+  "profit_units": -12.0
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -790,8 +790,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "POR 95 - 129 DAL"
   },
   {
    "game_id": "401937111",
@@ -814,25 +814,25 @@
    "confidence": 21,
    "fair_odds": 4.83,
    "est_odds": 4.49,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.21,
-  "profit_units": -1
+  "expected_hits": 0.65,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 13,
-  "settled": 5,
-  "hits": 1,
+  "settled": 9,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 2.17,
-  "profit_units": -2.86
+  "expected_hits": 3.91,
+  "profit_units": -4.72
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -861,8 +861,8 @@
    "p_model": 0.6426,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "POR 95 - 129 DAL"
   },
   {
    "game_id": "401937110",
@@ -875,17 +875,17 @@
    "p_model": 0.6416,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": -2
  },
  "safe_all": [
   {
@@ -919,10 +919,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "POR 95 - 129 DAL"
   },
   {
    "game_id": "401937110",
@@ -937,10 +937,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NO 108 - 108 BKN (pamatlaikā; ar papildlaiku 116 - 121)"
   },
   {
    "game_id": "401937111",
@@ -973,10 +973,10 @@
    "p_market": 0.5336,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "OKC 123 - 104 PHX"
   },
   {
    "game_id": "401937107",
@@ -1063,10 +1063,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 130 - 119 MIL"
   },
   {
    "game_id": "401937108",
@@ -1125,10 +1125,10 @@
  ],
  "safe_all_summary": {
   "picks": 13,
-  "settled": 5,
-  "hits": 2,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.67,
-  "profit_units": -1.51
+  "expected_hits": 4.8,
+  "profit_units": -2.02
  }
 }

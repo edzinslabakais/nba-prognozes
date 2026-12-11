@@ -543,7 +543,7 @@
     "VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.08",
     "NSH: vārtsargs Juuse Saros (gaidāms) +0.07"
    ],
-   "score": null,
+   "score": "NSH 5 - 1 VAN",
    "picks": [
     {
      "category": "kopā",
@@ -553,8 +553,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NSH 5 - 1 VAN",
      "top": true
     },
     {
@@ -565,8 +565,8 @@
      "fair_odds": 3.02,
      "est_odds": 2.81,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NSH 5 - 1 VAN",
      "top": false
     },
     {
@@ -577,8 +577,8 @@
      "fair_odds": 3.26,
      "est_odds": 3.03,
      "confidence": 31,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NSH 5 - 1 VAN",
      "top": false
     }
    ]
@@ -644,11 +644,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 24,
-  "hits": 10,
+  "settled": 27,
+  "hits": 12,
   "pushes": 0,
-  "expected_hits": 9.39,
-  "profit_units": -0.59
+  "expected_hits": 10.45,
+  "profit_units": 2.25
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -699,11 +699,11 @@
  },
  "top_summary": {
   "picks": 11,
-  "settled": 8,
+  "settled": 9,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 3.4,
-  "profit_units": -3.64
+  "expected_hits": 3.83,
+  "profit_units": -4.64
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -862,10 +862,10 @@
    "p_market": 0.531,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NSH 5 - 1 VAN"
   },
   {
    "game_id": "401892899",
@@ -960,10 +960,10 @@
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 8,
-  "hits": 5,
+  "settled": 9,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 4.14,
-  "profit_units": 0.82
+  "expected_hits": 4.66,
+  "profit_units": 1.59
  }
 }

@@ -656,7 +656,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 5 - 1 VAN"
   },
   {
    "game_id": "401892903",
@@ -671,7 +672,8 @@
    "fair_odds": 3.02,
    "est_odds": 2.81,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 5 - 1 VAN"
   },
   {
    "game_id": "401892903",
@@ -686,7 +688,8 @@
    "fair_odds": 3.26,
    "est_odds": 3.03,
    "confidence": 31,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 5 - 1 VAN"
   },
   {
    "game_id": "401892904",
@@ -928,7 +931,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 5 - 1 VAN"
   },
   {
    "game_id": "401892899",
