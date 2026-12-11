@@ -1,19 +1,64 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 11.12.2026 10:15 (Rīgas laiks)_
+_Atjaunināts 11.12.2026 12:49 (Rīgas laiks)_
 
-## Spēles 10.12. — 1 spēles, koef. ≥ 2.1 — izgāja 3/3
+## Spēles 11.12. — 6 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### ING @ NIT · 20:30
-Robots: **NIT 58% · X 16% · ING 26%**, vārti 3.5–2.5 · gala rezultāts: **ING 1 - 3 NIT**
+### AEV @ KEC · 20:30
+Robots: **KEC 47% · X 17% · AEV 36%**, vārti 3.2–2.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **NIT -1.5** | 41/100 | 2.25 | 2.42 | ✅ izgāja |
-| 3 | **ING zem 1.5** | 28/100 | 3.31 | 3.56 | ✅ izgāja |
+| 1 ★ | **zem 5.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
+| 2 | **KEC virs 3.5** | 40/100 | 2.31 | 2.48 | ⏳ gaida |
+| 3 | **AEV uzvar** | 36/100 | 2.57 | 2.76 | ⏳ gaida |
+
+### BHV @ IEC · 20:30
+Robots: **IEC 42% · X 19% · BHV 39%**, vārti 2.6–2.6
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **IEC uzvar** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 2 | **virs 5.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
+| 3 | **BHV zem 1.5** | 27/100 | 3.38 | 3.64 | ⏳ gaida |
+
+### FRA @ KEV · 20:30
+Robots: **KEV 52% · X 18% · FRA 30%**, vārti 3.0–2.3
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **KEV zem 2.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 3 | **FRA uzvar (ieskaitot papildlaiku)** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
+
+### MAN @ SWW · 20:30
+Robots: **SWW 41% · X 18% · MAN 42%**, vārti 2.9–2.9
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **MAN zem 2.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **MAN uzvar** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 3 | **virs 6.5** | 36/100 | 2.57 | 2.77 | ⏳ gaida |
+
+### EBB @ RBM · 20:30
+Robots: **RBM 46% · X 18% · EBB 37%**, vārti 3.0–2.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **RBM zem 2.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
+| 2 | **EBB uzvar** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
+| 3 | **virs 6.5** | 35/100 | 2.65 | 2.85 | ⏳ gaida |
+
+### STR @ WOB · 20:30
+Robots: **WOB 42% · X 18% · STR 40%**, vārti 2.8–2.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **WOB uzvar** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
+| 2 | **zem 4.5** | 36/100 | 2.62 | 2.81 | ⏳ gaida |
+| 3 | **WOB -1.5** | 26/100 | 3.51 | 3.78 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -21,7 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| ING@NIT | **NIT zem 3.5** | 53/100 | 1.76 | ✅ izgāja |
+| EBB@RBM | **RBM uzvar (ieskaitot papildlaiku)** | 55/100 | 1.70 | ⏳ gaida |
+| FRA@KEV | **KEV uzvar** | 52/100 | 1.79 | ⏳ gaida |
+| BHV@IEC | **IEC uzvar (ieskaitot papildlaiku)** | 51/100 | 1.82 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -29,7 +76,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| ING@NIT | **ING uzvar & virs 4.5** | 19/100 | 4.82 | 5.18 | ❌ neizgāja |
+| STR@WOB | **WOB zem 1.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| BHV@IEC | **BHV uzvar & zem 5.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
+| MAN@SWW | **virs 7.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
 
 ## Statistika
 
