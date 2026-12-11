@@ -25,7 +25,7 @@
     "DET: Cade Cunningham (Out) -0.8",
     "DET: Javonte Green (Out) -0.5"
    ],
-   "score": null,
+   "score": "DET 110 - 93 PHI",
    "picks": [
     {
      "category": "kopā",
@@ -35,7 +35,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DET 110 - 93 PHI",
      "top": true
     },
     {
@@ -46,7 +47,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DET 110 - 93 PHI",
      "top": false
     },
     {
@@ -57,7 +59,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 110 - 93 PHI",
      "top": false
     }
    ]
@@ -81,7 +84,7 @@
     "IND: Quenton Jackson (Out) -0.8",
     "IND: Tyrese Haliburton (spēlēja 2/10 pēdējās) +2.1"
    ],
-   "score": null,
+   "score": "IND 105 - 106 WSH",
    "picks": [
     {
      "category": "kopā",
@@ -91,7 +94,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IND 105 - 106 WSH",
      "top": true
     },
     {
@@ -102,7 +106,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IND 105 - 106 WSH",
      "top": false
     },
     {
@@ -113,7 +118,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IND 105 - 106 WSH",
      "top": false
     }
    ]
@@ -136,7 +142,7 @@
     "CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5",
     "NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "NY 114 - 103 CHA",
    "picks": [
     {
      "category": "kopā",
@@ -146,7 +152,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "NY 114 - 103 CHA",
      "top": true
     },
     {
@@ -157,7 +164,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "NY 114 - 103 CHA",
      "top": false
     },
     {
@@ -168,7 +176,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NY 114 - 103 CHA",
      "top": false
     }
    ]
@@ -191,7 +200,7 @@
     "CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.4",
     "CHI: Norman Powell (spēlēja 3/10 pēdējās) +1.2"
    ],
-   "score": null,
+   "score": "CHI 106 - 101 ORL",
    "picks": [
     {
      "category": "kopā",
@@ -201,7 +210,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CHI 106 - 101 ORL",
      "top": true
     },
     {
@@ -212,7 +222,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CHI 106 - 101 ORL",
      "top": false
     },
     {
@@ -223,7 +234,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "CHI 106 - 101 ORL",
      "top": false
     }
    ]
@@ -259,6 +271,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -270,6 +283,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -281,6 +295,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -303,7 +318,7 @@
     "MIA: Giannis Antetokounmpo (Day-To-Day) -0.8",
     "CLE: Evan Mobley (Out) +1.2"
    ],
-   "score": null,
+   "score": "CLE 89 - 139 MIA",
    "picks": [
     {
      "category": "kopā",
@@ -313,7 +328,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CLE 89 - 139 MIA",
      "top": true
     },
     {
@@ -324,7 +340,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CLE 89 - 139 MIA",
      "top": false
     },
     {
@@ -335,7 +352,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CLE 89 - 139 MIA",
      "top": false
     }
    ]
@@ -369,6 +387,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -380,6 +399,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -391,6 +411,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -426,6 +447,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -437,6 +459,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -448,6 +471,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -482,6 +506,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -493,6 +518,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -504,6 +530,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -539,6 +566,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -550,6 +578,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -561,6 +590,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -595,6 +625,7 @@
      "est_odds": 2.14,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -606,6 +637,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -617,6 +649,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -650,6 +683,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -661,6 +695,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -672,6 +707,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -705,6 +741,7 @@
      "est_odds": 2.14,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -716,6 +753,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -727,6 +765,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -734,11 +773,11 @@
  ],
  "summary": {
   "picks": 39,
-  "settled": 0,
-  "hits": 0,
+  "settled": 15,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 6.51,
+  "profit_units": -6.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -763,8 +802,8 @@
    "confidence": 21,
    "fair_odds": 4.83,
    "est_odds": 4.49,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937110",
@@ -781,19 +820,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.21,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 13,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.17,
+  "profit_units": -2.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -916,10 +955,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937113",
@@ -952,10 +991,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NY 114 - 103 CHA"
   },
   {
    "game_id": "401938680",
@@ -970,10 +1009,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 110 - 93 PHI"
   },
   {
    "game_id": "401937109",
@@ -988,10 +1027,10 @@
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 105 - 106 WSH"
   },
   {
    "game_id": "401937115",
@@ -1042,10 +1081,10 @@
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CHI 106 - 101 ORL"
   },
   {
    "game_id": "401937117",
@@ -1086,10 +1125,10 @@
  ],
  "safe_all_summary": {
   "picks": 13,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.67,
+  "profit_units": -1.51
  }
 }

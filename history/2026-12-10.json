@@ -278,7 +278,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 110 - 93 PHI"
   },
   {
    "game_id": "401938680",
@@ -293,7 +294,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 110 - 93 PHI"
   },
   {
    "game_id": "401938680",
@@ -308,7 +310,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 110 - 93 PHI"
   },
   {
    "game_id": "401937109",
@@ -323,7 +326,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 105 - 106 WSH"
   },
   {
    "game_id": "401937109",
@@ -338,7 +342,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 105 - 106 WSH"
   },
   {
    "game_id": "401937109",
@@ -353,7 +358,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 105 - 106 WSH"
   },
   {
    "game_id": "401937107",
@@ -368,7 +374,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 114 - 103 CHA"
   },
   {
    "game_id": "401937107",
@@ -383,7 +390,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 114 - 103 CHA"
   },
   {
    "game_id": "401937107",
@@ -398,7 +406,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 114 - 103 CHA"
   },
   {
    "game_id": "401937108",
@@ -413,7 +422,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 106 - 101 ORL"
   },
   {
    "game_id": "401937108",
@@ -428,7 +438,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 106 - 101 ORL"
   },
   {
    "game_id": "401937108",
@@ -443,7 +454,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 106 - 101 ORL"
   },
   {
    "game_id": "401937110",
@@ -503,7 +515,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937111",
@@ -518,7 +531,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937111",
@@ -533,7 +547,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937112",
@@ -876,7 +891,8 @@
    "fair_odds": 4.83,
    "est_odds": 4.49,
    "confidence": 21,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937110",
@@ -1005,7 +1021,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 89 - 139 MIA"
   },
   {
    "game_id": "401937113",
@@ -1037,7 +1054,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 114 - 103 CHA"
   },
   {
    "game_id": "401938680",
@@ -1053,7 +1071,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 110 - 93 PHI"
   },
   {
    "game_id": "401937109",
@@ -1069,7 +1088,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 105 - 106 WSH"
   },
   {
    "game_id": "401937115",
@@ -1117,7 +1137,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 106 - 101 ORL"
   },
   {
    "game_id": "401937117",

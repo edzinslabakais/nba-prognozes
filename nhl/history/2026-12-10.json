@@ -227,7 +227,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 3 - 1 BUF"
   },
   {
    "game_id": "401892894",
@@ -242,7 +243,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 3 - 1 BUF"
   },
   {
    "game_id": "401892894",
@@ -257,7 +259,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 3 - 1 BUF"
   },
   {
    "game_id": "401892895",
@@ -272,7 +275,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 3 - 3 MTL (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892895",
@@ -287,7 +291,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "ANA 3 - 3 MTL (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892895",
@@ -302,7 +307,8 @@
    "fair_odds": 2.82,
    "est_odds": 2.62,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 3 - 3 MTL (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892896",
@@ -317,7 +323,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "VGK 2 - 5 OTT"
   },
   {
    "game_id": "401892896",
@@ -332,7 +339,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "VGK 2 - 5 OTT"
   },
   {
    "game_id": "401892896",
@@ -347,7 +355,8 @@
    "fair_odds": 2.86,
    "est_odds": 2.66,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "VGK 2 - 5 OTT"
   },
   {
    "game_id": "401892897",
@@ -362,7 +371,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 5 - 1 TB"
   },
   {
    "game_id": "401892897",
@@ -377,7 +387,8 @@
    "fair_odds": 2.56,
    "est_odds": 2.38,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 5 - 1 TB"
   },
   {
    "game_id": "401892897",
@@ -392,7 +403,8 @@
    "fair_odds": 2.74,
    "est_odds": 2.55,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 5 - 1 TB"
   },
   {
    "game_id": "401892898",
@@ -407,7 +419,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "PIT 0 - 2 FLA"
   },
   {
    "game_id": "401892898",
@@ -422,7 +435,8 @@
    "fair_odds": 2.7,
    "est_odds": 2.51,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "PIT 0 - 2 FLA"
   },
   {
    "game_id": "401892898",
@@ -437,7 +451,8 @@
    "fair_odds": 3.25,
    "est_odds": 3.02,
    "confidence": 31,
-   "result": null
+   "result": "neizgāja",
+   "score": "PIT 0 - 2 FLA"
   },
   {
    "game_id": "401892899",
@@ -452,7 +467,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 2 NYI"
   },
   {
    "game_id": "401892899",
@@ -467,7 +483,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.42,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 3 - 2 NYI"
   },
   {
    "game_id": "401892899",
@@ -482,7 +499,8 @@
    "fair_odds": 2.78,
    "est_odds": 2.58,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 2 NYI"
   },
   {
    "game_id": "401892900",
@@ -497,7 +515,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 7 CBJ"
   },
   {
    "game_id": "401892900",
@@ -512,7 +531,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 4 - 7 CBJ"
   },
   {
    "game_id": "401892900",
@@ -527,7 +547,8 @@
    "fair_odds": 2.85,
    "est_odds": 2.65,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 7 CBJ"
   },
   {
    "game_id": "401892901",
@@ -542,7 +563,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 2 - 5 WPG"
   },
   {
    "game_id": "401892901",
@@ -557,7 +579,8 @@
    "fair_odds": 2.59,
    "est_odds": 2.41,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 2 - 5 WPG"
   },
   {
    "game_id": "401892901",
@@ -572,7 +595,8 @@
    "fair_odds": 3.43,
    "est_odds": 3.19,
    "confidence": 29,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 2 - 5 WPG"
   },
   {
    "game_id": "401892902",
@@ -722,7 +746,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 2 - 5 WPG"
   },
   {
    "game_id": "401892896",
@@ -735,7 +760,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "VGK 2 - 5 OTT"
   },
   {
    "game_id": "401892900",
@@ -748,7 +774,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 7 CBJ"
   }
  ],
  "safe": [
@@ -782,7 +809,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 2 - 5 WPG"
   },
   {
    "game_id": "401892894",
@@ -798,7 +826,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 3 - 1 BUF"
   }
  ],
  "safe_all": [
@@ -832,7 +861,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 2 - 5 WPG"
   },
   {
    "game_id": "401892894",
@@ -848,7 +878,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 3 - 1 BUF"
   },
   {
    "game_id": "401892896",
@@ -864,7 +895,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "VGK 2 - 5 OTT"
   },
   {
    "game_id": "401892904",
@@ -912,7 +944,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 2 NYI"
   },
   {
    "game_id": "401892898",
@@ -928,7 +961,8 @@
    "est_odds": 1.81,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "PIT 0 - 2 FLA"
   },
   {
    "game_id": "401892897",
@@ -944,7 +978,8 @@
    "est_odds": 1.86,
    "confidence": 50,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 5 - 1 TB"
   },
   {
    "game_id": "401892900",
@@ -960,7 +995,8 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "MIN 4 - 7 CBJ"
   },
   {
    "game_id": "401892895",
@@ -976,7 +1012,8 @@
    "est_odds": 1.99,
    "confidence": 47,
    "data_conf": 49,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 3 - 3 MTL (pamatlaikā; papildlaikā 4 - 3)"
   }
  ]
 }
