@@ -73,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "OLY 76 - 83 PAN",
    "picks": [
     {
      "category": "kopā",
@@ -83,8 +83,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OLY 76 - 83 PAN",
      "top": true
     },
     {
@@ -95,8 +95,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "OLY 76 - 83 PAN",
      "top": false
     },
     {
@@ -107,8 +107,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OLY 76 - 83 PAN",
      "top": false
     }
    ]
@@ -128,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "TEL 87 - 100 VIR",
    "picks": [
     {
      "category": "starpība",
@@ -138,8 +138,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TEL 87 - 100 VIR",
      "top": true
     },
     {
@@ -150,8 +150,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TEL 87 - 100 VIR",
      "top": false
     },
     {
@@ -162,8 +162,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TEL 87 - 100 VIR",
      "top": false
     }
    ]
@@ -226,11 +226,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 3,
-  "hits": 1,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 1.31,
-  "profit_units": -0.87
+  "expected_hits": 3.92,
+  "profit_units": -0.51
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -257,8 +257,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "OLY 76 - 83 PAN",
    "away_short": "Olympiacos",
    "home_short": "Panathinaikos"
   },
@@ -279,19 +279,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.46,
+  "profit_units": -2
  },
  "top_summary": {
   "picks": 4,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.44,
-  "profit_units": -1
+  "expected_hits": 1.33,
+  "profit_units": -0.9
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -306,8 +306,8 @@
    "p_model": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "OLY 76 - 83 PAN",
    "away_short": "Olympiacos",
    "home_short": "Panathinaikos"
   },
@@ -322,8 +322,8 @@
    "p_model": 0.5302,
    "fair_odds": 1.89,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "TEL 87 - 100 VIR",
    "away_short": "Maccabi",
    "home_short": "Virtus Bologna"
   },
@@ -346,11 +346,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.53,
-  "profit_units": -1
+  "expected_hits": 1.59,
+  "profit_units": -1.25
  },
  "safe_all": [
   {
@@ -366,10 +366,10 @@
    "p_market": null,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Olympiacos",
    "home_short": "Panathinaikos",
-   "score": null
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_158",
@@ -384,10 +384,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Maccabi",
    "home_short": "Virtus Bologna",
-   "score": null
+   "score": "TEL 87 - 100 VIR"
   },
   {
    "game_id": "E2026_156",
@@ -428,10 +428,10 @@
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.53,
-  "profit_units": -1
+  "expected_hits": 1.59,
+  "profit_units": -1.25
  }
 }

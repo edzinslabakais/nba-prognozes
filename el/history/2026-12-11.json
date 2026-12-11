@@ -130,7 +130,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_160",
@@ -145,7 +146,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_160",
@@ -160,7 +162,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_158",
@@ -175,7 +178,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "TEL 87 - 100 VIR"
   },
   {
    "game_id": "E2026_158",
@@ -190,7 +194,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "TEL 87 - 100 VIR"
   },
   {
    "game_id": "E2026_158",
@@ -205,7 +210,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TEL 87 - 100 VIR"
   },
   {
    "game_id": "E2026_159",
@@ -278,7 +284,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_156",
@@ -310,7 +317,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_158",
@@ -326,7 +334,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "TEL 87 - 100 VIR"
   },
   {
    "game_id": "E2026_156",
@@ -361,9 +370,10 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Olympiacos",
-   "home_short": "Panathinaikos"
+   "home_short": "Panathinaikos",
+   "score": "OLY 76 - 83 PAN"
   },
   {
    "game_id": "E2026_158",
@@ -379,9 +389,10 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Maccabi",
-   "home_short": "Virtus Bologna"
+   "home_short": "Virtus Bologna",
+   "score": "TEL 87 - 100 VIR"
   },
   {
    "game_id": "E2026_156",

@@ -114,7 +114,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 3 - 8 KEC"
   },
   {
    "game_id": "20261211_koelner-haie_augsburger-panther",
@@ -129,7 +130,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "AEV 3 - 8 KEC"
   },
   {
    "game_id": "20261211_koelner-haie_augsburger-panther",
@@ -144,7 +146,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "AEV 3 - 8 KEC"
   },
   {
    "game_id": "20261211_iserlohn-roosters_pinguins-bremerhaven",
@@ -159,7 +162,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "BHV 3 - 3 IEC (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "20261211_iserlohn-roosters_pinguins-bremerhaven",
@@ -174,7 +178,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 3 - 3 IEC (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "20261211_iserlohn-roosters_pinguins-bremerhaven",
@@ -189,7 +194,8 @@
    "fair_odds": 3.64,
    "est_odds": 3.38,
    "confidence": 27,
-   "result": null
+   "result": "neizgāja",
+   "score": "BHV 3 - 3 IEC (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "20261211_krefeld-pinguine_loewen-frankfurt",
@@ -204,7 +210,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "FRA 2 - 2 KEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261211_krefeld-pinguine_loewen-frankfurt",
@@ -219,7 +226,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "FRA 2 - 2 KEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261211_krefeld-pinguine_loewen-frankfurt",
@@ -234,7 +242,8 @@
    "fair_odds": 2.55,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "FRA 2 - 2 KEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261211_schwenninger-wild-wings_adler-mannheim",
@@ -249,7 +258,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAN 5 - 3 SWW"
   },
   {
    "game_id": "20261211_schwenninger-wild-wings_adler-mannheim",
@@ -264,7 +274,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "MAN 5 - 3 SWW"
   },
   {
    "game_id": "20261211_schwenninger-wild-wings_adler-mannheim",
@@ -279,7 +290,8 @@
    "fair_odds": 2.77,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "MAN 5 - 3 SWW"
   },
   {
    "game_id": "20261211_ehc-red-bull-muenchen_eisbaeren-berlin",
@@ -294,7 +306,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "EBB 2 - 5 RBM"
   },
   {
    "game_id": "20261211_ehc-red-bull-muenchen_eisbaeren-berlin",
@@ -309,7 +322,8 @@
    "fair_odds": 2.73,
    "est_odds": 2.54,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "EBB 2 - 5 RBM"
   },
   {
    "game_id": "20261211_ehc-red-bull-muenchen_eisbaeren-berlin",
@@ -324,7 +338,8 @@
    "fair_odds": 2.85,
    "est_odds": 2.65,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "EBB 2 - 5 RBM"
   },
   {
    "game_id": "20261211_grizzlys-wolfsburg_straubing-tigers",
@@ -339,7 +354,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "STR 1 - 0 WOB"
   },
   {
    "game_id": "20261211_grizzlys-wolfsburg_straubing-tigers",
@@ -354,7 +370,8 @@
    "fair_odds": 2.81,
    "est_odds": 2.62,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "STR 1 - 0 WOB"
   },
   {
    "game_id": "20261211_grizzlys-wolfsburg_straubing-tigers",
@@ -369,7 +386,8 @@
    "fair_odds": 3.78,
    "est_odds": 3.51,
    "confidence": 26,
-   "result": null
+   "result": "neizgāja",
+   "score": "STR 1 - 0 WOB"
   }
  ],
  "crazy": [
@@ -384,7 +402,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "STR 1 - 0 WOB"
   },
   {
    "game_id": "20261211_iserlohn-roosters_pinguins-bremerhaven",
@@ -397,7 +416,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BHV 3 - 3 IEC (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "20261211_schwenninger-wild-wings_adler-mannheim",
@@ -410,7 +430,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "MAN 5 - 3 SWW"
   }
  ],
  "safe": [
@@ -428,7 +449,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "EBB 2 - 5 RBM"
   },
   {
    "game_id": "20261211_krefeld-pinguine_loewen-frankfurt",
@@ -444,7 +466,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "FRA 2 - 2 KEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261211_iserlohn-roosters_pinguins-bremerhaven",
@@ -460,7 +483,8 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 3 - 3 IEC (pamatlaikā; bullīšos 3 - 4)"
   }
  ],
  "safe_all": [
@@ -478,9 +502,10 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Berlin",
-   "home_short": "München"
+   "home_short": "München",
+   "score": "EBB 2 - 5 RBM"
   },
   {
    "game_id": "20261211_krefeld-pinguine_loewen-frankfurt",
@@ -496,9 +521,10 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Frankfurt",
-   "home_short": "Krefeld"
+   "home_short": "Krefeld",
+   "score": "FRA 2 - 2 KEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261211_iserlohn-roosters_pinguins-bremerhaven",
@@ -514,9 +540,10 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Bremerhaven",
-   "home_short": "Iserlohn"
+   "home_short": "Iserlohn",
+   "score": "BHV 3 - 3 IEC (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "20261211_grizzlys-wolfsburg_straubing-tigers",
@@ -532,9 +559,10 @@
    "est_odds": 1.82,
    "confidence": 51,
    "data_conf": 51,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Straubing",
-   "home_short": "Wolfsburg"
+   "home_short": "Wolfsburg",
+   "score": "STR 1 - 0 WOB"
   },
   {
    "game_id": "20261211_schwenninger-wild-wings_adler-mannheim",
@@ -550,9 +578,10 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 51,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Mannheim",
-   "home_short": "Schwenningen"
+   "home_short": "Schwenningen",
+   "score": "MAN 5 - 3 SWW"
   },
   {
    "game_id": "20261211_koelner-haie_augsburger-panther",
@@ -568,9 +597,10 @@
    "est_odds": 2.07,
    "confidence": 45,
    "data_conf": 45,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Augsburg",
-   "home_short": "Köln"
+   "home_short": "Köln",
+   "score": "AEV 3 - 8 KEC"
   }
  ]
 }
