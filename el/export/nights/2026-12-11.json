@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "BES 82 - 103 DUB",
    "picks": [
     {
      "category": "kopā",
@@ -28,7 +28,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BES 82 - 103 DUB",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "BES 82 - 103 DUB",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BES 82 - 103 DUB",
      "top": false
     }
    ]
@@ -81,6 +84,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -92,6 +96,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -103,6 +108,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -133,6 +139,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -144,6 +151,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -155,6 +163,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -185,6 +194,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -196,6 +206,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -207,6 +218,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -214,11 +226,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.31,
+  "profit_units": -0.87
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -259,27 +271,27 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "BES 82 - 103 DUB",
    "away_short": "Besiktas",
    "home_short": "Dubai"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.44,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -326,19 +338,19 @@
    "p_model": 0.528,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "BES 82 - 103 DUB",
    "away_short": "Besiktas",
    "home_short": "Dubai"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -390,10 +402,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Besiktas",
    "home_short": "Dubai",
-   "score": null
+   "score": "BES 82 - 103 DUB"
   },
   {
    "game_id": "E2026_159",
@@ -416,10 +428,10 @@
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  }
 }

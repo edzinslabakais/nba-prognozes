@@ -82,7 +82,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 82 - 103 DUB"
   },
   {
    "game_id": "E2026_156",
@@ -97,7 +98,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "BES 82 - 103 DUB"
   },
   {
    "game_id": "E2026_156",
@@ -112,7 +114,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 82 - 103 DUB"
   },
   {
    "game_id": "E2026_160",
@@ -288,7 +291,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 82 - 103 DUB"
   }
  ],
  "safe": [
@@ -338,7 +342,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 82 - 103 DUB"
   }
  ],
  "safe_all": [
@@ -392,9 +397,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Besiktas",
-   "home_short": "Dubai"
+   "home_short": "Dubai",
+   "score": "BES 82 - 103 DUB"
   },
   {
    "game_id": "E2026_159",
