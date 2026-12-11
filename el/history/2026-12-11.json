@@ -226,7 +226,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 76 - 83 PAR"
   },
   {
    "game_id": "E2026_159",
@@ -241,7 +242,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 76 - 83 PAR"
   },
   {
    "game_id": "E2026_159",
@@ -256,7 +258,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 76 - 83 PAR"
   }
  ],
  "crazy": [
@@ -271,7 +274,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 76 - 83 PAR"
   },
   {
    "game_id": "E2026_160",
@@ -427,9 +431,10 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "FC Barcelona",
-   "home_short": "Partizan"
+   "home_short": "Partizan",
+   "score": "BAR 76 - 83 PAR"
   }
  ]
 }
