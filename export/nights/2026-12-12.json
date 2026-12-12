@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
  "min_odds": 2.1,
- "generated_at": "2026-12-12T19:24+00:00",
+ "generated_at": "2026-12-12T20:28+00:00",
  "games": [
   {
    "game_id": "401910090",
@@ -14,9 +14,9 @@
    "start_utc": "2026-12-12 22:00:00+00:00",
    "riga_time": "13.12 00:00",
    "robot_line": "MEM -8.5",
-   "robot_total": 226.5,
+   "robot_total": 227.5,
    "market_line": "MEM -8.5",
-   "market_total": 226.5,
+   "market_total": 227.5,
    "injuries": [
     "MEM: Ty Jerome (Out) -1.7",
     "MEM: Jerami Grant (spēlēja 1/10 pēdējās) +0.7",
@@ -26,8 +26,8 @@
    "picks": [
     {
      "category": "kopā",
-     "bet": "zem 222.5",
-     "p_model": 0.4069,
+     "bet": "virs 229.5",
+     "p_model": 0.4474,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -48,8 +48,8 @@
     },
     {
      "category": "komandas punkti",
-     "bet": "MIL virs 110.5",
-     "p_model": 0.4128,
+     "bet": "MEM zem 115.5",
+     "p_model": 0.3811,
      "p_market": 0.4333,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -181,9 +181,9 @@
    "start_utc": "2026-12-13 01:00:00+00:00",
    "riga_time": "13.12 03:00",
    "robot_line": "CLE -2.5",
-   "robot_total": 234.5,
+   "robot_total": 233.5,
    "market_line": "CLE -2.5",
-   "market_total": 234.5,
+   "market_total": 233.5,
    "injuries": [
     "CLE: Evan Mobley (spēlēja 1/10 pēdējās) +1.6",
     "GS: Charles Bassey (Day-To-Day) -0.5",
@@ -193,8 +193,8 @@
    "picks": [
     {
      "category": "kopā",
-     "bet": "zem 230.5",
-     "p_model": 0.5342,
+     "bet": "virs 235.5",
+     "p_model": 0.364,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -215,8 +215,8 @@
     },
     {
      "category": "komandas punkti",
-     "bet": "GS virs 117.5",
-     "p_model": 0.4554,
+     "bet": "CLE zem 115.5",
+     "p_model": 0.5926,
      "p_market": 0.4312,
      "fair_odds": 2.32,
      "est_odds": 2.16,
@@ -468,9 +468,9 @@
    "game": "GS@CLE",
    "riga_time": "13.12 03:00",
    "category": "kombinācija",
-   "bet": "GS uzvar & zem 234.5",
+   "bet": "GS uzvar & zem 233.5",
    "confidence": 22,
-   "fair_odds": 4.54,
+   "fair_odds": 4.53,
    "est_odds": 4.22,
    "result": null,
    "score": null
@@ -625,24 +625,6 @@
    "score": null
   },
   {
-   "game_id": "401910093",
-   "game": "GS@CLE",
-   "start_utc": "2026-12-13 01:00:00+00:00",
-   "riga_time": "13.12 03:00",
-   "category": "komandas punkti",
-   "bet": "GS zem 116.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.5112,
-   "p_market": 0.534,
-   "fair_odds": 1.87,
-   "est_odds": 1.74,
-   "result": null,
-   "away_short": null,
-   "home_short": null,
-   "score": null
-  },
-  {
    "game_id": "401910092",
    "game": "ORL@PHI",
    "start_utc": "2026-12-13 00:30:00+00:00",
@@ -679,6 +661,24 @@
    "score": null
   },
   {
+   "game_id": "401910093",
+   "game": "GS@CLE",
+   "start_utc": "2026-12-13 01:00:00+00:00",
+   "riga_time": "13.12 03:00",
+   "category": "komandas punkti",
+   "bet": "CLE virs 116.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.3752,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
    "game_id": "401910096",
    "game": "DEN@UTAH",
    "start_utc": "2026-12-13 02:30:00+00:00",
@@ -702,10 +702,10 @@
    "start_utc": "2026-12-12 22:00:00+00:00",
    "riga_time": "13.12 00:00",
    "category": "komandas punkti",
-   "bet": "MIL zem 109.5",
+   "bet": "MEM virs 116.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5543,
+   "p_model": 0.5866,
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,

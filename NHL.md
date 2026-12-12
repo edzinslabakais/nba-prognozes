@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 12.12.2026 21:24 (Rīgas laiks)_
+_Atjaunināts 12.12.2026 22:28 (Rīgas laiks)_
 
 ## Nakts uz 13.12. — 11 spēles, koef. ≥ 2.1
 
@@ -11,33 +11,33 @@ Robots: **TB 44% · X 25% · PIT 31%**, vārti 3.2–2.8 · bukmeikeri: TB 57% a
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **PIT uzvar (ieskaitot papildlaiku)** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **TB virs 3.5** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 1 ★ | **PIT uzvar (ieskaitot papildlaiku)** | 44/100 | 2.13 | 2.30 | ⏳ gaida |
+| 2 | **TB virs 3.5** | 39/100 | 2.39 | 2.58 | ⏳ gaida |
 | 3 | **virs 6.5** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
 
-Savainojumi/sastāvs: TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.03; PIT: vārtsargs Sergei Murashov (gaidāms) +0.09
+Savainojumi/sastāvs: TB: vārtsargs Andrei Vasilevskiy (apstiprināts) +0.03; PIT: vārtsargs Sergei Murashov (apstiprināts) +0.09
 
 ### WPG @ MIN · 22:30
-Robots: **MIN 48% · X 24% · WPG 28%**, vārti 3.4–2.7 · bukmeikeri: MIN 61% ar papildl., kopā 6.5
+Robots: **MIN 48% · X 24% · WPG 27%**, vārti 3.4–2.7 · bukmeikeri: MIN 62% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 5.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 2 | **MIN virs 3.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 3 | **WPG uzvar (ieskaitot papildlaiku)** | 40/100 | 2.31 | 2.49 | ⏳ gaida |
+| 2 | **MIN virs 3.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
+| 3 | **WPG uzvar (ieskaitot papildlaiku)** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.09; WPG: vārtsargs Nico Daws (gaidāms) +0.08
+Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.09; WPG: vārtsargs Nico Daws (apstiprināts) +0.08
 
 ### ANA @ BUF · 02:00
-Robots: **BUF 42% · X 24% · ANA 34%**, vārti 3.6–3.2 · bukmeikeri: BUF 54% ar papildl., kopā 6.5
+Robots: **BUF 43% · X 24% · ANA 34%**, vārti 3.6–3.3 · bukmeikeri: BUF 54% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BUF uzvar** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
-| 2 | **ANA virs 3.5** | 40/100 | 2.31 | 2.49 | ⏳ gaida |
-| 3 | **virs 7.5** | 37/100 | 2.51 | 2.70 | ⏳ gaida |
+| 1 ★ | **BUF uzvar** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
+| 2 | **ANA virs 3.5** | 41/100 | 2.28 | 2.46 | ⏳ gaida |
+| 3 | **virs 7.5** | 38/100 | 2.46 | 2.65 | ⏳ gaida |
 
-Savainojumi/sastāvs: BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) -0.01; ANA: vārtsargs Lukas Dostal (gaidāms) -0.13
+Savainojumi/sastāvs: BUF: vārtsargs Ukko-Pekka Luukkonen (apstiprināts) -0.01; ANA: vārtsargs Lukas Dostal (gaidāms) -0.13
 
 ### VGK @ TOR · 02:00
 Robots: **TOR 32% · X 25% · VGK 43%**, vārti 2.8–3.2 · bukmeikeri: VGK 56% ar papildl., kopā 6.5
@@ -106,15 +106,15 @@ Robots: **COL 44% · X 24% · WSH 32%**, vārti 3.5–3.1 · bukmeikeri: COL 56%
 Savainojumi/sastāvs: COL: vārtsargs Ilya Nabokov (apstiprināts) -0.08; WSH: vārtsargs Logan Thompson (gaidāms) +0.02
 
 ### VAN @ LA · 05:00
-Robots: **LA 56% · X 22% · VAN 21%**, vārti 3.7–2.5 · bukmeikeri: LA 69% ar papildl., kopā 6.5
+Robots: **LA 57% · X 22% · VAN 21%**, vārti 3.8–2.5 · bukmeikeri: LA 69% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **zem 5.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
-| 2 ★ | **LA -1.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 3 | **VAN zem 1.5** | 28/100 | 3.28 | 3.53 | ⏳ gaida |
+| 1 ★ | **LA -1.5** | 42/100 | 2.20 | 2.37 | ⏳ gaida |
+| 2 | **virs 6.5** | 41/100 | 2.24 | 2.41 | ⏳ gaida |
+| 3 | **LA virs 4.5** | 31/100 | 3.04 | 3.27 | ⏳ gaida |
 
-Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (gaidāms) -0.00; VAN: vārtsargs Leevi Merilainen (gaidāms) +0.08
+Savainojumi/sastāvs: LA: vārtsargs Anton Forsberg (gaidāms) -0.00; VAN: vārtsargs Kevin Lankinen (apstiprināts) -0.12
 
 ### NSH @ SEA · 05:00
 Robots: **SEA 29% · X 24% · NSH 47%**, vārti 2.8–3.5 · bukmeikeri: NSH 59% ar papildl., kopā 6.5
@@ -123,9 +123,9 @@ Robots: **SEA 29% · X 24% · NSH 47%**, vārti 2.8–3.5 · bukmeikeri: NSH 59%
 |---|---|---|---|---|---|
 | 1 ★ | **NSH virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
 | 2 | **virs 6.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
-| 3 | **SEA uzvar (ieskaitot papildlaiku)** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
+| 3 | **SEA uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
 
-Savainojumi/sastāvs: SEA: vārtsargs Philipp Grubauer (apstiprināts) +0.12; NSH: vārtsargs Juuse Saros (gaidāms) +0.07
+Savainojumi/sastāvs: SEA: vārtsargs Philipp Grubauer (apstiprināts) +0.12; NSH: vārtsargs Juuse Saros (apstiprināts) +0.07
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -133,9 +133,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| VAN@LA | **VAN zem 2.5** | 56/100 | 1.70 | ⏳ gaida |
+| VAN@LA | **VAN zem 2.5** | 56/100 | 1.71 | ⏳ gaida |
 | STL@DAL | **STL zem 2.5** | 55/100 | 1.73 | ⏳ gaida |
-| ANA@BUF | **BUF zem 3.5** | 55/100 | 1.74 | ⏳ gaida |
+| NSH@SEA | **SEA virs 2.5** | 54/100 | 1.71 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 

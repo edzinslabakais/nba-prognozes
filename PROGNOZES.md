@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 12.12.2026 21:24 (Rīgas laiks)_
+_Atjaunināts 12.12.2026 22:28 (Rīgas laiks)_
 
 ## Nakts uz 13.12. — 8 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### MIL @ MEM · 00:00
-Robots: **MEM -8.5**, kopā 226.5 · bukmeikeri: MEM -8.5, kopā 226.5
+Robots: **MEM -8.5**, kopā 227.5 · bukmeikeri: MEM -8.5, kopā 227.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **MEM -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIL virs 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **MEM zem 115.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: MEM: Ty Jerome (Out) -1.7; MEM: Jerami Grant (spēlēja 1/10 pēdējās) +0.7; MIL: Kyle Kuzma (Out) -0.7
 
@@ -40,13 +40,13 @@ Robots: **PHI -2.5**, kopā 213.5 · bukmeikeri: PHI -2.5, kopā 213.5
 Savainojumi/sastāvs: PHI: Jaylen Brown (Out) -0.4; PHI: LeBron James (spēlēja 8/10 pēdējās) +0.4; PHI: Joel Embiid (spēlēja 6/10 pēdējās) +0.9; ORL: Kevin Porter Jr. (spēlēja 3/10 pēdējās) +0.5
 
 ### GS @ CLE · 03:00
-Robots: **CLE -2.5**, kopā 234.5 · bukmeikeri: CLE -2.5, kopā 234.5
+Robots: **CLE -2.5**, kopā 233.5 · bukmeikeri: CLE -2.5, kopā 233.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 230.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 235.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **CLE -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **GS virs 117.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 | **CLE zem 115.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: CLE: Evan Mobley (spēlēja 1/10 pēdējās) +1.6; GS: Charles Bassey (Day-To-Day) -0.5; GS: Stephen Curry (spēlēja 2/10 pēdējās) +2.9
 
@@ -110,7 +110,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| GS@CLE | **GS uzvar & zem 234.5** | 22/100 | 4.22 | 4.54 | ⏳ gaida |
+| GS@CLE | **GS uzvar & zem 233.5** | 22/100 | 4.22 | 4.53 | ⏳ gaida |
 | ATL@POR | **ATL uzvar & zem 227.5** | 22/100 | 4.14 | 4.46 | ⏳ gaida |
 | CHA@WSH | **WSH uzvar & virs 215.5** | 21/100 | 4.42 | 4.75 | ⏳ gaida |
 
