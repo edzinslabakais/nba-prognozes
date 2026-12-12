@@ -1,0 +1,726 @@
+{
+ "date": "2026-12-12",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-12T19:24+00:00",
+ "games": [
+  {
+   "game_id": "401910090",
+   "away": "MIL",
+   "home": "MEM",
+   "away_name": "Milwaukee Bucks",
+   "home_name": "Memphis Grizzlies",
+   "away_record": "5-20",
+   "home_record": "16-9",
+   "start_utc": "2026-12-12 22:00:00+00:00",
+   "riga_time": "13.12 00:00",
+   "robot_line": "MEM -8.5",
+   "robot_total": 226.5,
+   "market_line": "MEM -8.5",
+   "market_total": 226.5,
+   "injuries": [
+    "MEM: Ty Jerome (Out) -1.7",
+    "MEM: Jerami Grant (spēlēja 1/10 pēdējās) +0.7",
+    "MIL: Kyle Kuzma (Out) -0.7"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 222.5",
+     "p_model": 0.4069,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "MEM -10.5",
+     "p_model": 0.5183,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "MIL virs 110.5",
+     "p_model": 0.4128,
+     "p_market": 0.4333,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910091",
+   "away": "CHA",
+   "home": "WSH",
+   "away_name": "Charlotte Hornets",
+   "home_name": "Washington Wizards",
+   "away_record": "5-17",
+   "home_record": "9-15",
+   "start_utc": "2026-12-13 00:00:00+00:00",
+   "riga_time": "13.12 02:00",
+   "robot_line": "CHA -1.5",
+   "robot_total": 215.5,
+   "market_line": "CHA -1.5",
+   "market_total": 215.5,
+   "injuries": [
+    "CHA: Grayson Allen (spēlēja 6/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 217.5",
+     "p_model": 0.5306,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "WSH -0.5",
+     "p_model": 0.5077,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "WSH virs 108.5",
+     "p_model": 0.5512,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910092",
+   "away": "ORL",
+   "home": "PHI",
+   "away_name": "Orlando Magic",
+   "home_name": "Philadelphia 76ers",
+   "away_record": "11-11",
+   "home_record": "18-7",
+   "start_utc": "2026-12-13 00:30:00+00:00",
+   "riga_time": "13.12 02:30",
+   "robot_line": "PHI -2.5",
+   "robot_total": 213.5,
+   "market_line": "PHI -2.5",
+   "market_total": 213.5,
+   "injuries": [
+    "PHI: Jaylen Brown (Out) -0.4",
+    "PHI: LeBron James (spēlēja 8/10 pēdējās) +0.4",
+    "PHI: Joel Embiid (spēlēja 6/10 pēdējās) +0.9",
+    "ORL: Kevin Porter Jr. (spēlēja 3/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 215.5",
+     "p_model": 0.4952,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "PHI -4.5",
+     "p_model": 0.4584,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "PHI zem 105.5",
+     "p_model": 0.3765,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910093",
+   "away": "GS",
+   "home": "CLE",
+   "away_name": "Golden State Warriors",
+   "home_name": "Cleveland Cavaliers",
+   "away_record": "13-10",
+   "home_record": "10-14",
+   "start_utc": "2026-12-13 01:00:00+00:00",
+   "riga_time": "13.12 03:00",
+   "robot_line": "CLE -2.5",
+   "robot_total": 234.5,
+   "market_line": "CLE -2.5",
+   "market_total": 234.5,
+   "injuries": [
+    "CLE: Evan Mobley (spēlēja 1/10 pēdējās) +1.6",
+    "GS: Charles Bassey (Day-To-Day) -0.5",
+    "GS: Stephen Curry (spēlēja 2/10 pēdējās) +2.9"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 230.5",
+     "p_model": 0.5342,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "CLE -4.5",
+     "p_model": 0.2845,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "GS virs 117.5",
+     "p_model": 0.4554,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910094",
+   "away": "NY",
+   "home": "MIA",
+   "away_name": "New York Knicks",
+   "home_name": "Miami Heat",
+   "away_record": "13-11",
+   "home_record": "15-8",
+   "start_utc": "2026-12-13 01:30:00+00:00",
+   "riga_time": "13.12 03:30",
+   "robot_line": "MIA -2.5",
+   "robot_total": 221.5,
+   "market_line": "MIA -2.5",
+   "market_total": 221.5,
+   "injuries": [
+    "MIA: Pelle Larsson (Out) -0.8",
+    "MIA: Giannis Antetokounmpo (spēlēja 8/10 pēdējās) +0.8",
+    "NY: Karl-Anthony Towns (spēlēja 8/10 pēdējās) +0.6"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 223.5",
+     "p_model": 0.5358,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "MIA -4.5",
+     "p_model": 0.4141,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "MIA zem 109.5",
+     "p_model": 0.3713,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910095",
+   "away": "MIN",
+   "home": "PHX",
+   "away_name": "Minnesota Timberwolves",
+   "home_name": "Phoenix Suns",
+   "away_record": "18-7",
+   "home_record": "10-13",
+   "start_utc": "2026-12-13 02:00:00+00:00",
+   "riga_time": "13.12 04:00",
+   "robot_line": "MIN -1.5",
+   "robot_total": 216.5,
+   "market_line": "MIN -1.5",
+   "market_total": 216.5,
+   "injuries": [
+    "PHX: Jalen Green (vairs nav komandā) -0.6",
+    "PHX: Dejounte Murray (spēlēja 1/10 pēdējās) +1.0",
+    "MIN: LaMelo Ball (Out) -0.6",
+    "MIN: Terrence Shannon Jr. (Day-To-Day) -0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 212.5",
+     "p_model": 0.3389,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "PHX -0.5",
+     "p_model": 0.3534,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "MIN zem 106.5",
+     "p_model": 0.3069,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910096",
+   "away": "DEN",
+   "home": "UTAH",
+   "away_name": "Denver Nuggets",
+   "home_name": "Utah Jazz",
+   "away_record": "12-10",
+   "home_record": "7-18",
+   "start_utc": "2026-12-13 02:30:00+00:00",
+   "riga_time": "13.12 04:30",
+   "robot_line": "DEN -5.5",
+   "robot_total": 236.5,
+   "market_line": "DEN -5.5",
+   "market_total": 236.5,
+   "injuries": [
+    "UTAH: Mo Bamba (spēlēja 6/10 pēdējās) +0.4",
+    "UTAH: Lauri Markkanen (spēlēja 1/10 pēdējās) +1.3"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 232.5",
+     "p_model": 0.5729,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "DEN -7.5",
+     "p_model": 0.2472,
+     "p_market": 0.434,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "DEN zem 118.5",
+     "p_model": 0.6649,
+     "p_market": 0.4324,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910097",
+   "away": "ATL",
+   "home": "POR",
+   "away_name": "Atlanta Hawks",
+   "home_name": "Portland Trail Blazers",
+   "away_record": "14-9",
+   "home_record": "15-9",
+   "start_utc": "2026-12-13 03:00:00+00:00",
+   "riga_time": "13.12 05:00",
+   "robot_line": "POR -1.5",
+   "robot_total": 227.5,
+   "market_line": "POR -1.5",
+   "market_total": 227.5,
+   "injuries": [
+    "POR: Jrue Holiday (Out) -1.2",
+    "POR: Damian Lillard (Out) +0.4",
+    "POR: Robert Williams III (spēlēja 6/10 pēdējās) +0.4",
+    "ATL: Luguentz Dort (Out) -0.5",
+    "ATL: Jock Landale (spēlēja 1/10 pēdējās) +0.4"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 229.5",
+     "p_model": 0.3411,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "ATL -0.5",
+     "p_model": 0.4023,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "ATL virs 114.5",
+     "p_model": 0.3367,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 24,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401910093",
+   "game": "GS@CLE",
+   "riga_time": "13.12 03:00",
+   "category": "kombinācija",
+   "bet": "GS uzvar & zem 234.5",
+   "confidence": 22,
+   "fair_odds": 4.54,
+   "est_odds": 4.22,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910097",
+   "game": "ATL@POR",
+   "riga_time": "13.12 05:00",
+   "category": "kombinācija",
+   "bet": "ATL uzvar & zem 227.5",
+   "confidence": 22,
+   "fair_odds": 4.46,
+   "est_odds": 4.14,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910091",
+   "game": "CHA@WSH",
+   "riga_time": "13.12 02:00",
+   "category": "kombinācija",
+   "bet": "WSH uzvar & virs 215.5",
+   "confidence": 21,
+   "fair_odds": 4.75,
+   "est_odds": 4.42,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 8,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401910095",
+   "game": "MIN@PHX",
+   "riga_time": "13.12 04:00",
+   "category": "komandas punkti",
+   "bet": "MIN zem 109.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.4004,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910091",
+   "game": "CHA@WSH",
+   "riga_time": "13.12 02:00",
+   "category": "komandas punkti",
+   "bet": "WSH virs 105.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.6484,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910097",
+   "game": "ATL@POR",
+   "riga_time": "13.12 05:00",
+   "category": "komandas punkti",
+   "bet": "ATL virs 111.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.4328,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401910095",
+   "game": "MIN@PHX",
+   "start_utc": "2026-12-13 02:00:00+00:00",
+   "riga_time": "13.12 04:00",
+   "category": "komandas punkti",
+   "bet": "MIN zem 109.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.4004,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910091",
+   "game": "CHA@WSH",
+   "start_utc": "2026-12-13 00:00:00+00:00",
+   "riga_time": "13.12 02:00",
+   "category": "komandas punkti",
+   "bet": "WSH virs 105.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.6484,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910097",
+   "game": "ATL@POR",
+   "start_utc": "2026-12-13 03:00:00+00:00",
+   "riga_time": "13.12 05:00",
+   "category": "komandas punkti",
+   "bet": "ATL virs 111.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.4328,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910093",
+   "game": "GS@CLE",
+   "start_utc": "2026-12-13 01:00:00+00:00",
+   "riga_time": "13.12 03:00",
+   "category": "komandas punkti",
+   "bet": "GS zem 116.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5112,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910092",
+   "game": "ORL@PHI",
+   "start_utc": "2026-12-13 00:30:00+00:00",
+   "riga_time": "13.12 02:30",
+   "category": "komandas punkti",
+   "bet": "PHI virs 106.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5911,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910094",
+   "game": "NY@MIA",
+   "start_utc": "2026-12-13 01:30:00+00:00",
+   "riga_time": "13.12 03:30",
+   "category": "komandas punkti",
+   "bet": "MIA virs 110.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5965,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910096",
+   "game": "DEN@UTAH",
+   "start_utc": "2026-12-13 02:30:00+00:00",
+   "riga_time": "13.12 04:30",
+   "category": "komandas punkti",
+   "bet": "DEN virs 119.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.3051,
+   "p_market": 0.5328,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910090",
+   "game": "MIL@MEM",
+   "start_utc": "2026-12-12 22:00:00+00:00",
+   "riga_time": "13.12 00:00",
+   "category": "komandas punkti",
+   "bet": "MIL zem 109.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5543,
+   "p_market": 0.532,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 8,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
