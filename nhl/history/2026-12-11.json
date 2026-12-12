@@ -94,7 +94,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 4 DET (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892905",
@@ -109,7 +110,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 4 DET (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892905",
@@ -124,7 +126,8 @@
    "fair_odds": 2.74,
    "est_odds": 2.55,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 4 - 4 DET (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892906",
@@ -187,7 +190,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 2 - 2 CAR (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892907",
@@ -202,7 +206,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 2 CAR (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892907",
@@ -217,7 +222,8 @@
    "fair_odds": 2.68,
    "est_odds": 2.49,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 2 CAR (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892908",
@@ -304,7 +310,8 @@
    "fair_odds": 4.44,
    "est_odds": 4.13,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 4 DET (pamatlaikā; papildlaikā 5 - 4)"
   }
  ],
  "safe": [
@@ -339,7 +346,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 4 DET (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892907",
@@ -355,7 +363,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 2 CAR (pamatlaikā; papildlaikā 2 - 3)"
   }
  ],
  "safe_all": [
@@ -390,7 +399,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 4 DET (pamatlaikā; papildlaikā 5 - 4)"
   },
   {
    "game_id": "401892907",
@@ -406,7 +416,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 2 - 2 CAR (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401892908",

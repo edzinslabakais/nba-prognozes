@@ -22,7 +22,7 @@
     "SA: Keldon Johnson (Out) -0.7",
     "SA: Luke Kornet (Out) -0.5"
    ],
-   "score": null,
+   "score": "SA 84 - 94 BOS",
    "picks": [
     {
      "category": "kopā",
@@ -32,7 +32,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SA 84 - 94 BOS",
      "top": true
     },
     {
@@ -43,7 +44,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "SA 84 - 94 BOS",
      "top": false
     },
     {
@@ -54,7 +56,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SA 84 - 94 BOS",
      "top": false
     }
    ]
@@ -62,11 +65,11 @@
  ],
  "summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.3,
+  "profit_units": -0.85
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -79,25 +82,25 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "SA 84 - 94 BOS"
   }
  ],
  "crazy_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": 3.04
  },
  "top_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -112,17 +115,17 @@
    "p_model": 0.5911,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SA 84 - 94 BOS"
   }
  ],
  "safe_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -138,18 +141,18 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SA 84 - 94 BOS"
   }
  ],
  "safe_all_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  }
 }
