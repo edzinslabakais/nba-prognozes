@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 11.12.2026 22:35 (Rīgas laiks)_
+_Atjaunināts 12.12.2026 04:40 (Rīgas laiks)_
 
-## Nakts uz 12.12. — 4 spēles, koef. ≥ 2.1
+## Nakts uz 12.12. — 4 spēles, koef. ≥ 2.1 — izgāja 1/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,13 +18,13 @@ Robots: **DET 41% · X 25% · NYR 34%**, vārti 3.1–2.8 · bukmeikeri: DET 54%
 Savainojumi/sastāvs: DET: vārtsargs Daniil Tarasov (apstiprināts) +0.19; NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.03
 
 ### CGY @ PHI · 02:00
-Robots: **PHI 51% · X 24% · CGY 25%**, vārti 3.4–2.5 · bukmeikeri: PHI 64% ar papildl., kopā 5.5
+Robots: **PHI 51% · X 24% · CGY 25%**, vārti 3.4–2.5 · bukmeikeri: PHI 64% ar papildl., kopā 5.5 · gala rezultāts: **CGY 0 - 4 PHI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **PHI virs 3.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
-| 2 | **CGY uzvar (ieskaitot papildlaiku)** | 37/100 | 2.53 | 2.73 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.57 | 2.77 | ⏳ gaida |
+| 1 ★ | **PHI virs 3.5** | 42/100 | 2.20 | 2.36 | ✅ izgāja |
+| 2 | **CGY uzvar (ieskaitot papildlaiku)** | 37/100 | 2.53 | 2.73 | ❌ neizgāja |
+| 3 | **virs 6.5** | 36/100 | 2.57 | 2.77 | ❌ neizgāja |
 
 Savainojumi/sastāvs: PHI: vārtsargs Joseph Woll (apstiprināts) -0.01; CGY: vārtsargs Devin Cooley (apstiprināts) +0.11
 
@@ -56,7 +56,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| CGY@PHI | **virs 5.5** | 54/100 | 1.74 | ⏳ gaida |
+| CGY@PHI | **virs 5.5** | 54/100 | 1.74 | ❌ neizgāja |
 | NYR@DET | **DET uzvar (ieskaitot papildlaiku)** | 54/100 | 1.73 | ⏳ gaida |
 | NYI@CAR | **CAR -1.5** | 53/100 | 1.78 | ⏳ gaida |
 
@@ -67,26 +67,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | LA@SJ | **LA uzvar & zem 6.5** | 22/100 | 4.16 | 4.47 | ⏳ gaida |
-| CGY@PHI | **PHI -2.5** | 23/100 | 4.09 | 4.40 | ⏳ gaida |
+| CGY@PHI | **PHI -2.5** | 23/100 | 4.09 | 4.40 | ✅ izgāja |
 | NYR@DET | **DET uzvar & virs 5.5** | 23/100 | 4.13 | 4.44 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 67/159, vienības -11.62
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 68/160, vienības -10.42
 
-2.1+ kopā: izgāja 195/477 (41%), robots gaidīja ~189.7, vienības -22.18
-1.7+ kopā: izgāja 40/59 (68%), robots gaidīja ~31.2, vienības +11.21
-Crazy Dazy kopā: izgāja 17/59 (29%), robots gaidīja ~13.5, vienības +10.46
+2.1+ kopā: izgāja 196/480 (41%), robots gaidīja ~190.8, vienības -22.98
+1.7+ kopā: izgāja 40/60 (67%), robots gaidīja ~31.7, vienības +10.21
+Crazy Dazy kopā: izgāja 18/60 (30%), robots gaidīja ~13.7, vienības +13.55
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 86/210 | -7.53 | 32/70 | +0.68 | 21/30 | +6.70 | 8/30 | +2.76 |
+| Decembris 2026 (1.–31.12.) | 87/213 | -8.33 | 33/71 | +1.88 | 21/31 | +5.70 | 9/31 | +5.85 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 12.12. | 1/3 | 1.1 | -0.80 |
 | 11.12. | 15/33 | 12.7 | +2.92 |
 | 10.12. | 4/9 | 3.4 | +0.58 |
 | 09.12. | 11/30 | 11.8 | -3.89 |
@@ -100,12 +101,11 @@ Crazy Dazy kopā: izgāja 17/59 (29%), robots gaidīja ~13.5, vienības +10.46
 | 01.12. | 7/15 | 6.1 | +0.84 |
 | 30.11. | 0/3 | 1.1 | -3.00 |
 | 29.11. | 18/39 | 15.7 | +3.03 |
-| 28.11. | 16/45 | 17.8 | -7.79 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 44 | 30% | 32% |
-| 35-39 | 145 | 38% | 38% |
-| 40-44 | 288 | 44% | 42% |
+| 35-39 | 147 | 37% | 38% |
+| 40-44 | 289 | 44% | 42% |

@@ -139,7 +139,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 0 - 4 PHI"
   },
   {
    "game_id": "401892906",
@@ -154,7 +155,8 @@
    "fair_odds": 2.73,
    "est_odds": 2.53,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 4 PHI"
   },
   {
    "game_id": "401892906",
@@ -169,7 +171,8 @@
    "fair_odds": 2.77,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 4 PHI"
   },
   {
    "game_id": "401892907",
@@ -287,7 +290,8 @@
    "fair_odds": 4.4,
    "est_odds": 4.09,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 0 - 4 PHI"
   },
   {
    "game_id": "401892905",
@@ -318,7 +322,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 4 PHI"
   },
   {
    "game_id": "401892905",
@@ -368,7 +373,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 0 - 4 PHI"
   },
   {
    "game_id": "401892905",
