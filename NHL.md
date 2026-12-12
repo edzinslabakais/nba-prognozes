@@ -1,8 +1,8 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 12.12.2026 07:48 (Rīgas laiks)_
+_Atjaunināts 12.12.2026 08:13 (Rīgas laiks)_
 
-## Nakts uz 12.12. — 4 spēles, koef. ≥ 2.1 — izgāja 3/9
+## Nakts uz 12.12. — 4 spēles, koef. ≥ 2.1 — izgāja 4/12
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -40,13 +40,13 @@ Robots: **CAR 66% · X 19% · NYI 14%**, vārti 4.1–2.1 · bukmeikeri: CAR 77%
 Savainojumi/sastāvs: CAR: vārtsargs Brandon Bussi (gaidāms) -0.08; NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.21
 
 ### LA @ SJ · 05:00
-Robots: **SJ 32% · X 24% · LA 44%**, vārti 3.0–3.4 · bukmeikeri: LA 55% ar papildl., kopā 6.5
+Robots: **SJ 32% · X 24% · LA 44%**, vārti 3.0–3.4 · bukmeikeri: LA 55% ar papildl., kopā 6.5 · gala rezultāts: **LA 2 - 5 SJ**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **LA uzvar** | 44/100 | 2.11 | 2.26 | ⏳ gaida |
-| 2 ★ | **virs 6.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 3 | **LA virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 | **LA uzvar** | 44/100 | 2.11 | 2.26 | ❌ neizgāja |
+| 2 ★ | **virs 6.5** | 44/100 | 2.11 | 2.27 | ✅ izgāja |
+| 3 | **LA virs 3.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SJ: vārtsargs Alex Nedeljkovic (apstiprināts) -0.03; LA: vārtsargs Darcy Kuemper (apstiprināts) +0.00
 
@@ -66,28 +66,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| LA@SJ | **LA uzvar & zem 6.5** | 22/100 | 4.16 | 4.47 | ⏳ gaida |
+| LA@SJ | **LA uzvar & zem 6.5** | 22/100 | 4.16 | 4.47 | ❌ neizgāja |
 | CGY@PHI | **PHI -2.5** | 23/100 | 4.09 | 4.40 | ✅ izgāja |
 | NYR@DET | **DET uzvar & virs 5.5** | 23/100 | 4.13 | 4.44 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 69/162, vienības -10.31
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 70/163, vienības -9.20
 
-2.1+ kopā: izgāja 198/486 (41%), robots gaidīja ~193.2, vienības -24.32
+2.1+ kopā: izgāja 199/489 (41%), robots gaidīja ~194.5, vienības -25.21
 1.7+ kopā: izgāja 40/62 (65%), robots gaidīja ~32.8, vienības +8.21
-Crazy Dazy kopā: izgāja 18/61 (30%), robots gaidīja ~13.9, vienības +12.55
+Crazy Dazy kopā: izgāja 18/62 (29%), robots gaidīja ~14.2, vienības +11.55
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 89/219 | -9.67 | 34/73 | +1.99 | 21/33 | +3.70 | 9/32 | +4.85 |
+| Decembris 2026 (1.–31.12.) | 90/222 | -10.56 | 35/74 | +3.10 | 21/33 | +3.70 | 9/33 | +3.85 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 12.12. | 3/9 | 3.6 | -2.14 |
+| 12.12. | 4/12 | 4.9 | -3.03 |
 | 11.12. | 15/33 | 12.7 | +2.92 |
 | 10.12. | 4/9 | 3.4 | +0.58 |
 | 09.12. | 11/30 | 11.8 | -3.89 |
@@ -108,4 +108,4 @@ Crazy Dazy kopā: izgāja 18/61 (30%), robots gaidīja ~13.9, vienības +12.55
 |---|---|---|---|
 | 0-34 | 44 | 30% | 32% |
 | 35-39 | 149 | 38% | 38% |
-| 40-44 | 293 | 44% | 42% |
+| 40-44 | 296 | 44% | 42% |
