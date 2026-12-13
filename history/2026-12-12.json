@@ -179,7 +179,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIL 103 - 136 MEM"
   },
   {
    "game_id": "401910090",
@@ -194,7 +195,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIL 103 - 136 MEM"
   },
   {
    "game_id": "401910090",
@@ -209,7 +211,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIL 103 - 136 MEM"
   },
   {
    "game_id": "401910091",
@@ -224,7 +227,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 96 - 90 WSH"
   },
   {
    "game_id": "401910091",
@@ -239,7 +243,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 96 - 90 WSH"
   },
   {
    "game_id": "401910091",
@@ -254,7 +259,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 96 - 90 WSH"
   },
   {
    "game_id": "401910092",
@@ -269,7 +275,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 118 - 100 PHI"
   },
   {
    "game_id": "401910092",
@@ -284,7 +291,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 118 - 100 PHI"
   },
   {
    "game_id": "401910092",
@@ -299,7 +307,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 118 - 100 PHI"
   },
   {
    "game_id": "401910093",
@@ -314,7 +323,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 116 - 106 CLE"
   },
   {
    "game_id": "401910093",
@@ -329,7 +339,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 116 - 106 CLE"
   },
   {
    "game_id": "401910093",
@@ -344,7 +355,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 116 - 106 CLE"
   },
   {
    "game_id": "401910094",
@@ -359,7 +371,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 98 - 104 MIA"
   },
   {
    "game_id": "401910094",
@@ -374,7 +387,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 98 - 104 MIA"
   },
   {
    "game_id": "401910094",
@@ -389,7 +403,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 98 - 104 MIA"
   },
   {
    "game_id": "401910095",
@@ -404,7 +419,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 131 - 119 PHX"
   },
   {
    "game_id": "401910095",
@@ -419,7 +435,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 131 - 119 PHX"
   },
   {
    "game_id": "401910095",
@@ -434,7 +451,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 131 - 119 PHX"
   },
   {
    "game_id": "401910096",
@@ -449,7 +467,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 137 - 123 UTAH"
   },
   {
    "game_id": "401910096",
@@ -464,7 +483,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 137 - 123 UTAH"
   },
   {
    "game_id": "401910096",
@@ -479,7 +499,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 137 - 123 UTAH"
   },
   {
    "game_id": "401910097",
@@ -494,7 +515,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 121 - 114 POR"
   },
   {
    "game_id": "401910097",
@@ -509,7 +531,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 121 - 114 POR"
   },
   {
    "game_id": "401910097",
@@ -524,7 +547,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 121 - 114 POR"
   }
  ],
  "crazy": [
@@ -539,7 +563,8 @@
    "fair_odds": 4.53,
    "est_odds": 4.22,
    "confidence": 22,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 116 - 106 CLE"
   },
   {
    "game_id": "401910097",
@@ -552,7 +577,8 @@
    "fair_odds": 4.46,
    "est_odds": 4.14,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "ATL 121 - 114 POR"
   },
   {
    "game_id": "401910091",
@@ -565,7 +591,8 @@
    "fair_odds": 4.75,
    "est_odds": 4.42,
    "confidence": 21,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 96 - 90 WSH"
   }
  ],
  "safe": [
@@ -583,7 +610,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 131 - 119 PHX"
   },
   {
    "game_id": "401910091",
@@ -599,7 +627,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 96 - 90 WSH"
   },
   {
    "game_id": "401910097",
@@ -615,7 +644,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 121 - 114 POR"
   }
  ],
  "safe_all": [
@@ -633,7 +663,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIN 131 - 119 PHX"
   },
   {
    "game_id": "401910091",
@@ -649,7 +680,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 96 - 90 WSH"
   },
   {
    "game_id": "401910097",
@@ -665,7 +697,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "ATL 121 - 114 POR"
   },
   {
    "game_id": "401910092",
@@ -681,7 +714,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 118 - 100 PHI"
   },
   {
    "game_id": "401910094",
@@ -697,7 +731,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 98 - 104 MIA"
   },
   {
    "game_id": "401910093",
@@ -713,7 +748,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 116 - 106 CLE"
   },
   {
    "game_id": "401910096",
@@ -729,7 +765,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 137 - 123 UTAH"
   },
   {
    "game_id": "401910090",
@@ -745,7 +782,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MIL 103 - 136 MEM"
   }
  ]
 }
