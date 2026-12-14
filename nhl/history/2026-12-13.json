@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-13",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-14T00:04+00:00",
+ "games": {
+  "401892925": {
+   "game_id": "401892925",
+   "away": "TB",
+   "home": "STL",
+   "away_name": "Tampa Bay Lightning",
+   "home_name": "St. Louis Blues",
+   "away_record": "17-10-4",
+   "home_record": "17-13-3",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "riga_time": "14.12 03:00",
+   "robot_line": "STL 36% · X 25% · TB 39%",
+   "robot_total": "vārti 2.9–3.1",
+   "market_line": "TB 52% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "STL: vārtsargs Jordan Binnington (apstiprināts) -0.44",
+    "TB: vārtsargs Dennis Hildeby (gaidāms) -0.16"
+   ]
+  }
+ },
+ "picks": [
+  {
+   "game_id": "401892925",
+   "game": "TB@STL",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "category": "komandas vārti",
+   "bet": "STL zem 2.5",
+   "p": 0.4376294130160103,
+   "p_model": 0.3593,
+   "p_market": 0.4573,
+   "data_score": 0.4573,
+   "fair_odds": 2.29,
+   "est_odds": 2.13,
+   "confidence": 44,
+   "result": null
+  },
+  {
+   "game_id": "401892925",
+   "game": "TB@STL",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "TB uzvar",
+   "p": 0.39101951845517413,
+   "p_model": 0.3789,
+   "p_market": 0.3938,
+   "data_score": 0.3938,
+   "fair_odds": 2.56,
+   "est_odds": 2.38,
+   "confidence": 39,
+   "result": null
+  },
+  {
+   "game_id": "401892925",
+   "game": "TB@STL",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "category": "kopā",
+   "bet": "virs 6.5",
+   "p": 0.37980288719265,
+   "p_model": 0.4737,
+   "p_market": 0.3577,
+   "data_score": 0.3577,
+   "fair_odds": 2.63,
+   "est_odds": 2.45,
+   "confidence": 38,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "401892925",
+   "game": "TB@STL",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "riga_time": "14.12 03:00",
+   "category": "handikaps",
+   "bet": "STL -1.5",
+   "p": 0.22249269620780096,
+   "fair_odds": 4.49,
+   "est_odds": 4.18,
+   "confidence": 22,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "401892925",
+   "game": "TB@STL",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "riga_time": "14.12 03:00",
+   "category": "uzvarētājs",
+   "bet": "TB uzvar (ieskaitot papildlaiku)",
+   "p": 0.5176720271800762,
+   "p_model": 0.5002,
+   "p_market": 0.5217,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "401892925",
+   "game": "TB@STL",
+   "start_utc": "2026-12-14 01:00:00+00:00",
+   "riga_time": "14.12 03:00",
+   "category": "uzvarētājs",
+   "bet": "TB uzvar (ieskaitot papildlaiku)",
+   "p": 0.5176720271800762,
+   "p_model": 0.5002,
+   "p_market": 0.5217,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null
+  }
+ ]
+}

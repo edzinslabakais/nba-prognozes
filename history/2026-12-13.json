@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-13",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-14T00:04+00:00",
+ "games": {
+  "401910103": {
+   "game_id": "401910103",
+   "away": "NO",
+   "home": "SAC",
+   "away_name": "New Orleans Pelicans",
+   "home_name": "Sacramento Kings",
+   "away_record": "7-18",
+   "home_record": "3-20",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "riga_time": "14.12 04:00",
+   "robot_line": "NO -4.5",
+   "robot_total": 230.5,
+   "market_line": "NO -4.5",
+   "market_total": 230.5,
+   "injuries": [
+    "SAC: Keegan Murray (Out) -0.5",
+    "SAC: Zach LaVine (spēlēja 4/10 pēdējās) +1.0",
+    "NO: Jordan Poole (vairs nav komandā) -1.2",
+    "NO: Trey Murphy III (vairs nav komandā) -1.1",
+    "NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5"
+   ]
+  }
+ },
+ "picks": [
+  {
+   "game_id": "401910103",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "category": "kopā",
+   "bet": "zem 226.5",
+   "p": 0.43491828504541313,
+   "p_model": 0.4125,
+   "p_market": 0.4349,
+   "data_score": 0.4349,
+   "fair_odds": 2.3,
+   "est_odds": 2.14,
+   "confidence": 43,
+   "result": null
+  },
+  {
+   "game_id": "401910103",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "category": "starpība",
+   "bet": "NO -6.5",
+   "p": 0.4338257407821754,
+   "p_model": 0.3798,
+   "p_market": 0.4338,
+   "data_score": 0.4338,
+   "fair_odds": 2.31,
+   "est_odds": 2.14,
+   "confidence": 43,
+   "result": null
+  },
+  {
+   "game_id": "401910103",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "category": "komandas punkti",
+   "bet": "SAC virs 114.5",
+   "p": 0.43202652831011124,
+   "p_model": 0.4903,
+   "p_market": 0.432,
+   "data_score": 0.432,
+   "fair_odds": 2.31,
+   "est_odds": 2.15,
+   "confidence": 43,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "401910103",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "riga_time": "14.12 04:00",
+   "category": "komandas punkti",
+   "bet": "NO zem 108.5",
+   "p": 0.2315706160859497,
+   "fair_odds": 4.32,
+   "est_odds": 4.02,
+   "confidence": 23,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "401910103",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "riga_time": "14.12 04:00",
+   "category": "komandas punkti",
+   "bet": "SAC zem 113.5",
+   "p": 0.533191172143385,
+   "p_model": 0.4761,
+   "p_market": 0.5332,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "confidence": 53,
+   "data_conf": 53,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "401910103",
+   "game": "NO@SAC",
+   "start_utc": "2026-12-14 02:00:00+00:00",
+   "riga_time": "14.12 04:00",
+   "category": "komandas punkti",
+   "bet": "SAC zem 113.5",
+   "p": 0.533191172143385,
+   "p_model": 0.4761,
+   "p_market": 0.5332,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "confidence": 53,
+   "data_conf": 53,
+   "result": null
+  }
+ ]
+}
