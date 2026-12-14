@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 14.12.2026 23:43 (Rīgas laiks)_
+_Atjaunināts 15.12.2026 00:31 (Rīgas laiks)_
 
 ## Nakts uz 15.12. — 11 spēles, koef. ≥ 2.1
 

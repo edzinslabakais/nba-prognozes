@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 14.12.2026 23:43 (Rīgas laiks)_
+_Atjaunināts 15.12.2026 00:31 (Rīgas laiks)_
 
-## Nakts uz 15.12. — 5 spēles, koef. ≥ 2.1
+## Nakts uz 15.12. — 5 spēles, koef. ≥ 2.1 — izgāja 1/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### BUF @ OTT · 21:00
-Robots: **OTT 48% · X 25% · BUF 27%**, vārti 3.3–2.6 · bukmeikeri: OTT 61% ar papildl., kopā 5.5
+Robots: **OTT 48% · X 25% · BUF 27%**, vārti 3.3–2.6 · bukmeikeri: OTT 61% ar papildl., kopā 5.5 · gala rezultāts: **BUF 3 - 3 OTT (pamatlaikā; papildlaikā 4 - 3)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **OTT virs 3.5** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
-| 2 | **BUF uzvar (ieskaitot papildlaiku)** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
-| 3 | **virs 6.5** | 37/100 | 2.52 | 2.71 | ⏳ gaida |
+| 1 ★ | **OTT virs 3.5** | 41/100 | 2.26 | 2.43 | ❌ neizgāja |
+| 2 | **BUF uzvar (ieskaitot papildlaiku)** | 39/100 | 2.37 | 2.55 | ✅ izgāja |
+| 3 | **virs 6.5** | 37/100 | 2.52 | 2.71 | ❌ neizgāja |
 
 Savainojumi/sastāvs: OTT: vārtsargs Linus Ullmark (gaidāms) +0.09; BUF: vārtsargs Colten Ellis (gaidāms) -0.04
 
@@ -68,7 +68,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | EDM@MTL | **virs 5.5** | 56/100 | 1.74 | ⏳ gaida |
-| BUF@OTT | **virs 5.5** | 55/100 | 1.71 | ⏳ gaida |
+| BUF@OTT | **virs 5.5** | 55/100 | 1.71 | ✅ izgāja |
 | VAN@SJ | **SJ uzvar** | 55/100 | 1.78 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -83,21 +83,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 75/175, vienības -10.59
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 75/176, vienības -11.59
 
-2.1+ kopā: izgāja 212/525 (40%), robots gaidīja ~208.9, vienības -31.55
-1.7+ kopā: izgāja 41/66 (62%), robots gaidīja ~34.9, vienības +6.01
+2.1+ kopā: izgāja 213/528 (40%), robots gaidīja ~210.1, vienības -32.18
+1.7+ kopā: izgāja 42/67 (63%), robots gaidīja ~35.5, vienības +6.72
 Crazy Dazy kopā: izgāja 19/66 (29%), robots gaidīja ~15.1, vienības +11.55
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 103/258 | -16.90 | 40/86 | +1.71 | 22/37 | +1.50 | 10/37 | +3.85 |
+| Decembris 2026 (1.–31.12.) | 104/261 | -17.53 | 40/87 | +0.71 | 23/38 | +2.21 | 10/37 | +3.85 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 15.12. | 1/3 | 1.2 | -0.63 |
 | 14.12. | 3/3 | 1.2 | +3.96 |
 | 13.12. | 10/33 | 13.1 | -10.30 |
 | 12.12. | 4/12 | 4.9 | -3.03 |
@@ -111,12 +112,11 @@ Crazy Dazy kopā: izgāja 19/66 (29%), robots gaidīja ~15.1, vienības +11.55
 | 04.12. | 15/36 | 14.1 | -1.48 |
 | 03.12. | 1/9 | 3.8 | -6.76 |
 | 02.12. | 13/27 | 10.8 | +3.68 |
-| 01.12. | 7/15 | 6.1 | +0.84 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 48 | 27% | 32% |
-| 35-39 | 161 | 38% | 38% |
-| 40-44 | 316 | 44% | 42% |
+| 35-39 | 163 | 38% | 38% |
+| 40-44 | 317 | 44% | 42% |
