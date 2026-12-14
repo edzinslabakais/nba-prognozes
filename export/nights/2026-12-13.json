@@ -24,7 +24,7 @@
     "NO: Trey Murphy III (vairs nav komandā) -1.1",
     "NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "NO 122 - 110 SAC",
    "picks": [
     {
      "category": "kopā",
@@ -34,7 +34,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 122 - 110 SAC",
      "top": true
     },
     {
@@ -45,7 +46,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "NO 122 - 110 SAC",
      "top": false
     },
     {
@@ -56,7 +58,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 122 - 110 SAC",
      "top": false
     }
    ]
@@ -64,11 +67,11 @@
  ],
  "summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.3,
+  "profit_units": -0.86
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -81,25 +84,25 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NO 122 - 110 SAC"
   }
  ],
  "crazy_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -114,17 +117,17 @@
    "p_model": 0.4761,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "NO 122 - 110 SAC"
   }
  ],
  "safe_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": 0.74
  },
  "safe_all": [
   {
@@ -140,18 +143,18 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NO 122 - 110 SAC"
   }
  ],
  "safe_all_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": 0.74
  }
 }

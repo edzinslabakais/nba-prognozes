@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 14.12.2026 22:04 (Rīgas laiks)_
+_Atjaunināts 14.12.2026 23:43 (Rīgas laiks)_
 
 ## Nakts uz 15.12. — 11 spēles, koef. ≥ 2.1
 
@@ -149,21 +149,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 64/154, vienības -17.08
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 64/155, vienības -18.08
 
-2.1+ kopā: izgāja 184/462 (40%), robots gaidīja ~200.4, vienības -67.46
-1.7+ kopā: izgāja 35/66 (53%), robots gaidīja ~35.2, vienības -4.98
-Crazy Dazy kopā: izgāja 13/64 (20%), robots gaidīja ~14.6, vienības -11.49
+2.1+ kopā: izgāja 185/465 (40%), robots gaidīja ~201.7, vienības -68.32
+1.7+ kopā: izgāja 36/67 (54%), robots gaidīja ~35.8, vienības -4.24
+Crazy Dazy kopā: izgāja 13/65 (20%), robots gaidīja ~14.8, vienības -12.49
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 71/183 | -30.66 | 23/61 | -11.78 | 15/28 | -1.84 | 5/28 | -7.65 |
+| Decembris 2026 (1.–31.12.) | 72/186 | -31.52 | 23/62 | -12.78 | 16/29 | -1.10 | 5/29 | -8.65 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 14.12. | 1/3 | 1.3 | -0.86 |
 | 13.12. | 11/24 | 10.4 | -0.36 |
 | 12.12. | 1/3 | 1.3 | -0.85 |
 | 11.12. | 11/39 | 16.9 | -15.42 |
@@ -177,10 +178,9 @@ Crazy Dazy kopā: izgāja 13/64 (20%), robots gaidīja ~14.6, vienības -11.49
 | 02.12. | 9/24 | 10.4 | -4.67 |
 | 01.12. | 8/21 | 9.1 | -3.85 |
 | 30.11. | 12/30 | 13.0 | -4.21 |
-| 29.11. | 7/15 | 6.5 | -0.01 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 462 | 40% | 43% |
+| 40-44 | 465 | 40% | 43% |
