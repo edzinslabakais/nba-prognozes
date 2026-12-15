@@ -1,32 +1,32 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 15.12.2026 16:40 (Rīgas laiks)_
+_Atjaunināts 16.12.2026 01:53 (Rīgas laiks)_
 
 ## Nakts uz 16.12. — 2 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### SA @ CLE · 03:00
-Robots: **SA -4.5**, kopā 224.5 · bukmeikeri: SA -4.5, kopā 224.5
+Robots: **SA -4.5**, kopā 222.5 · bukmeikeri: SA -4.5, kopā 222.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **SA -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **CLE virs 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **CLE virs 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: CLE: Evan Mobley (spēlēja 2/10 pēdējās) +1.5; SA: De'Aaron Fox (Out) -0.9; SA: Keldon Johnson (Out) -0.6; SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0
+Savainojumi/sastāvs: CLE: Evan Mobley (Day-To-Day) +0.7; SA: Dylan Harper (Out) -1.2; SA: De'Aaron Fox (Out) -0.9; SA: Keldon Johnson (Out) -0.6
 
 ### DEN @ POR · 06:00
-Robots: **DEN -1.5**, kopā 233.5 · bukmeikeri: DEN -1.5, kopā 233.5
+Robots: **DEN -2.5**, kopā 234.5 · bukmeikeri: DEN -2.5, kopā 234.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 235.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **POR -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 230.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **DEN -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 | 3 | **POR virs 117.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: POR: Jrue Holiday (Out) -1.0; POR: Ja Morant (spēlēja 6/10 pēdējās) +0.5; POR: Damian Lillard (Out) +0.6
+Savainojumi/sastāvs: POR: Jrue Holiday (Out) -1.0; POR: Damian Lillard (Out) -0.6; POR: Ja Morant (spēlēja 6/10 pēdējās) +0.5
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -34,8 +34,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| DEN@POR | **POR virs 114.5** | 54/100 | 1.74 | ⏳ gaida |
-| SA@CLE | **CLE zem 110.5** | 53/100 | 1.74 | ⏳ gaida |
+| DEN@POR | **POR zem 116.5** | 53/100 | 1.74 | ⏳ gaida |
+| SA@CLE | **CLE zem 109.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -43,8 +43,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| SA@CLE | **SA virs 122.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
-| DEN@POR | **zem 218.5** | 22/100 | 4.20 | 4.51 | ⏳ gaida |
+| DEN@POR | **POR uzvar & zem 234.5** | 22/100 | 4.25 | 4.57 | ⏳ gaida |
+| SA@CLE | **SA virs 121.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 
 ## Statistika
 
