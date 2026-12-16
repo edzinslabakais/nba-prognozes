@@ -1,131 +1,54 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 16.12.2026 07:02 (Rīgas laiks)_
+_Atjaunināts 16.12.2026 10:56 (Rīgas laiks)_
 
-## Nakts uz 16.12. — 11 spēles, koef. ≥ 2.1 — izgāja 6/30
+## Nakts uz 17.12. — 4 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### FLA @ BOS · 02:00
-Robots: **BOS 36% · X 25% · FLA 39%**, vārti 3.0–3.1 · bukmeikeri: FLA 52% ar papildl., kopā 6.5 · gala rezultāts: **FLA 3 - 3 BOS (pamatlaikā; papildlaikā 3 - 4)**
+### NYR @ PHI · 02:30
+Robots: **PHI 45% · X 25% · NYR 30%**, vārti 3.2–2.7 · bukmeikeri: PHI 57% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 42/100 | 2.21 | 2.37 | ❌ neizgāja |
-| 2 | **BOS zem 2.5** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
-| 3 | **FLA uzvar** | 39/100 | 2.38 | 2.56 | ❌ neizgāja |
+| 1 ★ | **NYR uzvar (ieskaitot papildlaiku)** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 2 | **PHI zem 2.5** | 39/100 | 2.41 | 2.59 | ⏳ gaida |
+| 3 | **virs 6.5** | 37/100 | 2.53 | 2.72 | ⏳ gaida |
 
-Savainojumi/sastāvs: BOS: vārtsargs Jeremy Swayman (apstiprināts) -0.07; FLA: vārtsargs Jacob Markstrom (apstiprināts) +0.04
+Savainojumi/sastāvs: PHI: vārtsargs Joseph Woll (gaidāms) +0.02; NYR: vārtsargs Dylan Garand (gaidāms) +0.06
 
-### CGY @ BUF · 02:00
-Robots: **BUF 44% · X 25% · CGY 31%**, vārti 3.3–2.8 · bukmeikeri: BUF 56% ar papildl., kopā 6.5 · gala rezultāts: **CGY 3 - 3 BUF (pamatlaikā; papildlaikā 3 - 4)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **CGY uzvar (ieskaitot papildlaiku)** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 2 | **zem 5.5** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
-| 3 | **BUF virs 3.5** | 41/100 | 2.27 | 2.44 | ❌ neizgāja |
-
-Savainojumi/sastāvs: BUF: vārtsargs Ukko-Pekka Luukkonen (apstiprināts) +0.01; CGY: vārtsargs Dustin Wolf (apstiprināts) -0.09
-
-### NYR @ NJ · 02:00
-Robots: **NJ 57% · X 22% · NYR 21%**, vārti 3.9–2.5 · bukmeikeri: NJ 69% ar papildl., kopā 6.5 · gala rezultāts: **NYR 3 - 2 NJ**
+### VAN @ ANA · 04:00
+Robots: **ANA 58% · X 21% · VAN 21%**, vārti 4.1–2.7 · bukmeikeri: ANA 70% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **virs 6.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 2 ★ | **NJ -1.5** | 43/100 | 2.17 | 2.34 | ❌ neizgāja |
-| 3 | **NJ virs 4.5** | 32/100 | 2.91 | 3.13 | ❌ neizgāja |
+| 1 ★ | **ANA -1.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **ANA zem 3.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 3 | **virs 7.5** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
 
-Savainojumi/sastāvs: NJ: vārtsargs Connor Hellebuyck (gaidāms) +0.06; NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.04
+Savainojumi/sastāvs: ANA: vārtsargs Lukas Dostal (gaidāms) -0.15; VAN: vārtsargs Leevi Merilainen (gaidāms) +0.10
 
-### TB @ PIT · 02:00
-Robots: **PIT 31% · X 25% · TB 44%**, vārti 2.7–3.2 · bukmeikeri: TB 56% ar papildl., kopā 5.5 · gala rezultāts: **TB 2 - 6 PIT**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **TB uzvar** | 44/100 | 2.12 | 2.28 | ❌ neizgāja |
-| 2 | **TB zem 2.5** | 40/100 | 2.33 | 2.51 | ✅ izgāja |
-| 3 | **virs 6.5** | 36/100 | 2.62 | 2.81 | ✅ izgāja |
-
-Savainojumi/sastāvs: PIT: vārtsargs Arturs Silovs (apstiprināts) -0.09; TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.06
-
-### CAR @ CBJ · 02:00
-Robots: **CBJ 19% · X 22% · CAR 59%**, vārti 2.3–3.8 · bukmeikeri: CAR 71% ar papildl., kopā 6.5 · gala rezultāts: **CAR 8 - 2 CBJ**
+### NYI @ COL · 04:00
+Robots: **COL 58% · X 22% · NYI 20%**, vārti 3.7–2.4 · bukmeikeri: COL 70% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CAR -1.5** | 44/100 | 2.11 | 2.26 | ✅ izgāja |
-| 2 | **zem 5.5** | 44/100 | 2.12 | 2.28 | ❌ neizgāja |
-| 3 | **CBJ virs 2.5** | 42/100 | 2.23 | 2.40 | ❌ neizgāja |
+| 1 | **zem 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **NYI virs 2.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 ★ | **COL -1.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
 
-Savainojumi/sastāvs: CBJ: vārtsargs Jet Greaves (apstiprināts) -0.03; CAR: vārtsargs Pyotr Kochetkov (apstiprināts) +0.06
+Savainojumi/sastāvs: COL: vārtsargs Scott Wedgewood (gaidāms) -0.06; NYI: vārtsargs Semyon Varlamov (gaidāms) -0.19
 
-### LA @ DET · 02:30
-Robots: **DET 37% · X 26% · LA 37%**, vārti 3.0–3.0 · bukmeikeri: DET 50% ar papildl., kopā 6.5 · gala rezultāts: **LA 0 - 3 DET**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **DET zem 2.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 2 | **LA uzvar** | 37/100 | 2.49 | 2.68 | ❌ neizgāja |
-| 3 | **virs 6.5** | 36/100 | 2.56 | 2.75 | ❌ neizgāja |
-
-Savainojumi/sastāvs: DET: vārtsargs Michal Postava (apstiprināts) +0.12; LA: vārtsargs Darcy Kuemper (apstiprināts) -0.00
-
-### WPG @ STL · 03:00
-Robots: **STL 39% · X 25% · WPG 36%**, vārti 3.1–3.0 · bukmeikeri: STL 51% ar papildl., kopā 6.5 · gala rezultāts: **WPG 1 - 1 STL (pamatlaikā; bullīšos 2 - 1)**
+### SJ @ VGK · 05:00
+Robots: **VGK 55% · X 22% · SJ 23%**, vārti 3.9–2.7 · bukmeikeri: VGK 67% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 42/100 | 2.22 | 2.39 | ✅ izgāja |
-| 2 | **WPG zem 2.5** | 42/100 | 2.24 | 2.41 | ✅ izgāja |
-| 3 | **STL uzvar** | 39/100 | 2.39 | 2.57 | ❌ neizgāja |
+| 1 ★ | **VGK -1.5** | 40/100 | 2.31 | 2.49 | ⏳ gaida |
+| 2 | **zem 5.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
+| 3 | **VGK -2.5** | 27/100 | 3.48 | 3.74 | ⏳ gaida |
 
-Savainojumi/sastāvs: STL: vārtsargs Joel Hofer (apstiprināts) +0.18; WPG: vārtsargs Stuart Skinner (apstiprināts) -0.10
-
-### SEA @ NSH · 03:00
-Robots: **NSH 53% · X 23% · SEA 24%**, vārti 3.6–2.6 · bukmeikeri: NSH 66% ar papildl., kopā 6.5 · gala rezultāts: **SEA 8 - 2 NSH**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 41/100 | 2.25 | 2.42 | ❌ neizgāja |
-| 2 | **NSH -1.5** | 38/100 | 2.44 | 2.63 | ❌ neizgāja |
-| 3 | **zem 4.5** | 27/100 | 3.40 | 3.66 | ❌ neizgāja |
-
-Savainojumi/sastāvs: NSH: vārtsargs Juuse Saros (apstiprināts) +0.08; SEA: vārtsargs Philipp Grubauer (apstiprināts) +0.11
-
-### TOR @ MIN · 03:00
-Robots: **MIN 50% · X 24% · TOR 25%**, vārti 3.4–2.5 · bukmeikeri: MIN 63% ar papildl., kopā 5.5 · gala rezultāts: **TOR 2 - 2 MIN (pamatlaikā; papildlaikā 2 - 3)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **MIN virs 3.5** | 42/100 | 2.20 | 2.37 | ❌ neizgāja |
-| 2 | **TOR uzvar (ieskaitot papildlaiku)** | 38/100 | 2.48 | 2.66 | ❌ neizgāja |
-| 3 | **virs 6.5** | 37/100 | 2.52 | 2.71 | ❌ neizgāja |
-
-Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.09; TOR: vārtsargs Anthony Stolarz (apstiprināts) +0.08
-
-### NYI @ UTA · 04:00
-Robots: **UTA 37% · X 25% · NYI 37%**, vārti 3.0–3.0 · bukmeikeri: UTA 51% ar papildl., kopā 6.5 · gala rezultāts: **NYI 2 - 2 UTA (pamatlaikā; papildlaikā 3 - 2)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **UTA zem 2.5** | 43/100 | 2.17 | 2.33 | ✅ izgāja |
-| 2 | **virs 6.5** | 37/100 | 2.48 | 2.67 | ❌ neizgāja |
-| 3 | **NYI uzvar** | 37/100 | 2.50 | 2.69 | ❌ neizgāja |
-
-Savainojumi/sastāvs: UTA: vārtsargs Sebastian Cossa (gaidāms) -0.05; NYI: vārtsargs Ilya Sorokin (apstiprināts) +0.08
-
-### WSH @ DAL · 04:30
-Robots: **DAL 40% · X 26% · WSH 35%**, vārti 3.0–2.8 · bukmeikeri: DAL 53% ar papildl., kopā 5.5
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **DAL zem 2.5** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
-| 2 | **DAL uzvar** | 40/100 | 2.34 | 2.51 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.61 | 2.80 | ⏳ gaida |
-
-Savainojumi/sastāvs: DAL: vārtsargs Jake Oettinger (apstiprināts) +0.03; WSH: vārtsargs Logan Thompson (apstiprināts) +0.02
+Savainojumi/sastāvs: VGK: vārtsargs Carter Hart (gaidāms) -0.07; SJ: vārtsargs Yaroslav Askarov (gaidāms) +0.02
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -133,9 +56,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| CGY@BUF | **CGY virs 2.5** | 55/100 | 1.71 | ✅ izgāja |
-| LA@DET | **virs 5.5** | 55/100 | 1.73 | ❌ neizgāja |
-| NYR@NJ | **NYR zem 2.5** | 54/100 | 1.74 | ❌ neizgāja |
+| NYR@PHI | **virs 5.5** | 55/100 | 1.71 | ⏳ gaida |
+| SJ@VGK | **zem 6.5** | 54/100 | 1.73 | ⏳ gaida |
+| NYI@COL | **COL virs 3.5** | 50/100 | 1.91 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -143,9 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| WPG@STL | **STL uzvar & virs 5.5** | 23/100 | 4.08 | 4.39 | ❌ neizgāja |
-| FLA@BOS | **BOS -1.5** | 23/100 | 4.10 | 4.41 | ❌ neizgāja |
-| SEA@NSH | **neizšķirts** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
+| SJ@VGK | **SJ uzvar** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
+| VAN@ANA | **ANA zem 2.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
+| NYR@PHI | **NYR uzvar & virs 4.5** | 22/100 | 4.21 | 4.52 | ⏳ gaida |
 
 ## Statistika
 
