@@ -23,7 +23,7 @@
     "SA: De'Aaron Fox (Out) -0.9",
     "SA: Keldon Johnson (Out) -0.6"
    ],
-   "score": null,
+   "score": "SA 117 - 113 CLE",
    "picks": [
     {
      "category": "kopā",
@@ -33,7 +33,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SA 117 - 113 CLE",
      "top": true
     },
     {
@@ -44,7 +45,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SA 117 - 113 CLE",
      "top": false
     },
     {
@@ -55,7 +57,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "SA 117 - 113 CLE",
      "top": false
     }
    ]
@@ -90,6 +93,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -101,6 +105,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -112,6 +117,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -119,11 +125,11 @@
  ],
  "summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.3,
+  "profit_units": -0.85
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -148,25 +154,25 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SA 117 - 113 CLE"
   }
  ],
  "crazy_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -195,17 +201,17 @@
    "p_model": 0.4955,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SA 117 - 113 CLE"
   }
  ],
  "safe_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -239,18 +245,18 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SA 117 - 113 CLE"
   }
  ],
  "safe_all_summary": {
   "picks": 2,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": -1
  }
 }
