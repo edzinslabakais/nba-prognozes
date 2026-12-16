@@ -1,6 +1,6 @@
 # 🏀 EuroLeague prognozes
 
-_Atjaunināts 16.12.2026 02:47 (Rīgas laiks)_
+_Atjaunināts 16.12.2026 03:07 (Rīgas laiks)_
 
 ## Spēles 15.12. — 7 spēles, koef. ≥ 2.1 — izgāja 9/21
 
