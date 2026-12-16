@@ -79,7 +79,7 @@
     "PHI: vārtsargs Joseph Woll (apstiprināts) +0.01",
     "FLA: vārtsargs Akira Schmid (apstiprināts) -0.09"
    ],
-   "score": null,
+   "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -89,8 +89,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)",
      "top": true
     },
     {
@@ -101,8 +101,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.36,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     },
     {
@@ -113,8 +113,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.56,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     }
    ]
@@ -137,7 +137,7 @@
     "MTL: vārtsargs Jakub Dobes (apstiprināts) -0.22",
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.02"
    ],
-   "score": null,
+   "score": "EDM 1 - 4 MTL",
    "picks": [
     {
      "category": "komandas vārti",
@@ -147,8 +147,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "EDM 1 - 4 MTL",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.62,
      "est_odds": 2.44,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "EDM 1 - 4 MTL",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.45,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "EDM 1 - 4 MTL",
      "top": false
     }
    ]
@@ -195,7 +195,7 @@
     "COL: vārtsargs Scott Wedgewood (apstiprināts) -0.04",
     "UTA: vārtsargs Karel Vejmelka (gaidāms) +0.02"
    ],
-   "score": null,
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)",
    "picks": [
     {
      "category": "kopā",
@@ -205,8 +205,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)",
      "top": true
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "fair_odds": 3.04,
      "est_odds": 2.82,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)",
      "top": false
     }
    ]
@@ -253,7 +253,7 @@
     "SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.01",
     "VAN: vārtsargs Kevin Lankinen (apstiprināts) -0.09"
    ],
-   "score": null,
+   "score": "VAN 2 - 5 SJ",
    "picks": [
     {
      "category": "komandas vārti",
@@ -263,8 +263,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "VAN 2 - 5 SJ",
      "top": true
     },
     {
@@ -275,8 +275,8 @@
      "fair_odds": 2.59,
      "est_odds": 2.41,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "VAN 2 - 5 SJ",
      "top": false
     },
     {
@@ -287,8 +287,8 @@
      "fair_odds": 2.71,
      "est_odds": 2.52,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "VAN 2 - 5 SJ",
      "top": false
     }
    ]
@@ -296,11 +296,11 @@
  ],
  "summary": {
   "picks": 15,
-  "settled": 3,
-  "hits": 1,
+  "settled": 15,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 1.17,
-  "profit_units": -0.63
+  "expected_hits": 5.93,
+  "profit_units": -3.07
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -313,8 +313,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.07,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892928",
@@ -325,8 +325,8 @@
    "confidence": 22,
    "fair_odds": 4.56,
    "est_odds": 4.24,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892930",
@@ -337,25 +337,25 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.01,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "VAN 2 - 5 SJ"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.68,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 5,
-  "settled": 1,
-  "hits": 0,
+  "settled": 5,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.41,
-  "profit_units": -1
+  "expected_hits": 2.15,
+  "profit_units": -2.9
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -370,8 +370,8 @@
    "p_model": 0.4477,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892926",
@@ -398,17 +398,17 @@
    "p_model": 0.4271,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "VAN 2 - 5 SJ"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": 0.71
+  "expected_hits": 1.6,
+  "profit_units": 0.49
  },
  "safe_all": [
   {
@@ -442,10 +442,10 @@
    "p_market": 0.5479,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "VAN 2 - 5 SJ"
   },
   {
    "game_id": "401892927",
@@ -460,10 +460,10 @@
    "p_market": 0.5261,
    "fair_odds": 1.92,
    "est_odds": 1.78,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401892928",
@@ -478,10 +478,10 @@
    "p_market": 0.5108,
    "fair_odds": 2.03,
    "est_odds": 1.89,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892929",
@@ -496,18 +496,18 @@
    "p_market": 0.4435,
    "fair_odds": 2.28,
    "est_odds": 2.12,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   }
  ],
  "safe_all_summary": {
   "picks": 5,
-  "settled": 1,
-  "hits": 1,
+  "settled": 5,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": 0.71
+  "expected_hits": 2.52,
+  "profit_units": 0.36
  }
 }

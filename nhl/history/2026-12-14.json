@@ -161,7 +161,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401892927",
@@ -176,7 +177,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401892927",
@@ -191,7 +193,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.56,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401892928",
@@ -206,7 +209,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892928",
@@ -221,7 +225,8 @@
    "fair_odds": 2.62,
    "est_odds": 2.44,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892928",
@@ -236,7 +241,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.45,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892929",
@@ -251,7 +257,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892929",
@@ -266,7 +273,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892929",
@@ -281,7 +289,8 @@
    "fair_odds": 3.04,
    "est_odds": 2.82,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892930",
@@ -296,7 +305,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "VAN 2 - 5 SJ"
   },
   {
    "game_id": "401892930",
@@ -311,7 +321,8 @@
    "fair_odds": 2.59,
    "est_odds": 2.41,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "VAN 2 - 5 SJ"
   },
   {
    "game_id": "401892930",
@@ -326,7 +337,8 @@
    "fair_odds": 2.71,
    "est_odds": 2.52,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "VAN 2 - 5 SJ"
   }
  ],
  "crazy": [
@@ -341,7 +353,8 @@
    "fair_odds": 4.37,
    "est_odds": 4.07,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892928",
@@ -354,7 +367,8 @@
    "fair_odds": 4.56,
    "est_odds": 4.24,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892930",
@@ -367,7 +381,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "VAN 2 - 5 SJ"
   }
  ],
  "safe": [
@@ -385,7 +400,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892926",
@@ -418,7 +434,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "VAN 2 - 5 SJ"
   }
  ],
  "safe_all": [
@@ -453,7 +470,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "VAN 2 - 5 SJ"
   },
   {
    "game_id": "401892927",
@@ -469,7 +487,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "FLA 3 - 3 PHI (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401892928",
@@ -485,7 +504,8 @@
    "est_odds": 1.89,
    "confidence": 49,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 1 - 4 MTL"
   },
   {
    "game_id": "401892929",
@@ -501,7 +521,8 @@
    "est_odds": 2.12,
    "confidence": 44,
    "data_conf": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 2 - 2 COL (pamatlaikā; papildlaikā 3 - 2)"
   }
  ]
 }
