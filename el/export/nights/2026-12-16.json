@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "MIL 84 - 77 BES",
    "picks": [
     {
      "category": "kopā",
@@ -28,7 +28,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "MIL 84 - 77 BES",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "MIL 84 - 77 BES",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "MIL 84 - 77 BES",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "RED 103 - 91 PAN",
    "picks": [
     {
      "category": "kopā",
@@ -80,7 +83,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "RED 103 - 91 PAN",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "RED 103 - 91 PAN",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "RED 103 - 91 PAN",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "BAR 72 - 78 BAS",
    "picks": [
     {
      "category": "komandas punkti",
@@ -132,7 +138,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "BAR 72 - 78 BAS",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BAR 72 - 78 BAS",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BAR 72 - 78 BAS",
      "top": false
     }
    ]
@@ -162,11 +171,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 9,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.91,
+  "profit_units": 1.69
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -179,8 +188,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "MIL 84 - 77 BES",
    "away_short": "Milan",
    "home_short": "Besiktas"
   },
@@ -193,8 +202,8 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.05,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "RED 103 - 91 PAN",
    "away_short": "Crvena Zvezda",
    "home_short": "Panathinaikos"
   },
@@ -207,27 +216,27 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "BAR 72 - 78 BAS",
    "away_short": "FC Barcelona",
    "home_short": "Baskonia"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": 1.05
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.31,
+  "profit_units": 3.38
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -242,8 +251,8 @@
    "p_model": 0.5308,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "BAR 72 - 78 BAS",
    "away_short": "FC Barcelona",
    "home_short": "Baskonia"
   },
@@ -258,8 +267,8 @@
    "p_model": 0.5299,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "MIL 84 - 77 BES",
    "away_short": "Milan",
    "home_short": "Besiktas"
   },
@@ -274,19 +283,19 @@
    "p_model": 0.5284,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "RED 103 - 91 PAN",
    "away_short": "Crvena Zvezda",
    "home_short": "Panathinaikos"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.59,
+  "profit_units": 2.27
  },
  "safe_all": [
   {
@@ -302,10 +311,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "FC Barcelona",
    "home_short": "Baskonia",
-   "score": null
+   "score": "BAR 72 - 78 BAS"
   },
   {
    "game_id": "E2026_167",
@@ -320,10 +329,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Milan",
    "home_short": "Besiktas",
-   "score": null
+   "score": "MIL 84 - 77 BES"
   },
   {
    "game_id": "E2026_170",
@@ -338,18 +347,18 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Crvena Zvezda",
    "home_short": "Panathinaikos",
-   "score": null
+   "score": "RED 103 - 91 PAN"
   }
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.59,
+  "profit_units": 2.27
  }
 }

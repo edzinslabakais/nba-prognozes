@@ -1,6 +1,6 @@
 # 🏀 EuroLeague prognozes
 
-_Atjaunināts 16.12.2026 21:56 (Rīgas laiks)_
+_Atjaunināts 17.12.2026 00:52 (Rīgas laiks)_
 
 ## Spēles 17.12. — 4 spēles, koef. ≥ 2.1
 
@@ -64,21 +64,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 16/47, vienības -13.04
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 19/50, vienības -9.66
 
-2.1+ kopā: izgāja 67/141 (48%), robots gaidīja ~61.2, vienības +3.01
-1.7+ kopā: izgāja 12/27 (44%), robots gaidīja ~14.3, vienības -5.85
-Crazy Dazy kopā: izgāja 7/27 (26%), robots gaidīja ~6.2, vienības +1.25
+2.1+ kopā: izgāja 72/150 (48%), robots gaidīja ~65.1, vienības +4.70
+1.7+ kopā: izgāja 15/30 (50%), robots gaidīja ~15.9, vienības -3.58
+Crazy Dazy kopā: izgāja 8/30 (27%), robots gaidīja ~6.9, vienības +2.30
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 33/81 | -10.49 | 9/27 | -7.95 | 7/15 | -2.65 | 2/15 | -6.97 |
+| Decembris 2026 (1.–31.12.) | 38/90 | -8.80 | 12/30 | -4.57 | 10/18 | -0.38 | 3/18 | -5.92 |
 | Novembris 2026 (19.–30.11.) | 34/60 | +13.50 | 7/20 | -5.09 | 5/12 | -3.20 | 5/12 | +8.22 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 16.12. | 5/9 | 3.9 | +1.69 |
 | 15.12. | 9/21 | 9.1 | -1.78 |
 | 11.12. | 4/12 | 5.2 | -3.51 |
 | 10.12. | 7/18 | 7.8 | -3.03 |
@@ -93,4 +94,4 @@ Crazy Dazy kopā: izgāja 7/27 (26%), robots gaidīja ~6.2, vienības +1.25
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 141 | 48% | 43% |
+| 40-44 | 150 | 48% | 43% |
