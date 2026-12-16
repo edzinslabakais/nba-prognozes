@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 16.12.2026 10:56 (Rīgas laiks)_
+_Atjaunināts 16.12.2026 17:41 (Rīgas laiks)_
 
 ## Nakts uz 17.12. — 4 spēles, koef. ≥ 2.1
 
@@ -72,9 +72,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 79/190, vienības -16.99
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 80/191, vienības -15.80
 
-2.1+ kopā: izgāja 223/570 (39%), robots gaidīja ~226.8, vienības -50.93
+2.1+ kopā: izgāja 224/573 (39%), robots gaidīja ~227.9, vienības -51.74
 1.7+ kopā: izgāja 44/72 (61%), robots gaidīja ~38.1, vienības +5.21
 Crazy Dazy kopā: izgāja 19/72 (26%), robots gaidīja ~16.4, vienības +5.55
 
@@ -82,12 +82,12 @@ Crazy Dazy kopā: izgāja 19/72 (26%), robots gaidīja ~16.4, vienības +5.55
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 114/303 | -36.28 | 44/101 | -4.69 | 25/43 | +0.70 | 10/43 | -2.15 |
+| Decembris 2026 (1.–31.12.) | 115/306 | -37.09 | 45/102 | -3.50 | 25/43 | +0.70 | 10/43 | -2.15 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 16.12. | 6/30 | 12.0 | -16.31 |
+| 16.12. | 7/33 | 13.2 | -17.12 |
 | 15.12. | 5/15 | 5.9 | -3.07 |
 | 14.12. | 3/3 | 1.2 | +3.96 |
 | 13.12. | 10/33 | 13.1 | -10.30 |
@@ -107,5 +107,5 @@ Crazy Dazy kopā: izgāja 19/72 (26%), robots gaidīja ~16.4, vienības +5.55
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 51 | 28% | 31% |
-| 35-39 | 179 | 36% | 38% |
-| 40-44 | 340 | 43% | 42% |
+| 35-39 | 180 | 36% | 38% |
+| 40-44 | 342 | 43% | 42% |

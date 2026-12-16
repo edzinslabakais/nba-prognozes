@@ -601,7 +601,7 @@
     "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.03",
     "WSH: vārtsargs Logan Thompson (apstiprināts) +0.02"
    ],
-   "score": null,
+   "score": "WSH 3 - 1 DAL",
    "picks": [
     {
      "category": "komandas vārti",
@@ -611,8 +611,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WSH 3 - 1 DAL",
      "top": true
     },
     {
@@ -623,8 +623,8 @@
      "fair_odds": 2.51,
      "est_odds": 2.34,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 3 - 1 DAL",
      "top": false
     },
     {
@@ -635,8 +635,8 @@
      "fair_odds": 2.8,
      "est_odds": 2.61,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WSH 3 - 1 DAL",
      "top": false
     }
    ]
@@ -644,11 +644,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 30,
-  "hits": 6,
+  "settled": 33,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 11.97,
-  "profit_units": -16.31
+  "expected_hits": 13.15,
+  "profit_units": -17.12
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -699,11 +699,11 @@
  },
  "top_summary": {
   "picks": 11,
-  "settled": 10,
-  "hits": 3,
+  "settled": 11,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 4.28,
-  "profit_units": -3.5
+  "expected_hits": 4.71,
+  "profit_units": -2.31
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -862,10 +862,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WSH 3 - 1 DAL"
   },
   {
    "game_id": "401892931",
@@ -960,10 +960,10 @@
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 10,
+  "settled": 11,
   "hits": 4,
   "pushes": 0,
-  "expected_hits": 5.21,
-  "profit_units": -2.82
+  "expected_hits": 5.73,
+  "profit_units": -3.82
  }
 }

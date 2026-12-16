@@ -707,7 +707,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 3 - 1 DAL"
   },
   {
    "game_id": "401892941",
@@ -722,7 +723,8 @@
    "fair_odds": 2.51,
    "est_odds": 2.34,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 3 - 1 DAL"
   },
   {
    "game_id": "401892941",
@@ -737,7 +739,8 @@
    "fair_odds": 2.8,
    "est_odds": 2.61,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 3 - 1 DAL"
   }
  ],
  "crazy": [
@@ -937,7 +940,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 3 - 1 DAL"
   },
   {
    "game_id": "401892931",
