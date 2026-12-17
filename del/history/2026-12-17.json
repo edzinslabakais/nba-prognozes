@@ -34,7 +34,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "KEC 1 - 6 ING"
   },
   {
    "game_id": "20261217_erc-ingolstadt_koelner-haie",
@@ -49,7 +50,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "KEC 1 - 6 ING"
   },
   {
    "game_id": "20261217_erc-ingolstadt_koelner-haie",
@@ -64,7 +66,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "KEC 1 - 6 ING"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.67,
    "est_odds": 4.34,
    "confidence": 21,
-   "result": null
+   "result": "izgāja",
+   "score": "KEC 1 - 6 ING"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.92,
    "confidence": 48,
    "data_conf": 48,
-   "result": null
+   "result": "izgāja",
+   "score": "KEC 1 - 6 ING"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.92,
    "confidence": 48,
    "data_conf": 48,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Köln",
-   "home_short": "Ingolstadt"
+   "home_short": "Ingolstadt",
+   "score": "KEC 1 - 6 ING"
   }
  ]
 }

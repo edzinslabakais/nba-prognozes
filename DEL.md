@@ -1,19 +1,19 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 17.12.2026 18:39 (Rīgas laiks)_
+_Atjaunināts 18.12.2026 01:42 (Rīgas laiks)_
 
-## Spēles 17.12. — 1 spēles, koef. ≥ 2.1
+## Spēles 17.12. — 1 spēles, koef. ≥ 2.1 — izgāja 2/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### KEC @ ING · 20:30
-Robots: **ING 48% · X 17% · KEC 35%**, vārti 3.3–2.9
+Robots: **ING 48% · X 17% · KEC 35%**, vārti 3.3–2.9 · gala rezultāts: **KEC 1 - 6 ING**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **KEC uzvar (ieskaitot papildlaiku)** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 2 | **virs 6.5** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
-| 3 | **ING virs 3.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
+| 1 ★ | **KEC uzvar (ieskaitot papildlaiku)** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 2 | **virs 6.5** | 43/100 | 2.16 | 2.33 | ✅ izgāja |
+| 3 | **ING virs 3.5** | 43/100 | 2.18 | 2.35 | ✅ izgāja |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -21,7 +21,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| KEC@ING | **ING uzvar** | 48/100 | 1.92 | ⏳ gaida |
+| KEC@ING | **ING uzvar** | 48/100 | 1.92 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -29,25 +29,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| KEC@ING | **KEC zem 1.5** | 21/100 | 4.34 | 4.67 | ⏳ gaida |
+| KEC@ING | **KEC zem 1.5** | 21/100 | 4.34 | 4.67 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 16/49, vienības -13.79
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 16/50, vienības -14.79
 
-2.1+ kopā: izgāja 54/147 (37%), robots gaidīja ~57.0, vienības -14.06
-1.7+ kopā: izgāja 17/27 (63%), robots gaidīja ~14.3, vienības +2.80
-Crazy Dazy kopā: izgāja 4/27 (15%), robots gaidīja ~6.1, vienības -10.64
+2.1+ kopā: izgāja 56/150 (37%), robots gaidīja ~58.3, vienības -12.72
+1.7+ kopā: izgāja 18/28 (64%), robots gaidīja ~14.7, vienības +3.72
+Crazy Dazy kopā: izgāja 5/28 (18%), robots gaidīja ~6.3, vienības -7.30
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 36/105 | -17.39 | 12/35 | -8.73 | 13/20 | +2.78 | 3/20 | -7.90 |
+| Decembris 2026 (1.–31.12.) | 38/108 | -16.05 | 12/36 | -9.73 | 14/21 | +3.70 | 4/21 | -4.56 |
 | Novembris 2026 (26.–30.11.) | 18/42 | +3.33 | 4/14 | -5.06 | 4/7 | +0.02 | 1/7 | -2.74 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 17.12. | 2/3 | 1.3 | +1.34 |
 | 13.12. | 6/21 | 8.3 | -7.13 |
 | 11.12. | 7/18 | 7.0 | -1.25 |
 | 10.12. | 3/3 | 1.1 | +4.70 |
@@ -66,4 +67,4 @@ Crazy Dazy kopā: izgāja 4/27 (15%), robots gaidīja ~6.1, vienības -10.64
 |---|---|---|---|
 | 0-34 | 26 | 35% | 31% |
 | 35-39 | 45 | 40% | 37% |
-| 40-44 | 76 | 36% | 42% |
+| 40-44 | 79 | 37% | 42% |

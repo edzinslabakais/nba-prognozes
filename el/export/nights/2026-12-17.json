@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "ZAL 110 - 109 HTA",
    "picks": [
     {
      "category": "komandas punkti",
@@ -28,7 +28,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "ZAL 110 - 109 HTA",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "ZAL 110 - 109 HTA",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "ZAL 110 - 109 HTA",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "DUB 101 - 85 ASV",
    "picks": [
     {
      "category": "komandas punkti",
@@ -80,7 +83,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "DUB 101 - 85 ASV",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DUB 101 - 85 ASV",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DUB 101 - 85 ASV",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "TEL 85 - 98 ULK",
    "picks": [
     {
      "category": "starpība",
@@ -132,7 +138,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TEL 85 - 98 ULK",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "TEL 85 - 98 ULK",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TEL 85 - 98 ULK",
      "top": false
     }
    ]
@@ -174,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PAM 101 - 107 MAD",
    "picks": [
     {
      "category": "starpība",
@@ -184,7 +193,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PAM 101 - 107 MAD",
      "top": true
     },
     {
@@ -195,7 +205,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PAM 101 - 107 MAD",
      "top": false
     },
     {
@@ -206,7 +217,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "PAM 101 - 107 MAD",
      "top": false
     }
    ]
@@ -214,11 +226,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 0,
-  "hits": 0,
+  "settled": 12,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 5.22,
+  "profit_units": 2.93
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -231,8 +243,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "ZAL 110 - 109 HTA",
    "away_short": "Zalgiris",
    "home_short": "Hapoel TLV"
   },
@@ -245,8 +257,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.05,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "TEL 85 - 98 ULK",
    "away_short": "Maccabi",
    "home_short": "Fenerbahce"
   },
@@ -259,27 +271,27 @@
    "confidence": 23,
    "fair_odds": 4.41,
    "est_odds": 4.1,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "PAM 101 - 107 MAD",
    "away_short": "Valencia",
    "home_short": "Real Madrid"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": 1.1
  },
  "top_summary": {
   "picks": 4,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.76,
+  "profit_units": 2.36
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -294,8 +306,8 @@
    "p_model": 0.5338,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "ZAL 110 - 109 HTA",
    "away_short": "Zalgiris",
    "home_short": "Hapoel TLV"
   },
@@ -310,8 +322,8 @@
    "p_model": 0.5323,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "TEL 85 - 98 ULK",
    "away_short": "Maccabi",
    "home_short": "Fenerbahce"
   },
@@ -326,19 +338,19 @@
    "p_model": 0.5264,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "PAM 101 - 107 MAD",
    "away_short": "Valencia",
    "home_short": "Real Madrid"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.59,
+  "profit_units": 2.26
  },
  "safe_all": [
   {
@@ -354,10 +366,10 @@
    "p_market": null,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Zalgiris",
    "home_short": "Hapoel TLV",
-   "score": null
+   "score": "ZAL 110 - 109 HTA"
   },
   {
    "game_id": "E2026_173",
@@ -372,10 +384,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Maccabi",
    "home_short": "Fenerbahce",
-   "score": null
+   "score": "TEL 85 - 98 ULK"
   },
   {
    "game_id": "E2026_174",
@@ -390,10 +402,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Valencia",
    "home_short": "Real Madrid",
-   "score": null
+   "score": "PAM 101 - 107 MAD"
   },
   {
    "game_id": "E2026_172",
@@ -408,18 +420,18 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Dubai",
    "home_short": "LDLC ASVEL",
-   "score": null
+   "score": "DUB 101 - 85 ASV"
   }
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.12,
+  "profit_units": 1.26
  }
 }

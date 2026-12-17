@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "KEC 1 - 6 ING",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -28,7 +28,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "KEC 1 - 6 ING",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "KEC 1 - 6 ING",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "KEC 1 - 6 ING",
      "top": false
     }
    ]
@@ -58,11 +61,11 @@
  ],
  "summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.29,
+  "profit_units": 1.34
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -75,27 +78,27 @@
    "confidence": 21,
    "fair_odds": 4.67,
    "est_odds": 4.34,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "KEC 1 - 6 ING",
    "away_short": "Köln",
    "home_short": "Ingolstadt"
   }
  ],
  "crazy_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.21,
+  "profit_units": 3.34
  },
  "top_summary": {
   "picks": 1,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -110,19 +113,19 @@
    "p_model": 0.4836,
    "fair_odds": 2.07,
    "est_odds": 1.92,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "KEC 1 - 6 ING",
    "away_short": "Köln",
    "home_short": "Ingolstadt"
   }
  ],
  "safe_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.48,
+  "profit_units": 0.92
  },
  "safe_all": [
   {
@@ -138,18 +141,18 @@
    "p_market": null,
    "fair_odds": 2.07,
    "est_odds": 1.92,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Köln",
    "home_short": "Ingolstadt",
-   "score": null
+   "score": "KEC 1 - 6 ING"
   }
  ],
  "safe_all_summary": {
   "picks": 1,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.48,
+  "profit_units": 0.92
  }
 }
