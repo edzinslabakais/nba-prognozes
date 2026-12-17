@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-17",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-17T20:19+00:00",
+ "games": [
+  {
+   "game_id": "401910131",
+   "away": "DAL",
+   "home": "PHI",
+   "away_name": "Dallas Mavericks",
+   "home_name": "Philadelphia 76ers",
+   "away_record": "15-10",
+   "home_record": "18-9",
+   "start_utc": "2026-12-18 00:00:00+00:00",
+   "riga_time": "18.12 02:00",
+   "robot_line": "PHI -8.5",
+   "robot_total": 224.5,
+   "market_line": "PHI -8.5",
+   "market_total": 224.5,
+   "injuries": [
+    "PHI: LeBron James (spēlēja 8/10 pēdējās) +0.4",
+    "PHI: Jaylen Brown (Out) +0.8",
+    "PHI: Joel Embiid (spēlēja 6/10 pēdējās) +0.9",
+    "DAL: Kyrie Irving (Out) -1.6",
+    "DAL: P.J. Washington (Out) -0.8"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 220.5",
+     "p_model": 0.4245,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "PHI -10.5",
+     "p_model": 0.3153,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "DAL virs 109.5",
+     "p_model": 0.5242,
+     "p_market": 0.4333,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910130",
+   "away": "POR",
+   "home": "IND",
+   "away_name": "Portland Trail Blazers",
+   "home_name": "Indiana Pacers",
+   "away_record": "15-11",
+   "home_record": "11-15",
+   "start_utc": "2026-12-18 00:00:00+00:00",
+   "riga_time": "18.12 02:00",
+   "robot_line": "POR -2.5",
+   "robot_total": 227.5,
+   "market_line": "POR -2.5",
+   "market_total": 227.5,
+   "injuries": [
+    "IND: Tyrese Haliburton (Out) -1.0",
+    "IND: Quenton Jackson (Out) -0.5",
+    "POR: Damian Lillard (Out) -0.4"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 229.5",
+     "p_model": 0.3879,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "POR -4.5",
+     "p_model": 0.3984,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "POR zem 112.5",
+     "p_model": 0.4982,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910132",
+   "away": "ATL",
+   "home": "DEN",
+   "away_name": "Atlanta Hawks",
+   "home_name": "Denver Nuggets",
+   "away_record": "15-10",
+   "home_record": "14-10",
+   "start_utc": "2026-12-18 02:00:00+00:00",
+   "riga_time": "18.12 04:00",
+   "robot_line": "DEN -4.5",
+   "robot_total": 234.5,
+   "market_line": "DEN -4.5",
+   "market_total": 234.5,
+   "injuries": [
+    "DEN: Aaron Gordon (vairs nav komandā) -0.7",
+    "ATL: Jalen Johnson (Out) -1.9",
+    "ATL: Jock Landale (spēlēja 3/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 230.5",
+     "p_model": 0.4908,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "DEN -6.5",
+     "p_model": 0.349,
+     "p_market": 0.4338,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "ATL virs 116.5",
+     "p_model": 0.4471,
+     "p_market": 0.432,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 9,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401910130",
+   "game": "POR@IND",
+   "riga_time": "18.12 02:00",
+   "category": "handikaps",
+   "bet": "IND -7.5",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910131",
+   "game": "DAL@PHI",
+   "riga_time": "18.12 02:00",
+   "category": "komandas punkti",
+   "bet": "DAL virs 116.5",
+   "confidence": 22,
+   "fair_odds": 4.49,
+   "est_odds": 4.17,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910132",
+   "game": "ATL@DEN",
+   "riga_time": "18.12 04:00",
+   "category": "komandas punkti",
+   "bet": "DEN virs 127.5",
+   "confidence": 22,
+   "fair_odds": 4.5,
+   "est_odds": 4.19,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401910130",
+   "game": "POR@IND",
+   "riga_time": "18.12 02:00",
+   "category": "komandas punkti",
+   "bet": "POR virs 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4683,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910132",
+   "game": "ATL@DEN",
+   "riga_time": "18.12 04:00",
+   "category": "komandas punkti",
+   "bet": "ATL zem 115.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5195,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910131",
+   "game": "DAL@PHI",
+   "riga_time": "18.12 02:00",
+   "category": "komandas punkti",
+   "bet": "DAL zem 108.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4424,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401910130",
+   "game": "POR@IND",
+   "start_utc": "2026-12-18 00:00:00+00:00",
+   "riga_time": "18.12 02:00",
+   "category": "komandas punkti",
+   "bet": "POR virs 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4683,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910132",
+   "game": "ATL@DEN",
+   "start_utc": "2026-12-18 02:00:00+00:00",
+   "riga_time": "18.12 04:00",
+   "category": "komandas punkti",
+   "bet": "ATL zem 115.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5195,
+   "p_market": 0.5332,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910131",
+   "game": "DAL@PHI",
+   "start_utc": "2026-12-18 00:00:00+00:00",
+   "riga_time": "18.12 02:00",
+   "category": "komandas punkti",
+   "bet": "DAL zem 108.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4424,
+   "p_market": 0.532,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}

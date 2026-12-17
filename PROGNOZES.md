@@ -1,151 +1,43 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 17.12.2026 15:25 (Rīgas laiks)_
+_Atjaunināts 17.12.2026 22:19 (Rīgas laiks)_
 
-## Nakts uz 17.12. — 13 spēles, koef. ≥ 2.1 — izgāja 17/39
+## Nakts uz 18.12. — 3 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### WSH @ BOS · 02:00
-Robots: **BOS -11.5**, kopā 217.5 · bukmeikeri: BOS -11.5, kopā 217.5 · gala rezultāts: **WSH 114 - 119 BOS**
+### DAL @ PHI · 02:00
+Robots: **PHI -8.5**, kopā 224.5 · bukmeikeri: PHI -8.5, kopā 224.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BOS -13.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 2 | **virs 219.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 3 | **WSH virs 104.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **PHI -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **DAL virs 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: BOS: Derrick White (Out) -1.4
+Savainojumi/sastāvs: PHI: LeBron James (spēlēja 8/10 pēdējās) +0.4; PHI: Jaylen Brown (Out) +0.8; PHI: Joel Embiid (spēlēja 6/10 pēdējās) +0.9; DAL: Kyrie Irving (Out) -1.6; DAL: P.J. Washington (Out) -0.8
 
-### LAC @ CHA · 02:00
-Robots: **CHA -3.5**, kopā 211.5 · bukmeikeri: CHA -3.5, kopā 211.5 · gala rezultāts: **LAC 86 - 109 CHA**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **CHA -5.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
-| 3 | **LAC virs 105.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
-
-### PHX @ DET · 02:00
-Robots: **DET -5.5**, kopā 215.5 · bukmeikeri: DET -5.5, kopā 215.5 · gala rezultāts: **PHX 120 - 108 DET**
+### POR @ IND · 02:00
+Robots: **POR -2.5**, kopā 227.5 · bukmeikeri: POR -2.5, kopā 227.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 217.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **DET -7.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **PHX virs 106.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **POR -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **POR zem 112.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: DET: Paul Reed (Out) -0.9; DET: Isaiah Joe (Day-To-Day) -0.6; DET: Duncan Robinson (spēlēja 6/10 pēdējās) +0.5; PHX: Collin Gillespie (Out) -1.0; PHX: Jalen Green (vairs nav komandā) -0.4; PHX: Dejounte Murray (spēlēja 3/10 pēdējās) +0.7
+Savainojumi/sastāvs: IND: Tyrese Haliburton (Out) -1.0; IND: Quenton Jackson (Out) -0.5; POR: Damian Lillard (Out) -0.4
 
-### GS @ IND · 02:00
-Robots: **IND -4.5**, kopā 228.5 · bukmeikeri: IND -4.5, kopā 228.5 · gala rezultāts: **GS 106 - 129 IND**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **IND -6.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
-| 3 | **GS virs 113.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-
-Savainojumi/sastāvs: IND: Quenton Jackson (Out) -0.6; IND: Tyrese Haliburton (Day-To-Day) +0.7; GS: Stephen Curry (Day-To-Day) +0.7
-
-### CLE @ ORL · 02:00
-Robots: **ORL -2.5**, kopā 219.5 · bukmeikeri: ORL -2.5, kopā 219.5 · gala rezultāts: **CLE 130 - 112 ORL**
+### ATL @ DEN · 04:00
+Robots: **DEN -4.5**, kopā 234.5 · bukmeikeri: DEN -4.5, kopā 234.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **ORL -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 3 | **ORL zem 108.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
+| 1 ★ | **zem 230.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **DEN -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **ATL virs 116.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: ORL: Franz Wagner (Out) -2.5; ORL: Kevin Porter Jr. (spēlēja 5/10 pēdējās) +0.4; CLE: Evan Mobley (spēlēja 3/10 pēdējās) +1.3
-
-### DAL @ BKN · 02:30
-Robots: **DAL -4.5**, kopā 225.5 · bukmeikeri: DAL -4.5, kopā 225.5 · gala rezultāts: **DAL 124 - 118 BKN**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 227.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **DAL -6.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-| 3 | **DAL zem 112.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-
-Savainojumi/sastāvs: BKN: Michael Porter Jr. (vairs nav komandā) -1.5; BKN: Jordan Poole (spēlēja 2/10 pēdējās) +0.9; BKN: Trey Murphy III (spēlēja 1/10 pēdējās) +1.5; DAL: P.J. Washington (Out) -0.9; DAL: Kyrie Irving (spēlēja 8/10 pēdējās) +0.4
-
-### SA @ TOR · 02:30
-Robots: **TOR -3.5**, kopā 217.5 · bukmeikeri: TOR -3.5, kopā 217.5 · gala rezultāts: **SA 106 - 93 TOR**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **TOR -5.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-| 3 | **SA virs 108.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
-
-Savainojumi/sastāvs: TOR: RJ Barrett (spēlēja 2/10 pēdējās) +1.4; SA: Victor Wembanyama (Day-To-Day) -1.5; SA: De'Aaron Fox (Out) -0.9; SA: Keldon Johnson (Out) -0.5
-
-### UTAH @ CHI · 03:00
-Robots: **UTAH -1.5**, kopā 236.5 · bukmeikeri: UTAH -1.5, kopā 236.5 · gala rezultāts: **UTAH 96 - 131 CHI**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 232.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **CHI -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **UTAH zem 116.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
-
-Savainojumi/sastāvs: CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.4; CHI: Norman Powell (spēlēja 2/10 pēdējās) +1.4; UTAH: Darryn Peterson (Out) -1.3; UTAH: Mo Bamba (spēlēja 5/10 pēdējās) +0.5; UTAH: Jaren Jackson Jr. (spēlēja 1/10 pēdējās) +0.7
-
-### MIA @ MEM · 03:00
-Robots: **MIA -1.5**, kopā 228.5 · bukmeikeri: MIA -1.5, kopā 228.5 · gala rezultāts: **MIA 106 - 113 MEM**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **MEM -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-| 3 | **MIA zem 112.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
-
-Savainojumi/sastāvs: MEM: Ty Jerome (Out) -1.5; MEM: Jerami Grant (spēlēja 2/10 pēdējās) +0.7; MIA: Giannis Antetokounmpo (spēlēja 8/10 pēdējās) +0.8
-
-### NY @ NO · 03:00
-Robots: **NY -6.5**, kopā 226.5 · bukmeikeri: NY -6.5, kopā 226.5 · gala rezultāts: **NY 114 - 113 NO**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **NY -8.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **NO virs 111.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
-
-Savainojumi/sastāvs: NO: Trey Murphy III (vairs nav komandā) -1.0; NO: Jordan Poole (vairs nav komandā) -0.9; NO: Jalen Green (spēlēja 4/10 pēdējās) +0.5; NY: OG Anunoby (spēlēja 5/10 pēdējās) +0.7
-
-### SAC @ OKC · 03:00
-Robots: **OKC -15.5**, kopā 224.5 · bukmeikeri: OKC -15.5, kopā 224.5 · gala rezultāts: **SAC 102 - 113 OKC**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **OKC -17.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 2 | **zem 220.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 3 | **OKC zem 117.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
-
-Savainojumi/sastāvs: OKC: Isaiah Hartenstein (Out) -1.1; OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7; SAC: Maxime Raynaud (spēlēja 4/10 pēdējās) +0.5; SAC: Zach LaVine (spēlēja 4/10 pēdējās) +1.1
-
-### MIL @ HOU · 03:30
-Robots: **HOU -16.5**, kopā 231.5 · bukmeikeri: HOU -16.5, kopā 231.5 · gala rezultāts: **MIL 111 - 122 HOU**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **HOU -18.5** | 44/100 | 2.12 | 2.28 | ❌ neizgāja |
-| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **HOU zem 121.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-
-Savainojumi/sastāvs: MIL: Jaime Jaquez Jr. (Out) -1.0; MIL: Kyle Kuzma (Out) -0.7
-
-### LAL @ MIN · 04:30
-Robots: **LAL -1.5**, kopā 224.5 · bukmeikeri: LAL -1.5, kopā 224.5 · gala rezultāts: **LAL 121 - 118 MIN**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **MIN -0.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 3 | **LAL zem 110.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
-
-Savainojumi/sastāvs: MIN: Terrence Shannon Jr. (Out) -1.0; MIN: Joan Beringer (Out) -0.7; MIN: Bones Hyland (Day-To-Day) -0.6; LAL: Austin Reaves (spēlēja 7/10 pēdējās) +0.7; LAL: Luka Doncic (spēlēja 8/10 pēdējās) +0.8
+Savainojumi/sastāvs: DEN: Aaron Gordon (vairs nav komandā) -0.7; ATL: Jalen Johnson (Out) -1.9; ATL: Jock Landale (spēlēja 3/10 pēdējās) +0.5
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -153,9 +45,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| UTAH@CHI | **UTAH zem 119.5** | 54/100 | 1.74 | ✅ izgāja |
-| MIA@MEM | **MEM virs 111.5** | 54/100 | 1.74 | ✅ izgāja |
-| CLE@ORL | **ORL virs 109.5** | 53/100 | 1.74 | ✅ izgāja |
+| POR@IND | **POR virs 113.5** | 53/100 | 1.74 | ⏳ gaida |
+| ATL@DEN | **ATL zem 115.5** | 53/100 | 1.74 | ⏳ gaida |
+| DAL@PHI | **DAL zem 108.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -163,9 +55,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| UTAH@CHI | **CHI uzvar & zem 236.5** | 23/100 | 4.02 | 4.33 | ✅ izgāja |
-| MIA@MEM | **MEM uzvar & virs 228.5** | 21/100 | 4.37 | 4.70 | ❌ neizgāja |
-| LAL@MIN | **MIN uzvar & zem 224.5** | 23/100 | 4.03 | 4.33 | ❌ neizgāja |
+| POR@IND | **IND -7.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| DAL@PHI | **DAL virs 116.5** | 22/100 | 4.17 | 4.49 | ⏳ gaida |
+| ATL@DEN | **DEN virs 127.5** | 22/100 | 4.19 | 4.50 | ⏳ gaida |
 
 ## Statistika
 
