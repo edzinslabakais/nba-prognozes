@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 17.12.2026 22:19 (Rīgas laiks)_
+_Atjaunināts 18.12.2026 00:47 (Rīgas laiks)_
 
 ## Nakts uz 18.12. — 8 spēles, koef. ≥ 2.1
 
@@ -29,24 +29,24 @@ Robots: **TB 54% · X 23% · CGY 23%**, vārti 3.7–2.6 · bukmeikeri: TB 68% a
 Savainojumi/sastāvs: TB: vārtsargs Dennis Hildeby (apstiprināts) -0.13; CGY: vārtsargs Dustin Wolf (apstiprināts) -0.08
 
 ### LA @ PIT · 02:00
-Robots: **PIT 40% · X 25% · LA 35%**, vārti 3.1–2.9 · bukmeikeri: PIT 53% ar papildl., kopā 6.5
+Robots: **PIT 40% · X 25% · LA 35%**, vārti 3.1–3.0 · bukmeikeri: PIT 53% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LA zem 2.5** | 44/100 | 2.13 | 2.30 | ⏳ gaida |
-| 2 | **zem 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **LA zem 2.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **zem 5.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 | 3 | **PIT uzvar** | 40/100 | 2.32 | 2.50 | ⏳ gaida |
 
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.08; LA: vārtsargs Darcy Kuemper (apstiprināts) -0.00
 
 ### DET @ WSH · 02:00
-Robots: **WSH 49% · X 24% · DET 27%**, vārti 3.4–2.6 · bukmeikeri: WSH 62% ar papildl., kopā 6.5
+Robots: **WSH 49% · X 24% · DET 27%**, vārti 3.4–2.7 · bukmeikeri: WSH 61% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WSH virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 2 | **zem 5.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **DET uzvar (ieskaitot papildlaiku)** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **WSH virs 3.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 3 | **DET uzvar (ieskaitot papildlaiku)** | 39/100 | 2.37 | 2.54 | ⏳ gaida |
 
 Savainojumi/sastāvs: WSH: vārtsargs Logan Thompson (apstiprināts) +0.00; DET: vārtsargs Michal Postava (apstiprināts) +0.17
 
@@ -55,8 +55,8 @@ Robots: **CBJ 48% · X 24% · SEA 28%**, vārti 3.4–2.7 · bukmeikeri: CBJ 63%
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CBJ virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 2 | **zem 5.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
+| 1 ★ | **CBJ virs 3.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 2 | **zem 5.5** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
 | 3 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.33 | 2.51 | ⏳ gaida |
 
 Savainojumi/sastāvs: CBJ: vārtsargs Cam Talbot (apstiprināts) +0.04; SEA: vārtsargs Philipp Grubauer (gaidāms) +0.11
@@ -84,13 +84,13 @@ Robots: **EDM 40% · X 26% · DAL 35%**, vārti 3.0–2.8 · bukmeikeri: EDM 52%
 Savainojumi/sastāvs: EDM: vārtsargs Devon Levi (apstiprināts) -0.02; DAL: vārtsargs Casey DeSmith (apstiprināts) -0.23
 
 ### CAR @ UTA · 04:00
-Robots: **UTA 24% · X 23% · CAR 52%**, vārti 2.6–3.7 · bukmeikeri: CAR 64% ar papildl., kopā 6.5
+Robots: **UTA 25% · X 23% · CAR 52%**, vārti 2.7–3.6 · bukmeikeri: CAR 63% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 6.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
-| 2 | **CAR -1.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
-| 3 | **virs 7.5** | 30/100 | 3.14 | 3.37 | ⏳ gaida |
+| 2 | **CAR -1.5** | 37/100 | 2.50 | 2.69 | ⏳ gaida |
+| 3 | **virs 7.5** | 30/100 | 3.14 | 3.38 | ⏳ gaida |
 
 Savainojumi/sastāvs: UTA: vārtsargs Karel Vejmelka (apstiprināts) +0.02; CAR: vārtsargs Brandon Bussi (apstiprināts) -0.05
 
@@ -101,8 +101,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | CGY@TB | **TB uzvar** | 56/100 | 1.71 | ⏳ gaida |
-| CAR@UTA | **CAR zem 3.5** | 53/100 | 1.78 | ⏳ gaida |
 | DAL@EDM | **virs 5.5** | 53/100 | 1.76 | ⏳ gaida |
+| LA@PIT | **PIT uzvar (ieskaitot papildlaiku)** | 53/100 | 1.77 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -111,8 +111,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | CGY@TB | **CGY uzvar** | 23/100 | 4.07 | 4.37 | ⏳ gaida |
-| CAR@UTA | **neizšķirts** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
-| LA@PIT | **PIT uzvar & virs 5.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
+| LA@PIT | **PIT uzvar & virs 5.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| DAL@EDM | **DAL zem 1.5** | 22/100 | 4.27 | 4.59 | ⏳ gaida |
 
 ## Statistika
 
