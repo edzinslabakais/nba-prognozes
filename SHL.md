@@ -1,6 +1,6 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 17.12.2026 15:26 (Rīgas laiks)_
+_Atjaunināts 17.12.2026 18:39 (Rīgas laiks)_
 
 ## Spēles 17.12. — 7 spēles, koef. ≥ 2.1
 
