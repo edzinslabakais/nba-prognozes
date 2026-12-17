@@ -94,7 +94,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 2 - 4 PHI"
   },
   {
    "game_id": "401892942",
@@ -109,7 +110,8 @@
    "fair_odds": 2.59,
    "est_odds": 2.41,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 2 - 4 PHI"
   },
   {
    "game_id": "401892942",
@@ -124,7 +126,8 @@
    "fair_odds": 2.72,
    "est_odds": 2.53,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 2 - 4 PHI"
   },
   {
    "game_id": "401892944",
@@ -139,7 +142,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "VAN 2 - 4 ANA"
   },
   {
    "game_id": "401892944",
@@ -154,7 +158,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "VAN 2 - 4 ANA"
   },
   {
    "game_id": "401892944",
@@ -169,7 +174,8 @@
    "fair_odds": 2.67,
    "est_odds": 2.48,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "VAN 2 - 4 ANA"
   },
   {
    "game_id": "401892943",
@@ -184,7 +190,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYI 3 - 5 COL"
   },
   {
    "game_id": "401892943",
@@ -199,7 +206,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 3 - 5 COL"
   },
   {
    "game_id": "401892943",
@@ -214,7 +222,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 3 - 5 COL"
   },
   {
    "game_id": "401892945",
@@ -229,7 +238,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 3 VGK (pamatlaikā; bullīšos 4 - 3)"
   },
   {
    "game_id": "401892945",
@@ -244,7 +254,8 @@
    "fair_odds": 2.85,
    "est_odds": 2.65,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 3 VGK (pamatlaikā; bullīšos 4 - 3)"
   },
   {
    "game_id": "401892945",
@@ -259,7 +270,8 @@
    "fair_odds": 2.9,
    "est_odds": 2.69,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 3 VGK (pamatlaikā; bullīšos 4 - 3)"
   }
  ],
  "crazy": [
@@ -274,7 +286,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 3 VGK (pamatlaikā; bullīšos 4 - 3)"
   },
   {
    "game_id": "401892944",
@@ -287,7 +300,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "VAN 2 - 4 ANA"
   },
   {
    "game_id": "401892942",
@@ -300,7 +314,8 @@
    "fair_odds": 4.52,
    "est_odds": 4.21,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 2 - 4 PHI"
   }
  ],
  "safe": [
@@ -318,7 +333,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 2 - 4 PHI"
   },
   {
    "game_id": "401892945",
@@ -334,7 +350,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 3 - 3 VGK (pamatlaikā; bullīšos 4 - 3)"
   },
   {
    "game_id": "401892943",
@@ -350,7 +367,8 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 50,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 3 - 5 COL"
   }
  ],
  "safe_all": [
@@ -368,7 +386,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 2 - 4 PHI"
   },
   {
    "game_id": "401892945",
@@ -384,7 +403,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 3 - 3 VGK (pamatlaikā; bullīšos 4 - 3)"
   },
   {
    "game_id": "401892943",
@@ -400,7 +420,8 @@
    "est_odds": 1.9,
    "confidence": 49,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "NYI 3 - 5 COL"
   },
   {
    "game_id": "401892944",
@@ -416,7 +437,8 @@
    "est_odds": 1.9,
    "confidence": 49,
    "data_conf": 49,
-   "result": null
+   "result": "izgāja",
+   "score": "VAN 2 - 4 ANA"
   }
  ]
 }
