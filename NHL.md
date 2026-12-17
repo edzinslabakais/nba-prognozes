@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 16.12.2026 19:24 (Rīgas laiks)_
+_Atjaunināts 17.12.2026 02:56 (Rīgas laiks)_
 
 ## Nakts uz 17.12. — 4 spēles, koef. ≥ 2.1
 
@@ -22,33 +22,33 @@ Robots: **ANA 58% · X 21% · VAN 21%**, vārti 4.1–2.7 · bukmeikeri: ANA 70%
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **ANA -1.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **ANA -1.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
 | 2 | **ANA zem 3.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 3 | **virs 7.5** | 38/100 | 2.45 | 2.63 | ⏳ gaida |
+| 3 | **virs 7.5** | 37/100 | 2.48 | 2.67 | ⏳ gaida |
 
-Savainojumi/sastāvs: ANA: vārtsargs Lukas Dostal (gaidāms) -0.15; VAN: vārtsargs Leevi Merilainen (gaidāms) +0.10
+Savainojumi/sastāvs: ANA: vārtsargs Ville Husso (apstiprināts) +0.07; VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.10
 
 ### NYI @ COL · 04:00
-Robots: **COL 58% · X 22% · NYI 20%**, vārti 3.7–2.4 · bukmeikeri: COL 70% ar papildl., kopā 6.5
+Robots: **COL 59% · X 22% · NYI 19%**, vārti 3.7–2.3 · bukmeikeri: COL 71% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **zem 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NYI virs 2.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
-| 3 ★ | **COL -1.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 1 | **zem 5.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 ★ | **COL -1.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 3 | **NYI virs 2.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
 
-Savainojumi/sastāvs: COL: vārtsargs Scott Wedgewood (gaidāms) -0.06; NYI: vārtsargs Semyon Varlamov (gaidāms) -0.19
+Savainojumi/sastāvs: COL: vārtsargs Ilya Nabokov (apstiprināts) -0.03; NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.19
 
 ### SJ @ VGK · 05:00
-Robots: **VGK 55% · X 22% · SJ 23%**, vārti 3.9–2.7 · bukmeikeri: VGK 67% ar papildl., kopā 6.5
+Robots: **VGK 57% · X 22% · SJ 22%**, vārti 4.0–2.7 · bukmeikeri: VGK 69% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VGK -1.5** | 40/100 | 2.31 | 2.49 | ⏳ gaida |
-| 2 | **zem 5.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
-| 3 | **VGK -2.5** | 27/100 | 3.48 | 3.74 | ⏳ gaida |
+| 1 ★ | **VGK -1.5** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
+| 2 | **zem 5.5** | 35/100 | 2.65 | 2.85 | ⏳ gaida |
+| 3 | **VGK virs 4.5** | 35/100 | 2.69 | 2.90 | ⏳ gaida |
 
-Savainojumi/sastāvs: VGK: vārtsargs Carter Hart (gaidāms) -0.07; SJ: vārtsargs Yaroslav Askarov (gaidāms) +0.02
+Savainojumi/sastāvs: VGK: vārtsargs Adin Hill (gaidāms) +0.11; SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.02
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 

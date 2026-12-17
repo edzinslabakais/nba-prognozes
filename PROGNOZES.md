@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 16.12.2026 21:25 (Rīgas laiks)_
+_Atjaunināts 17.12.2026 02:56 (Rīgas laiks)_
 
 ## Nakts uz 17.12. — 13 spēles, koef. ≥ 2.1
 
@@ -93,59 +93,59 @@ Robots: **UTAH -1.5**, kopā 236.5 · bukmeikeri: UTAH -1.5, kopā 236.5
 Savainojumi/sastāvs: CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.4; CHI: Norman Powell (spēlēja 2/10 pēdējās) +1.4; UTAH: Darryn Peterson (Out) -1.3; UTAH: Mo Bamba (spēlēja 5/10 pēdējās) +0.5; UTAH: Jaren Jackson Jr. (spēlēja 1/10 pēdējās) +0.7
 
 ### MIA @ MEM · 03:00
-Robots: **MIA -1.5**, kopā 227.5 · bukmeikeri: MIA -1.5, kopā 227.5
+Robots: **MIA -1.5**, kopā 228.5 · bukmeikeri: MIA -1.5, kopā 228.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **MEM -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **MEM virs 114.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 | **MIA zem 112.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: MEM: Ty Jerome (Out) -1.5; MEM: Jerami Grant (spēlēja 2/10 pēdējās) +0.7; MIA: Giannis Antetokounmpo (spēlēja 8/10 pēdējās) +0.8
 
 ### NY @ NO · 03:00
-Robots: **NY -6.5**, kopā 224.5 · bukmeikeri: NY -6.5, kopā 224.5
+Robots: **NY -6.5**, kopā 226.5 · bukmeikeri: NY -6.5, kopā 226.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **NY -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **NO virs 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **NO virs 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: NO: Trey Murphy III (vairs nav komandā) -1.0; NO: Jordan Poole (vairs nav komandā) -0.9; NO: Jalen Green (spēlēja 4/10 pēdējās) +0.5; NY: OG Anunoby (spēlēja 5/10 pēdējās) +0.7
 
 ### SAC @ OKC · 03:00
-Robots: **OKC -13.5**, kopā 225.5 · bukmeikeri: OKC -13.5, kopā 225.5
+Robots: **OKC -15.5**, kopā 224.5 · bukmeikeri: OKC -15.5, kopā 224.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **OKC -15.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **SAC virs 107.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **OKC -17.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **OKC zem 117.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7; SAC: Maxime Raynaud (spēlēja 4/10 pēdējās) +0.5; SAC: Zach LaVine (spēlēja 4/10 pēdējās) +1.1
+Savainojumi/sastāvs: OKC: Isaiah Hartenstein (Out) -1.1; OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.7; SAC: Maxime Raynaud (spēlēja 4/10 pēdējās) +0.5; SAC: Zach LaVine (spēlēja 4/10 pēdējās) +1.1
 
 ### MIL @ HOU · 03:30
-Robots: **HOU -15.5**, kopā 229.5 · bukmeikeri: HOU -15.5, kopā 229.5
+Robots: **HOU -16.5**, kopā 231.5 · bukmeikeri: HOU -16.5, kopā 231.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **HOU -17.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIL virs 108.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **HOU -18.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **HOU zem 121.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: HOU: Alperen Sengun (Day-To-Day) -1.0; MIL: Jaime Jaquez Jr. (Out) -1.0
+Savainojumi/sastāvs: MIL: Jaime Jaquez Jr. (Out) -1.0; MIL: Kyle Kuzma (Out) -0.7
 
 ### LAL @ MIN · 04:30
-Robots: **MIN -3.5**, kopā 224.5 · bukmeikeri: MIN -3.5, kopā 224.5
+Robots: **LAL -1.5**, kopā 224.5 · bukmeikeri: LAL -1.5, kopā 224.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **MIN -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **MIN zem 111.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 2 | **MIN -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **LAL zem 110.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIN: Joan Beringer (Out) -0.7; MIN: LaMelo Ball (spēlēja 3/10 pēdējās) +1.1; LAL: Luka Doncic (Day-To-Day) -0.8; LAL: Austin Reaves (spēlēja 7/10 pēdējās) +0.7
+Savainojumi/sastāvs: MIN: Terrence Shannon Jr. (Out) -1.0; MIN: Joan Beringer (Out) -0.7; MIN: Bones Hyland (Day-To-Day) -0.6; LAL: Austin Reaves (spēlēja 7/10 pēdējās) +0.7; LAL: Luka Doncic (spēlēja 8/10 pēdējās) +0.8
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -164,8 +164,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | UTAH@CHI | **CHI uzvar & zem 236.5** | 23/100 | 4.02 | 4.33 | ⏳ gaida |
-| MIA@MEM | **MEM uzvar & virs 227.5** | 21/100 | 4.38 | 4.70 | ⏳ gaida |
-| SAC@OKC | **OKC zem 110.5** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
+| MIA@MEM | **MEM uzvar & virs 228.5** | 21/100 | 4.37 | 4.70 | ⏳ gaida |
+| LAL@MIN | **MIN uzvar & zem 224.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
 
 ## Statistika
 
