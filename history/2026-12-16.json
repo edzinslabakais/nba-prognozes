@@ -283,7 +283,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 114 - 119 BOS"
   },
   {
    "game_id": "401910117",
@@ -298,7 +299,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 114 - 119 BOS"
   },
   {
    "game_id": "401910117",
@@ -313,7 +315,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 114 - 119 BOS"
   },
   {
    "game_id": "401910118",
@@ -328,7 +331,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 86 - 109 CHA"
   },
   {
    "game_id": "401910118",
@@ -343,7 +347,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 86 - 109 CHA"
   },
   {
    "game_id": "401910118",
@@ -358,7 +363,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 86 - 109 CHA"
   },
   {
    "game_id": "401910119",
@@ -373,7 +379,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHX 120 - 108 DET"
   },
   {
    "game_id": "401910119",
@@ -388,7 +395,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHX 120 - 108 DET"
   },
   {
    "game_id": "401910119",
@@ -403,7 +411,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHX 120 - 108 DET"
   },
   {
    "game_id": "401910120",
@@ -418,7 +427,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 106 - 129 IND"
   },
   {
    "game_id": "401910120",
@@ -433,7 +443,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 106 - 129 IND"
   },
   {
    "game_id": "401910120",
@@ -448,7 +459,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 106 - 129 IND"
   },
   {
    "game_id": "401910121",
@@ -463,7 +475,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CLE 130 - 112 ORL"
   },
   {
    "game_id": "401910121",
@@ -478,7 +491,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 130 - 112 ORL"
   },
   {
    "game_id": "401910121",
@@ -493,7 +507,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 130 - 112 ORL"
   },
   {
    "game_id": "401910122",
@@ -944,7 +959,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CLE 130 - 112 ORL"
   }
  ],
  "safe_all": [
@@ -962,7 +978,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CLE 130 - 112 ORL"
   },
   {
    "game_id": "401910123",
@@ -994,7 +1011,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 86 - 109 CHA"
   },
   {
    "game_id": "401910120",
@@ -1010,7 +1028,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 106 - 129 IND"
   },
   {
    "game_id": "401910122",
@@ -1042,7 +1061,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHX 120 - 108 DET"
   },
   {
    "game_id": "401910117",
@@ -1058,7 +1078,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 114 - 119 BOS"
   },
   {
    "game_id": "401910124",

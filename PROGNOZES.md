@@ -1,61 +1,61 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 17.12.2026 02:56 (Rīgas laiks)_
+_Atjaunināts 17.12.2026 04:56 (Rīgas laiks)_
 
-## Nakts uz 17.12. — 13 spēles, koef. ≥ 2.1
+## Nakts uz 17.12. — 13 spēles, koef. ≥ 2.1 — izgāja 7/15
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### WSH @ BOS · 02:00
-Robots: **BOS -11.5**, kopā 217.5 · bukmeikeri: BOS -11.5, kopā 217.5
+Robots: **BOS -11.5**, kopā 217.5 · bukmeikeri: BOS -11.5, kopā 217.5 · gala rezultāts: **WSH 114 - 119 BOS**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BOS -13.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **WSH virs 104.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **BOS -13.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
+| 2 | **virs 219.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **WSH virs 104.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: BOS: Derrick White (Out) -1.4
 
 ### LAC @ CHA · 02:00
-Robots: **CHA -3.5**, kopā 211.5 · bukmeikeri: CHA -3.5, kopā 211.5
+Robots: **CHA -3.5**, kopā 211.5 · bukmeikeri: CHA -3.5, kopā 211.5 · gala rezultāts: **LAC 86 - 109 CHA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **CHA -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **LAC virs 105.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **CHA -5.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 3 | **LAC virs 105.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
 
 ### PHX @ DET · 02:00
-Robots: **DET -5.5**, kopā 215.5 · bukmeikeri: DET -5.5, kopā 215.5
+Robots: **DET -5.5**, kopā 215.5 · bukmeikeri: DET -5.5, kopā 215.5 · gala rezultāts: **PHX 120 - 108 DET**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 217.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DET -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **PHX virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 217.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **DET -7.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **PHX virs 106.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: DET: Paul Reed (Out) -0.9; DET: Isaiah Joe (Day-To-Day) -0.6; DET: Duncan Robinson (spēlēja 6/10 pēdējās) +0.5; PHX: Collin Gillespie (Out) -1.0; PHX: Jalen Green (vairs nav komandā) -0.4; PHX: Dejounte Murray (spēlēja 3/10 pēdējās) +0.7
 
 ### GS @ IND · 02:00
-Robots: **IND -4.5**, kopā 228.5 · bukmeikeri: IND -4.5, kopā 228.5
+Robots: **IND -4.5**, kopā 228.5 · bukmeikeri: IND -4.5, kopā 228.5 · gala rezultāts: **GS 106 - 129 IND**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **IND -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **GS virs 113.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **IND -6.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 3 | **GS virs 113.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: IND: Quenton Jackson (Out) -0.6; IND: Tyrese Haliburton (Day-To-Day) +0.7; GS: Stephen Curry (Day-To-Day) +0.7
 
 ### CLE @ ORL · 02:00
-Robots: **ORL -2.5**, kopā 219.5 · bukmeikeri: ORL -2.5, kopā 219.5
+Robots: **ORL -2.5**, kopā 219.5 · bukmeikeri: ORL -2.5, kopā 219.5 · gala rezultāts: **CLE 130 - 112 ORL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **ORL -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **ORL zem 108.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **ORL -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **ORL zem 108.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: ORL: Franz Wagner (Out) -2.5; ORL: Kevin Porter Jr. (spēlēja 5/10 pēdējās) +0.4; CLE: Evan Mobley (spēlēja 3/10 pēdējās) +1.3
 
@@ -155,7 +155,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | UTAH@CHI | **UTAH zem 119.5** | 54/100 | 1.74 | ⏳ gaida |
 | MIA@MEM | **MEM virs 111.5** | 54/100 | 1.74 | ⏳ gaida |
-| CLE@ORL | **ORL virs 109.5** | 53/100 | 1.74 | ⏳ gaida |
+| CLE@ORL | **ORL virs 109.5** | 53/100 | 1.74 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -169,21 +169,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 66/168, vienības -26.80
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 68/173, vienības -27.52
 
-2.1+ kopā: izgāja 198/504 (39%), robots gaidīja ~218.6, vienības -79.39
-1.7+ kopā: izgāja 38/72 (53%), robots gaidīja ~38.4, vienības -5.76
+2.1+ kopā: izgāja 205/519 (39%), robots gaidīja ~225.1, vienības -79.40
+1.7+ kopā: izgāja 39/73 (53%), robots gaidīja ~39.0, vienības -5.02
 Crazy Dazy kopā: izgāja 14/70 (20%), robots gaidīja ~15.9, vienības -12.81
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 85/225 | -42.59 | 25/75 | -21.50 | 18/34 | -2.62 | 6/34 | -8.97 |
+| Decembris 2026 (1.–31.12.) | 92/240 | -42.60 | 27/80 | -22.22 | 19/35 | -1.88 | 6/34 | -8.97 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 17.12. | 7/15 | 6.5 | -0.01 |
 | 16.12. | 2/6 | 2.6 | -1.70 |
 | 15.12. | 11/33 | 14.3 | -9.37 |
 | 14.12. | 1/3 | 1.3 | -0.86 |
@@ -197,10 +198,9 @@ Crazy Dazy kopā: izgāja 14/70 (20%), robots gaidīja ~15.9, vienības -12.81
 | 05.12. | 4/6 | 2.6 | +2.59 |
 | 04.12. | 3/9 | 3.9 | -2.58 |
 | 03.12. | 11/33 | 14.3 | -9.42 |
-| 02.12. | 9/24 | 10.4 | -4.67 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 504 | 39% | 43% |
+| 40-44 | 519 | 40% | 43% |
