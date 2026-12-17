@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-17",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-17T10:37+00:00",
+ "games": [
+  {
+   "game_id": "20261217_erc-ingolstadt_koelner-haie",
+   "away": "KEC",
+   "home": "ING",
+   "away_name": "Kölner Haie",
+   "home_name": "ERC Ingolstadt",
+   "away_short": "Köln",
+   "home_short": "Ingolstadt",
+   "start_utc": "2026-12-17 18:30:00+00:00",
+   "riga_time": "17.12 20:30",
+   "robot_line": "ING 48% · X 17% · KEC 35%",
+   "robot_total": "vārti 3.3–2.9",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": [],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "KEC uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4325,
+     "p_market": null,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4299,
+     "p_market": null,
+     "fair_odds": 2.33,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "ING virs 3.5",
+     "p_model": 0.4262,
+     "p_market": null,
+     "fair_odds": 2.35,
+     "est_odds": 2.18,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "20261217_erc-ingolstadt_koelner-haie",
+   "game": "KEC@ING",
+   "riga_time": "17.12 20:30",
+   "category": "komandas vārti",
+   "bet": "KEC zem 1.5",
+   "confidence": 21,
+   "fair_odds": 4.67,
+   "est_odds": 4.34,
+   "result": null,
+   "score": null,
+   "away_short": "Köln",
+   "home_short": "Ingolstadt"
+  }
+ ],
+ "crazy_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "20261217_erc-ingolstadt_koelner-haie",
+   "game": "KEC@ING",
+   "riga_time": "17.12 20:30",
+   "category": "uzvarētājs",
+   "bet": "ING uzvar",
+   "confidence": 48,
+   "data_conf": 48,
+   "p_model": 0.4836,
+   "fair_odds": 2.07,
+   "est_odds": 1.92,
+   "result": null,
+   "score": null,
+   "away_short": "Köln",
+   "home_short": "Ingolstadt"
+  }
+ ],
+ "safe_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "20261217_erc-ingolstadt_koelner-haie",
+   "game": "KEC@ING",
+   "start_utc": "2026-12-17 18:30:00+00:00",
+   "riga_time": "17.12 20:30",
+   "category": "uzvarētājs",
+   "bet": "ING uzvar",
+   "confidence": 48,
+   "data_conf": 48,
+   "p_model": 0.4836,
+   "p_market": null,
+   "fair_odds": 2.07,
+   "est_odds": 1.92,
+   "result": null,
+   "away_short": "Köln",
+   "home_short": "Ingolstadt",
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 1,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
