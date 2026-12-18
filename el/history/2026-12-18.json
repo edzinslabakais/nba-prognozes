@@ -114,7 +114,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIL 77 - 72 IST"
   },
   {
    "game_id": "E2026_176",
@@ -129,7 +130,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "MIL 77 - 72 IST"
   },
   {
    "game_id": "E2026_176",
@@ -144,7 +146,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIL 77 - 72 IST"
   },
   {
    "game_id": "E2026_180",
@@ -159,7 +162,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PAR 71 - 80 OLY"
   },
   {
    "game_id": "E2026_180",
@@ -174,7 +178,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PAR 71 - 80 OLY"
   },
   {
    "game_id": "E2026_180",
@@ -189,7 +194,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PAR 71 - 80 OLY"
   },
   {
    "game_id": "E2026_179",
@@ -204,7 +210,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PAN 85 - 70 MUN"
   },
   {
    "game_id": "E2026_179",
@@ -219,7 +226,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PAN 85 - 70 MUN"
   },
   {
    "game_id": "E2026_179",
@@ -234,7 +242,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PAN 85 - 70 MUN"
   },
   {
    "game_id": "E2026_175",
@@ -249,7 +258,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "BES 73 - 113 RED"
   },
   {
    "game_id": "E2026_175",
@@ -264,7 +274,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 73 - 113 RED"
   },
   {
    "game_id": "E2026_175",
@@ -279,7 +290,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 73 - 113 RED"
   },
   {
    "game_id": "E2026_177",
@@ -294,7 +306,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PRS 83 - 100 BAS"
   },
   {
    "game_id": "E2026_177",
@@ -309,7 +322,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "PRS 83 - 100 BAS"
   },
   {
    "game_id": "E2026_177",
@@ -324,7 +338,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PRS 83 - 100 BAS"
   },
   {
    "game_id": "E2026_178",
@@ -339,7 +354,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIR 106 - 97 BAR"
   },
   {
    "game_id": "E2026_178",
@@ -354,7 +370,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "VIR 106 - 97 BAR"
   },
   {
    "game_id": "E2026_178",
@@ -369,7 +386,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "VIR 106 - 97 BAR"
   }
  ],
  "crazy": [
@@ -384,7 +402,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "PAN 85 - 70 MUN"
   },
   {
    "game_id": "E2026_175",
@@ -397,7 +416,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BES 73 - 113 RED"
   },
   {
    "game_id": "E2026_177",
@@ -410,7 +430,8 @@
    "fair_odds": 4.39,
    "est_odds": 4.09,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "PRS 83 - 100 BAS"
   }
  ],
  "safe": [
@@ -428,7 +449,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "VIR 106 - 97 BAR"
   },
   {
    "game_id": "E2026_177",
@@ -444,7 +466,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PRS 83 - 100 BAS"
   },
   {
    "game_id": "E2026_180",
@@ -460,7 +483,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "PAR 71 - 80 OLY"
   }
  ],
  "safe_all": [
@@ -478,9 +502,10 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Virtus Bologna",
-   "home_short": "FC Barcelona"
+   "home_short": "FC Barcelona",
+   "score": "VIR 106 - 97 BAR"
   },
   {
    "game_id": "E2026_177",
@@ -496,9 +521,10 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Paris",
-   "home_short": "Baskonia"
+   "home_short": "Baskonia",
+   "score": "PRS 83 - 100 BAS"
   },
   {
    "game_id": "E2026_180",
@@ -514,9 +540,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Partizan",
-   "home_short": "Olympiacos"
+   "home_short": "Olympiacos",
+   "score": "PAR 71 - 80 OLY"
   },
   {
    "game_id": "E2026_179",
@@ -532,9 +559,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Panathinaikos",
-   "home_short": "Bayern Munich"
+   "home_short": "Bayern Munich",
+   "score": "PAN 85 - 70 MUN"
   },
   {
    "game_id": "E2026_175",
@@ -550,9 +578,10 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Besiktas",
-   "home_short": "Crvena Zvezda"
+   "home_short": "Crvena Zvezda",
+   "score": "BES 73 - 113 RED"
   },
   {
    "game_id": "E2026_176",
@@ -568,9 +597,10 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Milan",
-   "home_short": "Anadolu Efes"
+   "home_short": "Anadolu Efes",
+   "score": "MIL 77 - 72 IST"
   }
  ]
 }
