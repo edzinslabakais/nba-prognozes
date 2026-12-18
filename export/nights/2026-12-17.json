@@ -24,7 +24,7 @@
     "DAL: Kyrie Irving (Out) -1.6",
     "DAL: P.J. Washington (Out) -0.8"
    ],
-   "score": null,
+   "score": "DAL 108 - 111 PHI",
    "picks": [
     {
      "category": "kopā",
@@ -34,7 +34,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 108 - 111 PHI",
      "top": true
     },
     {
@@ -45,7 +46,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 108 - 111 PHI",
      "top": false
     },
     {
@@ -56,7 +58,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 108 - 111 PHI",
      "top": false
     }
    ]
@@ -81,7 +84,7 @@
     "POR: Jrue Holiday (Out) -0.9",
     "POR: Damian Lillard (Out) -0.4"
    ],
-   "score": null,
+   "score": "POR 108 - 100 IND",
    "picks": [
     {
      "category": "kopā",
@@ -91,7 +94,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "POR 108 - 100 IND",
      "top": true
     },
     {
@@ -102,7 +106,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "POR 108 - 100 IND",
      "top": false
     },
     {
@@ -113,7 +118,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "POR 108 - 100 IND",
      "top": false
     }
    ]
@@ -148,6 +154,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -159,6 +166,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -170,6 +178,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -177,11 +186,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
+  "settled": 6,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.6,
+  "profit_units": -6
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -194,8 +203,8 @@
    "confidence": 23,
    "fair_odds": 4.38,
    "est_odds": 4.07,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -218,25 +227,25 @@
    "confidence": 22,
    "fair_odds": 4.51,
    "est_odds": 4.2,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "DAL 108 - 111 PHI"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.45,
+  "profit_units": -2
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.87,
+  "profit_units": -2
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -251,8 +260,8 @@
    "p_model": 0.5149,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -279,17 +288,17 @@
    "p_model": 0.4414,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DAL 108 - 111 PHI"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": -0.25
  },
  "safe_all": [
   {
@@ -305,10 +314,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -341,18 +350,18 @@
    "p_market": 0.5322,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 108 - 111 PHI"
   }
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": -0.25
  }
 }

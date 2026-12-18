@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 18.12.2026 00:47 (Rīgas laiks)_
+_Atjaunināts 18.12.2026 04:46 (Rīgas laiks)_
 
-## Nakts uz 18.12. — 8 spēles, koef. ≥ 2.1
+## Nakts uz 18.12. — 8 spēles, koef. ≥ 2.1 — izgāja 4/9
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### STL @ BOS · 02:00
-Robots: **BOS 44% · X 24% · STL 31%**, vārti 3.4–2.9 · bukmeikeri: BOS 58% ar papildl., kopā 6.5
+Robots: **BOS 44% · X 24% · STL 31%**, vārti 3.4–2.9 · bukmeikeri: BOS 58% ar papildl., kopā 6.5 · gala rezultāts: **STL 5 - 3 BOS**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **STL zem 2.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **STL uzvar (ieskaitot papildlaiku)** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **virs 6.5** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
+| 1 ★ | **STL zem 2.5** | 44/100 | 2.11 | 2.27 | ❌ neizgāja |
+| 2 | **STL uzvar (ieskaitot papildlaiku)** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 3 | **virs 6.5** | 42/100 | 2.20 | 2.36 | ✅ izgāja |
 
 Savainojumi/sastāvs: BOS: vārtsargs Jeremy Swayman (apstiprināts) -0.07; STL: vārtsargs Joel Hofer (gaidāms) +0.19
 
@@ -40,24 +40,24 @@ Robots: **PIT 40% · X 25% · LA 35%**, vārti 3.1–3.0 · bukmeikeri: PIT 53% 
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.08; LA: vārtsargs Darcy Kuemper (apstiprināts) -0.00
 
 ### DET @ WSH · 02:00
-Robots: **WSH 49% · X 24% · DET 27%**, vārti 3.4–2.7 · bukmeikeri: WSH 61% ar papildl., kopā 6.5
+Robots: **WSH 49% · X 24% · DET 27%**, vārti 3.4–2.7 · bukmeikeri: WSH 61% ar papildl., kopā 6.5 · gala rezultāts: **DET 4 - 1 WSH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 2 | **WSH virs 3.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
-| 3 | **DET uzvar (ieskaitot papildlaiku)** | 39/100 | 2.37 | 2.54 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 2 | **WSH virs 3.5** | 43/100 | 2.17 | 2.34 | ❌ neizgāja |
+| 3 | **DET uzvar (ieskaitot papildlaiku)** | 39/100 | 2.37 | 2.54 | ✅ izgāja |
 
 Savainojumi/sastāvs: WSH: vārtsargs Logan Thompson (apstiprināts) +0.00; DET: vārtsargs Michal Postava (apstiprināts) +0.17
 
 ### SEA @ CBJ · 02:00
-Robots: **CBJ 48% · X 24% · SEA 28%**, vārti 3.4–2.7 · bukmeikeri: CBJ 63% ar papildl., kopā 6.5
+Robots: **CBJ 48% · X 24% · SEA 28%**, vārti 3.4–2.7 · bukmeikeri: CBJ 63% ar papildl., kopā 6.5 · gala rezultāts: **SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CBJ virs 3.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **zem 5.5** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
-| 3 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.33 | 2.51 | ⏳ gaida |
+| 1 ★ | **CBJ virs 3.5** | 43/100 | 2.17 | 2.33 | ❌ neizgāja |
+| 2 | **zem 5.5** | 42/100 | 2.19 | 2.35 | ❌ neizgāja |
+| 3 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.33 | 2.51 | ❌ neizgāja |
 
 Savainojumi/sastāvs: CBJ: vārtsargs Cam Talbot (apstiprināts) +0.04; SEA: vārtsargs Philipp Grubauer (gaidāms) +0.11
 
@@ -116,9 +116,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 82/195, vienības -15.57
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 83/198, vienības -16.42
 
-2.1+ kopā: izgāja 227/585 (39%), robots gaidīja ~232.8, vienības -57.29
+2.1+ kopā: izgāja 231/594 (39%), robots gaidīja ~236.6, vienības -57.43
 1.7+ kopā: izgāja 47/75 (63%), robots gaidīja ~39.7, vienības +7.56
 Crazy Dazy kopā: izgāja 19/75 (25%), robots gaidīja ~17.1, vienības +2.55
 
@@ -126,11 +126,12 @@ Crazy Dazy kopā: izgāja 19/75 (25%), robots gaidīja ~17.1, vienības +2.55
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 118/318 | -42.64 | 47/106 | -3.27 | 28/46 | +3.05 | 10/46 | -5.15 |
+| Decembris 2026 (1.–31.12.) | 122/327 | -42.78 | 48/109 | -4.12 | 28/46 | +3.05 | 10/46 | -5.15 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 18.12. | 4/9 | 3.8 | -0.14 |
 | 17.12. | 3/12 | 4.8 | -5.55 |
 | 16.12. | 7/33 | 13.2 | -17.12 |
 | 15.12. | 5/15 | 5.9 | -3.07 |
@@ -144,12 +145,11 @@ Crazy Dazy kopā: izgāja 19/75 (25%), robots gaidīja ~17.1, vienības +2.55
 | 07.12. | 7/18 | 6.9 | -1.83 |
 | 06.12. | 10/27 | 10.8 | -4.12 |
 | 05.12. | 7/12 | 4.5 | +5.33 |
-| 04.12. | 15/36 | 14.1 | -1.48 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 51 | 28% | 31% |
-| 35-39 | 185 | 35% | 38% |
-| 40-44 | 349 | 43% | 42% |
+| 35-39 | 186 | 35% | 38% |
+| 40-44 | 357 | 43% | 42% |

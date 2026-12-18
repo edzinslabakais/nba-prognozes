@@ -21,7 +21,7 @@
     "BOS: vārtsargs Jeremy Swayman (apstiprināts) -0.07",
     "STL: vārtsargs Joel Hofer (gaidāms) +0.19"
    ],
-   "score": null,
+   "score": "STL 5 - 3 BOS",
    "picks": [
     {
      "category": "komandas vārti",
@@ -31,7 +31,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "STL 5 - 3 BOS",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "STL 5 - 3 BOS",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "STL 5 - 3 BOS",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.2,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.35,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 3.18,
      "confidence": 29,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.32,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -186,7 +195,7 @@
     "WSH: vārtsargs Logan Thompson (apstiprināts) +0.00",
     "DET: vārtsargs Michal Postava (apstiprināts) +0.17"
    ],
-   "score": null,
+   "score": "DET 4 - 1 WSH",
    "picks": [
     {
      "category": "kopā",
@@ -196,7 +205,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 4 - 1 WSH",
      "top": true
     },
     {
@@ -207,7 +217,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DET 4 - 1 WSH",
      "top": false
     },
     {
@@ -218,7 +229,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 4 - 1 WSH",
      "top": false
     }
    ]
@@ -241,7 +253,7 @@
     "CBJ: vārtsargs Cam Talbot (apstiprināts) +0.04",
     "SEA: vārtsargs Philipp Grubauer (gaidāms) +0.11"
    ],
-   "score": null,
+   "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -251,7 +263,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)",
      "top": true
     },
     {
@@ -262,7 +275,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     },
     {
@@ -273,7 +287,8 @@
      "fair_odds": 2.51,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     }
    ]
@@ -307,6 +322,7 @@
      "est_odds": 2.2,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -318,6 +334,7 @@
      "est_odds": 2.45,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -329,6 +346,7 @@
      "est_odds": 3.31,
      "confidence": 28,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -362,6 +380,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -373,6 +392,7 @@
      "est_odds": 2.35,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -384,6 +404,7 @@
      "est_odds": 2.62,
      "confidence": 35,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -417,6 +438,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -428,6 +450,7 @@
      "est_odds": 2.5,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -439,6 +462,7 @@
      "est_odds": 3.14,
      "confidence": 30,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -446,11 +470,11 @@
  ],
  "summary": {
   "picks": 24,
-  "settled": 0,
-  "hits": 0,
+  "settled": 9,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.81,
+  "profit_units": -0.14
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -501,11 +525,11 @@
  },
  "top_summary": {
   "picks": 8,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.3,
+  "profit_units": -0.85
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -664,10 +688,10 @@
    "p_market": 0.513,
    "fair_odds": 2.08,
    "est_odds": 1.94,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892950",
@@ -682,10 +706,10 @@
    "p_market": 0.4884,
    "fair_odds": 2.06,
    "est_odds": 1.91,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 4 - 1 WSH"
   },
   {
    "game_id": "401892946",
@@ -700,18 +724,18 @@
    "p_market": 0.4558,
    "fair_odds": 2.27,
    "est_odds": 2.11,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "STL 5 - 3 BOS"
   }
  ],
  "safe_all_summary": {
   "picks": 8,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.41,
+  "profit_units": -3
  }
 }

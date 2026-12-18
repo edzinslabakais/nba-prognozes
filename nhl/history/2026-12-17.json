@@ -170,7 +170,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 5 - 3 BOS"
   },
   {
    "game_id": "401892946",
@@ -185,7 +186,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 5 - 3 BOS"
   },
   {
    "game_id": "401892946",
@@ -200,7 +202,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "STL 5 - 3 BOS"
   },
   {
    "game_id": "401892947",
@@ -305,7 +308,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 4 - 1 WSH"
   },
   {
    "game_id": "401892950",
@@ -320,7 +324,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 4 - 1 WSH"
   },
   {
    "game_id": "401892950",
@@ -335,7 +340,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 4 - 1 WSH"
   },
   {
    "game_id": "401892951",
@@ -350,7 +356,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892951",
@@ -365,7 +372,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892951",
@@ -380,7 +388,8 @@
    "fair_odds": 2.51,
    "est_odds": 2.33,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892948",
@@ -704,7 +713,8 @@
    "est_odds": 1.94,
    "confidence": 48,
    "data_conf": 51,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892950",
@@ -720,7 +730,8 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 49,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 4 - 1 WSH"
   },
   {
    "game_id": "401892946",
@@ -736,7 +747,8 @@
    "est_odds": 2.11,
    "confidence": 44,
    "data_conf": 46,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 5 - 3 BOS"
   }
  ]
 }

@@ -81,7 +81,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 108 - 111 PHI"
   },
   {
    "game_id": "401910131",
@@ -96,7 +97,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 108 - 111 PHI"
   },
   {
    "game_id": "401910131",
@@ -111,7 +113,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 108 - 111 PHI"
   },
   {
    "game_id": "401910130",
@@ -126,7 +129,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910130",
@@ -141,7 +145,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910130",
@@ -156,7 +161,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -216,7 +222,8 @@
    "fair_odds": 4.38,
    "est_odds": 4.07,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -242,7 +249,8 @@
    "fair_odds": 4.51,
    "est_odds": 4.2,
    "confidence": 22,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 108 - 111 PHI"
   }
  ],
  "safe": [
@@ -260,7 +268,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -292,7 +301,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 108 - 111 PHI"
   }
  ],
  "safe_all": [
@@ -310,7 +320,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 108 - 100 IND"
   },
   {
    "game_id": "401910132",
@@ -342,7 +353,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 108 - 111 PHI"
   }
  ]
 }
