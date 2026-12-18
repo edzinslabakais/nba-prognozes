@@ -218,7 +218,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892947",
@@ -233,7 +234,8 @@
    "fair_odds": 2.52,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892947",
@@ -248,7 +250,8 @@
    "fair_odds": 3.42,
    "est_odds": 3.18,
    "confidence": 29,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892949",
@@ -263,7 +266,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892949",
@@ -278,7 +282,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892949",
@@ -293,7 +298,8 @@
    "fair_odds": 2.5,
    "est_odds": 2.32,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892950",
@@ -404,7 +410,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 1 - 2 NJ"
   },
   {
    "game_id": "401892948",
@@ -419,7 +426,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.45,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 1 - 2 NJ"
   },
   {
    "game_id": "401892948",
@@ -434,7 +442,8 @@
    "fair_odds": 3.56,
    "est_odds": 3.31,
    "confidence": 28,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 1 - 2 NJ"
   },
   {
    "game_id": "401892952",
@@ -449,7 +458,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892952",
@@ -464,7 +474,8 @@
    "fair_odds": 2.52,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892952",
@@ -479,7 +490,8 @@
    "fair_odds": 2.82,
    "est_odds": 2.62,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892953",
@@ -494,7 +506,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 0 - 1 UTA"
   },
   {
    "game_id": "401892953",
@@ -509,7 +522,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 0 - 1 UTA"
   },
   {
    "game_id": "401892953",
@@ -524,7 +538,8 @@
    "fair_odds": 3.38,
    "est_odds": 3.14,
    "confidence": 30,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 0 - 1 UTA"
   }
  ],
  "crazy": [
@@ -539,7 +554,8 @@
    "fair_odds": 4.37,
    "est_odds": 4.07,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892949",
@@ -552,7 +568,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892952",
@@ -565,7 +582,8 @@
    "fair_odds": 4.59,
    "est_odds": 4.27,
    "confidence": 22,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 1 - 5 EDM"
   }
  ],
  "safe": [
@@ -583,7 +601,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892952",
@@ -599,7 +618,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892949",
@@ -615,7 +635,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   }
  ],
  "safe_all": [
@@ -633,7 +654,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892952",
@@ -649,7 +671,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892949",
@@ -665,7 +688,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892948",
@@ -681,7 +705,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 1 - 2 NJ"
   },
   {
    "game_id": "401892953",
@@ -697,7 +722,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 51,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 0 - 1 UTA"
   },
   {
    "game_id": "401892951",

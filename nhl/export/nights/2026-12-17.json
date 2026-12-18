@@ -79,7 +79,7 @@
     "TB: vārtsargs Dennis Hildeby (apstiprināts) -0.13",
     "CGY: vārtsargs Dustin Wolf (apstiprināts) -0.08"
    ],
-   "score": null,
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)",
    "picks": [
     {
      "category": "kopā",
@@ -89,8 +89,8 @@
      "fair_odds": 2.37,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)",
      "top": true
     },
     {
@@ -101,8 +101,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     },
     {
@@ -113,8 +113,8 @@
      "fair_odds": 3.42,
      "est_odds": 3.18,
      "confidence": 29,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     }
    ]
@@ -137,7 +137,7 @@
     "PIT: vārtsargs Sergei Murashov (apstiprināts) +0.08",
     "LA: vārtsargs Darcy Kuemper (apstiprināts) -0.00"
    ],
-   "score": null,
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -147,8 +147,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 2.5,
      "est_odds": 2.32,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)",
      "top": false
     }
    ]
@@ -311,7 +311,7 @@
     "NJ: vārtsargs Connor Hellebuyck (gaidāms) +0.06",
     "TOR: vārtsargs Anthony Stolarz (gaidāms) +0.09"
    ],
-   "score": null,
+   "score": "TOR 1 - 2 NJ",
    "picks": [
     {
      "category": "kopā",
@@ -321,8 +321,8 @@
      "fair_odds": 2.37,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 1 - 2 NJ",
      "top": true
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.45,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "TOR 1 - 2 NJ",
      "top": false
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 3.56,
      "est_odds": 3.31,
      "confidence": 28,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 1 - 2 NJ",
      "top": false
     }
    ]
@@ -369,7 +369,7 @@
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.02",
     "DAL: vārtsargs Casey DeSmith (apstiprināts) -0.23"
    ],
-   "score": null,
+   "score": "DAL 1 - 5 EDM",
    "picks": [
     {
      "category": "komandas vārti",
@@ -379,8 +379,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 1 - 5 EDM",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DAL 1 - 5 EDM",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.82,
      "est_odds": 2.62,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DAL 1 - 5 EDM",
      "top": false
     }
    ]
@@ -427,7 +427,7 @@
     "UTA: vārtsargs Karel Vejmelka (apstiprināts) +0.02",
     "CAR: vārtsargs Brandon Bussi (apstiprināts) -0.05"
    ],
-   "score": null,
+   "score": "CAR 0 - 1 UTA",
    "picks": [
     {
      "category": "kopā",
@@ -437,8 +437,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CAR 0 - 1 UTA",
      "top": true
     },
     {
@@ -449,8 +449,8 @@
      "fair_odds": 2.69,
      "est_odds": 2.5,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CAR 0 - 1 UTA",
      "top": false
     },
     {
@@ -461,8 +461,8 @@
      "fair_odds": 3.38,
      "est_odds": 3.14,
      "confidence": 30,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CAR 0 - 1 UTA",
      "top": false
     }
    ]
@@ -470,11 +470,11 @@
  ],
  "summary": {
   "picks": 24,
-  "settled": 9,
-  "hits": 4,
+  "settled": 24,
+  "hits": 9,
   "pushes": 0,
-  "expected_hits": 3.81,
-  "profit_units": -0.14
+  "expected_hits": 9.54,
+  "profit_units": -2.97
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -487,8 +487,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.07,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892949",
@@ -499,8 +499,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892952",
@@ -511,25 +511,25 @@
    "confidence": 22,
    "fair_odds": 4.59,
    "est_odds": 4.27,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DAL 1 - 5 EDM"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
-  "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
- },
- "top_summary": {
-  "picks": 8,
   "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.3,
-  "profit_units": -0.85
+  "expected_hits": 0.68,
+  "profit_units": 1.27
+ },
+ "top_summary": {
+  "picks": 8,
+  "settled": 8,
+  "hits": 3,
+  "pushes": 0,
+  "expected_hits": 3.43,
+  "profit_units": -1.5
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -544,8 +544,8 @@
    "p_model": 0.4626,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892952",
@@ -558,8 +558,8 @@
    "p_model": 0.5445,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892949",
@@ -572,17 +572,17 @@
    "p_model": 0.525,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.6,
+  "profit_units": -1.24
  },
  "safe_all": [
   {
@@ -598,10 +598,10 @@
    "p_market": 0.5642,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CGY 3 - 3 TB (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892952",
@@ -616,10 +616,10 @@
    "p_market": 0.5261,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 1 - 5 EDM"
   },
   {
    "game_id": "401892949",
@@ -634,10 +634,10 @@
    "p_market": 0.5261,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LA 2 - 2 PIT (pamatlaikā; papildlaikā 3 - 2)"
   },
   {
    "game_id": "401892948",
@@ -652,10 +652,10 @@
    "p_market": 0.5255,
    "fair_odds": 1.92,
    "est_odds": 1.79,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 1 - 2 NJ"
   },
   {
    "game_id": "401892953",
@@ -670,10 +670,10 @@
    "p_market": 0.514,
    "fair_odds": 1.93,
    "est_odds": 1.79,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CAR 0 - 1 UTA"
   },
   {
    "game_id": "401892951",
@@ -732,10 +732,10 @@
  ],
  "safe_all_summary": {
   "picks": 8,
-  "settled": 3,
-  "hits": 0,
+  "settled": 8,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.41,
-  "profit_units": -3
+  "expected_hits": 4.04,
+  "profit_units": -4.45
  }
 }
