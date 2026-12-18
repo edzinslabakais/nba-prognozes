@@ -1,43 +1,43 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 18.12.2026 23:58 (Rīgas laiks)_
+_Atjaunināts 19.12.2026 00:45 (Rīgas laiks)_
 
 ## Nakts uz 19.12. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### NSH @ NYR · 02:00
-Robots: **NYR 35% · X 25% · NSH 40%**, vārti 3.0–3.1 · bukmeikeri: NSH 52% ar papildl., kopā 6.5
+Robots: **NYR 35% · X 25% · NSH 40%**, vārti 3.0–3.2 · bukmeikeri: NSH 53% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **NYR zem 2.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 ★ | **zem 5.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
-| 3 | **NSH uzvar** | 40/100 | 2.34 | 2.52 | ⏳ gaida |
+| 1 ★ | **NYR zem 2.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 2 | **zem 5.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 3 | **NSH uzvar** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
 
 Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.04; NSH: vārtsargs Juuse Saros (apstiprināts) +0.06
 
 ### DET @ PHI · 02:00
-Robots: **PHI 46% · X 25% · DET 29%**, vārti 3.2–2.6 · bukmeikeri: PHI 58% ar papildl., kopā 5.5
+Robots: **PHI 45% · X 25% · DET 30%**, vārti 3.2–2.7 · bukmeikeri: PHI 57% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DET uzvar (ieskaitot papildlaiku)** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 2 | **PHI zem 2.5** | 39/100 | 2.40 | 2.58 | ⏳ gaida |
+| 1 ★ | **DET uzvar (ieskaitot papildlaiku)** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
+| 2 | **PHI zem 2.5** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
 | 3 | **virs 6.5** | 35/100 | 2.63 | 2.83 | ⏳ gaida |
 
 Savainojumi/sastāvs: PHI: vārtsargs Joseph Woll (apstiprināts) +0.01; DET: vārtsargs Daniil Tarasov (gaidāms) +0.08
 
 ### SEA @ PIT · 02:00
-Robots: **PIT 49% · X 23% · SEA 28%**, vārti 3.6–2.9 · bukmeikeri: PIT 63% ar papildl., kopā 6.5
+Robots: **PIT 49% · X 23% · SEA 28%**, vārti 3.7–2.9 · bukmeikeri: PIT 63% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **SEA zem 2.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
+| 1 ★ | **SEA zem 2.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
 | 2 | **SEA uzvar (ieskaitot papildlaiku)** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
-| 3 | **zem 5.5** | 37/100 | 2.54 | 2.74 | ⏳ gaida |
+| 3 | **zem 5.5** | 36/100 | 2.60 | 2.80 | ⏳ gaida |
 
-Savainojumi/sastāvs: PIT: vārtsargs Arturs Silovs (gaidāms) -0.10; SEA: vārtsargs Joey Daccord (gaidāms) -0.11
+Savainojumi/sastāvs: PIT: vārtsargs Arturs Silovs (apstiprināts) -0.10; SEA: vārtsargs Joey Daccord (gaidāms) -0.11
 
 ### MTL @ BUF · 02:30
 Robots: **BUF 36% · X 25% · MTL 39%**, vārti 3.1–3.2 · bukmeikeri: MTL 53% ar papildl., kopā 6.5
@@ -91,7 +91,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | ANA@MIN | **zem 6.5** | 56/100 | 1.70 | ⏳ gaida |
 | DET@PHI | **virs 5.5** | 54/100 | 1.76 | ⏳ gaida |
-| SEA@PIT | **zem 6.5** | 54/100 | 1.73 | ⏳ gaida |
+| NSH@NYR | **NSH uzvar (ieskaitot papildlaiku)** | 53/100 | 1.76 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -100,8 +100,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | MTL@BUF | **BUF -1.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
-| NSH@NYR | **NSH uzvar & virs 5.5** | 23/100 | 4.06 | 4.36 | ⏳ gaida |
-| CAR@COL | **CAR uzvar & zem 6.5** | 22/100 | 4.23 | 4.55 | ⏳ gaida |
+| SEA@PIT | **zem 4.5** | 23/100 | 4.06 | 4.37 | ⏳ gaida |
+| NSH@NYR | **NSH uzvar & zem 6.5** | 22/100 | 4.15 | 4.46 | ⏳ gaida |
 
 ## Statistika
 
