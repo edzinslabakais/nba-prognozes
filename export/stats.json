@@ -1,6 +1,6 @@
 {
  "overall": {
-  "picks": 588,
+  "picks": 600,
   "settled": 588,
   "hits": 232,
   "pushes": 0,
@@ -8,7 +8,7 @@
   "profit_units": -90.48
  },
  "crazy_overall": {
-  "picks": 79,
+  "picks": 82,
   "settled": 79,
   "hits": 15,
   "pushes": 0,
@@ -16,7 +16,7 @@
   "profit_units": -17.79
  },
  "top_overall": {
-  "picks": 196,
+  "picks": 200,
   "settled": 196,
   "hits": 76,
   "pushes": 0,
@@ -24,7 +24,7 @@
   "profit_units": -33.41
  },
  "safe_all_overall": {
-  "picks": 180,
+  "picks": 184,
   "settled": 180,
   "hits": 88,
   "pushes": 0,
@@ -32,7 +32,7 @@
   "profit_units": -26.37
  },
  "safe_overall": {
-  "picks": 81,
+  "picks": 84,
   "settled": 81,
   "hits": 43,
   "pushes": 0,
@@ -1228,6 +1228,47 @@
     "expected_hits": 6.4,
     "profit_units": -5.01
    }
+  },
+  {
+   "date": "2026-12-19",
+   "picks": 12,
+   "settled": 0,
+   "hits": 0,
+   "pushes": 0,
+   "expected_hits": 0,
+   "profit_units": 0,
+   "crazy": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "top": {
+    "picks": 4,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe_all": {
+    "picks": 4,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   }
   }
  ],
  "calibration": [
@@ -1244,7 +1285,7 @@
    "label": "Decembris 2026",
    "days": "1.–31.12.",
    "all": {
-    "picks": 309,
+    "picks": 321,
     "settled": 309,
     "hits": 119,
     "pushes": 0,
@@ -1252,7 +1293,7 @@
     "profit_units": -53.68
    },
    "top": {
-    "picks": 103,
+    "picks": 107,
     "settled": 103,
     "hits": 35,
     "pushes": 0,
@@ -1260,7 +1301,7 @@
     "profit_units": -28.11
    },
    "safe": {
-    "picks": 43,
+    "picks": 46,
     "settled": 43,
     "hits": 23,
     "pushes": 0,
@@ -1268,7 +1309,7 @@
     "profit_units": -2.91
    },
    "crazy": {
-    "picks": 43,
+    "picks": 46,
     "settled": 43,
     "hits": 7,
     "pushes": 0,
@@ -1314,5 +1355,5 @@
    }
   }
  ],
- "updated_at": "2026-12-19T12:29+00:00"
+ "updated_at": "2026-12-19T21:16+00:00"
 }
