@@ -196,7 +196,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 2 - 5 PHI"
   },
   {
    "game_id": "401892956",
@@ -211,7 +212,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 2 - 5 PHI"
   },
   {
    "game_id": "401892956",
@@ -226,7 +228,8 @@
    "fair_odds": 2.83,
    "est_odds": 2.63,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 2 - 5 PHI"
   },
   {
    "game_id": "401892957",
@@ -526,7 +529,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 2 - 5 PHI"
   },
   {
    "game_id": "401892955",
@@ -576,7 +580,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 2 - 5 PHI"
   },
   {
    "game_id": "401892955",

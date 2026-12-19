@@ -1,30 +1,30 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 19.12.2026 00:45 (Rīgas laiks)_
+_Atjaunināts 19.12.2026 04:34 (Rīgas laiks)_
 
-## Nakts uz 19.12. — 12 spēles, koef. ≥ 2.1
+## Nakts uz 19.12. — 12 spēles, koef. ≥ 2.1 — izgāja 3/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### OKC @ CHA · 02:00
-Robots: **OKC -3.5**, kopā 211.5 · bukmeikeri: OKC -3.5, kopā 211.5
+Robots: **OKC -3.5**, kopā 211.5 · bukmeikeri: OKC -3.5, kopā 211.5 · gala rezultāts: **OKC 109 - 121 CHA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **OKC -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **CHA virs 105.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **OKC -5.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 3 | **CHA virs 105.5** | 43/100 | 2.15 | 2.32 | ✅ izgāja |
 
 Savainojumi/sastāvs: CHA: Coby White (Out) -1.5; OKC: Alex Caruso (Out) -0.8; OKC: Aday Mara (spēlēja 5/10 pēdējās) +0.8
 
 ### NY @ WSH · 02:00
-Robots: **NY -7.5**, kopā 219.5 · bukmeikeri: NY -7.5, kopā 219.5
+Robots: **NY -7.5**, kopā 219.5 · bukmeikeri: NY -7.5, kopā 219.5 · gala rezultāts: **NY 105 - 108 WSH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NY -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **WSH virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **NY -9.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **WSH virs 107.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: WSH: Alex Sarr (Day-To-Day) -0.4; NY: OG Anunoby (spēlēja 6/10 pēdējās) +0.6
 
@@ -160,9 +160,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 71/184, vienības -32.10
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 72/186, vienības -31.96
 
-2.1+ kopā: izgāja 216/552 (39%), robots gaidīja ~239.5, vienības -88.78
+2.1+ kopā: izgāja 219/558 (39%), robots gaidīja ~242.1, vienības -88.34
 1.7+ kopā: izgāja 42/78 (54%), robots gaidīja ~41.6, vienības -4.79
 Crazy Dazy kopā: izgāja 15/76 (20%), robots gaidīja ~17.2, vienības -14.79
 
@@ -170,11 +170,12 @@ Crazy Dazy kopā: izgāja 15/76 (20%), robots gaidīja ~17.2, vienības -14.79
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 103/273 | -51.98 | 30/91 | -26.80 | 22/40 | -1.65 | 7/40 | -10.95 |
+| Decembris 2026 (1.–31.12.) | 106/279 | -51.54 | 31/93 | -26.66 | 22/40 | -1.65 | 7/40 | -10.95 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 19.12. | 3/6 | 2.6 | +0.44 |
 | 18.12. | 1/9 | 3.9 | -6.85 |
 | 17.12. | 17/39 | 16.9 | -2.54 |
 | 16.12. | 2/6 | 2.6 | -1.70 |
@@ -188,10 +189,9 @@ Crazy Dazy kopā: izgāja 15/76 (20%), robots gaidīja ~17.2, vienības -14.79
 | 07.12. | 7/21 | 9.1 | -5.97 |
 | 06.12. | 4/6 | 2.6 | +2.58 |
 | 05.12. | 4/6 | 2.6 | +2.59 |
-| 04.12. | 3/9 | 3.9 | -2.58 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 552 | 39% | 43% |
+| 40-44 | 558 | 39% | 43% |
