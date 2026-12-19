@@ -1,30 +1,30 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 19.12.2026 23:16 (Rīgas laiks)_
+_Atjaunināts 20.12.2026 00:06 (Rīgas laiks)_
 
 ## Nakts uz 20.12. — 4 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### POR @ CHA · 01:00
-Robots: **POR -3.5**, kopā 213.5 · bukmeikeri: POR -3.5, kopā 213.5
+Robots: **POR -4.5**, kopā 213.5 · bukmeikeri: POR -4.5, kopā 213.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 215.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **POR -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **CHA virs 106.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 2 | **POR -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **POR zem 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: CHA: Brandon Miller (Day-To-Day) -0.5
+Savainojumi/sastāvs: POR: Jrue Holiday (spēlēja 5/10 pēdējās) +0.7
 
 ### ORL @ ATL · 02:00
-Robots: **ATL -4.5**, kopā 217.5 · bukmeikeri: ATL -4.5, kopā 217.5
+Robots: **ATL -4.5**, kopā 216.5 · bukmeikeri: ATL -4.5, kopā 216.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **ATL -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **ATL zem 108.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **ORL virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: ATL: Jalen Johnson (Out) -1.7; ATL: Aaron Wiggins (Out) -1.0; ATL: Jock Landale (spēlēja 4/10 pēdējās) +0.4; ORL: Franz Wagner (Out) -2.0
 
@@ -56,8 +56,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| POR@CHA | **CHA zem 105.5** | 53/100 | 1.74 | ⏳ gaida |
-| ORL@ATL | **ATL virs 109.5** | 53/100 | 1.74 | ⏳ gaida |
+| ORL@ATL | **ORL zem 106.5** | 53/100 | 1.74 | ⏳ gaida |
+| POR@CHA | **POR virs 107.5** | 53/100 | 1.74 | ⏳ gaida |
 | CHI@DAL | **CHI zem 110.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -67,7 +67,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | CHI@DAL | **DAL zem 107.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
-| POR@CHA | **POR -13.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
+| POR@CHA | **CHA -5.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 | ORL@ATL | **ATL -14.5** | 23/100 | 4.06 | 4.36 | ⏳ gaida |
 
 ## Statistika

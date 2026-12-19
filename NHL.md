@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 19.12.2026 23:16 (Rīgas laiks)_
+_Atjaunināts 20.12.2026 00:06 (Rīgas laiks)_
 
 ## Nakts uz 20.12. — 6 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### MTL @ MIN · 02:00
-Robots: **MIN 47% · X 25% · MTL 28%**, vārti 3.2–2.6 · bukmeikeri: MIN 60% ar papildl., kopā 5.5
+Robots: **MIN 47% · X 25% · MTL 28%**, vārti 3.2–2.6 · bukmeikeri: MIN 60% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **MTL uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
-| 2 ★ | **MIN virs 3.5** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.60 | 2.80 | ⏳ gaida |
+| 1 ★ | **MTL uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
+| 2 | **MIN zem 2.5** | 38/100 | 2.44 | 2.62 | ⏳ gaida |
+| 3 | **virs 6.5** | 36/100 | 2.61 | 2.81 | ⏳ gaida |
 
 Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.08; MTL: vārtsargs Jacob Fowler (apstiprināts) +0.17
 
@@ -29,12 +29,12 @@ Robots: **CBJ 37% · X 26% · LA 37%**, vārti 2.9–2.9 · bukmeikeri: LA 50% a
 Savainojumi/sastāvs: CBJ: vārtsargs Jet Greaves (apstiprināts) -0.03; LA: vārtsargs Anton Forsberg (apstiprināts) +0.03
 
 ### DAL @ WPG · 02:00
-Robots: **WPG 30% · X 25% · DAL 44%**, vārti 2.7–3.2 · bukmeikeri: DAL 58% ar papildl., kopā 5.5
+Robots: **WPG 31% · X 25% · DAL 43%**, vārti 2.7–3.1 · bukmeikeri: DAL 57% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WPG uzvar (ieskaitot papildlaiku)** | 43/100 | 2.16 | 2.33 | ⏳ gaida |
-| 2 | **DAL zem 2.5** | 40/100 | 2.33 | 2.51 | ⏳ gaida |
+| 1 ★ | **WPG uzvar (ieskaitot papildlaiku)** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **DAL zem 2.5** | 40/100 | 2.30 | 2.47 | ⏳ gaida |
 | 3 | **virs 6.5** | 35/100 | 2.66 | 2.86 | ⏳ gaida |
 
 Savainojumi/sastāvs: WPG: vārtsargs Stuart Skinner (apstiprināts) -0.06; DAL: vārtsargs Jake Oettinger (apstiprināts) +0.06
@@ -78,7 +78,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| MTL@MIN | **virs 5.5** | 55/100 | 1.75 | ⏳ gaida |
+| MTL@MIN | **virs 5.5** | 55/100 | 1.76 | ⏳ gaida |
 | TB@TOR | **TOR virs 2.5** | 54/100 | 1.72 | ⏳ gaida |
 | LA@CBJ | **virs 5.5** | 53/100 | 1.77 | ⏳ gaida |
 
