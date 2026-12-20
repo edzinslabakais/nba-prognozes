@@ -372,7 +372,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 2 - 1 VAN"
   },
   {
    "game_id": "401892969",
@@ -387,7 +388,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 2 - 1 VAN"
   },
   {
    "game_id": "401892969",
@@ -402,7 +404,8 @@
    "fair_odds": 2.84,
    "est_odds": 2.64,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 2 - 1 VAN"
   }
  ],
  "crazy": [
@@ -445,7 +448,8 @@
    "fair_odds": 4.45,
    "est_odds": 4.14,
    "confidence": 22,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 2 - 1 VAN"
   }
  ],
  "safe": [
@@ -584,7 +588,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 2 - 1 VAN"
   },
   {
    "game_id": "401892965",

@@ -311,7 +311,7 @@
     "VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.10",
     "SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.02"
    ],
-   "score": null,
+   "score": "SJ 2 - 1 VAN",
    "picks": [
     {
      "category": "komandas vārti",
@@ -321,8 +321,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 2 - 1 VAN",
      "top": true
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SJ 2 - 1 VAN",
      "top": false
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 2.84,
      "est_odds": 2.64,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 2 - 1 VAN",
      "top": false
     }
    ]
@@ -354,11 +354,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 15,
-  "hits": 8,
+  "settled": 18,
+  "hits": 10,
   "pushes": 0,
-  "expected_hits": 5.84,
-  "profit_units": 4.01
+  "expected_hits": 7.02,
+  "profit_units": 5.87
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -395,25 +395,25 @@
    "confidence": 22,
    "fair_odds": 4.45,
    "est_odds": 4.14,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "SJ 2 - 1 VAN"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": 1.14
  },
  "top_summary": {
   "picks": 6,
-  "settled": 5,
-  "hits": 3,
+  "settled": 6,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.08,
-  "profit_units": 1.62
+  "expected_hits": 2.5,
+  "profit_units": 2.84
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -554,10 +554,10 @@
    "p_market": 0.5209,
    "fair_odds": 1.91,
    "est_odds": 1.78,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 2 - 1 VAN"
   },
   {
    "game_id": "401892965",
@@ -580,10 +580,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 5,
-  "hits": 3,
+  "settled": 6,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 2.59,
-  "profit_units": 0.3
+  "expected_hits": 3.12,
+  "profit_units": 1.08
  }
 }
