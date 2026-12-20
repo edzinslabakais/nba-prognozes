@@ -1,76 +1,87 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 20.12.2026 14:36 (Rīgas laiks)_
+_Atjaunināts 20.12.2026 21:39 (Rīgas laiks)_
 
-## Nakts uz 20.12. — 6 spēles, koef. ≥ 2.1 — izgāja 10/18
+## Nakts uz 21.12. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### MTL @ MIN · 02:00
-Robots: **MIN 47% · X 25% · MTL 28%**, vārti 3.2–2.6 · bukmeikeri: MIN 60% ar papildl., kopā 6.5 · gala rezultāts: **MTL 3 - 3 MIN (pamatlaikā; papildlaikā 4 - 3)**
+### TB @ DET · 00:00
+Robots: **DET 36% · X 25% · TB 38%**, vārti 3.0–3.0 · bukmeikeri: TB 50% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MTL uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ✅ izgāja |
-| 2 | **MIN zem 2.5** | 38/100 | 2.44 | 2.62 | ❌ neizgāja |
-| 3 | **virs 6.5** | 36/100 | 2.61 | 2.81 | ❌ neizgāja |
+| 1 ★ | **zem 5.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **DET zem 2.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 3 | **TB uzvar** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.08; MTL: vārtsargs Jacob Fowler (apstiprināts) +0.17
+Savainojumi/sastāvs: DET: vārtsargs John Gibson (gaidāms) -0.21; TB: vārtsargs Mads Sogaard (gaidāms) -0.15
 
-### LA @ CBJ · 02:00
-Robots: **CBJ 37% · X 26% · LA 37%**, vārti 2.9–2.9 · bukmeikeri: LA 50% ar papildl., kopā 5.5 · gala rezultāts: **LA 5 - 5 CBJ (pamatlaikā; bullīšos 5 - 6)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **LA uzvar** | 37/100 | 2.48 | 2.67 | ❌ neizgāja |
-| 2 | **virs 6.5** | 35/100 | 2.65 | 2.85 | ✅ izgāja |
-| 3 | **LA virs 3.5** | 32/100 | 2.87 | 3.09 | ✅ izgāja |
-
-Savainojumi/sastāvs: CBJ: vārtsargs Jet Greaves (apstiprināts) -0.03; LA: vārtsargs Anton Forsberg (apstiprināts) +0.03
-
-### DAL @ WPG · 02:00
-Robots: **WPG 31% · X 25% · DAL 43%**, vārti 2.7–3.1 · bukmeikeri: DAL 57% ar papildl., kopā 5.5 · gala rezultāts: **DAL 2 - 4 WPG**
+### DAL @ WPG · 00:00
+Robots: **WPG 37% · X 26% · DAL 38%**, vārti 2.9–2.9 · bukmeikeri: DAL 52% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WPG uzvar (ieskaitot papildlaiku)** | 44/100 | 2.12 | 2.28 | ✅ izgāja |
-| 2 | **DAL zem 2.5** | 40/100 | 2.30 | 2.47 | ✅ izgāja |
-| 3 | **virs 6.5** | 35/100 | 2.66 | 2.86 | ❌ neizgāja |
+| 1 ★ | **WPG uzvar** | 37/100 | 2.53 | 2.72 | ⏳ gaida |
+| 2 | **virs 6.5** | 35/100 | 2.64 | 2.84 | ⏳ gaida |
+| 3 | **DAL virs 3.5** | 33/100 | 2.86 | 3.07 | ⏳ gaida |
 
-Savainojumi/sastāvs: WPG: vārtsargs Stuart Skinner (apstiprināts) -0.06; DAL: vārtsargs Jake Oettinger (apstiprināts) +0.06
+Savainojumi/sastāvs: WPG: vārtsargs Nico Daws (gaidāms) +0.05; DAL: vārtsargs Casey DeSmith (apstiprināts) -0.22
 
-### TB @ TOR · 02:00
-Robots: **TOR 33% · X 25% · TB 42%**, vārti 2.8–3.1 · bukmeikeri: TB 55% ar papildl., kopā 6.5 · gala rezultāts: **TB 5 - 1 TOR**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **TB uzvar** | 42/100 | 2.23 | 2.40 | ✅ izgāja |
-| 2 | **TB zem 2.5** | 40/100 | 2.33 | 2.50 | ❌ neizgāja |
-| 3 | **virs 6.5** | 37/100 | 2.49 | 2.68 | ❌ neizgāja |
-
-Savainojumi/sastāvs: TOR: vārtsargs Anthony Stolarz (gaidāms) +0.09; TB: vārtsargs Dennis Hildeby (apstiprināts) -0.10
-
-### STL @ WSH · 02:00
-Robots: **WSH 48% · X 24% · STL 28%**, vārti 3.5–2.8 · bukmeikeri: WSH 62% ar papildl., kopā 6.5 · gala rezultāts: **STL 5 - 2 WSH**
+### LA @ BUF · 01:00
+Robots: **BUF 49% · X 24% · LA 27%**, vārti 3.5–2.7 · bukmeikeri: BUF 60% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WSH virs 3.5** | 44/100 | 2.11 | 2.27 | ❌ neizgāja |
-| 2 | **virs 6.5** | 42/100 | 2.24 | 2.40 | ✅ izgāja |
-| 3 | **STL uzvar (ieskaitot papildlaiku)** | 40/100 | 2.33 | 2.50 | ✅ izgāja |
+| 1 ★ | **BUF virs 3.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **zem 5.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 3 | **LA uzvar (ieskaitot papildlaiku)** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
 
-Savainojumi/sastāvs: WSH: vārtsargs Logan Thompson (apstiprināts) +0.00; STL: vārtsargs Joel Hofer (gaidāms) +0.19
+Savainojumi/sastāvs: BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) +0.02; LA: vārtsargs Carter George (gaidāms) -0.21
 
-### SJ @ VAN · 05:00
-Robots: **VAN 29% · X 24% · SJ 47%**, vārti 3.0–3.6 · bukmeikeri: SJ 59% ar papildl., kopā 6.5 · gala rezultāts: **SJ 2 - 1 VAN**
+### NYR @ NYI · 02:00
+Robots: **NYI 40% · X 26% · NYR 35%**, vārti 3.0–2.8 · bukmeikeri: NYI 52% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VAN zem 2.5** | 42/100 | 2.22 | 2.38 | ✅ izgāja |
-| 2 | **VAN uzvar (ieskaitot papildlaiku)** | 41/100 | 2.26 | 2.43 | ❌ neizgāja |
-| 3 | **zem 5.5** | 35/100 | 2.64 | 2.84 | ✅ izgāja |
+| 1 ★ | **NYI zem 2.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
+| 2 | **NYI uzvar** | 40/100 | 2.34 | 2.52 | ⏳ gaida |
+| 3 | **virs 6.5** | 35/100 | 2.62 | 2.82 | ⏳ gaida |
 
-Savainojumi/sastāvs: VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.10; SJ: vārtsargs Yaroslav Askarov (apstiprināts) +0.02
+Savainojumi/sastāvs: NYI: vārtsargs Ilya Sorokin (gaidāms) +0.09; NYR: vārtsargs Dylan Garand (apstiprināts) +0.08
+
+### ANA @ EDM · 02:00
+Robots: **EDM 44% · X 25% · ANA 32%**, vārti 3.4–2.9 · bukmeikeri: EDM 56% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 | **ANA uzvar (ieskaitot papildlaiku)** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 ★ | **ANA zem 2.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **virs 6.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
+
+Savainojumi/sastāvs: EDM: vārtsargs Devon Levi (apstiprināts) -0.02; ANA: vārtsargs Lukas Dostal (gaidāms) -0.14
+
+### NSH @ NJ · 02:00
+Robots: **NJ 47% · X 24% · NSH 29%**, vārti 3.5–2.8 · bukmeikeri: NJ 59% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **NJ virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **virs 6.5** | 42/100 | 2.20 | 2.37 | ⏳ gaida |
+| 3 | **NSH uzvar (ieskaitot papildlaiku)** | 41/100 | 2.29 | 2.46 | ⏳ gaida |
+
+Savainojumi/sastāvs: NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06; NSH: vārtsargs Justus Annunen (apstiprināts) -0.26
+
+### SEA @ COL · 03:00
+Robots: **COL 60% · X 21% · SEA 19%**, vārti 4.1–2.5 · bukmeikeri: COL 73% ar papildl., kopā 6.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **COL zem 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **zem 5.5** | 36/100 | 2.61 | 2.80 | ⏳ gaida |
+| 3 | **SEA uzvar (ieskaitot papildlaiku)** | 29/100 | 3.18 | 3.42 | ⏳ gaida |
+
+Savainojumi/sastāvs: COL: vārtsargs Ilya Nabokov (apstiprināts) +0.01; SEA: vārtsargs Philipp Grubauer (gaidāms) +0.11
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -78,9 +89,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| MTL@MIN | **virs 5.5** | 55/100 | 1.76 | ✅ izgāja |
-| TB@TOR | **TOR virs 2.5** | 54/100 | 1.72 | ❌ neizgāja |
-| LA@CBJ | **virs 5.5** | 53/100 | 1.77 | ✅ izgāja |
+| NYR@NYI | **virs 5.5** | 55/100 | 1.76 | ⏳ gaida |
+| SEA@COL | **SEA zem 2.5** | 54/100 | 1.77 | ⏳ gaida |
+| NSH@NJ | **NSH virs 2.5** | 52/100 | 1.73 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -88,9 +99,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| LA@CBJ | **CBJ -1.5** | 23/100 | 4.03 | 4.33 | ❌ neizgāja |
-| DAL@WPG | **virs 7.5** | 23/100 | 4.03 | 4.33 | ❌ neizgāja |
-| SJ@VAN | **zem 4.5** | 22/100 | 4.14 | 4.45 | ✅ izgāja |
+| DAL@WPG | **WPG -1.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
+| SEA@COL | **zem 4.5** | 23/100 | 4.10 | 4.40 | ⏳ gaida |
+| NSH@NJ | **NJ uzvar & virs 6.5** | 23/100 | 4.12 | 4.43 | ⏳ gaida |
 
 ## Statistika
 
