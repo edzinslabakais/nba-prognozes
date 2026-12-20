@@ -348,7 +348,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -358,8 +358,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)",
      "top": true
     },
     {
@@ -370,8 +370,8 @@
      "fair_odds": 2.5,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)",
      "top": false
     },
     {
@@ -382,8 +382,8 @@
      "fair_odds": 2.65,
      "est_odds": 2.47,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)",
      "top": false
     }
    ]
@@ -391,11 +391,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
-  "hits": 7,
+  "settled": 21,
+  "hits": 9,
   "pushes": 0,
-  "expected_hits": 7.16,
-  "profit_units": -1.85
+  "expected_hits": 8.37,
+  "profit_units": -0.05
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -408,8 +408,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)",
    "away_short": "Wolfsburg",
    "home_short": "Frankfurt"
   },
@@ -444,19 +444,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": 1.03
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 2,
   "pushes": 0,
-  "expected_hits": 2.57,
-  "profit_units": -1.7
+  "expected_hits": 3.01,
+  "profit_units": -2.7
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -639,18 +639,18 @@
    "p_market": null,
    "fair_odds": 2.0,
    "est_odds": 1.86,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Wolfsburg",
    "home_short": "Frankfurt",
-   "score": null
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)"
   }
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 5,
   "pushes": 0,
-  "expected_hits": 3.08,
-  "profit_units": 3.04
+  "expected_hits": 3.58,
+  "profit_units": 2.04
  }
 }

@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 21.12.2026 00:21 (Rīgas laiks)_
+_Atjaunināts 21.12.2026 00:50 (Rīgas laiks)_
 
-## Nakts uz 21.12. — 10 spēles, koef. ≥ 2.1
+## Nakts uz 21.12. — 10 spēles, koef. ≥ 2.1 — izgāja 0/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### WSH @ BKN · 22:00
-Robots: **BKN -1.5**, kopā 223.5 · bukmeikeri: BKN -1.5, kopā 223.5
+Robots: **BKN -1.5**, kopā 223.5 · bukmeikeri: BKN -1.5, kopā 223.5 · gala rezultāts: **WSH 102 - 105 BKN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **WSH -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **WSH virs 112.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **WSH -0.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **WSH virs 112.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: BKN: Michael Porter Jr. (vairs nav komandā) -1.1; BKN: Jordan Poole (spēlēja 4/10 pēdējās) +0.6; BKN: Moritz Wagner (spēlēja 1/10 pēdējās) +0.8; WSH: Anthony Davis (spēlēja 8/10 pēdējās) +0.7
 
@@ -123,7 +123,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | OKC@ATL | **OKC zem 115.5** | 54/100 | 1.74 | ⏳ gaida |
-| WSH@BKN | **WSH virs 109.5** | 54/100 | 1.74 | ⏳ gaida |
+| WSH@BKN | **WSH virs 109.5** | 54/100 | 1.74 | ❌ neizgāja |
 | GS@MIL | **GS virs 116.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -138,21 +138,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 77/200, vienības -35.27
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 77/201, vienības -36.27
 
-2.1+ kopā: izgāja 237/600 (40%), robots gaidīja ~260.3, vienības -91.76
-1.7+ kopā: izgāja 45/84 (54%), robots gaidīja ~44.9, vienības -5.56
+2.1+ kopā: izgāja 237/603 (39%), robots gaidīja ~261.6, vienības -94.76
+1.7+ kopā: izgāja 45/85 (53%), robots gaidīja ~45.4, vienības -6.56
 Crazy Dazy kopā: izgāja 15/82 (18%), robots gaidīja ~18.6, vienības -20.79
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 124/321 | -54.96 | 36/107 | -29.97 | 25/46 | -2.42 | 7/46 | -16.95 |
+| Decembris 2026 (1.–31.12.) | 124/324 | -57.96 | 36/108 | -30.97 | 25/47 | -3.42 | 7/46 | -16.95 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 21.12. | 0/3 | 1.3 | -3.00 |
 | 20.12. | 5/12 | 5.2 | -1.28 |
 | 19.12. | 16/36 | 15.6 | -1.70 |
 | 18.12. | 1/9 | 3.9 | -6.85 |
@@ -166,10 +167,9 @@ Crazy Dazy kopā: izgāja 15/82 (18%), robots gaidīja ~18.6, vienības -20.79
 | 09.12. | 3/6 | 2.6 | +0.42 |
 | 08.12. | 7/12 | 5.2 | +3.02 |
 | 07.12. | 7/21 | 9.1 | -5.97 |
-| 06.12. | 4/6 | 2.6 | +2.58 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 600 | 40% | 43% |
+| 40-44 | 603 | 39% | 43% |

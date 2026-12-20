@@ -418,7 +418,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)"
   },
   {
    "game_id": "20261220_loewen-frankfurt_grizzlys-wolfsburg",
@@ -433,7 +434,8 @@
    "fair_odds": 2.5,
    "est_odds": 2.33,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)"
   },
   {
    "game_id": "20261220_loewen-frankfurt_grizzlys-wolfsburg",
@@ -448,7 +450,8 @@
    "fair_odds": 2.65,
    "est_odds": 2.47,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)"
   }
  ],
  "crazy": [
@@ -463,7 +466,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)"
   },
   {
    "game_id": "20261220_koelner-haie_adler-mannheim",
@@ -676,9 +680,10 @@
    "est_odds": 1.86,
    "confidence": 50,
    "data_conf": 50,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Wolfsburg",
-   "home_short": "Frankfurt"
+   "home_short": "Frankfurt",
+   "score": "WOB 4 - 4 FRA (pamatlaikā; bullīšos 4 - 5)"
   }
  ]
 }
