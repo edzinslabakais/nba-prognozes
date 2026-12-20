@@ -100,7 +100,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910145",
@@ -115,7 +116,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910145",
@@ -130,7 +132,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910146",
@@ -145,7 +148,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910146",
@@ -160,7 +164,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910146",
@@ -175,7 +180,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910147",
@@ -190,7 +196,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910147",
@@ -205,7 +212,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910147",
@@ -220,7 +228,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910148",
@@ -235,7 +244,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 114 - 106 DEN"
   },
   {
    "game_id": "401910148",
@@ -250,7 +260,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 114 - 106 DEN"
   },
   {
    "game_id": "401910148",
@@ -265,7 +276,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 114 - 106 DEN"
   }
  ],
  "crazy": [
@@ -280,7 +292,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910145",
@@ -293,7 +306,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910146",
@@ -306,7 +320,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 91 - 99 ATL"
   }
  ],
  "safe": [
@@ -324,7 +339,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910145",
@@ -340,7 +356,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910147",
@@ -356,7 +373,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 107 - 128 DAL"
   }
  ],
  "safe_all": [
@@ -374,7 +392,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910145",
@@ -390,7 +409,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910147",
@@ -406,7 +426,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910148",
@@ -422,7 +443,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 114 - 106 DEN"
   }
  ]
 }

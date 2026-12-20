@@ -20,7 +20,7 @@
    "injuries": [
     "POR: Jrue Holiday (spēlēja 5/10 pēdējās) +0.7"
    ],
-   "score": null,
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)",
    "picks": [
     {
      "category": "kopā",
@@ -30,7 +30,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)",
      "top": true
     },
     {
@@ -41,7 +42,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)",
      "top": false
     },
     {
@@ -52,7 +54,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)",
      "top": false
     }
    ]
@@ -77,7 +80,7 @@
     "ATL: Jock Landale (spēlēja 4/10 pēdējās) +0.4",
     "ORL: Franz Wagner (Out) -2.0"
    ],
-   "score": null,
+   "score": "ORL 91 - 99 ATL",
    "picks": [
     {
      "category": "kopā",
@@ -87,7 +90,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "ORL 91 - 99 ATL",
      "top": true
     },
     {
@@ -98,7 +102,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "ORL 91 - 99 ATL",
      "top": false
     },
     {
@@ -109,7 +114,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "ORL 91 - 99 ATL",
      "top": false
     }
    ]
@@ -135,7 +141,7 @@
     "CHI: Jalen Smith (Day-To-Day) -0.5",
     "CHI: Jaylin Sellers (spēlēja 1/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "CHI 107 - 128 DAL",
    "picks": [
     {
      "category": "kopā",
@@ -145,7 +151,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CHI 107 - 128 DAL",
      "top": true
     },
     {
@@ -156,7 +163,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "CHI 107 - 128 DAL",
      "top": false
     },
     {
@@ -167,7 +175,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CHI 107 - 128 DAL",
      "top": false
     }
    ]
@@ -192,7 +201,7 @@
     "DEN: Kris Dunn (jauns komandā / atgriežas) +0.7",
     "LAL: Luka Doncic (Out) -3.4"
    ],
-   "score": null,
+   "score": "LAL 114 - 106 DEN",
    "picks": [
     {
      "category": "kopā",
@@ -202,7 +211,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LAL 114 - 106 DEN",
      "top": true
     },
     {
@@ -213,7 +223,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LAL 114 - 106 DEN",
      "top": false
     },
     {
@@ -224,7 +235,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "LAL 114 - 106 DEN",
      "top": false
     }
    ]
@@ -232,11 +244,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 0,
-  "hits": 0,
+  "settled": 12,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 5.21,
+  "profit_units": -1.28
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -249,8 +261,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910145",
@@ -261,8 +273,8 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910146",
@@ -273,25 +285,25 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "ORL 91 - 99 ATL"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 4,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.74,
+  "profit_units": -1.86
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -306,8 +318,8 @@
    "p_model": 0.495,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910145",
@@ -320,8 +332,8 @@
    "p_model": 0.4971,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910147",
@@ -334,17 +346,17 @@
    "p_model": 0.409,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "CHI 107 - 128 DAL"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.6,
+  "profit_units": 0.49
  },
  "safe_all": [
   {
@@ -360,10 +372,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "ORL 91 - 99 ATL"
   },
   {
    "game_id": "401910145",
@@ -378,10 +390,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "POR 106 - 106 CHA (pamatlaikā; ar papildlaiku 119 - 108)"
   },
   {
    "game_id": "401910147",
@@ -396,10 +408,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CHI 107 - 128 DAL"
   },
   {
    "game_id": "401910148",
@@ -414,18 +426,18 @@
    "p_market": 0.5322,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAL 114 - 106 DEN"
   }
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.13,
+  "profit_units": -0.51
  }
 }
