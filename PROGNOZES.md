@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 20.12.2026 21:39 (Rīgas laiks)_
+_Atjaunināts 21.12.2026 00:21 (Rīgas laiks)_
 
 ## Nakts uz 21.12. — 10 spēles, koef. ≥ 2.1
 
@@ -40,35 +40,35 @@ Robots: **MEM -5.5**, kopā 220.5 · bukmeikeri: MEM -5.5, kopā 220.5
 Savainojumi/sastāvs: MEM: Ty Jerome (Out) -1.1; MEM: Jerami Grant (spēlēja 4/10 pēdējās) +0.5; PHX: Collin Gillespie (Out) -0.8; PHX: Dillon Brooks (Day-To-Day) -0.5
 
 ### UTAH @ CLE · 01:00
-Robots: **CLE -7.5**, kopā 237.5 · bukmeikeri: CLE -7.5, kopā 237.5
+Robots: **CLE -8.5**, kopā 237.5 · bukmeikeri: CLE -8.5, kopā 237.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 239.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **CLE -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **UTAH virs 116.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **CLE -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **CLE zem 120.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: CLE: Evan Mobley (spēlēja 5/10 pēdējās) +0.9; UTAH: Darryn Peterson (Out) -1.1; UTAH: Mo Bamba (spēlēja 4/10 pēdējās) +0.6; UTAH: Lauri Markkanen (spēlēja 5/10 pēdējās) +0.6
 
 ### SAC @ MIA · 01:00
-Robots: **MIA -13.5**, kopā 232.5 · bukmeikeri: MIA -13.5, kopā 232.5
+Robots: **MIA -14.5**, kopā 233.5 · bukmeikeri: MIA -14.5, kopā 233.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MIA -15.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIA zem 120.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **MIA -16.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **virs 235.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **MIA zem 121.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4; SAC: Zach LaVine (spēlēja 4/10 pēdējās) +1.1
 
 ### OKC @ ATL · 02:00
-Robots: **OKC -1.5**, kopā 228.5 · bukmeikeri: OKC -1.5, kopā 228.5
+Robots: **OKC -1.5**, kopā 229.5 · bukmeikeri: OKC -1.5, kopā 229.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 224.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **ATL -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **OKC zem 112.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 | **ATL virs 115.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: ATL: Jalen Johnson (Out) -1.5; ATL: Aaron Wiggins (Out) -0.9; OKC: Ajay Mitchell (Out) -1.7; OKC: Alex Caruso (Out) -0.8; OKC: Aday Mara (spēlēja 6/10 pēdējās) +0.6
 
@@ -106,12 +106,12 @@ Robots: **BOS -9.5**, kopā 214.5 · bukmeikeri: BOS -9.5, kopā 214.5
 Savainojumi/sastāvs: BOS: Paul George (spēlēja 7/10 pēdējās) +0.5
 
 ### IND @ LAC · 05:00
-Robots: **IND -5.5**, kopā 224.5 · bukmeikeri: IND -5.5, kopā 224.5
+Robots: **IND -4.5**, kopā 225.5 · bukmeikeri: IND -4.5, kopā 225.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **IND -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 227.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **IND -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 | 3 | **IND zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: LAC: Derrick Jones Jr. (vairs nav komandā) -0.9; LAC: Rui Hachimura (vairs nav komandā) -0.8; LAC: Kris Dunn (vairs nav komandā) -0.6; IND: Tyrese Haliburton (Out) -1.0
@@ -132,7 +132,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| OKC@ATL | **ATL uzvar & zem 228.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
+| OKC@ATL | **ATL uzvar & zem 229.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
 | DET@BOS | **DET uzvar** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
 | SA@NO | **SA 21+** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 

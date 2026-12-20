@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 20.12.2026 21:39 (Rīgas laiks)_
+_Atjaunināts 21.12.2026 00:21 (Rīgas laiks)_
 
 ## Nakts uz 21.12. — 7 spēles, koef. ≥ 2.1
 
@@ -37,15 +37,15 @@ Robots: **BUF 49% · X 24% · LA 27%**, vārti 3.5–2.7 · bukmeikeri: BUF 60% 
 | 2 | **zem 5.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
 | 3 | **LA uzvar (ieskaitot papildlaiku)** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
 
-Savainojumi/sastāvs: BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) +0.02; LA: vārtsargs Carter George (gaidāms) -0.21
+Savainojumi/sastāvs: BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) +0.02; LA: vārtsargs Carter George (apstiprināts) -0.21
 
 ### NYR @ NYI · 02:00
 Robots: **NYI 40% · X 26% · NYR 35%**, vārti 3.0–2.8 · bukmeikeri: NYI 52% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NYI zem 2.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
-| 2 | **NYI uzvar** | 40/100 | 2.34 | 2.52 | ⏳ gaida |
+| 1 ★ | **NYI zem 2.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
+| 2 | **NYI uzvar** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
 | 3 | **virs 6.5** | 35/100 | 2.62 | 2.82 | ⏳ gaida |
 
 Savainojumi/sastāvs: NYI: vārtsargs Ilya Sorokin (gaidāms) +0.09; NYR: vārtsargs Dylan Garand (apstiprināts) +0.08
@@ -55,31 +55,31 @@ Robots: **EDM 44% · X 25% · ANA 32%**, vārti 3.4–2.9 · bukmeikeri: EDM 56%
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **ANA uzvar (ieskaitot papildlaiku)** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 ★ | **ANA zem 2.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 | **ANA uzvar (ieskaitot papildlaiku)** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
+| 2 ★ | **ANA zem 2.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 | 3 | **virs 6.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
 
 Savainojumi/sastāvs: EDM: vārtsargs Devon Levi (apstiprināts) -0.02; ANA: vārtsargs Lukas Dostal (gaidāms) -0.14
 
 ### NSH @ NJ · 02:00
-Robots: **NJ 47% · X 24% · NSH 29%**, vārti 3.5–2.8 · bukmeikeri: NJ 59% ar papildl., kopā 6.5
+Robots: **NJ 46% · X 24% · NSH 29%**, vārti 3.4–2.8 · bukmeikeri: NJ 58% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NJ virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **virs 6.5** | 42/100 | 2.20 | 2.37 | ⏳ gaida |
-| 3 | **NSH uzvar (ieskaitot papildlaiku)** | 41/100 | 2.29 | 2.46 | ⏳ gaida |
+| 1 ★ | **NJ virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **virs 6.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
+| 3 | **NSH uzvar (ieskaitot papildlaiku)** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
 
 Savainojumi/sastāvs: NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06; NSH: vārtsargs Justus Annunen (apstiprināts) -0.26
 
 ### SEA @ COL · 03:00
-Robots: **COL 60% · X 21% · SEA 19%**, vārti 4.1–2.5 · bukmeikeri: COL 73% ar papildl., kopā 6.5
+Robots: **COL 64% · X 20% · SEA 17%**, vārti 4.2–2.4 · bukmeikeri: COL 77% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **COL zem 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **zem 5.5** | 36/100 | 2.61 | 2.80 | ⏳ gaida |
-| 3 | **SEA uzvar (ieskaitot papildlaiku)** | 29/100 | 3.18 | 3.42 | ⏳ gaida |
+| 1 | **COL zem 3.5** | 41/100 | 2.26 | 2.43 | ⏳ gaida |
+| 2 ★ | **COL -2.5** | 36/100 | 2.62 | 2.82 | ⏳ gaida |
+| 3 | **zem 5.5** | 35/100 | 2.68 | 2.89 | ⏳ gaida |
 
 Savainojumi/sastāvs: COL: vārtsargs Ilya Nabokov (apstiprināts) +0.01; SEA: vārtsargs Philipp Grubauer (gaidāms) +0.11
 
@@ -89,9 +89,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
+| SEA@COL | **SEA zem 2.5** | 56/100 | 1.70 | ⏳ gaida |
 | NYR@NYI | **virs 5.5** | 55/100 | 1.76 | ⏳ gaida |
-| SEA@COL | **SEA zem 2.5** | 54/100 | 1.77 | ⏳ gaida |
-| NSH@NJ | **NSH virs 2.5** | 52/100 | 1.73 | ⏳ gaida |
+| NSH@NJ | **NSH virs 2.5** | 53/100 | 1.71 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
