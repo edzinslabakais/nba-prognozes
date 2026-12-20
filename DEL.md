@@ -1,6 +1,6 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 20.12.2026 14:36 (Rīgas laiks)_
+_Atjaunināts 20.12.2026 17:43 (Rīgas laiks)_
 
 ## Spēles 20.12. — 7 spēles, koef. ≥ 2.1
 
@@ -61,12 +61,12 @@ Robots: **SWW 48% · X 17% · IEC 34%**, vārti 3.1–2.7
 | 3 | **virs 6.5** | 36/100 | 2.59 | 2.79 | ⏳ gaida |
 
 ### WOB @ FRA · 20:00
-Robots: **FRA 48% · X 19% · WOB 33%**, vārti 2.7–2.3
+Robots: **FRA 47% · X 19% · WOB 34%**, vārti 2.7–2.3
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WOB uzvar (ieskaitot papildlaiku)** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
-| 2 | **WOB virs 2.5** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
+| 1 ★ | **WOB uzvar (ieskaitot papildlaiku)** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **WOB virs 2.5** | 40/100 | 2.33 | 2.50 | ⏳ gaida |
 | 3 | **virs 5.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7

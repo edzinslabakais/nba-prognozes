@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "min_odds": 2.1,
- "generated_at": "2026-12-20T10:19+00:00",
+ "generated_at": "2026-12-20T15:43+00:00",
  "games": [
   {
    "game_id": "20261220_eisbaeren-berlin_erc-ingolstadt",
@@ -325,7 +325,7 @@
    "home_short": "Frankfurt",
    "start_utc": "2026-12-20 18:00:00+00:00",
    "riga_time": "20.12 20:00",
-   "robot_line": "FRA 48% · X 19% · WOB 33%",
+   "robot_line": "FRA 47% · X 19% · WOB 34%",
    "robot_total": "vārti 2.7–2.3",
    "market_line": "—",
    "market_total": null,
@@ -335,10 +335,10 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "WOB uzvar (ieskaitot papildlaiku)",
-     "p_model": 0.4282,
+     "p_model": 0.4323,
      "p_market": null,
-     "fair_odds": 2.34,
-     "est_odds": 2.17,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
      "confidence": 43,
      "result": null,
      "top": true
@@ -346,10 +346,10 @@
     {
      "category": "komandas vārti",
      "bet": "WOB virs 2.5",
-     "p_model": 0.3959,
+     "p_model": 0.3992,
      "p_market": null,
-     "fair_odds": 2.53,
-     "est_odds": 2.35,
+     "fair_odds": 2.5,
+     "est_odds": 2.33,
      "confidence": 40,
      "result": null,
      "top": false
@@ -357,7 +357,7 @@
     {
      "category": "kopā",
      "bet": "virs 5.5",
-     "p_model": 0.3767,
+     "p_model": 0.3769,
      "p_market": null,
      "fair_odds": 2.65,
      "est_odds": 2.47,
@@ -588,24 +588,6 @@
    "score": null
   },
   {
-   "game_id": "20261220_loewen-frankfurt_grizzlys-wolfsburg",
-   "game": "WOB@FRA",
-   "start_utc": "2026-12-20 18:00:00+00:00",
-   "riga_time": "20.12 20:00",
-   "category": "komandas vārti",
-   "bet": "FRA zem 2.5",
-   "confidence": 50,
-   "data_conf": 50,
-   "p_model": 0.4978,
-   "p_market": null,
-   "fair_odds": 2.01,
-   "est_odds": 1.87,
-   "result": null,
-   "away_short": "Wolfsburg",
-   "home_short": "Frankfurt",
-   "score": null
-  },
-  {
    "game_id": "20261220_augsburger-panther_pinguins-bremerhaven",
    "game": "BHV@AEV",
    "start_utc": "2026-12-20 13:00:00+00:00",
@@ -621,6 +603,24 @@
    "result": null,
    "away_short": "Bremerhaven",
    "home_short": "Augsburg",
+   "score": null
+  },
+  {
+   "game_id": "20261220_loewen-frankfurt_grizzlys-wolfsburg",
+   "game": "WOB@FRA",
+   "start_utc": "2026-12-20 18:00:00+00:00",
+   "riga_time": "20.12 20:00",
+   "category": "komandas vārti",
+   "bet": "FRA zem 2.5",
+   "confidence": 50,
+   "data_conf": 50,
+   "p_model": 0.5006,
+   "p_market": null,
+   "fair_odds": 2.0,
+   "est_odds": 1.86,
+   "result": null,
+   "away_short": "Wolfsburg",
+   "home_short": "Frankfurt",
    "score": null
   }
  ],
