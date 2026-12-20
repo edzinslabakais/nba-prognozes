@@ -130,7 +130,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ING 4 - 3 EBB"
   },
   {
    "game_id": "20261220_eisbaeren-berlin_erc-ingolstadt",
@@ -145,7 +146,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 4 - 3 EBB"
   },
   {
    "game_id": "20261220_eisbaeren-berlin_erc-ingolstadt",
@@ -160,7 +162,8 @@
    "fair_odds": 2.57,
    "est_odds": 2.39,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 4 - 3 EBB"
   },
   {
    "game_id": "20261220_koelner-haie_adler-mannheim",
@@ -175,7 +178,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "MAN 1 - 1 KEC (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "20261220_koelner-haie_adler-mannheim",
@@ -190,7 +194,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAN 1 - 1 KEC (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "20261220_koelner-haie_adler-mannheim",
@@ -205,7 +210,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.51,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAN 1 - 1 KEC (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "20261220_augsburger-panther_pinguins-bremerhaven",
@@ -220,7 +226,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "BHV 2 - 2 AEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261220_augsburger-panther_pinguins-bremerhaven",
@@ -235,7 +242,8 @@
    "fair_odds": 2.46,
    "est_odds": 2.29,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 2 - 2 AEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261220_augsburger-panther_pinguins-bremerhaven",
@@ -250,7 +258,8 @@
    "fair_odds": 2.92,
    "est_odds": 2.71,
    "confidence": 34,
-   "result": null
+   "result": "neizgāja",
+   "score": "BHV 2 - 2 AEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261220_nuernberg-ice-tigers_straubing-tigers",
@@ -265,7 +274,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "STR 0 - 1 NIT"
   },
   {
    "game_id": "20261220_nuernberg-ice-tigers_straubing-tigers",
@@ -280,7 +290,8 @@
    "fair_odds": 2.56,
    "est_odds": 2.38,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "STR 0 - 1 NIT"
   },
   {
    "game_id": "20261220_nuernberg-ice-tigers_straubing-tigers",
@@ -295,7 +306,8 @@
    "fair_odds": 2.89,
    "est_odds": 2.69,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "STR 0 - 1 NIT"
   },
   {
    "game_id": "20261220_ehc-red-bull-muenchen_krefeld-pinguine",
@@ -310,7 +322,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "KEV 0 - 0 RBM"
   },
   {
    "game_id": "20261220_ehc-red-bull-muenchen_krefeld-pinguine",
@@ -325,7 +338,8 @@
    "fair_odds": 2.55,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "KEV 0 - 0 RBM"
   },
   {
    "game_id": "20261220_ehc-red-bull-muenchen_krefeld-pinguine",
@@ -340,7 +354,8 @@
    "fair_odds": 2.93,
    "est_odds": 2.72,
    "confidence": 34,
-   "result": null
+   "result": "neizgāja",
+   "score": "KEV 0 - 0 RBM"
   },
   {
    "game_id": "20261220_schwenninger-wild-wings_iserlohn-roosters",
@@ -355,7 +370,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IEC 1 - 0 SWW"
   },
   {
    "game_id": "20261220_schwenninger-wild-wings_iserlohn-roosters",
@@ -370,7 +386,8 @@
    "fair_odds": 2.5,
    "est_odds": 2.33,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "IEC 1 - 0 SWW"
   },
   {
    "game_id": "20261220_schwenninger-wild-wings_iserlohn-roosters",
@@ -385,7 +402,8 @@
    "fair_odds": 2.79,
    "est_odds": 2.59,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 1 - 0 SWW"
   },
   {
    "game_id": "20261220_loewen-frankfurt_grizzlys-wolfsburg",
@@ -458,7 +476,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAN 1 - 1 KEC (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "20261220_schwenninger-wild-wings_iserlohn-roosters",
@@ -471,7 +490,8 @@
    "fair_odds": 4.39,
    "est_odds": 4.08,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 1 - 0 SWW"
   }
  ],
  "safe": [
@@ -489,7 +509,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "MAN 1 - 1 KEC (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "20261220_eisbaeren-berlin_erc-ingolstadt",
@@ -505,7 +526,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "ING 4 - 3 EBB"
   },
   {
    "game_id": "20261220_nuernberg-ice-tigers_straubing-tigers",
@@ -521,7 +543,8 @@
    "est_odds": 1.81,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "STR 0 - 1 NIT"
   }
  ],
  "safe_all": [
@@ -539,9 +562,10 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Mannheim",
-   "home_short": "Köln"
+   "home_short": "Köln",
+   "score": "MAN 1 - 1 KEC (pamatlaikā; papildlaikā 1 - 2)"
   },
   {
    "game_id": "20261220_eisbaeren-berlin_erc-ingolstadt",
@@ -557,9 +581,10 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Ingolstadt",
-   "home_short": "Berlin"
+   "home_short": "Berlin",
+   "score": "ING 4 - 3 EBB"
   },
   {
    "game_id": "20261220_nuernberg-ice-tigers_straubing-tigers",
@@ -575,9 +600,10 @@
    "est_odds": 1.81,
    "confidence": 51,
    "data_conf": 51,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Straubing",
-   "home_short": "Nürnberg"
+   "home_short": "Nürnberg",
+   "score": "STR 0 - 1 NIT"
   },
   {
    "game_id": "20261220_schwenninger-wild-wings_iserlohn-roosters",
@@ -593,9 +619,10 @@
    "est_odds": 1.85,
    "confidence": 50,
    "data_conf": 50,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Iserlohn",
-   "home_short": "Schwenningen"
+   "home_short": "Schwenningen",
+   "score": "IEC 1 - 0 SWW"
   },
   {
    "game_id": "20261220_ehc-red-bull-muenchen_krefeld-pinguine",
@@ -611,9 +638,10 @@
    "est_odds": 1.87,
    "confidence": 50,
    "data_conf": 50,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Krefeld",
-   "home_short": "München"
+   "home_short": "München",
+   "score": "KEV 0 - 0 RBM"
   },
   {
    "game_id": "20261220_augsburger-panther_pinguins-bremerhaven",
@@ -629,9 +657,10 @@
    "est_odds": 1.87,
    "confidence": 50,
    "data_conf": 50,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Bremerhaven",
-   "home_short": "Augsburg"
+   "home_short": "Augsburg",
+   "score": "BHV 2 - 2 AEV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261220_loewen-frankfurt_grizzlys-wolfsburg",
