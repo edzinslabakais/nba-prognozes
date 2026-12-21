@@ -151,7 +151,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 1 - 4 DET"
   },
   {
    "game_id": "401892971",
@@ -166,7 +167,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 1 - 4 DET"
   },
   {
    "game_id": "401892971",
@@ -181,7 +183,8 @@
    "fair_odds": 2.61,
    "est_odds": 2.43,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 1 - 4 DET"
   },
   {
    "game_id": "401892973",
@@ -196,7 +199,8 @@
    "fair_odds": 2.72,
    "est_odds": 2.53,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 5 - 3 WPG"
   },
   {
    "game_id": "401892973",
@@ -211,7 +215,8 @@
    "fair_odds": 2.84,
    "est_odds": 2.64,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 5 - 3 WPG"
   },
   {
    "game_id": "401892973",
@@ -226,7 +231,8 @@
    "fair_odds": 3.07,
    "est_odds": 2.86,
    "confidence": 33,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 5 - 3 WPG"
   },
   {
    "game_id": "401892972",
@@ -466,7 +472,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 5 - 3 WPG"
   },
   {
    "game_id": "401892977",
@@ -560,7 +567,8 @@
    "est_odds": 1.84,
    "confidence": 50,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 5 - 3 WPG"
   },
   {
    "game_id": "401892971",
@@ -576,7 +584,8 @@
    "est_odds": 1.9,
    "confidence": 49,
    "data_conf": 50,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 1 - 4 DET"
   },
   {
    "game_id": "401892977",

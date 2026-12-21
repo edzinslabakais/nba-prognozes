@@ -1,30 +1,30 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 21.12.2026 00:21 (Rīgas laiks)_
+_Atjaunināts 21.12.2026 03:37 (Rīgas laiks)_
 
-## Nakts uz 21.12. — 7 spēles, koef. ≥ 2.1
+## Nakts uz 21.12. — 7 spēles, koef. ≥ 2.1 — izgāja 3/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### TB @ DET · 00:00
-Robots: **DET 36% · X 25% · TB 38%**, vārti 3.0–3.0 · bukmeikeri: TB 50% ar papildl., kopā 6.5
+Robots: **DET 36% · X 25% · TB 38%**, vārti 3.0–3.0 · bukmeikeri: TB 50% ar papildl., kopā 6.5 · gala rezultāts: **TB 1 - 4 DET**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
-| 2 | **DET zem 2.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 3 | **TB uzvar** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 44/100 | 2.11 | 2.27 | ✅ izgāja |
+| 2 | **DET zem 2.5** | 43/100 | 2.17 | 2.33 | ❌ neizgāja |
+| 3 | **TB uzvar** | 38/100 | 2.43 | 2.61 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DET: vārtsargs John Gibson (gaidāms) -0.21; TB: vārtsargs Mads Sogaard (gaidāms) -0.15
 
 ### DAL @ WPG · 00:00
-Robots: **WPG 37% · X 26% · DAL 38%**, vārti 2.9–2.9 · bukmeikeri: DAL 52% ar papildl., kopā 5.5
+Robots: **WPG 37% · X 26% · DAL 38%**, vārti 2.9–2.9 · bukmeikeri: DAL 52% ar papildl., kopā 5.5 · gala rezultāts: **DAL 5 - 3 WPG**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **WPG uzvar** | 37/100 | 2.53 | 2.72 | ⏳ gaida |
-| 2 | **virs 6.5** | 35/100 | 2.64 | 2.84 | ⏳ gaida |
-| 3 | **DAL virs 3.5** | 33/100 | 2.86 | 3.07 | ⏳ gaida |
+| 1 ★ | **WPG uzvar** | 37/100 | 2.53 | 2.72 | ❌ neizgāja |
+| 2 | **virs 6.5** | 35/100 | 2.64 | 2.84 | ✅ izgāja |
+| 3 | **DAL virs 3.5** | 33/100 | 2.86 | 3.07 | ✅ izgāja |
 
 Savainojumi/sastāvs: WPG: vārtsargs Nico Daws (gaidāms) +0.05; DAL: vārtsargs Casey DeSmith (apstiprināts) -0.22
 
@@ -99,27 +99,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| DAL@WPG | **WPG -1.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
+| DAL@WPG | **WPG -1.5** | 23/100 | 4.04 | 4.35 | ❌ neizgāja |
 | SEA@COL | **zem 4.5** | 23/100 | 4.10 | 4.40 | ⏳ gaida |
 | NSH@NJ | **NJ uzvar & virs 6.5** | 23/100 | 4.12 | 4.43 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 91/216, vienības -16.60
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 92/218, vienības -16.49
 
-2.1+ kopā: izgāja 251/648 (39%), robots gaidīja ~257.7, vienības -63.54
+2.1+ kopā: izgāja 254/654 (39%), robots gaidīja ~260.0, vienības -61.93
 1.7+ kopā: izgāja 53/84 (63%), robots gaidīja ~44.5, vienības +9.07
-Crazy Dazy kopā: izgāja 22/84 (26%), robots gaidīja ~19.2, vienības +6.11
+Crazy Dazy kopā: izgāja 22/85 (26%), robots gaidīja ~19.4, vienības +5.11
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 142/381 | -48.89 | 56/127 | -4.30 | 34/55 | +4.56 | 13/55 | -1.59 |
+| Decembris 2026 (1.–31.12.) | 145/387 | -47.28 | 57/129 | -4.19 | 34/55 | +4.56 | 13/56 | -2.59 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 21.12. | 3/6 | 2.3 | +1.61 |
 | 20.12. | 10/18 | 7.0 | +5.87 |
 | 19.12. | 5/21 | 8.3 | -9.15 |
 | 18.12. | 9/24 | 9.5 | -2.97 |
@@ -133,12 +134,11 @@ Crazy Dazy kopā: izgāja 22/84 (26%), robots gaidīja ~19.2, vienības +6.11
 | 10.12. | 4/9 | 3.4 | +0.58 |
 | 09.12. | 11/30 | 11.8 | -3.89 |
 | 08.12. | 3/9 | 3.5 | -1.96 |
-| 07.12. | 7/18 | 6.9 | -1.83 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 56 | 29% | 31% |
-| 35-39 | 203 | 34% | 38% |
-| 40-44 | 389 | 43% | 42% |
+| 0-34 | 57 | 30% | 31% |
+| 35-39 | 206 | 34% | 38% |
+| 40-44 | 391 | 43% | 42% |
