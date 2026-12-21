@@ -247,7 +247,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 2 - 5 BUF"
   },
   {
    "game_id": "401892972",
@@ -262,7 +263,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 5 BUF"
   },
   {
    "game_id": "401892972",
@@ -277,7 +279,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 5 BUF"
   },
   {
    "game_id": "401892975",
@@ -292,7 +295,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892975",
@@ -307,7 +311,8 @@
    "fair_odds": 2.53,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892975",
@@ -322,7 +327,8 @@
    "fair_odds": 2.82,
    "est_odds": 2.62,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892976",
@@ -337,7 +343,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 2 - 3 EDM"
   },
   {
    "game_id": "401892976",
@@ -352,7 +359,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ANA 2 - 3 EDM"
   },
   {
    "game_id": "401892976",
@@ -367,7 +375,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ANA 2 - 3 EDM"
   },
   {
    "game_id": "401892974",
@@ -382,7 +391,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 NJ"
   },
   {
    "game_id": "401892974",
@@ -397,7 +407,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 NJ"
   },
   {
    "game_id": "401892974",
@@ -412,7 +423,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 3 - 2 NJ"
   },
   {
    "game_id": "401892977",
@@ -427,7 +439,8 @@
    "fair_odds": 2.43,
    "est_odds": 2.26,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892977",
@@ -442,7 +455,8 @@
    "fair_odds": 2.82,
    "est_odds": 2.62,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892977",
@@ -457,7 +471,8 @@
    "fair_odds": 2.89,
    "est_odds": 2.68,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   }
  ],
  "crazy": [
@@ -486,7 +501,8 @@
    "fair_odds": 4.4,
    "est_odds": 4.1,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892974",
@@ -499,7 +515,8 @@
    "fair_odds": 4.43,
    "est_odds": 4.12,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 NJ"
   }
  ],
  "safe": [
@@ -517,7 +534,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892975",
@@ -533,7 +551,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892974",
@@ -549,7 +568,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 3 - 2 NJ"
   }
  ],
  "safe_all": [
@@ -601,7 +621,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 56,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892975",
@@ -617,7 +638,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892974",
@@ -633,7 +655,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 3 - 2 NJ"
   },
   {
    "game_id": "401892972",
@@ -649,7 +672,8 @@
    "est_odds": 1.81,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 2 - 5 BUF"
   },
   {
    "game_id": "401892976",
@@ -665,7 +689,8 @@
    "est_odds": 2.15,
    "confidence": 43,
    "data_conf": 45,
-   "result": null
+   "result": "izgāja",
+   "score": "ANA 2 - 3 EDM"
   }
  ]
 }

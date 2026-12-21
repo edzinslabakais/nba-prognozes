@@ -464,7 +464,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910154",
@@ -479,7 +480,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910154",
@@ -494,7 +496,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910155",
@@ -509,7 +512,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "SA 109 - 96 NO"
   },
   {
    "game_id": "401910155",
@@ -524,7 +528,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SA 109 - 96 NO"
   },
   {
    "game_id": "401910155",
@@ -539,7 +544,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "SA 109 - 96 NO"
   },
   {
    "game_id": "401910157",
@@ -554,7 +560,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 116 - 101 MIL"
   },
   {
    "game_id": "401910157",
@@ -569,7 +576,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "GS 116 - 101 MIL"
   },
   {
    "game_id": "401910157",
@@ -584,7 +592,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 116 - 101 MIL"
   },
   {
    "game_id": "401910156",
@@ -599,7 +608,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910156",
@@ -614,7 +624,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910156",
@@ -629,7 +640,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910158",
@@ -644,7 +656,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 132 - 124 LAC"
   },
   {
    "game_id": "401910158",
@@ -659,7 +672,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 132 - 124 LAC"
   },
   {
    "game_id": "401910158",
@@ -674,7 +688,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 132 - 124 LAC"
   }
  ],
  "crazy": [
@@ -689,7 +704,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910156",
@@ -702,7 +718,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910155",
@@ -715,7 +732,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SA 109 - 96 NO"
   }
  ],
  "safe": [
@@ -733,7 +751,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910149",
@@ -766,7 +785,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 116 - 101 MIL"
   }
  ],
  "safe_all": [
@@ -835,7 +855,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910157",
@@ -851,7 +872,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "GS 116 - 101 MIL"
   },
   {
    "game_id": "401910158",
@@ -867,7 +889,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 132 - 124 LAC"
   },
   {
    "game_id": "401910152",
@@ -900,7 +923,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910155",
@@ -916,7 +940,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "SA 109 - 96 NO"
   },
   {
    "game_id": "401910153",

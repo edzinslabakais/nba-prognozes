@@ -321,7 +321,7 @@
     "OKC: Alex Caruso (Out) -0.8",
     "OKC: Aday Mara (spēlēja 6/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "OKC 120 - 110 ATL",
    "picks": [
     {
      "category": "kopā",
@@ -331,8 +331,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 120 - 110 ATL",
      "top": true
     },
     {
@@ -343,8 +343,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 120 - 110 ATL",
      "top": false
     },
     {
@@ -355,8 +355,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "OKC 120 - 110 ATL",
      "top": false
     }
    ]
@@ -383,7 +383,7 @@
     "SA: Victor Wembanyama (spēlēja 9/10 pēdējās) +0.5",
     "SA: Dylan Harper (spēlēja 7/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "SA 109 - 96 NO",
    "picks": [
     {
      "category": "starpība",
@@ -393,8 +393,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SA 109 - 96 NO",
      "top": true
     },
     {
@@ -405,8 +405,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SA 109 - 96 NO",
      "top": false
     },
     {
@@ -417,8 +417,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SA 109 - 96 NO",
      "top": false
     }
    ]
@@ -442,7 +442,7 @@
     "MIL: Tyler Herro (spēlēja 8/10 pēdējās) +0.4",
     "MIL: Kasparas Jakucionis (spēlēja 2/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "GS 116 - 101 MIL",
    "picks": [
     {
      "category": "kopā",
@@ -452,8 +452,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "GS 116 - 101 MIL",
      "top": true
     },
     {
@@ -464,8 +464,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "GS 116 - 101 MIL",
      "top": false
     },
     {
@@ -476,8 +476,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "GS 116 - 101 MIL",
      "top": false
     }
    ]
@@ -499,7 +499,7 @@
    "injuries": [
     "BOS: Paul George (spēlēja 7/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "DET 115 - 118 BOS",
    "picks": [
     {
      "category": "starpība",
@@ -509,8 +509,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DET 115 - 118 BOS",
      "top": true
     },
     {
@@ -521,8 +521,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DET 115 - 118 BOS",
      "top": false
     },
     {
@@ -533,8 +533,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DET 115 - 118 BOS",
      "top": false
     }
    ]
@@ -559,7 +559,7 @@
     "LAC: Kris Dunn (vairs nav komandā) -0.6",
     "IND: Tyrese Haliburton (Out) -1.0"
    ],
-   "score": null,
+   "score": "IND 132 - 124 LAC",
    "picks": [
     {
      "category": "kopā",
@@ -569,8 +569,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 132 - 124 LAC",
      "top": true
     },
     {
@@ -581,8 +581,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 132 - 124 LAC",
      "top": false
     },
     {
@@ -593,8 +593,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 132 - 124 LAC",
      "top": false
     }
    ]
@@ -602,11 +602,11 @@
  ],
  "summary": {
   "picks": 30,
-  "settled": 15,
-  "hits": 5,
+  "settled": 30,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 6.51,
-  "profit_units": -4.28
+  "expected_hits": 13.02,
+  "profit_units": -6.44
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -619,8 +619,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910156",
@@ -631,8 +631,8 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910155",
@@ -643,25 +643,25 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SA 109 - 96 NO"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 10,
-  "settled": 5,
-  "hits": 2,
+  "settled": 10,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 2.18,
-  "profit_units": -0.72
+  "expected_hits": 4.35,
+  "profit_units": 0.7
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -676,8 +676,8 @@
    "p_model": 0.6569,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910149",
@@ -704,17 +704,17 @@
    "p_model": 0.5434,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "GS 116 - 101 MIL"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": -1
+  "expected_hits": 1.6,
+  "profit_units": -3
  },
  "safe_all": [
   {
@@ -784,10 +784,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "OKC 120 - 110 ATL"
   },
   {
    "game_id": "401910157",
@@ -802,10 +802,10 @@
    "p_market": 0.5336,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "GS 116 - 101 MIL"
   },
   {
    "game_id": "401910158",
@@ -820,10 +820,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 132 - 124 LAC"
   },
   {
    "game_id": "401910152",
@@ -856,10 +856,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 115 - 118 BOS"
   },
   {
    "game_id": "401910155",
@@ -874,10 +874,10 @@
    "p_market": 0.5317,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SA 109 - 96 NO"
   },
   {
    "game_id": "401910153",
@@ -900,10 +900,10 @@
  ],
  "safe_all_summary": {
   "picks": 10,
-  "settled": 5,
-  "hits": 0,
+  "settled": 10,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 2.66,
-  "profit_units": -5
+  "expected_hits": 5.33,
+  "profit_units": -6.51
  }
 }

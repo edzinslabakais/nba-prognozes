@@ -137,7 +137,7 @@
     "BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) +0.02",
     "LA: vārtsargs Carter George (apstiprināts) -0.21"
    ],
-   "score": null,
+   "score": "LA 2 - 5 BUF",
    "picks": [
     {
      "category": "komandas vārti",
@@ -147,8 +147,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LA 2 - 5 BUF",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LA 2 - 5 BUF",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.36,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LA 2 - 5 BUF",
      "top": false
     }
    ]
@@ -195,7 +195,7 @@
     "NYI: vārtsargs Ilya Sorokin (gaidāms) +0.09",
     "NYR: vārtsargs Dylan Garand (apstiprināts) +0.08"
    ],
-   "score": null,
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -205,8 +205,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)",
      "top": true
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 2.53,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "fair_odds": 2.82,
      "est_odds": 2.62,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)",
      "top": false
     }
    ]
@@ -253,7 +253,7 @@
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.02",
     "ANA: vārtsargs Lukas Dostal (gaidāms) -0.14"
    ],
-   "score": null,
+   "score": "ANA 2 - 3 EDM",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -263,8 +263,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ANA 2 - 3 EDM",
      "top": false
     },
     {
@@ -275,8 +275,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "ANA 2 - 3 EDM",
      "top": true
     },
     {
@@ -287,8 +287,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "ANA 2 - 3 EDM",
      "top": false
     }
    ]
@@ -311,7 +311,7 @@
     "NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06",
     "NSH: vārtsargs Justus Annunen (apstiprināts) -0.26"
    ],
-   "score": null,
+   "score": "NSH 3 - 2 NJ",
    "picks": [
     {
      "category": "komandas vārti",
@@ -321,8 +321,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NSH 3 - 2 NJ",
      "top": true
     },
     {
@@ -333,8 +333,8 @@
      "fair_odds": 2.37,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NSH 3 - 2 NJ",
      "top": false
     },
     {
@@ -345,8 +345,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NSH 3 - 2 NJ",
      "top": false
     }
    ]
@@ -369,7 +369,7 @@
     "COL: vārtsargs Ilya Nabokov (apstiprināts) +0.01",
     "SEA: vārtsargs Philipp Grubauer (gaidāms) +0.11"
    ],
-   "score": null,
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -379,8 +379,8 @@
      "fair_odds": 2.43,
      "est_odds": 2.26,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)",
      "top": false
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.82,
      "est_odds": 2.62,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)",
      "top": true
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.89,
      "est_odds": 2.68,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)",
      "top": false
     }
    ]
@@ -412,11 +412,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 6,
-  "hits": 3,
+  "settled": 21,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 2.3,
-  "profit_units": 1.61
+  "expected_hits": 8.41,
+  "profit_units": -6.88
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -441,8 +441,8 @@
    "confidence": 23,
    "fair_odds": 4.4,
    "est_odds": 4.1,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892974",
@@ -453,25 +453,25 @@
    "confidence": 23,
    "fair_odds": 4.43,
    "est_odds": 4.12,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NSH 3 - 2 NJ"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.68,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 7,
-  "settled": 2,
-  "hits": 1,
+  "settled": 7,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0.81,
-  "profit_units": 0.11
+  "expected_hits": 2.9,
+  "profit_units": -0.62
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -486,8 +486,8 @@
    "p_model": 0.477,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892975",
@@ -500,8 +500,8 @@
    "p_model": 0.4577,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892974",
@@ -514,17 +514,17 @@
    "p_model": 0.5906,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "NSH 3 - 2 NJ"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.62,
+  "profit_units": 0.47
  },
  "safe_all": [
   {
@@ -576,10 +576,10 @@
    "p_market": 0.5645,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SEA 4 - 4 COL (pamatlaikā; papildlaikā 4 - 5)"
   },
   {
    "game_id": "401892975",
@@ -594,10 +594,10 @@
    "p_market": 0.5475,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NYR 3 - 3 NYI (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "401892974",
@@ -612,10 +612,10 @@
    "p_market": 0.5311,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NSH 3 - 2 NJ"
   },
   {
    "game_id": "401892972",
@@ -630,10 +630,10 @@
    "p_market": 0.5185,
    "fair_odds": 1.94,
    "est_odds": 1.81,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LA 2 - 5 BUF"
   },
   {
    "game_id": "401892976",
@@ -648,18 +648,18 @@
    "p_market": 0.4462,
    "fair_odds": 2.31,
    "est_odds": 2.15,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "ANA 2 - 3 EDM"
   }
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 2,
-  "hits": 2,
+  "settled": 7,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 1.0,
-  "profit_units": 1.74
+  "expected_hits": 3.56,
+  "profit_units": 2.36
  }
 }
