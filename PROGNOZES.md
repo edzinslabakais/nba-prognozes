@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 22.12.2026 01:45 (Rīgas laiks)_
+_Atjaunināts 22.12.2026 03:23 (Rīgas laiks)_
 
 ## Nakts uz 22.12. — 10 spēles, koef. ≥ 2.1
 
@@ -95,24 +95,24 @@ Robots: **SA -11.5**, kopā 223.5 · bukmeikeri: SA -11.5, kopā 223.5
 Savainojumi/sastāvs: SA: Victor Wembanyama (Out) -4.5; SA: Devin Vassell (Out) -1.2; SA: De'Aaron Fox (Out) -0.6; MIL: Tyler Herro (Out) -1.4; MIL: Kyle Kuzma (Out) -0.6; MIL: Jaime Jaquez Jr. (Out) -0.5
 
 ### IND @ LAL · 05:00
-Robots: **LAL -9.5**, kopā 230.5 · bukmeikeri: LAL -9.5, kopā 230.5
+Robots: **LAL -9.5**, kopā 232.5 · bukmeikeri: LAL -9.5, kopā 232.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **LAL -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAL zem 117.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **LAL zem 118.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: LAL: Luka Doncic (spēlēja 7/10 pēdējās) +1.3; IND: Tyrese Haliburton (Out) -1.0
 
 ### DEN @ LAC · 05:30
-Robots: **DEN -11.5**, kopā 230.5 · bukmeikeri: DEN -11.5, kopā 230.5
+Robots: **DEN -10.5**, kopā 229.5 · bukmeikeri: DEN -10.5, kopā 229.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DEN -13.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **DEN zem 118.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **DEN -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **DEN zem 117.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: LAC: Darius Garland (Out) -1.8; LAC: Isaiah Jackson (Out) -0.9; LAC: Derrick Jones Jr. (vairs nav komandā) -0.8; DEN: Trevon Brazile (Out) -0.6; DEN: Aaron Gordon (vairs nav komandā) -0.5; DEN: Kris Dunn (spēlēja 1/10 pēdējās) +0.6
 

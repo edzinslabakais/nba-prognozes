@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 22.12.2026 01:45 (Rīgas laiks)_
+_Atjaunināts 22.12.2026 03:23 (Rīgas laiks)_
 
 ## Nakts uz 22.12. — 4 spēles, koef. ≥ 2.1
 
@@ -33,9 +33,9 @@ Robots: **VAN 19% · X 21% · UTA 60%**, vārti 2.4–3.9 · bukmeikeri: UTA 71%
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VAN virs 2.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 6.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 3 | **UTA virs 4.5** | 32/100 | 2.88 | 3.10 | ⏳ gaida |
+| 1 ★ | **VAN virs 2.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **virs 6.5** | 42/100 | 2.19 | 2.35 | ⏳ gaida |
+| 3 | **UTA virs 4.5** | 33/100 | 2.83 | 3.05 | ⏳ gaida |
 
 Savainojumi/sastāvs: VAN: vārtsargs Leevi Merilainen (gaidāms) +0.10; UTA: vārtsargs Karel Vejmelka (gaidāms) +0.02
 
