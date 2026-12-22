@@ -94,7 +94,8 @@
    "fair_odds": 2.51,
    "est_odds": 2.34,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 7 - 5 FLA"
   },
   {
    "game_id": "401892979",
@@ -109,7 +110,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.56,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 7 - 5 FLA"
   },
   {
    "game_id": "401892979",
@@ -124,7 +126,8 @@
    "fair_odds": 3.79,
    "est_odds": 3.52,
    "confidence": 26,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 7 - 5 FLA"
   },
   {
    "game_id": "401892980",
@@ -139,7 +142,8 @@
    "fair_odds": 2.65,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 3 - 3 PHI (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892980",
@@ -154,7 +158,8 @@
    "fair_odds": 2.86,
    "est_odds": 2.66,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 3 - 3 PHI (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892980",
@@ -169,7 +174,8 @@
    "fair_odds": 3.08,
    "est_odds": 2.86,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 3 - 3 PHI (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892981",
@@ -274,7 +280,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 7 - 5 FLA"
   },
   {
    "game_id": "401892980",
@@ -287,7 +294,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "CBJ 3 - 3 PHI (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892981",
@@ -318,7 +326,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 7 - 5 FLA"
   },
   {
    "game_id": "401892981",
@@ -350,7 +359,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 3 - 3 PHI (pamatlaikā; papildlaikā 4 - 3)"
   }
  ],
  "safe_all": [
@@ -368,7 +378,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "STL 7 - 5 FLA"
   },
   {
    "game_id": "401892980",
@@ -384,7 +395,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CBJ 3 - 3 PHI (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401892981",
