@@ -98,7 +98,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "ULK 90 - 71 BES"
   },
   {
    "game_id": "E2026_181",
@@ -113,7 +114,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ULK 90 - 71 BES"
   },
   {
    "game_id": "E2026_181",
@@ -128,7 +130,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ULK 90 - 71 BES"
   },
   {
    "game_id": "E2026_182",
@@ -143,7 +146,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PAR 90 - 101 HTA"
   },
   {
    "game_id": "E2026_182",
@@ -158,7 +162,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "PAR 90 - 101 HTA"
   },
   {
    "game_id": "E2026_182",
@@ -173,7 +178,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "PAR 90 - 101 HTA"
   },
   {
    "game_id": "E2026_183",
@@ -188,7 +194,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 93 - 85 ASV"
   },
   {
    "game_id": "E2026_183",
@@ -203,7 +210,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "BAR 93 - 85 ASV"
   },
   {
    "game_id": "E2026_183",
@@ -218,7 +226,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "BAR 93 - 85 ASV"
   },
   {
    "game_id": "E2026_184",
@@ -233,7 +242,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 94 - 71 MUN"
   },
   {
    "game_id": "E2026_184",
@@ -248,7 +258,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 94 - 71 MUN"
   },
   {
    "game_id": "E2026_184",
@@ -263,7 +274,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 94 - 71 MUN"
   },
   {
    "game_id": "E2026_185",
@@ -278,7 +290,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "MAD 105 - 113 VIR"
   },
   {
    "game_id": "E2026_185",
@@ -293,7 +306,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAD 105 - 113 VIR"
   },
   {
    "game_id": "E2026_185",
@@ -308,7 +322,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MAD 105 - 113 VIR"
   }
  ],
  "crazy": [
@@ -323,7 +338,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 93 - 85 ASV"
   },
   {
    "game_id": "E2026_182",
@@ -336,7 +352,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "PAR 90 - 101 HTA"
   },
   {
    "game_id": "E2026_185",
@@ -349,7 +366,8 @@
    "fair_odds": 4.39,
    "est_odds": 4.08,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAD 105 - 113 VIR"
   }
  ],
  "safe": [
@@ -367,7 +385,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BAR 93 - 85 ASV"
   },
   {
    "game_id": "E2026_185",
@@ -383,7 +402,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "MAD 105 - 113 VIR"
   },
   {
    "game_id": "E2026_184",
@@ -399,7 +419,8 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "OLY 94 - 71 MUN"
   }
  ],
  "safe_all": [
@@ -417,9 +438,10 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Fenerbahce",
-   "home_short": "Besiktas"
+   "home_short": "Besiktas",
+   "score": "ULK 90 - 71 BES"
   },
   {
    "game_id": "E2026_183",
@@ -435,9 +457,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "FC Barcelona",
-   "home_short": "LDLC ASVEL"
+   "home_short": "LDLC ASVEL",
+   "score": "BAR 93 - 85 ASV"
   },
   {
    "game_id": "E2026_185",
@@ -453,9 +476,10 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Real Madrid",
-   "home_short": "Virtus Bologna"
+   "home_short": "Virtus Bologna",
+   "score": "MAD 105 - 113 VIR"
   },
   {
    "game_id": "E2026_184",
@@ -471,9 +495,10 @@
    "est_odds": 1.77,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Olympiacos",
-   "home_short": "Bayern Munich"
+   "home_short": "Bayern Munich",
+   "score": "OLY 94 - 71 MUN"
   },
   {
    "game_id": "E2026_182",
@@ -489,9 +514,10 @@
    "est_odds": 1.81,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Partizan",
-   "home_short": "Hapoel TLV"
+   "home_short": "Hapoel TLV",
+   "score": "PAR 90 - 101 HTA"
   }
  ]
 }
