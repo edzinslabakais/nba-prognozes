@@ -1,18 +1,18 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 23.12.2026 01:05 (Rīgas laiks)_
+_Atjaunināts 23.12.2026 01:49 (Rīgas laiks)_
 
 ## Nakts uz 23.12. — 11 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### TOR @ DET · 02:00
-Robots: **DET 46% · X 25% · TOR 28%**, vārti 3.1–2.5 · bukmeikeri: DET 58% ar papildl., kopā 5.5
+Robots: **DET 47% · X 25% · TOR 28%**, vārti 3.2–2.5 · bukmeikeri: DET 59% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **TOR uzvar (ieskaitot papildlaiku)** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
-| 2 | **DET zem 2.5** | 40/100 | 2.31 | 2.48 | ⏳ gaida |
+| 1 ★ | **TOR uzvar (ieskaitot papildlaiku)** | 40/100 | 2.32 | 2.49 | ⏳ gaida |
+| 2 | **DET zem 2.5** | 40/100 | 2.34 | 2.51 | ⏳ gaida |
 | 3 | **zem 4.5** | 35/100 | 2.66 | 2.86 | ⏳ gaida |
 
 Savainojumi/sastāvs: DET: vārtsargs Michal Postava (apstiprināts) +0.20; TOR: vārtsargs Anthony Stolarz (apstiprināts) +0.08
@@ -40,13 +40,13 @@ Robots: **PIT 36% · X 25% · BUF 40%**, vārti 3.1–3.3 · bukmeikeri: BUF 52%
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.10; BUF: vārtsargs Colten Ellis (apstiprināts) -0.04
 
 ### BOS @ NYI · 02:00
-Robots: **NYI 36% · X 25% · BOS 38%**, vārti 3.0–3.1 · bukmeikeri: BOS 51% ar papildl., kopā 6.5
+Robots: **NYI 36% · X 25% · BOS 39%**, vārti 3.0–3.1 · bukmeikeri: BOS 52% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 5.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **NYI zem 2.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 3 | **BOS uzvar** | 38/100 | 2.42 | 2.61 | ⏳ gaida |
+| 2 | **NYI zem 2.5** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
+| 3 | **BOS uzvar** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
 
 Savainojumi/sastāvs: NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.22; BOS: vārtsargs Jeremy Swayman (apstiprināts) -0.10
 
@@ -84,13 +84,13 @@ Robots: **NSH 47% · X 25% · WPG 29%**, vārti 3.4–2.7 · bukmeikeri: NSH 60%
 Savainojumi/sastāvs: NSH: vārtsargs Juuse Saros (apstiprināts) +0.06; WPG: vārtsargs Stuart Skinner (apstiprināts) -0.04
 
 ### CGY @ DAL · 03:00
-Robots: **DAL 54% · X 24% · CGY 23%**, vārti 3.4–2.3 · bukmeikeri: DAL 67% ar papildl., kopā 5.5
+Robots: **DAL 54% · X 24% · CGY 22%**, vārti 3.5–2.3 · bukmeikeri: DAL 68% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CGY virs 2.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 2 | **DAL -1.5** | 38/100 | 2.42 | 2.61 | ⏳ gaida |
-| 3 | **virs 6.5** | 34/100 | 2.73 | 2.94 | ⏳ gaida |
+| 1 ★ | **DAL virs 3.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 2 | **DAL -1.5** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
+| 3 | **virs 6.5** | 35/100 | 2.69 | 2.89 | ⏳ gaida |
 
 Savainojumi/sastāvs: DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05; CGY: vārtsargs Dustin Wolf (apstiprināts) -0.04
 
@@ -106,12 +106,12 @@ Robots: **MIN 52% · X 24% · LA 24%**, vārti 3.5–2.5 · bukmeikeri: MIN 64% 
 Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.07; LA: vārtsargs Anton Forsberg (apstiprināts) +0.02
 
 ### VGK @ ANA · 04:30
-Robots: **ANA 37% · X 24% · VGK 39%**, vārti 3.2–3.3 · bukmeikeri: VGK 52% ar papildl., kopā 6.5
+Robots: **ANA 38% · X 24% · VGK 38%**, vārti 3.3–3.3 · bukmeikeri: VGK 51% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VGK virs 3.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
-| 2 | **VGK uzvar** | 39/100 | 2.41 | 2.59 | ⏳ gaida |
+| 1 ★ | **VGK virs 3.5** | 41/100 | 2.29 | 2.47 | ⏳ gaida |
+| 2 | **ANA uzvar** | 38/100 | 2.48 | 2.66 | ⏳ gaida |
 | 3 | **zem 5.5** | 36/100 | 2.55 | 2.74 | ⏳ gaida |
 
 Savainojumi/sastāvs: ANA: vārtsargs Ville Husso (apstiprināts) +0.08; VGK: vārtsargs Carter Hart (apstiprināts) -0.12
@@ -134,7 +134,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | STL@TB | **TB uzvar** | 56/100 | 1.75 | ⏳ gaida |
-| CGY@DAL | **DAL uzvar** | 55/100 | 1.73 | ⏳ gaida |
+| CGY@DAL | **DAL uzvar** | 56/100 | 1.71 | ⏳ gaida |
 | MTL@CBJ | **virs 5.5** | 55/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4

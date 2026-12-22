@@ -1,30 +1,30 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 23.12.2026 01:04 (Rīgas laiks)_
+_Atjaunināts 23.12.2026 01:49 (Rīgas laiks)_
 
 ## Nakts uz 23.12. — 3 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### TOR @ WSH · 02:00
-Robots: **WSH -1.5**, kopā 220.5 · bukmeikeri: WSH -1.5, kopā 220.5
+Robots: **TOR -1.5**, kopā 221.5 · bukmeikeri: TOR -1.5, kopā 221.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **TOR -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **WSH zem 108.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **WSH -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **WSH virs 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: WSH: Anthony Davis (spēlēja 8/10 pēdējās) +0.7; TOR: Scottie Barnes (Out) -2.3; TOR: Jakob Poeltl (Out) -1.1; TOR: Collin Murray-Boyles (spēlēja 6/10 pēdējās) +0.5
 
 ### DET @ OKC · 03:00
-Robots: **OKC -1.5**, kopā 218.5 · bukmeikeri: OKC -1.5, kopā 218.5
+Robots: **OKC -1.5**, kopā 217.5 · bukmeikeri: OKC -1.5, kopā 217.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **DET -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **OKC zem 107.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 | **DET virs 109.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: OKC: Ajay Mitchell (Out) -1.5; OKC: Alex Caruso (Out) -0.8; OKC: Aday Mara (spēlēja 7/10 pēdējās) +0.5; DET: John Collins (Day-To-Day) -0.4; DET: Paul Reed (spēlēja 4/10 pēdējās) +0.8
 
@@ -45,8 +45,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| TOR@WSH | **WSH zem 111.5** | 54/100 | 1.74 | ⏳ gaida |
-| DET@OKC | **OKC zem 110.5** | 54/100 | 1.74 | ⏳ gaida |
+| DET@OKC | **DET virs 106.5** | 54/100 | 1.74 | ⏳ gaida |
+| TOR@WSH | **WSH virs 108.5** | 54/100 | 1.74 | ⏳ gaida |
 | DAL@GS | **GS zem 109.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -55,9 +55,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| DET@OKC | **DET uzvar & zem 218.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| TOR@WSH | **TOR uzvar & virs 220.5** | 21/100 | 4.42 | 4.75 | ⏳ gaida |
+| DET@OKC | **DET uzvar & zem 217.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 | DAL@GS | **GS -6.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| TOR@WSH | **WSH -8.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
 
 ## Statistika
 
