@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 22.12.2026 06:22 (Rīgas laiks)_
+_Atjaunināts 22.12.2026 13:53 (Rīgas laiks)_
 
-## Nakts uz 22.12. — 10 spēles, koef. ≥ 2.1 — izgāja 11/24
+## Nakts uz 22.12. — 10 spēles, koef. ≥ 2.1 — izgāja 14/30
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -95,24 +95,24 @@ Robots: **SA -11.5**, kopā 223.5 · bukmeikeri: SA -11.5, kopā 223.5 · gala r
 Savainojumi/sastāvs: SA: Victor Wembanyama (Out) -4.5; SA: Devin Vassell (Out) -1.2; SA: De'Aaron Fox (Out) -0.6; MIL: Tyler Herro (Out) -1.4; MIL: Kyle Kuzma (Out) -0.6; MIL: Jaime Jaquez Jr. (Out) -0.5
 
 ### IND @ LAL · 05:00
-Robots: **LAL -9.5**, kopā 232.5 · bukmeikeri: LAL -9.5, kopā 232.5
+Robots: **LAL -9.5**, kopā 232.5 · bukmeikeri: LAL -9.5, kopā 232.5 · gala rezultāts: **IND 108 - 109 LAL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LAL -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAL zem 118.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **LAL -11.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **zem 228.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **LAL zem 118.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: LAL: Luka Doncic (spēlēja 7/10 pēdējās) +1.3; IND: Tyrese Haliburton (Out) -1.0
 
 ### DEN @ LAC · 05:30
-Robots: **DEN -10.5**, kopā 229.5 · bukmeikeri: DEN -10.5, kopā 229.5
+Robots: **DEN -10.5**, kopā 229.5 · bukmeikeri: DEN -10.5, kopā 229.5 · gala rezultāts: **DEN 126 - 88 LAC**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DEN -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **DEN zem 117.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **DEN -12.5** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **virs 231.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **DEN zem 117.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: LAC: Darius Garland (Out) -1.8; LAC: Isaiah Jackson (Out) -0.9; LAC: Derrick Jones Jr. (vairs nav komandā) -0.8; DEN: Trevon Brazile (Out) -0.6; DEN: Aaron Gordon (vairs nav komandā) -0.5; DEN: Kris Dunn (spēlēja 1/10 pēdējās) +0.6
 
@@ -138,9 +138,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 86/218, vienības -34.03
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 87/220, vienības -33.89
 
-2.1+ kopā: izgāja 259/654 (40%), robots gaidīja ~283.7, vienības -98.61
+2.1+ kopā: izgāja 262/660 (40%), robots gaidīja ~286.3, vienības -98.18
 1.7+ kopā: izgāja 47/90 (52%), robots gaidīja ~48.1, vienības -8.08
 Crazy Dazy kopā: izgāja 16/88 (18%), robots gaidīja ~19.9, vienības -22.74
 
@@ -148,12 +148,12 @@ Crazy Dazy kopā: izgāja 16/88 (18%), robots gaidīja ~19.9, vienības -22.74
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 146/375 | -61.81 | 45/125 | -28.73 | 27/52 | -4.94 | 8/52 | -18.90 |
+| Decembris 2026 (1.–31.12.) | 149/381 | -61.38 | 46/127 | -28.59 | 27/52 | -4.94 | 8/52 | -18.90 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 22.12. | 11/24 | 10.4 | -0.41 |
+| 22.12. | 14/30 | 13.0 | +0.02 |
 | 21.12. | 11/30 | 13.0 | -6.44 |
 | 20.12. | 5/12 | 5.2 | -1.28 |
 | 19.12. | 16/36 | 15.6 | -1.70 |
@@ -172,4 +172,4 @@ Crazy Dazy kopā: izgāja 16/88 (18%), robots gaidīja ~19.9, vienības -22.74
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 654 | 40% | 43% |
+| 40-44 | 660 | 40% | 43% |

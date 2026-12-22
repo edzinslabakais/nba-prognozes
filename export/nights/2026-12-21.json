@@ -504,7 +504,7 @@
     "LAL: Luka Doncic (spēlēja 7/10 pēdējās) +1.3",
     "IND: Tyrese Haliburton (Out) -1.0"
    ],
-   "score": null,
+   "score": "IND 108 - 109 LAL",
    "picks": [
     {
      "category": "starpība",
@@ -514,8 +514,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 108 - 109 LAL",
      "top": true
     },
     {
@@ -526,8 +526,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 108 - 109 LAL",
      "top": false
     },
     {
@@ -538,8 +538,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 108 - 109 LAL",
      "top": false
     }
    ]
@@ -566,7 +566,7 @@
     "DEN: Aaron Gordon (vairs nav komandā) -0.5",
     "DEN: Kris Dunn (spēlēja 1/10 pēdējās) +0.6"
    ],
-   "score": null,
+   "score": "DEN 126 - 88 LAC",
    "picks": [
     {
      "category": "starpība",
@@ -576,8 +576,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DEN 126 - 88 LAC",
      "top": true
     },
     {
@@ -588,8 +588,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DEN 126 - 88 LAC",
      "top": false
     },
     {
@@ -600,8 +600,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DEN 126 - 88 LAC",
      "top": false
     }
    ]
@@ -609,11 +609,11 @@
  ],
  "summary": {
   "picks": 30,
-  "settled": 24,
-  "hits": 11,
+  "settled": 30,
+  "hits": 14,
   "pushes": 0,
-  "expected_hits": 10.42,
-  "profit_units": -0.41
+  "expected_hits": 13.03,
+  "profit_units": 0.02
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -664,11 +664,11 @@
  },
  "top_summary": {
   "picks": 10,
-  "settled": 8,
-  "hits": 4,
+  "settled": 10,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 3.48,
-  "profit_units": 0.54
+  "expected_hits": 4.35,
+  "profit_units": 0.68
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -881,10 +881,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 108 - 109 LAL"
   },
   {
    "game_id": "401910168",
@@ -899,18 +899,18 @@
    "p_market": 0.5317,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DEN 126 - 88 LAC"
   }
  ],
  "safe_all_summary": {
   "picks": 10,
-  "settled": 8,
-  "hits": 4,
+  "settled": 10,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 4.26,
-  "profit_units": -1.02
+  "expected_hits": 5.33,
+  "profit_units": -1.27
  }
 }

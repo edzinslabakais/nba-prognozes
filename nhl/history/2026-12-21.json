@@ -190,7 +190,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892981",
@@ -205,7 +206,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892981",
@@ -220,7 +222,8 @@
    "fair_odds": 3.05,
    "est_odds": 2.83,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892982",
@@ -235,7 +238,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CAR 1 - 4 VGK"
   },
   {
    "game_id": "401892982",
@@ -250,7 +254,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "CAR 1 - 4 VGK"
   },
   {
    "game_id": "401892982",
@@ -265,7 +270,8 @@
    "fair_odds": 2.47,
    "est_odds": 2.3,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "CAR 1 - 4 VGK"
   }
  ],
  "crazy": [
@@ -308,7 +314,8 @@
    "fair_odds": 4.41,
    "est_odds": 4.1,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   }
  ],
  "safe": [
@@ -343,7 +350,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892980",
@@ -412,7 +420,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892982",
@@ -428,7 +437,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "CAR 1 - 4 VGK"
   }
  ]
 }

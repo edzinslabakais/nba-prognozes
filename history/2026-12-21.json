@@ -615,7 +615,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 108 - 109 LAL"
   },
   {
    "game_id": "401910167",
@@ -630,7 +631,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 108 - 109 LAL"
   },
   {
    "game_id": "401910167",
@@ -645,7 +647,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 108 - 109 LAL"
   },
   {
    "game_id": "401910168",
@@ -660,7 +663,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 126 - 88 LAC"
   },
   {
    "game_id": "401910168",
@@ -675,7 +679,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 126 - 88 LAC"
   },
   {
    "game_id": "401910168",
@@ -690,7 +695,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 126 - 88 LAC"
   }
  ],
  "crazy": [
@@ -941,7 +947,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 108 - 109 LAL"
   },
   {
    "game_id": "401910168",
@@ -957,7 +964,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 126 - 88 LAC"
   }
  ]
 }

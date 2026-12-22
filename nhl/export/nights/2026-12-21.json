@@ -137,7 +137,7 @@
     "VAN: vārtsargs Leevi Merilainen (gaidāms) +0.10",
     "UTA: vārtsargs Karel Vejmelka (gaidāms) +0.02"
    ],
-   "score": null,
+   "score": "UTA 1 - 5 VAN",
    "picks": [
     {
      "category": "komandas vārti",
@@ -147,8 +147,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "UTA 1 - 5 VAN",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 1 - 5 VAN",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 3.05,
      "est_odds": 2.83,
      "confidence": 33,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "UTA 1 - 5 VAN",
      "top": false
     }
    ]
@@ -195,7 +195,7 @@
     "VGK: vārtsargs Adin Hill (apstiprināts) +0.07",
     "CAR: vārtsargs Brandon Bussi (apstiprināts) -0.05"
    ],
-   "score": null,
+   "score": "CAR 1 - 4 VGK",
    "picks": [
     {
      "category": "kopā",
@@ -205,8 +205,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "CAR 1 - 4 VGK",
      "top": true
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 2.37,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "CAR 1 - 4 VGK",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.3,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "CAR 1 - 4 VGK",
      "top": false
     }
    ]
@@ -238,11 +238,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 6,
-  "hits": 0,
+  "settled": 12,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 2.08,
-  "profit_units": -6
+  "expected_hits": 4.53,
+  "profit_units": -5.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -279,25 +279,25 @@
    "confidence": 23,
    "fair_odds": 4.41,
    "est_odds": 4.1,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 4,
-  "settled": 2,
-  "hits": 0,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.78,
-  "profit_units": -2
+  "expected_hits": 1.65,
+  "profit_units": 0.28
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -326,8 +326,8 @@
    "p_model": 0.4596,
    "fair_odds": 1.94,
    "est_odds": 1.8,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892980",
@@ -346,11 +346,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 1.06,
-  "profit_units": -0.22
+  "expected_hits": 1.57,
+  "profit_units": -1.22
  },
  "safe_all": [
   {
@@ -402,10 +402,10 @@
    "p_market": 0.5375,
    "fair_odds": 1.92,
    "est_odds": 1.78,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "UTA 1 - 5 VAN"
   },
   {
    "game_id": "401892982",
@@ -420,18 +420,18 @@
    "p_market": 0.52,
    "fair_odds": 1.94,
    "est_odds": 1.8,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CAR 1 - 4 VGK"
   }
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 2,
-  "hits": 1,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.06,
-  "profit_units": -0.22
+  "expected_hits": 2.09,
+  "profit_units": -0.42
  }
 }
