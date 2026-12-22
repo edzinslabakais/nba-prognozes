@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "min_odds": 2.1,
- "generated_at": "2026-12-22T10:51+00:00",
+ "generated_at": "2026-12-22T17:35+00:00",
  "games": [
   {
    "game_id": "E2026_181",
@@ -394,6 +394,24 @@
  },
  "safe_all": [
   {
+   "game_id": "E2026_181",
+   "game": "ULK@BES",
+   "start_utc": "2026-12-22 17:00:00+00:00",
+   "riga_time": "22.12 19:00",
+   "category": "komandas punkti",
+   "bet": "ULK zem 85.5",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5239,
+   "p_market": null,
+   "fair_odds": 1.91,
+   "est_odds": 1.78,
+   "result": null,
+   "away_short": "Fenerbahce",
+   "home_short": "Besiktas",
+   "score": null
+  },
+  {
    "game_id": "E2026_183",
    "game": "BAR@ASV",
    "start_utc": "2026-12-22 19:00:00+00:00",
@@ -445,24 +463,6 @@
    "result": null,
    "away_short": "Olympiacos",
    "home_short": "Bayern Munich",
-   "score": null
-  },
-  {
-   "game_id": "E2026_181",
-   "game": "ULK@BES",
-   "start_utc": "2026-12-22 17:00:00+00:00",
-   "riga_time": "22.12 19:00",
-   "category": "komandas punkti",
-   "bet": "ULK zem 85.5",
-   "confidence": 52,
-   "data_conf": 52,
-   "p_model": 0.5239,
-   "p_market": null,
-   "fair_odds": 1.91,
-   "est_odds": 1.78,
-   "result": null,
-   "away_short": "Fenerbahce",
-   "home_short": "Besiktas",
    "score": null
   },
   {
