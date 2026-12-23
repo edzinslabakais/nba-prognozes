@@ -82,7 +82,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 102 - 109 WSH"
   },
   {
    "game_id": "401910169",
@@ -97,7 +98,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 102 - 109 WSH"
   },
   {
    "game_id": "401910169",
@@ -112,7 +114,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 102 - 109 WSH"
   },
   {
    "game_id": "401910170",
@@ -243,7 +246,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 102 - 109 WSH"
   }
  ],
  "safe": [
@@ -277,7 +281,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 102 - 109 WSH"
   },
   {
    "game_id": "401910171",
@@ -327,7 +332,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 102 - 109 WSH"
   },
   {
    "game_id": "401910171",

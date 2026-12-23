@@ -1,74 +1,74 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 23.12.2026 01:49 (Rīgas laiks)_
+_Atjaunināts 23.12.2026 05:35 (Rīgas laiks)_
 
-## Nakts uz 23.12. — 11 spēles, koef. ≥ 2.1
+## Nakts uz 23.12. — 11 spēles, koef. ≥ 2.1 — izgāja 5/18
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### TOR @ DET · 02:00
-Robots: **DET 47% · X 25% · TOR 28%**, vārti 3.2–2.5 · bukmeikeri: DET 59% ar papildl., kopā 5.5
+Robots: **DET 47% · X 25% · TOR 28%**, vārti 3.2–2.5 · bukmeikeri: DET 59% ar papildl., kopā 5.5 · gala rezultāts: **TOR 3 - 6 DET**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **TOR uzvar (ieskaitot papildlaiku)** | 40/100 | 2.32 | 2.49 | ⏳ gaida |
-| 2 | **DET zem 2.5** | 40/100 | 2.34 | 2.51 | ⏳ gaida |
-| 3 | **zem 4.5** | 35/100 | 2.66 | 2.86 | ⏳ gaida |
+| 1 ★ | **TOR uzvar (ieskaitot papildlaiku)** | 40/100 | 2.32 | 2.49 | ❌ neizgāja |
+| 2 | **DET zem 2.5** | 40/100 | 2.34 | 2.51 | ❌ neizgāja |
+| 3 | **zem 4.5** | 35/100 | 2.66 | 2.86 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DET: vārtsargs Michal Postava (apstiprināts) +0.20; TOR: vārtsargs Anthony Stolarz (apstiprināts) +0.08
 
 ### MTL @ CBJ · 02:00
-Robots: **CBJ 28% · X 25% · MTL 48%**, vārti 2.6–3.3 · bukmeikeri: MTL 59% ar papildl., kopā 6.5
+Robots: **CBJ 28% · X 25% · MTL 48%**, vārti 2.6–3.3 · bukmeikeri: MTL 59% ar papildl., kopā 6.5 · gala rezultāts: **MTL 3 - 3 CBJ (pamatlaikā; papildlaikā 3 - 4)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **MTL virs 3.5** | 40/100 | 2.33 | 2.50 | ⏳ gaida |
-| 2 ★ | **CBJ uzvar (ieskaitot papildlaiku)** | 40/100 | 2.33 | 2.50 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.58 | 2.77 | ⏳ gaida |
+| 1 | **MTL virs 3.5** | 40/100 | 2.33 | 2.50 | ❌ neizgāja |
+| 2 ★ | **CBJ uzvar (ieskaitot papildlaiku)** | 40/100 | 2.33 | 2.50 | ✅ izgāja |
+| 3 | **virs 6.5** | 36/100 | 2.58 | 2.77 | ❌ neizgāja |
 
 Savainojumi/sastāvs: CBJ: vārtsargs Jet Greaves (apstiprināts) -0.04; MTL: vārtsargs Jacob Fowler (apstiprināts) +0.15
 
 ### BUF @ PIT · 02:00
-Robots: **PIT 36% · X 25% · BUF 40%**, vārti 3.1–3.3 · bukmeikeri: BUF 52% ar papildl., kopā 6.5
+Robots: **PIT 36% · X 25% · BUF 40%**, vārti 3.1–3.3 · bukmeikeri: BUF 52% ar papildl., kopā 6.5 · gala rezultāts: **BUF 4 - 3 PIT**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BUF virs 3.5** | 41/100 | 2.29 | 2.46 | ⏳ gaida |
-| 2 | **BUF uzvar** | 40/100 | 2.34 | 2.51 | ⏳ gaida |
-| 3 | **zem 5.5** | 38/100 | 2.45 | 2.64 | ⏳ gaida |
+| 1 ★ | **BUF virs 3.5** | 41/100 | 2.29 | 2.46 | ✅ izgāja |
+| 2 | **BUF uzvar** | 40/100 | 2.34 | 2.51 | ✅ izgāja |
+| 3 | **zem 5.5** | 38/100 | 2.45 | 2.64 | ❌ neizgāja |
 
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.10; BUF: vārtsargs Colten Ellis (apstiprināts) -0.04
 
 ### BOS @ NYI · 02:00
-Robots: **NYI 36% · X 25% · BOS 39%**, vārti 3.0–3.1 · bukmeikeri: BOS 52% ar papildl., kopā 6.5
+Robots: **NYI 36% · X 25% · BOS 39%**, vārti 3.0–3.1 · bukmeikeri: BOS 52% ar papildl., kopā 6.5 · gala rezultāts: **BOS 2 - 5 NYI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **NYI zem 2.5** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
-| 3 | **BOS uzvar** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 43/100 | 2.17 | 2.33 | ❌ neizgāja |
+| 2 | **NYI zem 2.5** | 42/100 | 2.19 | 2.36 | ❌ neizgāja |
+| 3 | **BOS uzvar** | 39/100 | 2.39 | 2.57 | ❌ neizgāja |
 
 Savainojumi/sastāvs: NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.22; BOS: vārtsargs Jeremy Swayman (apstiprināts) -0.10
 
 ### STL @ TB · 02:00
-Robots: **TB 53% · X 24% · STL 23%**, vārti 3.5–2.4 · bukmeikeri: TB 68% ar papildl., kopā 5.5
+Robots: **TB 53% · X 24% · STL 23%**, vārti 3.5–2.4 · bukmeikeri: TB 68% ar papildl., kopā 5.5 · gala rezultāts: **STL 1 - 1 TB (pamatlaikā; bullīšos 2 - 1)**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **TB virs 3.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **TB -1.5** | 38/100 | 2.44 | 2.63 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.56 | 2.75 | ⏳ gaida |
+| 1 ★ | **TB virs 3.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
+| 2 | **TB -1.5** | 38/100 | 2.44 | 2.63 | ❌ neizgāja |
+| 3 | **virs 6.5** | 36/100 | 2.56 | 2.75 | ❌ neizgāja |
 
 Savainojumi/sastāvs: TB: vārtsargs Andrei Vasilevskiy (apstiprināts) +0.05; STL: vārtsargs Joel Hofer (apstiprināts) +0.20
 
 ### NJ @ NYR · 02:00
-Robots: **NYR 28% · X 24% · NJ 47%**, vārti 2.8–3.5 · bukmeikeri: NJ 58% ar papildl., kopā 6.5
+Robots: **NYR 28% · X 24% · NJ 47%**, vārti 2.8–3.5 · bukmeikeri: NJ 58% ar papildl., kopā 6.5 · gala rezultāts: **NJ 2 - 3 NYR**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 6.5** | 42/100 | 2.19 | 2.36 | ⏳ gaida |
-| 2 | **NYR uzvar (ieskaitot papildlaiku)** | 41/100 | 2.30 | 2.47 | ⏳ gaida |
-| 3 | **NJ zem 2.5** | 33/100 | 2.80 | 3.01 | ⏳ gaida |
+| 1 ★ | **virs 6.5** | 42/100 | 2.19 | 2.36 | ❌ neizgāja |
+| 2 | **NYR uzvar (ieskaitot papildlaiku)** | 41/100 | 2.30 | 2.47 | ✅ izgāja |
+| 3 | **NJ zem 2.5** | 33/100 | 2.80 | 3.01 | ✅ izgāja |
 
 Savainojumi/sastāvs: NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.06; NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.06
 
@@ -133,9 +133,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| STL@TB | **TB uzvar** | 56/100 | 1.75 | ⏳ gaida |
+| STL@TB | **TB uzvar** | 56/100 | 1.75 | ❌ neizgāja |
 | CGY@DAL | **DAL uzvar** | 56/100 | 1.71 | ⏳ gaida |
-| MTL@CBJ | **virs 5.5** | 55/100 | 1.74 | ⏳ gaida |
+| MTL@CBJ | **virs 5.5** | 55/100 | 1.74 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -143,27 +143,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| STL@TB | **STL uzvar** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| STL@TB | **STL uzvar** | 23/100 | 4.02 | 4.32 | ❌ neizgāja |
 | SJ@SEA | **SEA virs 4.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
-| NJ@NYR | **NJ uzvar & virs 6.5** | 23/100 | 4.08 | 4.39 | ⏳ gaida |
+| NJ@NYR | **NJ uzvar & virs 6.5** | 23/100 | 4.08 | 4.39 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 96/227, vienības -16.94
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 98/233, vienības -18.32
 
-2.1+ kopā: izgāja 260/681 (38%), robots gaidīja ~270.6, vienības -75.84
-1.7+ kopā: izgāja 56/90 (62%), robots gaidīja ~47.7, vienības +8.32
-Crazy Dazy kopā: izgāja 22/90 (24%), robots gaidīja ~20.5, vienības +0.11
+2.1+ kopā: izgāja 265/699 (38%), robots gaidīja ~277.7, vienības -81.78
+1.7+ kopā: izgāja 57/92 (62%), robots gaidīja ~48.8, vienības +8.06
+Crazy Dazy kopā: izgāja 22/92 (24%), robots gaidīja ~21.0, vienības -1.89
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 151/414 | -61.19 | 61/138 | -4.64 | 37/61 | +3.81 | 13/61 | -7.59 |
+| Decembris 2026 (1.–31.12.) | 156/432 | -67.13 | 63/144 | -6.02 | 38/63 | +3.55 | 13/63 | -9.59 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 23.12. | 5/18 | 7.1 | -5.94 |
 | 22.12. | 3/12 | 4.5 | -5.42 |
 | 21.12. | 6/21 | 8.4 | -6.88 |
 | 20.12. | 10/18 | 7.0 | +5.87 |
@@ -177,12 +178,11 @@ Crazy Dazy kopā: izgāja 22/90 (24%), robots gaidīja ~20.5, vienības +0.11
 | 12.12. | 4/12 | 4.9 | -3.03 |
 | 11.12. | 15/33 | 12.7 | +2.92 |
 | 10.12. | 4/9 | 3.4 | +0.58 |
-| 09.12. | 11/30 | 11.8 | -3.89 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 60 | 28% | 31% |
-| 35-39 | 213 | 33% | 37% |
-| 40-44 | 408 | 42% | 42% |
+| 0-34 | 61 | 30% | 31% |
+| 35-39 | 219 | 32% | 37% |
+| 40-44 | 419 | 42% | 42% |
