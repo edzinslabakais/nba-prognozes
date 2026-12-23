@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
  "min_odds": 2.1,
- "generated_at": "2026-12-23T10:51+00:00",
+ "generated_at": "2026-12-23T17:24+00:00",
  "games": [
   {
    "game_id": "E2026_187",
@@ -394,6 +394,24 @@
  },
  "safe_all": [
   {
+   "game_id": "E2026_187",
+   "game": "PAN@DUB",
+   "start_utc": "2026-12-23 16:00:00+00:00",
+   "riga_time": "23.12 18:00",
+   "category": "komandas punkti",
+   "bet": "DUB virs 84.5",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5198,
+   "p_market": null,
+   "fair_odds": 1.92,
+   "est_odds": 1.79,
+   "result": null,
+   "away_short": "Panathinaikos",
+   "home_short": "Dubai",
+   "score": null
+  },
+  {
    "game_id": "E2026_190",
    "game": "PRS@MIL",
    "start_utc": "2026-12-23 19:30:00+00:00",
@@ -463,24 +481,6 @@
    "result": null,
    "away_short": "Baskonia",
    "home_short": "Crvena Zvezda",
-   "score": null
-  },
-  {
-   "game_id": "E2026_187",
-   "game": "PAN@DUB",
-   "start_utc": "2026-12-23 16:00:00+00:00",
-   "riga_time": "23.12 18:00",
-   "category": "komandas punkti",
-   "bet": "DUB virs 84.5",
-   "confidence": 52,
-   "data_conf": 52,
-   "p_model": 0.5198,
-   "p_market": null,
-   "fair_odds": 1.92,
-   "est_odds": 1.79,
-   "result": null,
-   "away_short": "Panathinaikos",
-   "home_short": "Dubai",
    "score": null
   }
  ],
