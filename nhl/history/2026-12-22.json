@@ -515,7 +515,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "401892989",
@@ -530,7 +531,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "401892989",
@@ -545,7 +547,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "401892990",
@@ -560,7 +563,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892990",
@@ -575,7 +579,8 @@
    "fair_odds": 2.57,
    "est_odds": 2.39,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892990",
@@ -590,7 +595,8 @@
    "fair_odds": 2.89,
    "est_odds": 2.69,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892991",
@@ -605,7 +611,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 9 - 3 MIN"
   },
   {
    "game_id": "401892991",
@@ -620,7 +627,8 @@
    "fair_odds": 2.67,
    "est_odds": 2.49,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 9 - 3 MIN"
   },
   {
    "game_id": "401892991",
@@ -635,7 +643,8 @@
    "fair_odds": 2.7,
    "est_odds": 2.51,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 9 - 3 MIN"
   },
   {
    "game_id": "401892993",
@@ -650,7 +659,8 @@
    "fair_odds": 2.47,
    "est_odds": 2.29,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "VGK 1 - 3 ANA"
   },
   {
    "game_id": "401892993",
@@ -665,7 +675,8 @@
    "fair_odds": 2.66,
    "est_odds": 2.48,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "VGK 1 - 3 ANA"
   },
   {
    "game_id": "401892993",
@@ -680,7 +691,8 @@
    "fair_odds": 2.74,
    "est_odds": 2.55,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "VGK 1 - 3 ANA"
   },
   {
    "game_id": "401892992",
@@ -695,7 +707,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.19,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 5 - 2 SEA"
   },
   {
    "game_id": "401892992",
@@ -710,7 +723,8 @@
    "fair_odds": 2.67,
    "est_odds": 2.48,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 2 SEA"
   },
   {
    "game_id": "401892992",
@@ -725,7 +739,8 @@
    "fair_odds": 2.82,
    "est_odds": 2.63,
    "confidence": 35,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 2 SEA"
   }
  ],
  "crazy": [
@@ -754,7 +769,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 2 SEA"
   },
   {
    "game_id": "401892985",
@@ -803,7 +819,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 56,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892987",
@@ -855,7 +872,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 56,
-   "result": null
+   "result": "izgāja",
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892987",
@@ -905,7 +923,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "VGK 1 - 3 ANA"
   },
   {
    "game_id": "401892991",
@@ -921,7 +940,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 9 - 3 MIN"
   },
   {
    "game_id": "401892992",
@@ -937,7 +957,8 @@
    "est_odds": 1.84,
    "confidence": 50,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 5 - 2 SEA"
   },
   {
    "game_id": "401892984",
@@ -1004,7 +1025,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 51,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)"
   }
  ]
 }

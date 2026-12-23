@@ -369,7 +369,7 @@
     "NSH: vārtsargs Juuse Saros (apstiprināts) +0.06",
     "WPG: vārtsargs Stuart Skinner (apstiprināts) -0.04"
    ],
-   "score": null,
+   "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)",
    "picks": [
     {
      "category": "kopā",
@@ -379,8 +379,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.44,
      "est_odds": 2.27,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)",
      "top": false
     }
    ]
@@ -427,7 +427,7 @@
     "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.05",
     "CGY: vārtsargs Dustin Wolf (apstiprināts) -0.04"
    ],
-   "score": null,
+   "score": "CGY 2 - 5 DAL",
    "picks": [
     {
      "category": "komandas vārti",
@@ -437,8 +437,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "CGY 2 - 5 DAL",
      "top": true
     },
     {
@@ -449,8 +449,8 @@
      "fair_odds": 2.57,
      "est_odds": 2.39,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "CGY 2 - 5 DAL",
      "top": false
     },
     {
@@ -461,8 +461,8 @@
      "fair_odds": 2.89,
      "est_odds": 2.69,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "CGY 2 - 5 DAL",
      "top": false
     }
    ]
@@ -485,7 +485,7 @@
     "MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.07",
     "LA: vārtsargs Anton Forsberg (apstiprināts) +0.02"
    ],
-   "score": null,
+   "score": "LA 9 - 3 MIN",
    "picks": [
     {
      "category": "komandas vārti",
@@ -495,8 +495,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LA 9 - 3 MIN",
      "top": true
     },
     {
@@ -507,8 +507,8 @@
      "fair_odds": 2.67,
      "est_odds": 2.49,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "LA 9 - 3 MIN",
      "top": false
     },
     {
@@ -519,8 +519,8 @@
      "fair_odds": 2.7,
      "est_odds": 2.51,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "LA 9 - 3 MIN",
      "top": false
     }
    ]
@@ -543,7 +543,7 @@
     "ANA: vārtsargs Ville Husso (apstiprināts) +0.08",
     "VGK: vārtsargs Carter Hart (apstiprināts) -0.12"
    ],
-   "score": null,
+   "score": "VGK 1 - 3 ANA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -553,8 +553,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.29,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "VGK 1 - 3 ANA",
      "top": true
     },
     {
@@ -565,8 +565,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.48,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "VGK 1 - 3 ANA",
      "top": false
     },
     {
@@ -577,8 +577,8 @@
      "fair_odds": 2.74,
      "est_odds": 2.55,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "VGK 1 - 3 ANA",
      "top": false
     }
    ]
@@ -601,7 +601,7 @@
     "SEA: vārtsargs Philipp Grubauer (gaidāms) +0.07",
     "SJ: vārtsargs Alex Nedeljkovic (apstiprināts) -0.01"
    ],
-   "score": null,
+   "score": "SJ 5 - 2 SEA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -611,8 +611,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.19,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "SJ 5 - 2 SEA",
      "top": true
     },
     {
@@ -623,8 +623,8 @@
      "fair_odds": 2.67,
      "est_odds": 2.48,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SJ 5 - 2 SEA",
      "top": false
     },
     {
@@ -635,8 +635,8 @@
      "fair_odds": 2.82,
      "est_odds": 2.63,
      "confidence": 35,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "SJ 5 - 2 SEA",
      "top": false
     }
    ]
@@ -644,11 +644,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 18,
-  "hits": 5,
+  "settled": 33,
+  "hits": 14,
   "pushes": 0,
-  "expected_hits": 7.08,
-  "profit_units": -5.94
+  "expected_hits": 12.98,
+  "profit_units": 0.42
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -673,8 +673,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 2 SEA"
   },
   {
    "game_id": "401892985",
@@ -691,19 +691,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 11,
-  "settled": 6,
-  "hits": 2,
+  "settled": 11,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 2.5,
-  "profit_units": -1.38
+  "expected_hits": 4.63,
+  "profit_units": 0.11
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -732,8 +732,8 @@
    "p_model": 0.476,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892987",
@@ -752,11 +752,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 1.61,
+  "profit_units": 0.45
  },
  "safe_all": [
   {
@@ -790,10 +790,10 @@
    "p_market": 0.5594,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CGY 2 - 5 DAL"
   },
   {
    "game_id": "401892987",
@@ -844,10 +844,10 @@
    "p_market": 0.5428,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "VGK 1 - 3 ANA"
   },
   {
    "game_id": "401892991",
@@ -862,10 +862,10 @@
    "p_market": 0.5268,
    "fair_odds": 1.92,
    "est_odds": 1.78,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LA 9 - 3 MIN"
   },
   {
    "game_id": "401892992",
@@ -880,10 +880,10 @@
    "p_market": 0.5261,
    "fair_odds": 1.98,
    "est_odds": 1.84,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 5 - 2 SEA"
   },
   {
    "game_id": "401892984",
@@ -952,18 +952,18 @@
    "p_market": 0.5104,
    "fair_odds": 1.94,
    "est_odds": 1.8,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WPG 2 - 2 NSH (pamatlaikā; bullīšos 3 - 2)"
   }
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 6,
-  "hits": 4,
+  "settled": 11,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 3.14,
-  "profit_units": 1.12
+  "expected_hits": 5.76,
+  "profit_units": 1.4
  }
 }
