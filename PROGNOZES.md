@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 24.12.2026 23:37 (Rīgas laiks)_
+_Atjaunināts 25.12.2026 01:27 (Rīgas laiks)_
 
 ## Nakts uz 26.12. — 5 spēles, koef. ≥ 2.1
 
@@ -15,7 +15,7 @@ Robots: **SA -5.5**, kopā 213.5 · bukmeikeri: SA -5.5, kopā 213.5
 | 2 | **SA -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **NY virs 105.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: SA: Dylan Harper (spēlēja 8/10 pēdējās) +0.4; SA: Victor Wembanyama (spēlēja 9/10 pēdējās) +0.5
+Savainojumi/sastāvs: NY: Landry Shamet (Out) -0.6; SA: Dylan Harper (spēlēja 8/10 pēdējās) +0.4; SA: Victor Wembanyama (spēlēja 9/10 pēdējās) +0.5
 
 ### MIA @ BOS · 21:30
 Robots: **BOS -6.5**, kopā 226.5 · bukmeikeri: BOS -6.5, kopā 226.5
@@ -48,7 +48,7 @@ Robots: **MIN -5.5**, kopā 224.5 · bukmeikeri: MIN -5.5, kopā 224.5
 | 2 | **MIN -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **MIN zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIN: LaMelo Ball (spēlēja 5/10 pēdējās) +0.9; OKC: Ajay Mitchell (Out) -1.2; OKC: Alex Caruso (Out) -0.6
+Savainojumi/sastāvs: MIN: Bones Hyland (Out) -1.2; MIN: Terrence Shannon Jr. (Out) -0.6; MIN: Jonathan Kuminga (Day-To-Day) -0.4; OKC: Ajay Mitchell (Out) -1.2; OKC: Alex Caruso (spēlēja 6/10 pēdējās) +0.4
 
 ### DEN @ GS · 05:30
 Robots: **DEN -2.5**, kopā 235.5 · bukmeikeri: DEN -2.5, kopā 235.5
@@ -78,8 +78,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | PHI@LAL | **LAL virs 121.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
-| SA@NY | **NY -4.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
 | MIA@BOS | **BOS virs 124.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| DEN@GS | **GS -7.5** | 23/100 | 4.04 | 4.35 | ⏳ gaida |
 
 ## Statistika
 

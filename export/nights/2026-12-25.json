@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "min_odds": 2.1,
- "generated_at": "2026-12-24T21:37+00:00",
+ "generated_at": "2026-12-24T23:27+00:00",
  "games": [
   {
    "game_id": "401909097",
@@ -18,6 +18,7 @@
    "market_line": "SA -5.5",
    "market_total": 213.5,
    "injuries": [
+    "NY: Landry Shamet (Out) -0.6",
     "SA: Dylan Harper (spēlēja 8/10 pēdējās) +0.4",
     "SA: Victor Wembanyama (spēlēja 9/10 pēdējās) +0.5"
    ],
@@ -37,7 +38,7 @@
     {
      "category": "starpība",
      "bet": "SA -7.5",
-     "p_model": 0.4227,
+     "p_model": 0.4383,
      "p_market": 0.434,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -48,7 +49,7 @@
     {
      "category": "komandas punkti",
      "bet": "NY virs 105.5",
-     "p_model": 0.3728,
+     "p_model": 0.3638,
      "p_market": 0.4324,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -184,9 +185,11 @@
    "market_line": "MIN -5.5",
    "market_total": 224.5,
    "injuries": [
-    "MIN: LaMelo Ball (spēlēja 5/10 pēdējās) +0.9",
+    "MIN: Bones Hyland (Out) -1.2",
+    "MIN: Terrence Shannon Jr. (Out) -0.6",
+    "MIN: Jonathan Kuminga (Day-To-Day) -0.4",
     "OKC: Ajay Mitchell (Out) -1.2",
-    "OKC: Alex Caruso (Out) -0.6"
+    "OKC: Alex Caruso (spēlēja 6/10 pēdējās) +0.4"
    ],
    "score": null,
    "picks": [
@@ -204,7 +207,7 @@
     {
      "category": "starpība",
      "bet": "MIN -7.5",
-     "p_model": 0.4479,
+     "p_model": 0.3492,
      "p_market": 0.434,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -215,7 +218,7 @@
     {
      "category": "komandas punkti",
      "bet": "MIN zem 112.5",
-     "p_model": 0.4335,
+     "p_model": 0.4947,
      "p_market": 0.4324,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -306,18 +309,6 @@
    "score": null
   },
   {
-   "game_id": "401909097",
-   "game": "SA@NY",
-   "riga_time": "25.12 19:00",
-   "category": "handikaps",
-   "bet": "NY -4.5",
-   "confidence": 23,
-   "fair_odds": 4.34,
-   "est_odds": 4.04,
-   "result": null,
-   "score": null
-  },
-  {
    "game_id": "401909098",
    "game": "MIA@BOS",
    "riga_time": "25.12 21:30",
@@ -325,6 +316,18 @@
    "bet": "BOS virs 124.5",
    "confidence": 23,
    "fair_odds": 4.34,
+   "est_odds": 4.04,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401909101",
+   "game": "DEN@GS",
+   "riga_time": "26.12 05:30",
+   "category": "handikaps",
+   "bet": "GS -7.5",
+   "confidence": 23,
+   "fair_odds": 4.35,
    "est_odds": 4.04,
    "result": null,
    "score": null
@@ -384,7 +387,7 @@
    "bet": "NY zem 104.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.595,
+   "p_model": 0.6042,
    "fair_odds": 1.88,
    "est_odds": 1.75,
    "result": null,
@@ -445,7 +448,7 @@
    "bet": "NY zem 104.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.595,
+   "p_model": 0.6042,
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,
@@ -463,7 +466,7 @@
    "bet": "MIN virs 113.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5333,
+   "p_model": 0.4718,
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,
