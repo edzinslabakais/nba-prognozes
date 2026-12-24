@@ -338,7 +338,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 102 - 129 ATL"
   },
   {
    "game_id": "401910172",
@@ -353,7 +354,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 102 - 129 ATL"
   },
   {
    "game_id": "401910172",
@@ -368,7 +370,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 102 - 129 ATL"
   },
   {
    "game_id": "401910173",
@@ -383,7 +386,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 129 - 114 ORL"
   },
   {
    "game_id": "401910173",
@@ -398,7 +402,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 129 - 114 ORL"
   },
   {
    "game_id": "401910173",
@@ -413,7 +418,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CHA 129 - 114 ORL"
   },
   {
    "game_id": "401910174",
@@ -428,7 +434,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "CLE 125 - 112 WSH"
   },
   {
    "game_id": "401910174",
@@ -443,7 +450,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 125 - 112 WSH"
   },
   {
    "game_id": "401910174",
@@ -458,7 +466,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "CLE 125 - 112 WSH"
   },
   {
    "game_id": "401910175",
@@ -1089,7 +1098,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 102 - 129 ATL"
   }
  ],
  "safe_all": [
@@ -1139,7 +1149,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 102 - 129 ATL"
   },
   {
    "game_id": "401910184",
@@ -1171,7 +1182,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "CHA 129 - 114 ORL"
   },
   {
    "game_id": "401910186",
@@ -1283,7 +1295,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "CLE 125 - 112 WSH"
   },
   {
    "game_id": "401910175",

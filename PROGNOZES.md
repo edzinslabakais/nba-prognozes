@@ -1,41 +1,41 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 24.12.2026 01:43 (Rīgas laiks)_
+_Atjaunināts 24.12.2026 04:42 (Rīgas laiks)_
 
-## Nakts uz 24.12. — 15 spēles, koef. ≥ 2.1
+## Nakts uz 24.12. — 15 spēles, koef. ≥ 2.1 — izgāja 4/9
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### DET @ ATL · 02:00
-Robots: **ATL -2.5**, kopā 219.5 · bukmeikeri: ATL -2.5, kopā 219.5
+Robots: **ATL -2.5**, kopā 219.5 · bukmeikeri: ATL -2.5, kopā 219.5 · gala rezultāts: **DET 102 - 129 ATL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **ATL -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **ATL zem 108.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **ATL -4.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 3 | **ATL zem 108.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: ATL: Jalen Johnson (Out) -1.3; ATL: Aaron Wiggins (Out) -0.8; DET: Paul Reed (spēlēja 4/10 pēdējās) +0.8
 
 ### CHA @ ORL · 02:00
-Robots: **ORL -3.5**, kopā 208.5 · bukmeikeri: ORL -3.5, kopā 208.5
+Robots: **ORL -3.5**, kopā 208.5 · bukmeikeri: ORL -3.5, kopā 208.5 · gala rezultāts: **CHA 129 - 114 ORL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 204.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **ORL -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **ORL zem 103.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 204.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **ORL -5.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 3 | **ORL zem 103.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: ORL: Franz Wagner (Out) -1.4; ORL: Goga Bitadze (Out) -0.6; CHA: Moussa Diabate (Out) -1.6; CHA: Hannes Steinbach (jauns komandā / atgriežas) +0.4
 
 ### CLE @ WSH · 02:00
-Robots: **CLE -10.5**, kopā 226.5 · bukmeikeri: CLE -10.5, kopā 226.5
+Robots: **CLE -10.5**, kopā 226.5 · bukmeikeri: CLE -10.5, kopā 226.5 · gala rezultāts: **CLE 125 - 112 WSH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CLE -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **WSH virs 109.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **CLE -12.5** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **zem 222.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **WSH virs 109.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: WSH: Anthony Davis (Out) -3.0; CLE: Evan Mobley (spēlēja 7/10 pēdējās) +0.6
 
@@ -179,7 +179,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | IND@PHX | **PHX zem 113.5** | 54/100 | 1.74 | ⏳ gaida |
 | OKC@NO | **NO zem 112.5** | 53/100 | 1.74 | ⏳ gaida |
-| DET@ATL | **ATL virs 109.5** | 53/100 | 1.74 | ⏳ gaida |
+| DET@ATL | **ATL virs 109.5** | 53/100 | 1.74 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -193,21 +193,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 89/223, vienības -32.61
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 91/226, vienības -31.33
 
-2.1+ kopā: izgāja 269/669 (40%), robots gaidīja ~290.2, vienības -92.15
-1.7+ kopā: izgāja 49/93 (53%), robots gaidīja ~49.7, vienības -7.60
+2.1+ kopā: izgāja 273/678 (40%), robots gaidīja ~294.1, vienības -92.58
+1.7+ kopā: izgāja 50/94 (53%), robots gaidīja ~50.2, vienības -6.86
 Crazy Dazy kopā: izgāja 16/91 (18%), robots gaidīja ~20.6, vienības -25.74
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 156/390 | -55.35 | 48/130 | -27.31 | 29/55 | -4.46 | 8/55 | -21.90 |
+| Decembris 2026 (1.–31.12.) | 160/399 | -55.78 | 50/133 | -26.03 | 30/56 | -3.72 | 8/55 | -21.90 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 24.12. | 4/9 | 3.9 | -0.43 |
 | 23.12. | 7/9 | 3.9 | +6.03 |
 | 22.12. | 14/30 | 13.0 | +0.02 |
 | 21.12. | 11/30 | 13.0 | -6.44 |
@@ -221,10 +222,9 @@ Crazy Dazy kopā: izgāja 16/91 (18%), robots gaidīja ~20.6, vienības -25.74
 | 13.12. | 11/24 | 10.4 | -0.36 |
 | 12.12. | 1/3 | 1.3 | -0.85 |
 | 11.12. | 11/39 | 16.9 | -15.42 |
-| 09.12. | 3/6 | 2.6 | +0.42 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 669 | 40% | 43% |
+| 40-44 | 678 | 40% | 43% |

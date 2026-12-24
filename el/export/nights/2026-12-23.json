@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PAN 70 - 73 DUB",
    "picks": [
     {
      "category": "komandas punkti",
@@ -28,7 +28,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAN 70 - 73 DUB",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PAN 70 - 73 DUB",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PAN 70 - 73 DUB",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PAM 96 - 89 ZAL",
    "picks": [
     {
      "category": "komandas punkti",
@@ -80,7 +83,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAM 96 - 89 ZAL",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAM 96 - 89 ZAL",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PAM 96 - 89 ZAL",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "BAS 73 - 82 RED",
    "picks": [
     {
      "category": "kopā",
@@ -132,7 +138,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BAS 73 - 82 RED",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BAS 73 - 82 RED",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BAS 73 - 82 RED",
      "top": false
     }
    ]
@@ -174,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "IST 94 - 103 TEL",
    "picks": [
     {
      "category": "starpība",
@@ -184,7 +193,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IST 94 - 103 TEL",
      "top": true
     },
     {
@@ -195,7 +205,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "IST 94 - 103 TEL",
      "top": false
     },
     {
@@ -206,7 +217,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IST 94 - 103 TEL",
      "top": false
     }
    ]
@@ -226,7 +238,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "PRS 94 - 103 MIL",
    "picks": [
     {
      "category": "komandas punkti",
@@ -236,7 +248,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PRS 94 - 103 MIL",
      "top": true
     },
     {
@@ -247,7 +260,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PRS 94 - 103 MIL",
      "top": false
     },
     {
@@ -258,7 +272,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "PRS 94 - 103 MIL",
      "top": false
     }
    ]
@@ -266,11 +281,11 @@
  ],
  "summary": {
   "picks": 15,
-  "settled": 0,
-  "hits": 0,
+  "settled": 15,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 6.56,
+  "profit_units": -2.26
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -283,8 +298,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.02,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "PAM 96 - 89 ZAL",
    "away_short": "Valencia",
    "home_short": "Zalgiris"
   },
@@ -297,8 +312,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "PRS 94 - 103 MIL",
    "away_short": "Paris",
    "home_short": "Milan"
   },
@@ -311,27 +326,27 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "PAN 70 - 73 DUB",
    "away_short": "Panathinaikos",
    "home_short": "Dubai"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 5,
-  "settled": 0,
+  "settled": 5,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.2,
+  "profit_units": -5
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -346,8 +361,8 @@
    "p_model": 0.5329,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "PRS 94 - 103 MIL",
    "away_short": "Paris",
    "home_short": "Milan"
   },
@@ -362,8 +377,8 @@
    "p_model": 0.5292,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "PAM 96 - 89 ZAL",
    "away_short": "Valencia",
    "home_short": "Zalgiris"
   },
@@ -378,19 +393,19 @@
    "p_model": 0.5282,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "IST 94 - 103 TEL",
    "away_short": "Anadolu Efes",
    "home_short": "Maccabi"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.59,
+  "profit_units": 2.27
  },
  "safe_all": [
   {
@@ -406,10 +421,10 @@
    "p_market": null,
    "fair_odds": 1.92,
    "est_odds": 1.79,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Panathinaikos",
    "home_short": "Dubai",
-   "score": null
+   "score": "PAN 70 - 73 DUB"
   },
   {
    "game_id": "E2026_190",
@@ -424,10 +439,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Paris",
    "home_short": "Milan",
-   "score": null
+   "score": "PRS 94 - 103 MIL"
   },
   {
    "game_id": "E2026_188",
@@ -442,10 +457,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Valencia",
    "home_short": "Zalgiris",
-   "score": null
+   "score": "PAM 96 - 89 ZAL"
   },
   {
    "game_id": "E2026_189",
@@ -460,10 +475,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Anadolu Efes",
    "home_short": "Maccabi",
-   "score": null
+   "score": "IST 94 - 103 TEL"
   },
   {
    "game_id": "E2026_186",
@@ -478,18 +493,18 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Baskonia",
    "home_short": "Crvena Zvezda",
-   "score": null
+   "score": "BAS 73 - 82 RED"
   }
  ],
  "safe_all_summary": {
   "picks": 5,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.64,
+  "profit_units": 0.27
  }
 }
