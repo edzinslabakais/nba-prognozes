@@ -1,0 +1,936 @@
+{
+ "date": "2026-12-26",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-25T20:55+00:00",
+ "games": [
+  {
+   "game_id": "401892994",
+   "away": "TB",
+   "home": "FLA",
+   "away_name": "Tampa Bay Lightning",
+   "home_name": "Florida Panthers",
+   "away_record": "20-12-5",
+   "home_record": "21-11-5",
+   "start_utc": "2026-12-26 23:00:00+00:00",
+   "riga_time": "27.12 01:00",
+   "robot_line": "FLA 40% · X 26% · TB 34%",
+   "robot_total": "vārti 3.0–2.8",
+   "market_line": "FLA 53% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "FLA: vārtsargs Jacob Markstrom (gaidāms) +0.02",
+    "TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.07"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "FLA zem 2.5",
+     "p_model": 0.4285,
+     "p_market": 0.419,
+     "fair_odds": 2.38,
+     "est_odds": 2.21,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "FLA uzvar",
+     "p_model": 0.3795,
+     "p_market": 0.4047,
+     "fair_odds": 2.5,
+     "est_odds": 2.33,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3686,
+     "p_market": 0.3577,
+     "fair_odds": 2.78,
+     "est_odds": 2.58,
+     "confidence": 36,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892995",
+   "away": "NYI",
+   "home": "BOS",
+   "away_name": "New York Islanders",
+   "home_name": "Boston Bruins",
+   "away_record": "18-12-7",
+   "home_record": "19-17-1",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "BOS 39% · X 25% · NYI 36%",
+   "robot_total": "vārti 3.1–2.9",
+   "market_line": "BOS 53% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "BOS: vārtsargs Jeremy Swayman (gaidāms) -0.11",
+    "NYI: vārtsargs Ilya Sorokin (gaidāms) +0.12"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "NYI zem 2.5",
+     "p_model": 0.3937,
+     "p_market": 0.4474,
+     "fair_odds": 2.29,
+     "est_odds": 2.13,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "BOS uzvar",
+     "p_model": 0.321,
+     "p_market": 0.4062,
+     "fair_odds": 2.57,
+     "est_odds": 2.39,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3733,
+     "p_market": 0.3811,
+     "fair_odds": 2.64,
+     "est_odds": 2.46,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892996",
+   "away": "NJ",
+   "home": "BUF",
+   "away_name": "New Jersey Devils",
+   "home_name": "Buffalo Sabres",
+   "away_record": "27-11-0",
+   "home_record": "19-13-5",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "BUF 32% · X 24% · NJ 44%",
+   "robot_total": "vārti 2.9–3.4",
+   "market_line": "NJ 56% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "BUF: vārtsargs Ukko-Pekka Luukkonen (gaidāms) +0.03",
+    "NJ: vārtsargs Connor Hellebuyck (gaidāms) +0.05"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "NJ uzvar",
+     "p_model": 0.4336,
+     "p_market": 0.4414,
+     "fair_odds": 2.27,
+     "est_odds": 2.11,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4431,
+     "p_market": 0.4294,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "BUF zem 2.5",
+     "p_model": 0.419,
+     "p_market": 0.435,
+     "fair_odds": 2.32,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892997",
+   "away": "TOR",
+   "home": "MTL",
+   "away_name": "Toronto Maple Leafs",
+   "home_name": "Montreal Canadiens",
+   "away_record": "12-21-6",
+   "home_record": "18-12-8",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "MTL 50% · X 24% · TOR 25%",
+   "robot_total": "vārti 3.4–2.5",
+   "market_line": "MTL 63% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "MTL: vārtsargs Jacob Fowler (gaidāms) +0.14",
+    "TOR: vārtsargs Anthony Stolarz (gaidāms) +0.11"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "MTL virs 3.5",
+     "p_model": 0.338,
+     "p_market": 0.4398,
+     "fair_odds": 2.39,
+     "est_odds": 2.22,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "TOR uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.3948,
+     "p_market": 0.3691,
+     "fair_odds": 2.67,
+     "est_odds": 2.48,
+     "confidence": 37,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.2765,
+     "p_market": 0.3857,
+     "fair_odds": 2.76,
+     "est_odds": 2.57,
+     "confidence": 36,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892999",
+   "away": "PIT",
+   "home": "CAR",
+   "away_name": "Pittsburgh Penguins",
+   "home_name": "Carolina Hurricanes",
+   "away_record": "15-19-3",
+   "home_record": "27-6-3",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "CAR 62% · X 20% · PIT 17%",
+   "robot_total": "vārti 4.0–2.3",
+   "market_line": "CAR 73% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "CAR: vārtsargs Pyotr Kochetkov (gaidāms) +0.04",
+    "PIT: vārtsargs Arturs Silovs (gaidāms) -0.09"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3985,
+     "p_market": 0.4499,
+     "fair_odds": 2.28,
+     "est_odds": 2.12,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "PIT virs 2.5",
+     "p_model": 0.433,
+     "p_market": 0.4284,
+     "fair_odds": 2.33,
+     "est_odds": 2.17,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "CAR -2.5",
+     "p_model": 0.2892,
+     "p_market": 0.346,
+     "fair_odds": 2.99,
+     "est_odds": 2.78,
+     "confidence": 33,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893000",
+   "away": "DET",
+   "home": "NSH",
+   "away_name": "Detroit Red Wings",
+   "home_name": "Nashville Predators",
+   "away_record": "14-18-5",
+   "home_record": "19-10-8",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "NSH 44% · X 25% · DET 31%",
+   "robot_total": "vārti 3.2–2.7",
+   "market_line": "NSH 57% ar papildl.",
+   "market_total": "kopā 5.5",
+   "injuries": [
+    "NSH: vārtsargs Juuse Saros (gaidāms) +0.07",
+    "DET: vārtsargs Michal Postava (gaidāms) +0.17"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "NSH uzvar",
+     "p_model": 0.4096,
+     "p_market": 0.4467,
+     "fair_odds": 2.28,
+     "est_odds": 2.12,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "NSH zem 2.5",
+     "p_model": 0.4398,
+     "p_market": 0.3851,
+     "fair_odds": 2.53,
+     "est_odds": 2.35,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3241,
+     "p_market": 0.3679,
+     "fair_odds": 2.79,
+     "est_odds": 2.59,
+     "confidence": 36,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893001",
+   "away": "WPG",
+   "home": "MIN",
+   "away_name": "Winnipeg Jets",
+   "home_name": "Minnesota Wild",
+   "away_record": "19-15-5",
+   "home_record": "24-8-7",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "MIN 50% · X 24% · WPG 26%",
+   "robot_total": "vārti 3.5–2.6",
+   "market_line": "MIN 64% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "MIN: vārtsargs Jesper Wallstedt (gaidāms) +0.06",
+    "WPG: vārtsargs Stuart Skinner (gaidāms) -0.03"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4314,
+     "p_market": 0.4396,
+     "fair_odds": 2.28,
+     "est_odds": 2.12,
+     "confidence": 44,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "MIN virs 3.5",
+     "p_model": 0.3927,
+     "p_market": 0.4445,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "WPG uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4434,
+     "p_market": 0.3631,
+     "fair_odds": 2.64,
+     "est_odds": 2.46,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401892998",
+   "away": "CBJ",
+   "home": "WSH",
+   "away_name": "Columbus Blue Jackets",
+   "home_name": "Washington Capitals",
+   "away_record": "18-17-1",
+   "home_record": "19-15-0",
+   "start_utc": "2026-12-27 01:00:00+00:00",
+   "riga_time": "27.12 03:00",
+   "robot_line": "WSH 50% · X 24% · CBJ 26%",
+   "robot_total": "vārti 3.5–2.6",
+   "market_line": "WSH 63% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "WSH: vārtsargs Logan Thompson (gaidāms) +0.00",
+    "CBJ: vārtsargs Jet Greaves (gaidāms) -0.04"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4001,
+     "p_market": 0.4298,
+     "fair_odds": 2.36,
+     "est_odds": 2.19,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "CBJ uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4113,
+     "p_market": 0.3691,
+     "fair_odds": 2.65,
+     "est_odds": 2.47,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "WSH zem 2.5",
+     "p_model": 0.3349,
+     "p_market": 0.329,
+     "fair_odds": 3.03,
+     "est_odds": 2.82,
+     "confidence": 33,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893003",
+   "away": "UTA",
+   "home": "LA",
+   "away_name": "Utah Mammoth",
+   "home_name": "Los Angeles Kings",
+   "away_record": "20-14-5",
+   "home_record": "15-17-3",
+   "start_utc": "2026-12-27 03:00:00+00:00",
+   "riga_time": "27.12 05:00",
+   "robot_line": "LA 36% · X 25% · UTA 39%",
+   "robot_total": "vārti 3.0–3.1",
+   "market_line": "UTA 52% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "LA: vārtsargs Anton Forsberg (gaidāms) +0.02",
+    "UTA: vārtsargs Karel Vejmelka (gaidāms) +0.01"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4356,
+     "p_market": 0.4335,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "LA zem 2.5",
+     "p_model": 0.4195,
+     "p_market": 0.429,
+     "fair_odds": 2.34,
+     "est_odds": 2.18,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "UTA uzvar",
+     "p_model": 0.3755,
+     "p_market": 0.3914,
+     "fair_odds": 2.58,
+     "est_odds": 2.4,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893002",
+   "away": "VAN",
+   "home": "CGY",
+   "away_name": "Vancouver Canucks",
+   "home_name": "Calgary Flames",
+   "away_record": "8-29-2",
+   "home_record": "14-20-4",
+   "start_utc": "2026-12-27 03:00:00+00:00",
+   "riga_time": "27.12 05:00",
+   "robot_line": "CGY 48% · X 24% · VAN 28%",
+   "robot_total": "vārti 3.5–2.7",
+   "market_line": "CGY 62% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "CGY: vārtsargs Dustin Wolf (gaidāms) -0.05",
+    "VAN: vārtsargs Leevi Merilainen (gaidāms) +0.13"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "CGY virs 3.5",
+     "p_model": 0.3765,
+     "p_market": 0.4524,
+     "fair_odds": 2.29,
+     "est_odds": 2.13,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4399,
+     "p_market": 0.4093,
+     "fair_odds": 2.4,
+     "est_odds": 2.24,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "VAN uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4574,
+     "p_market": 0.3836,
+     "fair_odds": 2.51,
+     "est_odds": 2.33,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893004",
+   "away": "VGK",
+   "home": "SJ",
+   "away_name": "Vegas Golden Knights",
+   "home_name": "San Jose Sharks",
+   "away_record": "20-9-9",
+   "home_record": "19-18-3",
+   "start_utc": "2026-12-27 03:00:00+00:00",
+   "riga_time": "27.12 05:00",
+   "robot_line": "SJ 28% · X 24% · VGK 47%",
+   "robot_total": "vārti 2.8–3.5",
+   "market_line": "VGK 60% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "SJ: vārtsargs Alex Nedeljkovic (gaidāms) +0.00",
+    "VGK: vārtsargs Carter Hart (gaidāms) -0.09"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "komandas vārti",
+     "bet": "VGK virs 3.5",
+     "p_model": 0.4398,
+     "p_market": 0.4397,
+     "fair_odds": 2.27,
+     "est_odds": 2.12,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4357,
+     "p_market": 0.4156,
+     "fair_odds": 2.38,
+     "est_odds": 2.22,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "SJ uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.421,
+     "p_market": 0.4004,
+     "fair_odds": 2.47,
+     "est_odds": 2.3,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 33,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401893002",
+   "game": "VAN@CGY",
+   "riga_time": "27.12 05:00",
+   "category": "komandas vārti",
+   "bet": "VAN zem 1.5",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892998",
+   "game": "CBJ@WSH",
+   "riga_time": "27.12 03:00",
+   "category": "kombinācija",
+   "bet": "WSH uzvar & virs 6.5",
+   "confidence": 23,
+   "fair_odds": 4.33,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892995",
+   "game": "NYI@BOS",
+   "riga_time": "27.12 02:00",
+   "category": "handikaps",
+   "bet": "NYI -1.5",
+   "confidence": 22,
+   "fair_odds": 4.46,
+   "est_odds": 4.15,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 11,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401892997",
+   "game": "TOR@MTL",
+   "riga_time": "27.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 54,
+   "data_conf": 56,
+   "p_model": 0.4434,
+   "fair_odds": 1.86,
+   "est_odds": 1.73,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893000",
+   "game": "DET@NSH",
+   "riga_time": "27.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 53,
+   "data_conf": 54,
+   "p_model": 0.4969,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401892995",
+   "game": "NYI@BOS",
+   "riga_time": "27.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "BOS uzvar (ieskaitot papildlaiku)",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.447,
+   "fair_odds": 1.94,
+   "est_odds": 1.8,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401892997",
+   "game": "TOR@MTL",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 54,
+   "data_conf": 56,
+   "p_model": 0.4434,
+   "p_market": 0.56,
+   "fair_odds": 1.86,
+   "est_odds": 1.73,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893000",
+   "game": "DET@NSH",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "kopā",
+   "bet": "virs 5.5",
+   "confidence": 53,
+   "data_conf": 54,
+   "p_model": 0.4969,
+   "p_market": 0.5427,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892995",
+   "game": "NYI@BOS",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "BOS uzvar (ieskaitot papildlaiku)",
+   "confidence": 52,
+   "data_conf": 53,
+   "p_model": 0.447,
+   "p_market": 0.5325,
+   "fair_odds": 1.94,
+   "est_odds": 1.8,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892994",
+   "game": "TB@FLA",
+   "start_utc": "2026-12-26 23:00:00+00:00",
+   "riga_time": "27.12 01:00",
+   "category": "uzvarētājs",
+   "bet": "FLA uzvar (ieskaitot papildlaiku)",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5069,
+   "p_market": 0.5325,
+   "fair_odds": 1.9,
+   "est_odds": 1.76,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893004",
+   "game": "VGK@SJ",
+   "start_utc": "2026-12-27 03:00:00+00:00",
+   "riga_time": "27.12 05:00",
+   "category": "komandas vārti",
+   "bet": "SJ virs 2.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5578,
+   "p_market": 0.5267,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893001",
+   "game": "WPG@MIN",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "MIN uzvar",
+   "confidence": 50,
+   "data_conf": 52,
+   "p_model": 0.432,
+   "p_market": 0.5185,
+   "fair_odds": 2.0,
+   "est_odds": 1.86,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893003",
+   "game": "UTA@LA",
+   "start_utc": "2026-12-27 03:00:00+00:00",
+   "riga_time": "27.12 05:00",
+   "category": "uzvarētājs",
+   "bet": "UTA uzvar (ieskaitot papildlaiku)",
+   "confidence": 51,
+   "data_conf": 52,
+   "p_model": 0.5017,
+   "p_market": 0.5174,
+   "fair_odds": 1.94,
+   "est_odds": 1.81,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892998",
+   "game": "CBJ@WSH",
+   "start_utc": "2026-12-27 01:00:00+00:00",
+   "riga_time": "27.12 03:00",
+   "category": "komandas vārti",
+   "bet": "CBJ zem 2.5",
+   "confidence": 50,
+   "data_conf": 51,
+   "p_model": 0.457,
+   "p_market": 0.5143,
+   "fair_odds": 1.99,
+   "est_odds": 1.85,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893002",
+   "game": "VAN@CGY",
+   "start_utc": "2026-12-27 03:00:00+00:00",
+   "riga_time": "27.12 05:00",
+   "category": "uzvarētājs",
+   "bet": "CGY uzvar",
+   "confidence": 48,
+   "data_conf": 50,
+   "p_model": 0.4169,
+   "p_market": 0.4976,
+   "fair_odds": 2.08,
+   "est_odds": 1.93,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892999",
+   "game": "PIT@CAR",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "handikaps",
+   "bet": "CAR -1.5",
+   "confidence": 48,
+   "data_conf": 49,
+   "p_model": 0.432,
+   "p_market": 0.4913,
+   "fair_odds": 2.09,
+   "est_odds": 1.94,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401892996",
+   "game": "NJ@BUF",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "komandas vārti",
+   "bet": "NJ virs 3.5",
+   "confidence": 42,
+   "data_conf": 42,
+   "p_model": 0.4284,
+   "p_market": 0.4241,
+   "fair_odds": 2.35,
+   "est_odds": 2.19,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 11,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}

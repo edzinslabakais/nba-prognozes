@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 25.12.2026 16:00 (Rīgas laiks)_
+_Atjaunināts 25.12.2026 22:55 (Rīgas laiks)_
 
 ## Nakts uz 26.12. — 5 spēles, koef. ≥ 2.1
 
@@ -29,37 +29,37 @@ Robots: **BOS -6.5**, kopā 226.5 · bukmeikeri: BOS -6.5, kopā 226.5
 Savainojumi/sastāvs: BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5; MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4
 
 ### PHI @ LAL · 00:00
-Robots: **LAL -3.5**, kopā 223.5 · bukmeikeri: LAL -3.5, kopā 223.5
+Robots: **LAL -1.5**, kopā 218.5 · bukmeikeri: LAL -1.5, kopā 218.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **PHI -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **LAL zem 107.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+
+Savainojumi/sastāvs: LAL: Luka Doncic (Out) -3.0; PHI: Joel Embiid (Out) -1.4; PHI: Jaylen Brown (spēlēja 3/10 pēdējās) +1.4
+
+### OKC @ MIN · 03:00
+Robots: **MIN -4.5**, kopā 223.5 · bukmeikeri: MIN -4.5, kopā 223.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **LAL -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **PHI virs 111.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 2 | **MIN -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **MIN zem 111.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: LAL: Luka Doncic (Day-To-Day) -0.4; PHI: Joel Embiid (Out) -1.4; PHI: Jaylen Brown (spēlēja 3/10 pēdējās) +1.4
-
-### OKC @ MIN · 03:00
-Robots: **MIN -5.5**, kopā 224.5 · bukmeikeri: MIN -5.5, kopā 224.5
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **MIN -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIN zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-
-Savainojumi/sastāvs: MIN: Bones Hyland (Out) -1.2; MIN: Terrence Shannon Jr. (Out) -0.6; MIN: Jonathan Kuminga (Day-To-Day) -0.4; OKC: Ajay Mitchell (Out) -1.2; OKC: Alex Caruso (spēlēja 6/10 pēdējās) +0.4
+Savainojumi/sastāvs: MIN: Bones Hyland (Out) -1.2; MIN: Jonathan Kuminga (Out) -1.1; MIN: Terrence Shannon Jr. (Out) -0.6; OKC: Ajay Mitchell (Out) -1.2; OKC: Alex Caruso (spēlēja 6/10 pēdējās) +0.4
 
 ### DEN @ GS · 05:30
-Robots: **DEN -2.5**, kopā 235.5 · bukmeikeri: DEN -2.5, kopā 235.5
+Robots: **DEN -4.5**, kopā 235.5 · bukmeikeri: DEN -4.5, kopā 235.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 237.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DEN -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **DEN zem 116.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 2 | **DEN -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **DEN zem 117.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: GS: Stephen Curry (spēlēja 7/10 pēdējās) +1.1; DEN: Aaron Gordon (vairs nav komandā) -0.4; DEN: Kris Dunn (spēlēja 3/10 pēdējās) +0.5; DEN: Rui Hachimura (spēlēja 3/10 pēdējās) +0.8
+Savainojumi/sastāvs: DEN: DeMar DeRozan (Out) -0.7; DEN: Trevon Brazile (Out) -0.4; DEN: Aaron Gordon (vairs nav komandā) -0.4
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
