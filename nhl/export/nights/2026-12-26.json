@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "min_odds": 2.1,
- "generated_at": "2026-12-25T20:55+00:00",
+ "generated_at": "2026-12-25T23:26+00:00",
  "games": [
   {
    "game_id": "401892994",
@@ -367,9 +367,9 @@
     {
      "category": "komandas vārti",
      "bet": "MIN virs 3.5",
-     "p_model": 0.3927,
+     "p_model": 0.3975,
      "p_market": 0.4445,
-     "fair_odds": 2.31,
+     "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
@@ -378,9 +378,9 @@
     {
      "category": "uzvarētājs / handikaps",
      "bet": "WPG uzvar (ieskaitot papildlaiku)",
-     "p_model": 0.4434,
+     "p_model": 0.4366,
      "p_market": 0.3631,
-     "fair_odds": 2.64,
+     "fair_odds": 2.65,
      "est_odds": 2.46,
      "confidence": 38,
      "result": null,
@@ -825,10 +825,10 @@
    "bet": "MIN uzvar",
    "confidence": 50,
    "data_conf": 52,
-   "p_model": 0.432,
+   "p_model": 0.4391,
    "p_market": 0.5185,
-   "fair_odds": 2.0,
-   "est_odds": 1.86,
+   "fair_odds": 1.99,
+   "est_odds": 1.85,
    "result": null,
    "away_short": null,
    "home_short": null,

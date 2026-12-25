@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 25.12.2026 22:55 (Rīgas laiks)_
+_Atjaunināts 26.12.2026 01:26 (Rīgas laiks)_
 
 ## Nakts uz 27.12. — 11 spēles, koef. ≥ 2.1
 
@@ -78,8 +78,8 @@ Robots: **MIN 50% · X 24% · WPG 26%**, vārti 3.5–2.6 · bukmeikeri: MIN 64%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 | **zem 5.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 2 ★ | **MIN virs 3.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **WPG uzvar (ieskaitot papildlaiku)** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
+| 2 ★ | **MIN virs 3.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **WPG uzvar (ieskaitot papildlaiku)** | 38/100 | 2.46 | 2.65 | ⏳ gaida |
 
 Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (gaidāms) +0.06; WPG: vārtsargs Stuart Skinner (gaidāms) -0.03
 

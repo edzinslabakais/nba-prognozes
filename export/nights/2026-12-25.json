@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
  "min_odds": 2.1,
- "generated_at": "2026-12-25T20:55+00:00",
+ "generated_at": "2026-12-25T23:26+00:00",
  "games": [
   {
    "game_id": "401909097",
@@ -196,7 +196,7 @@
     {
      "category": "kopā",
      "bet": "virs 225.5",
-     "p_model": 0.4522,
+     "p_model": 0.452,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -207,7 +207,7 @@
     {
      "category": "starpība",
      "bet": "MIN -6.5",
-     "p_model": 0.3583,
+     "p_model": 0.3609,
      "p_market": 0.4338,
      "fair_odds": 2.31,
      "est_odds": 2.14,
@@ -218,7 +218,7 @@
     {
      "category": "komandas punkti",
      "bet": "MIN zem 111.5",
-     "p_model": 0.4719,
+     "p_model": 0.4704,
      "p_market": 0.432,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -252,7 +252,7 @@
     {
      "category": "kopā",
      "bet": "virs 237.5",
-     "p_model": 0.3671,
+     "p_model": 0.3674,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -263,7 +263,7 @@
     {
      "category": "starpība",
      "bet": "DEN -6.5",
-     "p_model": 0.3708,
+     "p_model": 0.3688,
      "p_market": 0.4338,
      "fair_odds": 2.31,
      "est_odds": 2.14,
@@ -274,7 +274,7 @@
     {
      "category": "komandas punkti",
      "bet": "DEN zem 117.5",
-     "p_model": 0.5338,
+     "p_model": 0.5348,
      "p_market": 0.432,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -465,7 +465,7 @@
    "bet": "MIN virs 112.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.4945,
+   "p_model": 0.4961,
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
@@ -483,7 +483,7 @@
    "bet": "DEN virs 118.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.433,
+   "p_model": 0.4319,
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
