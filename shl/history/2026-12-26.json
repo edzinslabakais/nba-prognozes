@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "min_odds": 2.1,
- "generated_at": "2026-12-26T10:40+00:00",
+ "generated_at": "2026-12-26T16:28+00:00",
  "games": {
   "e1v85ap1ds": {
    "game_id": "e1v85ap1ds",
@@ -465,24 +465,6 @@
  ],
  "safe_all": [
   {
-   "game_id": "l84a7jsrog",
-   "game": "VLH@OHK",
-   "start_utc": "2026-12-26 17:00:00+00:00",
-   "riga_time": "26.12 19:00",
-   "category": "komandas vārti",
-   "bet": "OHK virs 2.5",
-   "p": 0.535187764776234,
-   "p_model": 0.5352,
-   "p_market": null,
-   "fair_odds": 1.87,
-   "est_odds": 1.74,
-   "confidence": 54,
-   "data_conf": 54,
-   "result": null,
-   "away_short": "Växjö",
-   "home_short": "Örebro"
-  },
-  {
    "game_id": "tmi21olfzx",
    "game": "LHF@SAIK",
    "start_utc": "2026-12-26 14:15:00+00:00",
@@ -499,42 +481,6 @@
    "result": null,
    "away_short": "Luleå",
    "home_short": "Skellefteå"
-  },
-  {
-   "game_id": "xt05qgj0dw",
-   "game": "IFB@FBK",
-   "start_utc": "2026-12-26 17:00:00+00:00",
-   "riga_time": "26.12 19:00",
-   "category": "handikaps",
-   "bet": "FBK -1.5",
-   "p": 0.5174318578189885,
-   "p_model": 0.5174,
-   "p_market": null,
-   "fair_odds": 1.93,
-   "est_odds": 1.8,
-   "confidence": 52,
-   "data_conf": 52,
-   "result": null,
-   "away_short": "Björklöven",
-   "home_short": "Färjestad"
-  },
-  {
-   "game_id": "zfqaz94i2h",
-   "game": "RBK@HV71",
-   "start_utc": "2026-12-26 17:00:00+00:00",
-   "riga_time": "26.12 19:00",
-   "category": "komandas vārti",
-   "bet": "HV71 zem 2.5",
-   "p": 0.5164207498599608,
-   "p_model": 0.5164,
-   "p_market": null,
-   "fair_odds": 1.94,
-   "est_odds": 1.8,
-   "confidence": 52,
-   "data_conf": 52,
-   "result": null,
-   "away_short": "Rögle",
-   "home_short": "HV71"
   },
   {
    "game_id": "hwbuu7ajmf",
@@ -571,6 +517,60 @@
    "result": null,
    "away_short": "Linköping",
    "home_short": "Malmö"
+  },
+  {
+   "game_id": "l84a7jsrog",
+   "game": "VLH@OHK",
+   "start_utc": "2026-12-26 17:00:00+00:00",
+   "riga_time": "26.12 19:00",
+   "category": "komandas vārti",
+   "bet": "OHK virs 2.5",
+   "p": 0.535187764776234,
+   "p_model": 0.5352,
+   "p_market": null,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "confidence": 54,
+   "data_conf": 54,
+   "result": null,
+   "away_short": "Växjö",
+   "home_short": "Örebro"
+  },
+  {
+   "game_id": "xt05qgj0dw",
+   "game": "IFB@FBK",
+   "start_utc": "2026-12-26 17:00:00+00:00",
+   "riga_time": "26.12 19:00",
+   "category": "handikaps",
+   "bet": "FBK -1.5",
+   "p": 0.5174318578189885,
+   "p_model": 0.5174,
+   "p_market": null,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null,
+   "away_short": "Björklöven",
+   "home_short": "Färjestad"
+  },
+  {
+   "game_id": "zfqaz94i2h",
+   "game": "RBK@HV71",
+   "start_utc": "2026-12-26 17:00:00+00:00",
+   "riga_time": "26.12 19:00",
+   "category": "komandas vārti",
+   "bet": "HV71 zem 2.5",
+   "p": 0.5164207498599608,
+   "p_model": 0.5164,
+   "p_market": null,
+   "fair_odds": 1.94,
+   "est_odds": 1.8,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null,
+   "away_short": "Rögle",
+   "home_short": "HV71"
   }
  ]
 }
