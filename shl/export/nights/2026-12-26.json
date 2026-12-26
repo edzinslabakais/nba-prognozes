@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "LHC 0 - 2 MIF",
    "picks": [
     {
      "category": "kopā",
@@ -28,7 +28,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "LHC 0 - 2 MIF",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "LHC 0 - 2 MIF",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.56,
      "est_odds": 2.38,
      "confidence": 39,
-     "result": null,
+     "result": "izgāja",
+     "score": "LHC 0 - 2 MIF",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "TIK 1 - 5 BIF",
    "picks": [
     {
      "category": "kopā",
@@ -80,7 +83,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "TIK 1 - 5 BIF",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.5,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
+     "result": "izgāja",
+     "score": "TIK 1 - 5 BIF",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.38,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TIK 1 - 5 BIF",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "LHF 3 - 1 SAIK",
    "picks": [
     {
      "category": "komandas vārti",
@@ -132,7 +138,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LHF 3 - 1 SAIK",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LHF 3 - 1 SAIK",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.78,
      "est_odds": 2.58,
      "confidence": 36,
-     "result": null,
+     "result": "izgāja",
+     "score": "LHF 3 - 1 SAIK",
      "top": false
     }
    ]
@@ -185,6 +194,7 @@
      "est_odds": 2.22,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -196,6 +206,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -207,6 +218,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -237,6 +249,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -248,6 +261,7 @@
      "est_odds": 2.56,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -259,6 +273,7 @@
      "est_odds": 2.65,
      "confidence": 35,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -289,6 +304,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -300,6 +316,7 @@
      "est_odds": 2.29,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -311,6 +328,7 @@
      "est_odds": 3.38,
      "confidence": 27,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -318,11 +336,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
-  "hits": 0,
+  "settled": 9,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.66,
+  "profit_units": 4.78
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -363,27 +381,27 @@
    "confidence": 22,
    "fair_odds": 4.45,
    "est_odds": 4.13,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "TIK 1 - 5 BIF",
    "away_short": "Timrå",
    "home_short": "Brynäs"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.22,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.29,
+  "profit_units": 1.28
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -414,8 +432,8 @@
    "p_model": 0.526,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "LHF 3 - 1 SAIK",
    "away_short": "Luleå",
    "home_short": "Skellefteå"
   },
@@ -438,11 +456,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.53,
+  "profit_units": 0.77
  },
  "safe_all": [
   {
@@ -458,10 +476,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Luleå",
    "home_short": "Skellefteå",
-   "score": null
+   "score": "LHF 3 - 1 SAIK"
   },
   {
    "game_id": "hwbuu7ajmf",
@@ -476,10 +494,10 @@
    "p_market": null,
    "fair_odds": 2.29,
    "est_odds": 2.13,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Timrå",
    "home_short": "Brynäs",
-   "score": null
+   "score": "TIK 1 - 5 BIF"
   },
   {
    "game_id": "e1v85ap1ds",
@@ -494,10 +512,10 @@
    "p_market": null,
    "fair_odds": 2.38,
    "est_odds": 2.21,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Linköping",
    "home_short": "Malmö",
-   "score": null
+   "score": "LHC 0 - 2 MIF"
   },
   {
    "game_id": "l84a7jsrog",
@@ -556,10 +574,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.38,
+  "profit_units": 3.11
  }
 }

@@ -1,37 +1,37 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 26.12.2026 18:28 (Rīgas laiks)_
+_Atjaunināts 26.12.2026 20:45 (Rīgas laiks)_
 
-## Spēles 26.12. — 6 spēles, koef. ≥ 2.1
+## Spēles 26.12. — 6 spēles, koef. ≥ 2.1 — izgāja 6/9
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### LHC @ MIF · 16:15
-Robots: **MIF 57% · X 19% · LHC 24%**, vārti 3.0–2.0
+Robots: **MIF 57% · X 19% · LHC 24%**, vārti 3.0–2.0 · gala rezultāts: **LHC 0 - 2 MIF**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 2 | **MIF zem 2.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 3 | **MIF -1.5** | 39/100 | 2.38 | 2.56 | ⏳ gaida |
+| 1 ★ | **zem 4.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 2 | **MIF zem 2.5** | 42/100 | 2.21 | 2.38 | ✅ izgāja |
+| 3 | **MIF -1.5** | 39/100 | 2.38 | 2.56 | ✅ izgāja |
 
 ### TIK @ BIF · 16:15
-Robots: **BIF 57% · X 19% · TIK 24%**, vārti 3.2–2.1
+Robots: **BIF 57% · X 19% · TIK 24%**, vārti 3.2–2.1 · gala rezultāts: **TIK 1 - 5 BIF**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 5.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **BIF -1.5** | 40/100 | 2.33 | 2.50 | ⏳ gaida |
-| 3 | **BIF zem 2.5** | 39/100 | 2.38 | 2.55 | ⏳ gaida |
+| 1 ★ | **virs 5.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
+| 2 | **BIF -1.5** | 40/100 | 2.33 | 2.50 | ✅ izgāja |
+| 3 | **BIF zem 2.5** | 39/100 | 2.38 | 2.55 | ❌ neizgāja |
 
 ### LHF @ SAIK · 16:15
-Robots: **SAIK 58% · X 18% · LHF 23%**, vārti 3.3–2.2
+Robots: **SAIK 58% · X 18% · LHF 23%**, vārti 3.3–2.2 · gala rezultāts: **LHF 3 - 1 SAIK**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **SAIK virs 3.5** | 42/100 | 2.23 | 2.40 | ⏳ gaida |
-| 2 | **SAIK -1.5** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
-| 3 | **zem 4.5** | 36/100 | 2.58 | 2.78 | ⏳ gaida |
+| 1 ★ | **SAIK virs 3.5** | 42/100 | 2.23 | 2.40 | ❌ neizgāja |
+| 2 | **SAIK -1.5** | 42/100 | 2.24 | 2.41 | ❌ neizgāja |
+| 3 | **zem 4.5** | 36/100 | 2.58 | 2.78 | ✅ izgāja |
 
 ### VLH @ OHK · 19:00
 Robots: **OHK 48% · X 20% · VLH 32%**, vārti 2.8–2.3
@@ -67,7 +67,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | VLH@OHK | **OHK virs 2.5** | 54/100 | 1.74 | ⏳ gaida |
-| LHF@SAIK | **zem 5.5** | 53/100 | 1.77 | ⏳ gaida |
+| LHF@SAIK | **zem 5.5** | 53/100 | 1.77 | ✅ izgāja |
 | IFB@FBK | **FBK -1.5** | 52/100 | 1.80 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -78,25 +78,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | RBK@HV71 | **RBK -1.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
 | VLH@OHK | **OHK zem 1.5** | 23/100 | 4.13 | 4.44 | ⏳ gaida |
-| TIK@BIF | **zem 3.5** | 22/100 | 4.13 | 4.45 | ⏳ gaida |
+| TIK@BIF | **zem 3.5** | 22/100 | 4.13 | 4.45 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 17/37, vienības +0.28
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 19/40, vienības +1.56
 
-2.1+ kopā: izgāja 48/111 (43%), robots gaidīja ~43.5, vienības +4.91
-1.7+ kopā: izgāja 6/18 (33%), robots gaidīja ~9.5, vienības -7.53
-Crazy Dazy kopā: izgāja 4/18 (22%), robots gaidīja ~4.1, vienības -1.85
+2.1+ kopā: izgāja 54/120 (45%), robots gaidīja ~47.2, vienības +9.69
+1.7+ kopā: izgāja 7/19 (37%), robots gaidīja ~10.1, vienības -6.76
+Crazy Dazy kopā: izgāja 4/19 (21%), robots gaidīja ~4.3, vienības -2.85
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 29/72 | -3.61 | 11/24 | +0.00 | 3/12 | -6.79 | 1/12 | -7.98 |
+| Decembris 2026 (1.–31.12.) | 35/81 | +1.17 | 13/27 | +1.28 | 4/13 | -6.02 | 1/13 | -8.98 |
 | Novembris 2026 (26.–30.11.) | 19/39 | +8.52 | 6/13 | +0.28 | 3/6 | -0.74 | 3/6 | +6.13 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 26.12. | 6/9 | 3.7 | +4.78 |
 | 19.12. | 2/9 | 3.5 | -4.41 |
 | 17.12. | 9/21 | 8.2 | -0.77 |
 | 05.12. | 6/21 | 8.1 | -5.54 |
@@ -109,5 +110,5 @@ Crazy Dazy kopā: izgāja 4/18 (22%), robots gaidīja ~4.1, vienības -1.85
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 18 | 44% | 32% |
-| 35-39 | 32 | 38% | 38% |
-| 40-44 | 61 | 46% | 42% |
+| 35-39 | 35 | 40% | 38% |
+| 40-44 | 67 | 48% | 42% |
