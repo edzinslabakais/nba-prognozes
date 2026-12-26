@@ -263,7 +263,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 114 - 107 MIN"
   },
   {
    "game_id": "401909100",
@@ -278,7 +279,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 114 - 107 MIN"
   },
   {
    "game_id": "401909100",
@@ -293,7 +295,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "OKC 114 - 107 MIN"
   },
   {
    "game_id": "401909101",
@@ -308,7 +311,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 116 - 108 GS"
   },
   {
    "game_id": "401909101",
@@ -323,7 +327,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 116 - 108 GS"
   },
   {
    "game_id": "401909101",
@@ -338,7 +343,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DEN 116 - 108 GS"
   }
  ],
  "crazy": [
@@ -381,7 +387,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 116 - 108 GS"
   }
  ],
  "safe": [
@@ -399,7 +406,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 116 - 108 GS"
   },
   {
    "game_id": "401909099",
@@ -502,7 +510,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "OKC 114 - 107 MIN"
   },
   {
    "game_id": "401909101",
@@ -518,7 +527,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "DEN 116 - 108 GS"
   }
  ]
 }
