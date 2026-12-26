@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 26.12.2026 23:48 (Rīgas laiks)_
+_Atjaunināts 27.12.2026 00:47 (Rīgas laiks)_
 
 ## Nakts uz 27.12. — 6 spēles, koef. ≥ 2.1
 
@@ -18,13 +18,13 @@ Robots: **IND -2.5**, kopā 232.5 · bukmeikeri: IND -2.5, kopā 232.5
 Savainojumi/sastāvs: UTAH: Jusuf Nurkic (Out) -1.1; UTAH: Darryn Peterson (Out) -0.8; UTAH: Lauri Markkanen (spēlēja 7/10 pēdējās) +0.5; IND: Tyrese Haliburton (Out) -1.0
 
 ### NO @ BKN · 01:00
-Robots: **BKN -1.5**, kopā 222.5 · bukmeikeri: BKN -1.5, kopā 222.5
+Robots: **BKN -2.5**, kopā 222.5 · bukmeikeri: BKN -2.5, kopā 222.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NO -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **BKN zem 109.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 2 | **BKN -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **NO virs 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: BKN: Michael Porter Jr. (vairs nav komandā) -0.5; BKN: Moritz Wagner (spēlēja 4/10 pēdējās) +0.5; BKN: Trey Murphy III (spēlēja 5/10 pēdējās) +0.8; NO: Trey Murphy III (vairs nav komandā) -0.5; NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.4; NO: Michael Porter Jr. (spēlēja 7/10 pēdējās) +0.5
 
@@ -62,13 +62,13 @@ Robots: **DET -4.5**, kopā 225.5 · bukmeikeri: DET -4.5, kopā 225.5
 Savainojumi/sastāvs: CHI: Jalen Smith (Out) -1.1; CHI: Tobe Awaka (spēlēja 1/10 pēdējās) +0.4; CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.5; DET: Paul Reed (spēlēja 5/10 pēdējās) +0.7
 
 ### MEM @ LAC · 05:30
-Robots: **MEM -9.5**, kopā 221.5 · bukmeikeri: MEM -9.5, kopā 221.5
+Robots: **MEM -9.5**, kopā 222.5 · bukmeikeri: MEM -9.5, kopā 222.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **MEM -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAC virs 107.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **MEM zem 113.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: LAC: Darius Garland (Out) -1.6; LAC: Isaiah Jackson (Out) -0.7; LAC: Derrick Jones Jr. (vairs nav komandā) -0.7; MEM: Ty Jerome (Out) -0.4; MEM: Cameron Boozer (spēlēja 2/10 pēdējās) +1.4
 
@@ -89,8 +89,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | PHX@DAL | **DAL -12.5** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
+| NO@BKN | **BKN virs 120.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
 | TOR@ORL | **TOR -6.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
-| MEM@LAC | **MEM virs 123.5** | 23/100 | 4.05 | 4.36 | ⏳ gaida |
 
 ## Statistika
 

@@ -1,18 +1,18 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 26.12.2026 23:48 (Rīgas laiks)_
+_Atjaunināts 27.12.2026 00:47 (Rīgas laiks)_
 
 ## Nakts uz 27.12. — 11 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### TB @ FLA · 01:00
-Robots: **FLA 37% · X 25% · TB 37%**, vārti 3.0–3.0 · bukmeikeri: FLA 50% ar papildl., kopā 6.5
+Robots: **FLA 36% · X 25% · TB 38%**, vārti 3.0–3.0 · bukmeikeri: TB 51% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **TB zem 2.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
-| 2 | **FLA uzvar** | 37/100 | 2.49 | 2.68 | ⏳ gaida |
+| 1 ★ | **FLA zem 2.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **TB uzvar** | 38/100 | 2.44 | 2.63 | ⏳ gaida |
 | 3 | **virs 6.5** | 37/100 | 2.50 | 2.69 | ⏳ gaida |
 
 Savainojumi/sastāvs: FLA: vārtsargs Jacob Markstrom (apstiprināts) +0.02; TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.07
@@ -29,13 +29,13 @@ Robots: **BOS 42% · X 25% · NYI 33%**, vārti 3.2–2.9 · bukmeikeri: BOS 54%
 Savainojumi/sastāvs: BOS: vārtsargs Michael DiPietro (apstiprināts) +0.25; NYI: vārtsargs Semyon Varlamov (apstiprināts) -0.18
 
 ### NJ @ BUF · 02:00
-Robots: **BUF 31% · X 24% · NJ 44%**, vārti 2.9–3.4 · bukmeikeri: NJ 56% ar papildl., kopā 6.5
+Robots: **BUF 31% · X 24% · NJ 45%**, vārti 3.0–3.5 · bukmeikeri: NJ 57% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NJ uzvar** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
-| 2 | **virs 6.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BUF zem 2.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **NJ virs 3.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **BUF uzvar (ieskaitot papildlaiku)** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+| 3 | **zem 5.5** | 38/100 | 2.44 | 2.62 | ⏳ gaida |
 
 Savainojumi/sastāvs: BUF: vārtsargs Colten Ellis (apstiprināts) -0.03; NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.05
 
@@ -70,7 +70,7 @@ Robots: **NSH 42% · X 25% · DET 32%**, vārti 3.1–2.8 · bukmeikeri: NSH 55%
 | 2 | **NSH zem 2.5** | 40/100 | 2.30 | 2.48 | ⏳ gaida |
 | 3 | **virs 6.5** | 36/100 | 2.56 | 2.76 | ⏳ gaida |
 
-Savainojumi/sastāvs: NSH: vārtsargs Juuse Saros (gaidāms) +0.07; DET: vārtsargs Michal Postava (gaidāms) +0.17
+Savainojumi/sastāvs: NSH: vārtsargs Juuse Saros (gaidāms) +0.07; DET: vārtsargs Michal Postava (apstiprināts) +0.17
 
 ### WPG @ MIN · 02:00
 Robots: **MIN 52% · X 24% · WPG 24%**, vārti 3.5–2.5 · bukmeikeri: MIN 66% ar papildl., kopā 6.5
@@ -84,13 +84,13 @@ Robots: **MIN 52% · X 24% · WPG 24%**, vārti 3.5–2.5 · bukmeikeri: MIN 66%
 Savainojumi/sastāvs: MIN: vārtsargs Jesper Wallstedt (apstiprināts) +0.06; WPG: vārtsargs Stuart Skinner (apstiprināts) -0.03
 
 ### CBJ @ WSH · 03:00
-Robots: **WSH 49% · X 24% · CBJ 27%**, vārti 3.5–2.6 · bukmeikeri: WSH 62% ar papildl., kopā 6.5
+Robots: **WSH 49% · X 24% · CBJ 26%**, vārti 3.5–2.6 · bukmeikeri: WSH 62% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 | **WSH virs 3.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 | 2 ★ | **zem 5.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **CBJ uzvar (ieskaitot papildlaiku)** | 39/100 | 2.41 | 2.59 | ⏳ gaida |
+| 3 | **CBJ uzvar (ieskaitot papildlaiku)** | 39/100 | 2.41 | 2.60 | ⏳ gaida |
 
 Savainojumi/sastāvs: WSH: vārtsargs Logan Thompson (apstiprināts) +0.00; CBJ: vārtsargs Jet Greaves (gaidāms) -0.04
 
