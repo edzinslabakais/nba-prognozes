@@ -1,0 +1,586 @@
+{
+ "date": "2026-12-26",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-26T21:48+00:00",
+ "games": [
+  {
+   "game_id": "401910189",
+   "away": "IND",
+   "home": "UTAH",
+   "away_name": "Indiana Pacers",
+   "home_name": "Utah Jazz",
+   "away_record": "13-17",
+   "home_record": "8-23",
+   "start_utc": "2026-12-26 22:00:00+00:00",
+   "riga_time": "27.12 00:00",
+   "robot_line": "IND -2.5",
+   "robot_total": 232.5,
+   "market_line": "IND -2.5",
+   "market_total": 232.5,
+   "injuries": [
+    "UTAH: Jusuf Nurkic (Out) -1.1",
+    "UTAH: Darryn Peterson (Out) -0.8",
+    "UTAH: Lauri Markkanen (spēlēja 7/10 pēdējās) +0.5",
+    "IND: Tyrese Haliburton (Out) -1.0"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 228.5",
+     "p_model": 0.4643,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "IND -4.5",
+     "p_model": 0.4907,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "UTAH virs 116.5",
+     "p_model": 0.3815,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910190",
+   "away": "NO",
+   "home": "BKN",
+   "away_name": "New Orleans Pelicans",
+   "home_name": "Brooklyn Nets",
+   "away_record": "8-24",
+   "home_record": "11-19",
+   "start_utc": "2026-12-26 23:00:00+00:00",
+   "riga_time": "27.12 01:00",
+   "robot_line": "BKN -1.5",
+   "robot_total": 222.5,
+   "market_line": "BKN -1.5",
+   "market_total": 222.5,
+   "injuries": [
+    "BKN: Michael Porter Jr. (vairs nav komandā) -0.5",
+    "BKN: Moritz Wagner (spēlēja 4/10 pēdējās) +0.5",
+    "BKN: Trey Murphy III (spēlēja 5/10 pēdējās) +0.8",
+    "NO: Trey Murphy III (vairs nav komandā) -0.5",
+    "NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.4",
+    "NO: Michael Porter Jr. (spēlēja 7/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 218.5",
+     "p_model": 0.3572,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "NO -0.5",
+     "p_model": 0.3159,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "BKN zem 109.5",
+     "p_model": 0.299,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910191",
+   "away": "TOR",
+   "home": "ORL",
+   "away_name": "Toronto Raptors",
+   "home_name": "Orlando Magic",
+   "away_record": "12-18",
+   "home_record": "15-14",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "robot_line": "ORL -3.5",
+   "robot_total": 216.5,
+   "market_line": "ORL -3.5",
+   "market_total": 216.5,
+   "injuries": [
+    "ORL: Franz Wagner (Out) -1.1",
+    "ORL: Goga Bitadze (Out) -0.5",
+    "TOR: Scottie Barnes (Out) -1.6",
+    "TOR: RJ Barrett (spēlēja 7/10 pēdējās) +0.4",
+    "TOR: Collin Murray-Boyles (spēlēja 6/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 212.5",
+     "p_model": 0.3787,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "ORL -5.5",
+     "p_model": 0.4142,
+     "p_market": 0.4337,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "ORL zem 107.5",
+     "p_model": 0.4009,
+     "p_market": 0.4316,
+     "fair_odds": 2.32,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910193",
+   "away": "PHX",
+   "home": "DAL",
+   "away_name": "Phoenix Suns",
+   "home_name": "Dallas Mavericks",
+   "away_record": "15-15",
+   "home_record": "18-11",
+   "start_utc": "2026-12-27 01:00:00+00:00",
+   "riga_time": "27.12 03:00",
+   "robot_line": "DAL -2.5",
+   "robot_total": 220.5,
+   "market_line": "DAL -2.5",
+   "market_total": 220.5,
+   "injuries": [
+    "DAL: Kyrie Irving (Out) -1.0",
+    "DAL: P.J. Washington (Out) -0.6",
+    "PHX: Dillon Brooks (Out) -0.9"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 216.5",
+     "p_model": 0.3232,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "DAL -4.5",
+     "p_model": 0.4709,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "PHX virs 110.5",
+     "p_model": 0.5093,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910192",
+   "away": "DET",
+   "home": "CHI",
+   "away_name": "Detroit Pistons",
+   "home_name": "Chicago Bulls",
+   "away_record": "17-13",
+   "home_record": "13-17",
+   "start_utc": "2026-12-27 01:00:00+00:00",
+   "riga_time": "27.12 03:00",
+   "robot_line": "DET -4.5",
+   "robot_total": 225.5,
+   "market_line": "DET -4.5",
+   "market_total": 225.5,
+   "injuries": [
+    "CHI: Jalen Smith (Out) -1.1",
+    "CHI: Tobe Awaka (spēlēja 1/10 pēdējās) +0.4",
+    "CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.5",
+    "DET: Paul Reed (spēlēja 5/10 pēdējās) +0.7"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 227.5",
+     "p_model": 0.5158,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "DET -6.5",
+     "p_model": 0.3468,
+     "p_market": 0.4338,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "DET zem 112.5",
+     "p_model": 0.4288,
+     "p_market": 0.432,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910194",
+   "away": "MEM",
+   "home": "LAC",
+   "away_name": "Memphis Grizzlies",
+   "home_name": "LA Clippers",
+   "away_record": "21-11",
+   "home_record": "6-23",
+   "start_utc": "2026-12-27 03:30:00+00:00",
+   "riga_time": "27.12 05:30",
+   "robot_line": "MEM -9.5",
+   "robot_total": 221.5,
+   "market_line": "MEM -9.5",
+   "market_total": 221.5,
+   "injuries": [
+    "LAC: Darius Garland (Out) -1.6",
+    "LAC: Isaiah Jackson (Out) -0.7",
+    "LAC: Derrick Jones Jr. (vairs nav komandā) -0.7",
+    "MEM: Ty Jerome (Out) -0.4",
+    "MEM: Cameron Boozer (spēlēja 2/10 pēdējās) +1.4"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "starpība",
+     "bet": "MEM -11.5",
+     "p_model": 0.5114,
+     "p_market": 0.4352,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 223.5",
+     "p_model": 0.4348,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "LAC virs 107.5",
+     "p_model": 0.3911,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 18,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401910193",
+   "game": "PHX@DAL",
+   "riga_time": "27.12 03:00",
+   "category": "handikaps",
+   "bet": "DAL -12.5",
+   "confidence": 23,
+   "fair_odds": 4.32,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910191",
+   "game": "TOR@ORL",
+   "riga_time": "27.12 02:00",
+   "category": "handikaps",
+   "bet": "TOR -6.5",
+   "confidence": 23,
+   "fair_odds": 4.33,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910194",
+   "game": "MEM@LAC",
+   "riga_time": "27.12 05:30",
+   "category": "komandas punkti",
+   "bet": "MEM virs 123.5",
+   "confidence": 23,
+   "fair_odds": 4.36,
+   "est_odds": 4.05,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 6,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401910190",
+   "game": "NO@BKN",
+   "riga_time": "27.12 01:00",
+   "category": "komandas punkti",
+   "bet": "BKN zem 112.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.3916,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910189",
+   "game": "IND@UTAH",
+   "riga_time": "27.12 00:00",
+   "category": "komandas punkti",
+   "bet": "UTAH zem 115.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5861,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910193",
+   "game": "PHX@DAL",
+   "riga_time": "27.12 03:00",
+   "category": "komandas punkti",
+   "bet": "PHX zem 109.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4573,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401910190",
+   "game": "NO@BKN",
+   "start_utc": "2026-12-26 23:00:00+00:00",
+   "riga_time": "27.12 01:00",
+   "category": "komandas punkti",
+   "bet": "BKN zem 112.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.3916,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910189",
+   "game": "IND@UTAH",
+   "start_utc": "2026-12-26 22:00:00+00:00",
+   "riga_time": "27.12 00:00",
+   "category": "komandas punkti",
+   "bet": "UTAH zem 115.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5861,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910193",
+   "game": "PHX@DAL",
+   "start_utc": "2026-12-27 01:00:00+00:00",
+   "riga_time": "27.12 03:00",
+   "category": "komandas punkti",
+   "bet": "PHX zem 109.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4573,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910191",
+   "game": "TOR@ORL",
+   "start_utc": "2026-12-27 00:00:00+00:00",
+   "riga_time": "27.12 02:00",
+   "category": "komandas punkti",
+   "bet": "ORL virs 108.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5662,
+   "p_market": 0.5336,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910192",
+   "game": "DET@CHI",
+   "start_utc": "2026-12-27 01:00:00+00:00",
+   "riga_time": "27.12 03:00",
+   "category": "komandas punkti",
+   "bet": "DET virs 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.538,
+   "p_market": 0.5332,
+   "fair_odds": 1.88,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910194",
+   "game": "MEM@LAC",
+   "start_utc": "2026-12-27 03:30:00+00:00",
+   "riga_time": "27.12 05:30",
+   "category": "komandas punkti",
+   "bet": "LAC zem 106.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5764,
+   "p_market": 0.5318,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 6,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
