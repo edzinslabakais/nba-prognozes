@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 27.12.2026 21:28 (Rīgas laiks)_
+_Atjaunināts 28.12.2026 00:52 (Rīgas laiks)_
 
 ## Nakts uz 28.12. — 7 spēles, koef. ≥ 2.1
 
@@ -37,37 +37,37 @@ Robots: **CBJ 26% · X 24% · EDM 50%**, vārti 2.6–3.4 · bukmeikeri: EDM 62%
 | 2 | **CBJ uzvar (ieskaitot papildlaiku)** | 38/100 | 2.43 | 2.61 | ⏳ gaida |
 | 3 | **virs 6.5** | 37/100 | 2.50 | 2.69 | ⏳ gaida |
 
-Savainojumi/sastāvs: CBJ: vārtsargs Cam Talbot (gaidāms) +0.07; EDM: vārtsargs Devon Levi (apstiprināts) -0.01
+Savainojumi/sastāvs: CBJ: vārtsargs Cam Talbot (apstiprināts) +0.07; EDM: vārtsargs Devon Levi (apstiprināts) -0.01
 
 ### BOS @ NJ · 02:00
 Robots: **NJ 51% · X 23% · BOS 26%**, vārti 3.7–2.8 · bukmeikeri: NJ 64% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 | **BOS uzvar (ieskaitot papildlaiku)** | 38/100 | 2.45 | 2.64 | ⏳ gaida |
+| 1 | **BOS uzvar (ieskaitot papildlaiku)** | 38/100 | 2.46 | 2.64 | ⏳ gaida |
 | 2 ★ | **zem 5.5** | 37/100 | 2.55 | 2.74 | ⏳ gaida |
 | 3 | **NJ zem 2.5** | 29/100 | 3.18 | 3.42 | ⏳ gaida |
 
-Savainojumi/sastāvs: NJ: vārtsargs Jake Allen (gaidāms) -0.18; BOS: vārtsargs Michael DiPietro (gaidāms) +0.22
+Savainojumi/sastāvs: NJ: vārtsargs Jake Allen (apstiprināts) -0.18; BOS: vārtsargs Michael DiPietro (gaidāms) +0.22
 
 ### OTT @ NYI · 02:00
-Robots: **NYI 24% · X 24% · OTT 52%**, vārti 2.4–3.4 · bukmeikeri: OTT 64% ar papildl., kopā 5.5
+Robots: **NYI 24% · X 24% · OTT 52%**, vārti 2.4–3.3 · bukmeikeri: OTT 64% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NYI virs 2.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
-| 2 | **OTT -1.5** | 37/100 | 2.53 | 2.73 | ⏳ gaida |
-| 3 | **zem 4.5** | 34/100 | 2.74 | 2.95 | ⏳ gaida |
+| 1 ★ | **NYI virs 2.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 2 | **OTT -1.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
+| 3 | **zem 4.5** | 34/100 | 2.71 | 2.91 | ⏳ gaida |
 
 Savainojumi/sastāvs: NYI: vārtsargs Semyon Varlamov (gaidāms) -0.17; OTT: vārtsargs Linus Ullmark (apstiprināts) +0.09
 
 ### DAL @ MTL · 02:00
-Robots: **MTL 35% · X 27% · DAL 39%**, vārti 2.7–2.8 · bukmeikeri: DAL 52% ar papildl., kopā 5.5
+Robots: **MTL 35% · X 27% · DAL 38%**, vārti 2.7–2.8 · bukmeikeri: DAL 52% ar papildl., kopā 5.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 4.5** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
-| 2 | **DAL uzvar** | 39/100 | 2.41 | 2.60 | ⏳ gaida |
+| 2 | **DAL uzvar** | 38/100 | 2.42 | 2.60 | ⏳ gaida |
 | 3 | **MTL zem 1.5** | 25/100 | 3.69 | 3.97 | ⏳ gaida |
 
 Savainojumi/sastāvs: MTL: vārtsargs Jacob Fowler (gaidāms) +0.16; DAL: vārtsargs Jake Oettinger (apstiprināts) +0.06
@@ -99,9 +99,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| COL@ANA | **zem 4.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
-| OTT@NYI | **OTT -2.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
-| BOS@NJ | **neizšķirts** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| OTT@NYI | **OTT -2.5** | 23/100 | 4.06 | 4.36 | ⏳ gaida |
+| COL@ANA | **COL uzvar & zem 6.5** | 23/100 | 4.05 | 4.35 | ⏳ gaida |
+| BOS@NJ | **neizšķirts** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
 
 ## Statistika
 
