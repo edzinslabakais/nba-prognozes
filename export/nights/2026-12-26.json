@@ -146,7 +146,7 @@
     "TOR: RJ Barrett (spēlēja 7/10 pēdējās) +0.4",
     "TOR: Collin Murray-Boyles (spēlēja 6/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "TOR 84 - 94 ORL",
    "picks": [
     {
      "category": "kopā",
@@ -156,8 +156,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 84 - 94 ORL",
      "top": true
     },
     {
@@ -168,8 +168,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 84 - 94 ORL",
      "top": false
     },
     {
@@ -180,8 +180,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "TOR 84 - 94 ORL",
      "top": false
     }
    ]
@@ -205,7 +205,7 @@
     "DAL: P.J. Washington (Out) -0.6",
     "PHX: Dillon Brooks (Out) -0.9"
    ],
-   "score": null,
+   "score": "PHX 109 - 117 DAL",
    "picks": [
     {
      "category": "kopā",
@@ -215,8 +215,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHX 109 - 117 DAL",
      "top": true
     },
     {
@@ -227,8 +227,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHX 109 - 117 DAL",
      "top": false
     },
     {
@@ -239,8 +239,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHX 109 - 117 DAL",
      "top": false
     }
    ]
@@ -265,7 +265,7 @@
     "CHI: Jaylin Sellers (spēlēja 2/10 pēdējās) +0.5",
     "DET: Paul Reed (spēlēja 5/10 pēdējās) +0.7"
    ],
-   "score": null,
+   "score": "DET 115 - 106 CHI",
    "picks": [
     {
      "category": "kopā",
@@ -275,8 +275,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DET 115 - 106 CHI",
      "top": true
     },
     {
@@ -287,8 +287,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "DET 115 - 106 CHI",
      "top": false
     },
     {
@@ -299,8 +299,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "DET 115 - 106 CHI",
      "top": false
     }
    ]
@@ -326,7 +326,7 @@
     "MEM: Ty Jerome (Out) -0.4",
     "MEM: Cameron Boozer (spēlēja 2/10 pēdējās) +1.4"
    ],
-   "score": null,
+   "score": "MEM 122 - 100 LAC",
    "picks": [
     {
      "category": "starpība",
@@ -336,8 +336,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MEM 122 - 100 LAC",
      "top": true
     },
     {
@@ -348,8 +348,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MEM 122 - 100 LAC",
      "top": false
     },
     {
@@ -360,8 +360,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MEM 122 - 100 LAC",
      "top": false
     }
    ]
@@ -369,11 +369,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 6,
-  "hits": 0,
+  "settled": 18,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 2.6,
-  "profit_units": -6
+  "expected_hits": 7.8,
+  "profit_units": -5.14
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -386,8 +386,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.01,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PHX 109 - 117 DAL"
   },
   {
    "game_id": "401910190",
@@ -410,25 +410,25 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TOR 84 - 94 ORL"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 6,
-  "settled": 2,
-  "hits": 0,
+  "settled": 6,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.87,
-  "profit_units": -2
+  "expected_hits": 2.61,
+  "profit_units": -1.72
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -471,17 +471,17 @@
    "p_model": 0.4573,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "PHX 109 - 117 DAL"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 2,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.26
+  "expected_hits": 1.6,
+  "profit_units": 0.48
  },
  "safe_all": [
   {
@@ -533,10 +533,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHX 109 - 117 DAL"
   },
   {
    "game_id": "401910191",
@@ -551,10 +551,10 @@
    "p_market": 0.5336,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 84 - 94 ORL"
   },
   {
    "game_id": "401910192",
@@ -569,10 +569,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 115 - 106 CHI"
   },
   {
    "game_id": "401910194",
@@ -587,18 +587,18 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MEM 122 - 100 LAC"
   }
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 2,
-  "hits": 2,
+  "settled": 6,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": 1.48
+  "expected_hits": 3.2,
+  "profit_units": 2.71
  }
 }
