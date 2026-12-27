@@ -23,7 +23,7 @@
     "UTAH: Lauri Markkanen (spēlēja 7/10 pēdējās) +0.5",
     "IND: Tyrese Haliburton (Out) -1.0"
    ],
-   "score": null,
+   "score": "IND 118 - 114 UTAH",
    "picks": [
     {
      "category": "kopā",
@@ -33,7 +33,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IND 118 - 114 UTAH",
      "top": true
     },
     {
@@ -44,7 +45,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IND 118 - 114 UTAH",
      "top": false
     },
     {
@@ -55,7 +57,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "IND 118 - 114 UTAH",
      "top": false
     }
    ]
@@ -82,7 +85,7 @@
     "NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.4",
     "NO: Michael Porter Jr. (spēlēja 7/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "NO 110 - 113 BKN",
    "picks": [
     {
      "category": "kopā",
@@ -92,7 +95,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 110 - 113 BKN",
      "top": true
     },
     {
@@ -103,7 +107,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 110 - 113 BKN",
      "top": false
     },
     {
@@ -114,7 +119,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 110 - 113 BKN",
      "top": false
     }
    ]
@@ -151,6 +157,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -162,6 +169,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -173,6 +181,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -207,6 +216,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -218,6 +228,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -229,6 +240,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -264,6 +276,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -275,6 +288,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -286,6 +300,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -322,6 +337,7 @@
      "est_odds": 2.14,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -333,6 +349,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -344,6 +361,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -351,11 +369,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
+  "settled": 6,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.6,
+  "profit_units": -6
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -380,8 +398,8 @@
    "confidence": 23,
    "fair_odds": 4.32,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910191",
@@ -398,19 +416,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.87,
+  "profit_units": -2
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -425,8 +443,8 @@
    "p_model": 0.3916,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910189",
@@ -439,8 +457,8 @@
    "p_model": 0.5861,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910193",
@@ -459,11 +477,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": -0.26
  },
  "safe_all": [
   {
@@ -479,10 +497,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910190",
@@ -497,10 +515,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910193",
@@ -577,10 +595,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": 1.48
  }
 }

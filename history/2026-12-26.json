@@ -147,7 +147,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910189",
@@ -162,7 +163,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910189",
@@ -177,7 +179,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910190",
@@ -192,7 +195,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910190",
@@ -207,7 +211,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910190",
@@ -222,7 +227,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910191",
@@ -430,7 +436,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910191",
@@ -461,7 +468,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910189",
@@ -477,7 +485,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910193",
@@ -511,7 +520,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "IND 118 - 114 UTAH"
   },
   {
    "game_id": "401910190",
@@ -527,7 +537,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 110 - 113 BKN"
   },
   {
    "game_id": "401910193",

@@ -1,30 +1,30 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 27.12.2026 00:47 (Rīgas laiks)_
+_Atjaunināts 27.12.2026 03:50 (Rīgas laiks)_
 
-## Nakts uz 27.12. — 6 spēles, koef. ≥ 2.1
+## Nakts uz 27.12. — 6 spēles, koef. ≥ 2.1 — izgāja 0/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### IND @ UTAH · 00:00
-Robots: **IND -2.5**, kopā 232.5 · bukmeikeri: IND -2.5, kopā 232.5
+Robots: **IND -2.5**, kopā 232.5 · bukmeikeri: IND -2.5, kopā 232.5 · gala rezultāts: **IND 118 - 114 UTAH**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 228.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **IND -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **UTAH virs 116.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 228.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **IND -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **UTAH virs 116.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: UTAH: Jusuf Nurkic (Out) -1.1; UTAH: Darryn Peterson (Out) -0.8; UTAH: Lauri Markkanen (spēlēja 7/10 pēdējās) +0.5; IND: Tyrese Haliburton (Out) -1.0
 
 ### NO @ BKN · 01:00
-Robots: **BKN -2.5**, kopā 222.5 · bukmeikeri: BKN -2.5, kopā 222.5
+Robots: **BKN -2.5**, kopā 222.5 · bukmeikeri: BKN -2.5, kopā 222.5 · gala rezultāts: **NO 110 - 113 BKN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **BKN -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **NO virs 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **BKN -4.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **NO virs 111.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: BKN: Michael Porter Jr. (vairs nav komandā) -0.5; BKN: Moritz Wagner (spēlēja 4/10 pēdējās) +0.5; BKN: Trey Murphy III (spēlēja 5/10 pēdējās) +0.8; NO: Trey Murphy III (vairs nav komandā) -0.5; NO: DeAndre Jordan (spēlēja 2/10 pēdējās) +0.4; NO: Michael Porter Jr. (spēlēja 7/10 pēdējās) +0.5
 
@@ -78,8 +78,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| NO@BKN | **BKN zem 112.5** | 54/100 | 1.74 | ⏳ gaida |
-| IND@UTAH | **UTAH zem 115.5** | 53/100 | 1.74 | ⏳ gaida |
+| NO@BKN | **BKN zem 112.5** | 54/100 | 1.74 | ❌ neizgāja |
+| IND@UTAH | **UTAH zem 115.5** | 53/100 | 1.74 | ✅ izgāja |
 | PHX@DAL | **PHX zem 109.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -89,26 +89,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | PHX@DAL | **DAL -12.5** | 23/100 | 4.01 | 4.32 | ⏳ gaida |
-| NO@BKN | **BKN virs 120.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| NO@BKN | **BKN virs 120.5** | 23/100 | 4.02 | 4.32 | ❌ neizgāja |
 | TOR@ORL | **TOR -6.5** | 23/100 | 4.03 | 4.33 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 96/243, vienības -37.63
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 96/245, vienības -39.63
 
-2.1+ kopā: izgāja 298/729 (41%), robots gaidīja ~316.3, vienības -89.95
-1.7+ kopā: izgāja 53/99 (54%), robots gaidīja ~52.9, vienības -6.63
-Crazy Dazy kopā: izgāja 18/97 (19%), robots gaidīja ~22.0, vienības -23.70
+2.1+ kopā: izgāja 298/735 (41%), robots gaidīja ~318.9, vienības -95.95
+1.7+ kopā: izgāja 54/101 (53%), robots gaidīja ~53.9, vienības -6.89
+Crazy Dazy kopā: izgāja 18/98 (18%), robots gaidīja ~22.3, vienības -24.70
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 185/450 | -53.15 | 55/150 | -32.33 | 33/61 | -3.49 | 10/61 | -19.86 |
+| Decembris 2026 (1.–31.12.) | 185/456 | -59.15 | 55/152 | -34.33 | 34/63 | -3.75 | 10/62 | -20.86 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 27.12. | 0/6 | 2.6 | -6.00 |
 | 26.12. | 7/15 | 6.5 | +0.03 |
 | 24.12. | 22/45 | 19.5 | +2.17 |
 | 23.12. | 7/9 | 3.9 | +6.03 |
@@ -122,10 +123,9 @@ Crazy Dazy kopā: izgāja 18/97 (19%), robots gaidīja ~22.0, vienības -23.70
 | 15.12. | 11/33 | 14.3 | -9.37 |
 | 14.12. | 1/3 | 1.3 | -0.86 |
 | 13.12. | 11/24 | 10.4 | -0.36 |
-| 12.12. | 1/3 | 1.3 | -0.85 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 729 | 41% | 43% |
+| 40-44 | 735 | 40% | 43% |

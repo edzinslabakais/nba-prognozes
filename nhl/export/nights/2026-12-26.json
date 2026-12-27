@@ -21,7 +21,7 @@
     "FLA: vārtsargs Jacob Markstrom (apstiprināts) +0.02",
     "TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.07"
    ],
-   "score": null,
+   "score": "TB 1 - 4 FLA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -31,7 +31,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TB 1 - 4 FLA",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.63,
      "est_odds": 2.44,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TB 1 - 4 FLA",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.69,
      "est_odds": 2.5,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TB 1 - 4 FLA",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.18,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.23,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.11,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.17,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.44,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -197,6 +206,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -208,6 +218,7 @@
      "est_odds": 2.41,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -219,6 +230,7 @@
      "est_odds": 2.5,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -252,6 +264,7 @@
      "est_odds": 2.22,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -263,6 +276,7 @@
      "est_odds": 2.37,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -274,6 +288,7 @@
      "est_odds": 2.63,
      "confidence": 35,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -307,6 +322,7 @@
      "est_odds": 2.2,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -318,6 +334,7 @@
      "est_odds": 2.3,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -329,6 +346,7 @@
      "est_odds": 2.56,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -362,6 +380,7 @@
      "est_odds": 2.12,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -373,6 +392,7 @@
      "est_odds": 2.5,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -384,6 +404,7 @@
      "est_odds": 3.16,
      "confidence": 29,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -417,6 +438,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -428,6 +450,7 @@
      "est_odds": 2.15,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -439,6 +462,7 @@
      "est_odds": 2.41,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -472,6 +496,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -483,6 +508,7 @@
      "est_odds": 2.28,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -494,6 +520,7 @@
      "est_odds": 2.33,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -527,6 +554,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -538,6 +566,7 @@
      "est_odds": 2.24,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -549,6 +578,7 @@
      "est_odds": 2.34,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -582,6 +612,7 @@
      "est_odds": 2.12,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -593,6 +624,7 @@
      "est_odds": 2.25,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -604,6 +636,7 @@
      "est_odds": 2.33,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -611,11 +644,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.19,
+  "profit_units": -3
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -666,11 +699,11 @@
  },
  "top_summary": {
   "picks": 11,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.44,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -699,8 +732,8 @@
    "p_model": 0.5438,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TB 1 - 4 FLA"
   },
   {
    "game_id": "401893003",
@@ -719,11 +752,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.55,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -757,10 +790,10 @@
    "p_market": 0.5474,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TB 1 - 4 FLA"
   },
   {
    "game_id": "401893003",
@@ -927,10 +960,10 @@
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.55,
+  "profit_units": -1
  }
 }
