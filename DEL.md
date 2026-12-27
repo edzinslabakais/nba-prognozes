@@ -1,28 +1,28 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 27.12.2026 13:47 (Rīgas laiks)_
+_Atjaunināts 27.12.2026 15:37 (Rīgas laiks)_
 
-## Spēles 27.12. — 6 spēles, koef. ≥ 2.1
+## Spēles 27.12. — 6 spēles, koef. ≥ 2.1 — izgāja 2/6
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### NIT @ AEV · 15:00
-Robots: **AEV 44% · X 17% · NIT 39%**, vārti 3.0–2.9
+Robots: **AEV 44% · X 17% · NIT 39%**, vārti 3.0–2.9 · gala rezultāts: **NIT 0 - 0 AEV**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **AEV uzvar** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **AEV zem 2.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
-| 3 | **virs 6.5** | 37/100 | 2.48 | 2.67 | ⏳ gaida |
+| 1 ★ | **AEV uzvar** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
+| 2 | **AEV zem 2.5** | 42/100 | 2.22 | 2.39 | ✅ izgāja |
+| 3 | **virs 6.5** | 37/100 | 2.48 | 2.67 | ❌ neizgāja |
 
 ### EBB @ WOB · 15:00
-Robots: **WOB 38% · X 18% · EBB 44%**, vārti 2.6–2.8
+Robots: **WOB 38% · X 18% · EBB 44%**, vārti 2.6–2.8 · gala rezultāts: **EBB 3 - 2 WOB**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **EBB uzvar** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
-| 2 | **zem 4.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
-| 3 | **EBB -1.5** | 28/100 | 3.36 | 3.62 | ⏳ gaida |
+| 1 ★ | **EBB uzvar** | 44/100 | 2.12 | 2.28 | ✅ izgāja |
+| 2 | **zem 4.5** | 37/100 | 2.54 | 2.73 | ❌ neizgāja |
+| 3 | **EBB -1.5** | 28/100 | 3.36 | 3.62 | ❌ neizgāja |
 
 ### IEC @ BHV · 17:30
 Robots: **BHV 56% · X 17% · IEC 27%**, vārti 3.2–2.3
@@ -68,7 +68,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | IEC@BHV | **zem 5.5** | 54/100 | 1.73 | ⏳ gaida |
 | KEV@STR | **zem 5.5** | 54/100 | 1.73 | ⏳ gaida |
-| NIT@AEV | **virs 5.5** | 54/100 | 1.73 | ⏳ gaida |
+| NIT@AEV | **virs 5.5** | 54/100 | 1.73 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -76,27 +76,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| EBB@WOB | **EBB uzvar & zem 5.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| EBB@WOB | **EBB uzvar & zem 5.5** | 23/100 | 4.01 | 4.31 | ✅ izgāja |
 | KEC@FRA | **FRA uzvar & virs 5.5** | 22/100 | 4.19 | 4.51 | ⏳ gaida |
 | KEV@STR | **STR -2.5** | 22/100 | 4.22 | 4.53 | ⏳ gaida |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 20/70, vienības -26.07
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 21/72, vienības -25.95
 
-2.1+ kopā: izgāja 74/210 (35%), robots gaidīja ~82.1, vienības -30.68
-1.7+ kopā: izgāja 25/37 (68%), robots gaidīja ~19.5, vienības +6.94
-Crazy Dazy kopā: izgāja 7/37 (19%), robots gaidīja ~8.3, vienības -8.20
+2.1+ kopā: izgāja 76/216 (35%), robots gaidīja ~84.4, vienības -32.34
+1.7+ kopā: izgāja 25/38 (66%), robots gaidīja ~20.1, vienības +5.94
+Crazy Dazy kopā: izgāja 8/38 (21%), robots gaidīja ~8.6, vienības -5.19
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 56/168 | -34.01 | 16/56 | -21.01 | 21/30 | +6.92 | 6/30 | -5.46 |
+| Decembris 2026 (1.–31.12.) | 58/174 | -35.67 | 17/58 | -20.89 | 21/31 | +5.92 | 7/31 | -2.45 |
 | Novembris 2026 (26.–30.11.) | 18/42 | +3.33 | 4/14 | -5.06 | 4/7 | +0.02 | 1/7 | -2.74 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 27.12. | 2/6 | 2.3 | -1.66 |
 | 23.12. | 7/21 | 8.3 | -5.19 |
 | 20.12. | 9/21 | 8.4 | -0.05 |
 | 18.12. | 2/18 | 7.2 | -12.72 |
@@ -110,12 +111,11 @@ Crazy Dazy kopā: izgāja 7/37 (19%), robots gaidīja ~8.3, vienības -8.20
 | 04.12. | 3/18 | 6.9 | -9.09 |
 | 03.12. | 2/3 | 1.2 | +2.13 |
 | 29.11. | 8/21 | 8.1 | -0.35 |
-| 27.11. | 7/18 | 7.4 | -1.79 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 0-34 | 32 | 31% | 32% |
-| 35-39 | 64 | 34% | 37% |
-| 40-44 | 114 | 37% | 42% |
+| 0-34 | 33 | 30% | 31% |
+| 35-39 | 66 | 33% | 37% |
+| 40-44 | 117 | 38% | 42% |

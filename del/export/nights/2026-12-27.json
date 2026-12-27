@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "NIT 0 - 0 AEV",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -28,7 +28,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NIT 0 - 0 AEV",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "NIT 0 - 0 AEV",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.67,
      "est_odds": 2.48,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NIT 0 - 0 AEV",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "EBB 3 - 2 WOB",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -80,7 +83,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "EBB 3 - 2 WOB",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.73,
      "est_odds": 2.54,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "EBB 3 - 2 WOB",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 3.62,
      "est_odds": 3.36,
      "confidence": 28,
-     "result": null,
+     "result": "neizgāja",
+     "score": "EBB 3 - 2 WOB",
      "top": false
     }
    ]
@@ -133,6 +139,7 @@
      "est_odds": 2.35,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -144,6 +151,7 @@
      "est_odds": 2.39,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -155,6 +163,7 @@
      "est_odds": 2.53,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -185,6 +194,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -196,6 +206,7 @@
      "est_odds": 2.33,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -207,6 +218,7 @@
      "est_odds": 2.44,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -237,6 +249,7 @@
      "est_odds": 2.25,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -248,6 +261,7 @@
      "est_odds": 2.49,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -259,6 +273,7 @@
      "est_odds": 2.53,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -289,6 +304,7 @@
      "est_odds": 2.56,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -300,6 +316,7 @@
      "est_odds": 2.61,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -311,6 +328,7 @@
      "est_odds": 2.82,
      "confidence": 33,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -318,11 +336,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.31,
+  "profit_units": -1.66
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -335,8 +353,8 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.01,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "EBB 3 - 2 WOB",
    "away_short": "Berlin",
    "home_short": "Wolfsburg"
   },
@@ -371,19 +389,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": 3.01
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.87,
+  "profit_units": 0.12
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -430,19 +448,19 @@
    "p_model": 0.5363,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "NIT 0 - 0 AEV",
    "away_short": "Nürnberg",
    "home_short": "Augsburg"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -494,10 +512,10 @@
    "p_market": null,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Nürnberg",
    "home_short": "Augsburg",
-   "score": null
+   "score": "NIT 0 - 0 AEV"
   },
   {
    "game_id": "20261227_erc-ingolstadt_ehc-red-bull-muenchen",
@@ -530,10 +548,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Berlin",
    "home_short": "Wolfsburg",
-   "score": null
+   "score": "EBB 3 - 2 WOB"
   },
   {
    "game_id": "20261227_loewen-frankfurt_koelner-haie",
@@ -556,10 +574,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": -0.24
  }
 }

@@ -114,7 +114,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "NIT 0 - 0 AEV"
   },
   {
    "game_id": "20261227_augsburger-panther_nuernberg-ice-tigers",
@@ -129,7 +130,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "NIT 0 - 0 AEV"
   },
   {
    "game_id": "20261227_augsburger-panther_nuernberg-ice-tigers",
@@ -144,7 +146,8 @@
    "fair_odds": 2.67,
    "est_odds": 2.48,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "NIT 0 - 0 AEV"
   },
   {
    "game_id": "20261227_grizzlys-wolfsburg_eisbaeren-berlin",
@@ -159,7 +162,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "EBB 3 - 2 WOB"
   },
   {
    "game_id": "20261227_grizzlys-wolfsburg_eisbaeren-berlin",
@@ -174,7 +178,8 @@
    "fair_odds": 2.73,
    "est_odds": 2.54,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "EBB 3 - 2 WOB"
   },
   {
    "game_id": "20261227_grizzlys-wolfsburg_eisbaeren-berlin",
@@ -189,7 +194,8 @@
    "fair_odds": 3.62,
    "est_odds": 3.36,
    "confidence": 28,
-   "result": null
+   "result": "neizgāja",
+   "score": "EBB 3 - 2 WOB"
   },
   {
    "game_id": "20261227_pinguins-bremerhaven_iserlohn-roosters",
@@ -384,7 +390,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "EBB 3 - 2 WOB"
   },
   {
    "game_id": "20261227_loewen-frankfurt_koelner-haie",
@@ -460,7 +467,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NIT 0 - 0 AEV"
   }
  ],
  "safe_all": [
@@ -514,9 +522,10 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Nürnberg",
-   "home_short": "Augsburg"
+   "home_short": "Augsburg",
+   "score": "NIT 0 - 0 AEV"
   },
   {
    "game_id": "20261227_erc-ingolstadt_ehc-red-bull-muenchen",
@@ -550,9 +559,10 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Berlin",
-   "home_short": "Wolfsburg"
+   "home_short": "Wolfsburg",
+   "score": "EBB 3 - 2 WOB"
   },
   {
    "game_id": "20261227_loewen-frankfurt_koelner-haie",
