@@ -151,7 +151,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 1 - 3 CHI"
   },
   {
    "game_id": "401893005",
@@ -166,7 +167,8 @@
    "fair_odds": 2.57,
    "est_odds": 2.39,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 1 - 3 CHI"
   },
   {
    "game_id": "401893005",
@@ -181,7 +183,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.56,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 3 CHI"
   },
   {
    "game_id": "401893007",
@@ -542,7 +545,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 3 CHI"
   }
  ],
  "safe_all": [
@@ -560,7 +564,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 3 CHI"
   },
   {
    "game_id": "401893007",

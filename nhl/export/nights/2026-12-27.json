@@ -21,7 +21,7 @@
     "CHI: vārtsargs Spencer Knight (gaidāms) -0.12",
     "PHI: vārtsargs Joseph Woll (apstiprināts) +0.01"
    ],
-   "score": null,
+   "score": "PHI 1 - 3 CHI",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -31,7 +31,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "PHI 1 - 3 CHI",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.57,
      "est_odds": 2.39,
      "confidence": 39,
-     "result": null,
+     "result": "izgāja",
+     "score": "PHI 1 - 3 CHI",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.56,
      "confidence": 36,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 1 - 3 CHI",
      "top": false
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.13,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.2,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.31,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.22,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.43,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.5,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -197,6 +206,7 @@
      "est_odds": 2.46,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -208,6 +218,7 @@
      "est_odds": 2.55,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -219,6 +230,7 @@
      "est_odds": 3.18,
      "confidence": 29,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -252,6 +264,7 @@
      "est_odds": 2.17,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -263,6 +276,7 @@
      "est_odds": 2.54,
      "confidence": 37,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -274,6 +288,7 @@
      "est_odds": 2.71,
      "confidence": 34,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -307,6 +322,7 @@
      "est_odds": 2.39,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -318,6 +334,7 @@
      "est_odds": 2.42,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -329,6 +346,7 @@
      "est_odds": 3.69,
      "confidence": 25,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -362,6 +380,7 @@
      "est_odds": 2.14,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -373,6 +392,7 @@
      "est_odds": 2.31,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -384,6 +404,7 @@
      "est_odds": 2.57,
      "confidence": 36,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -391,11 +412,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.18,
+  "profit_units": 1.56
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -446,11 +467,11 @@
  },
  "top_summary": {
   "picks": 7,
-  "settled": 0,
-  "hits": 0,
+  "settled": 1,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": 1.17
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -493,17 +514,17 @@
    "p_model": 0.5575,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 3 CHI"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -519,10 +540,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 1 - 3 CHI"
   },
   {
    "game_id": "401893007",
@@ -635,10 +656,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.54,
+  "profit_units": -1
  }
 }

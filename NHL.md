@@ -1,19 +1,19 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 28.12.2026 00:52 (Rīgas laiks)_
+_Atjaunināts 28.12.2026 01:10 (Rīgas laiks)_
 
-## Nakts uz 28.12. — 7 spēles, koef. ≥ 2.1
+## Nakts uz 28.12. — 7 spēles, koef. ≥ 2.1 — izgāja 2/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### PHI @ CHI · 22:00
-Robots: **CHI 30% · X 25% · PHI 45%**, vārti 2.7–3.2 · bukmeikeri: PHI 56% ar papildl., kopā 5.5
+Robots: **CHI 30% · X 25% · PHI 45%**, vārti 2.7–3.2 · bukmeikeri: PHI 56% ar papildl., kopā 5.5 · gala rezultāts: **PHI 1 - 3 CHI**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CHI uzvar (ieskaitot papildlaiku)** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
-| 2 | **PHI zem 2.5** | 39/100 | 2.39 | 2.57 | ⏳ gaida |
-| 3 | **virs 6.5** | 36/100 | 2.56 | 2.76 | ⏳ gaida |
+| 1 ★ | **CHI uzvar (ieskaitot papildlaiku)** | 43/100 | 2.17 | 2.33 | ✅ izgāja |
+| 2 | **PHI zem 2.5** | 39/100 | 2.39 | 2.57 | ✅ izgāja |
+| 3 | **virs 6.5** | 36/100 | 2.56 | 2.76 | ❌ neizgāja |
 
 Savainojumi/sastāvs: CHI: vārtsargs Spencer Knight (gaidāms) -0.12; PHI: vārtsargs Joseph Woll (apstiprināts) +0.01
 
@@ -91,7 +91,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | EDM@CBJ | **virs 5.5** | 55/100 | 1.70 | ⏳ gaida |
 | DAL@MTL | **zem 5.5** | 54/100 | 1.71 | ⏳ gaida |
-| PHI@CHI | **virs 5.5** | 53/100 | 1.73 | ⏳ gaida |
+| PHI@CHI | **virs 5.5** | 53/100 | 1.73 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -105,21 +105,22 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 106/249, vienības -17.09
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 107/250, vienības -15.92
 
-2.1+ kopā: izgāja 287/747 (38%), robots gaidīja ~297.0, vienības -79.19
-1.7+ kopā: izgāja 58/96 (60%), robots gaidīja ~50.9, vienības +5.77
+2.1+ kopā: izgāja 289/750 (39%), robots gaidīja ~298.2, vienības -77.63
+1.7+ kopā: izgāja 58/97 (60%), robots gaidīja ~51.5, vienības +4.77
 Crazy Dazy kopā: izgāja 23/96 (24%), robots gaidīja ~21.9, vienības -1.88
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 178/480 | -64.54 | 71/160 | -4.79 | 39/67 | +1.26 | 14/67 | -9.58 |
+| Decembris 2026 (1.–31.12.) | 180/483 | -62.98 | 72/161 | -3.62 | 39/68 | +0.26 | 14/67 | -9.58 |
 | Novembris 2026 (18.–30.11.) | 109/267 | -14.65 | 35/89 | -12.30 | 19/29 | +4.51 | 9/29 | +7.70 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 28.12. | 2/3 | 1.2 | +1.56 |
 | 27.12. | 13/33 | 13.4 | -3.77 |
 | 23.12. | 14/33 | 13.0 | +0.42 |
 | 22.12. | 3/12 | 4.5 | -5.42 |
@@ -133,12 +134,11 @@ Crazy Dazy kopā: izgāja 23/96 (24%), robots gaidīja ~21.9, vienības -1.88
 | 14.12. | 3/3 | 1.2 | +3.96 |
 | 13.12. | 10/33 | 13.1 | -10.30 |
 | 12.12. | 4/12 | 4.9 | -3.03 |
-| 11.12. | 15/33 | 12.7 | +2.92 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
 | 0-34 | 62 | 29% | 31% |
-| 35-39 | 237 | 32% | 37% |
-| 40-44 | 448 | 43% | 42% |
+| 35-39 | 239 | 33% | 37% |
+| 40-44 | 449 | 43% | 42% |

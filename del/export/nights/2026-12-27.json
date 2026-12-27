@@ -128,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "IEC 2 - 2 BHV (pamatlaikā; papildlaikā 2 - 3)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -138,8 +138,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IEC 2 - 2 BHV (pamatlaikā; papildlaikā 2 - 3)",
      "top": true
     },
     {
@@ -150,8 +150,8 @@
      "fair_odds": 2.58,
      "est_odds": 2.39,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IEC 2 - 2 BHV (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     },
     {
@@ -162,8 +162,8 @@
      "fair_odds": 2.72,
      "est_odds": 2.53,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IEC 2 - 2 BHV (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     }
    ]
@@ -183,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "RBM 5 - 2 ING",
    "picks": [
     {
      "category": "kopā",
@@ -193,8 +193,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "RBM 5 - 2 ING",
      "top": true
     },
     {
@@ -205,8 +205,8 @@
      "fair_odds": 2.51,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "RBM 5 - 2 ING",
      "top": false
     },
     {
@@ -217,8 +217,8 @@
      "fair_odds": 2.62,
      "est_odds": 2.44,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "RBM 5 - 2 ING",
      "top": false
     }
    ]
@@ -238,7 +238,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "KEV 2 - 7 STR",
    "picks": [
     {
      "category": "komandas vārti",
@@ -248,8 +248,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KEV 2 - 7 STR",
      "top": true
     },
     {
@@ -260,8 +260,8 @@
      "fair_odds": 2.68,
      "est_odds": 2.49,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KEV 2 - 7 STR",
      "top": false
     },
     {
@@ -272,8 +272,8 @@
      "fair_odds": 2.72,
      "est_odds": 2.53,
      "confidence": 37,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KEV 2 - 7 STR",
      "top": false
     }
    ]
@@ -293,7 +293,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "KEC 1 - 3 FRA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -303,8 +303,8 @@
      "fair_odds": 2.74,
      "est_odds": 2.55,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KEC 1 - 3 FRA",
      "top": true
     },
     {
@@ -315,8 +315,8 @@
      "fair_odds": 2.8,
      "est_odds": 2.61,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "KEC 1 - 3 FRA",
      "top": false
     },
     {
@@ -327,8 +327,8 @@
      "fair_odds": 4.6,
      "est_odds": 4.28,
      "confidence": 22,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "KEC 1 - 3 FRA",
      "top": false
     }
    ]
@@ -336,11 +336,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 6,
-  "hits": 2,
+  "settled": 18,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 2.31,
-  "profit_units": -1.66
+  "expected_hits": 6.78,
+  "profit_units": -3.75
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -367,8 +367,8 @@
    "confidence": 22,
    "fair_odds": 4.51,
    "est_odds": 4.19,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "KEC 1 - 3 FRA",
    "away_short": "Köln",
    "home_short": "Frankfurt"
   },
@@ -381,27 +381,27 @@
    "confidence": 22,
    "fair_odds": 4.53,
    "est_odds": 4.22,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "KEV 2 - 7 STR",
    "away_short": "Krefeld",
    "home_short": "Straubing"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 1,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": 3.01
+  "expected_hits": 0.67,
+  "profit_units": 5.23
  },
  "top_summary": {
   "picks": 6,
-  "settled": 2,
+  "settled": 6,
   "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.87,
-  "profit_units": 0.12
+  "expected_hits": 2.49,
+  "profit_units": -3.88
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -416,8 +416,8 @@
    "p_model": 0.5388,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "IEC 2 - 2 BHV (pamatlaikā; papildlaikā 2 - 3)",
    "away_short": "Iserlohn",
    "home_short": "Bremerhaven"
   },
@@ -432,8 +432,8 @@
    "p_model": 0.5386,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "KEV 2 - 7 STR",
    "away_short": "Krefeld",
    "home_short": "Straubing"
   },
@@ -456,11 +456,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": -1
+  "expected_hits": 1.61,
+  "profit_units": -1.27
  },
  "safe_all": [
   {
@@ -476,10 +476,10 @@
    "p_market": null,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Iserlohn",
    "home_short": "Bremerhaven",
-   "score": null
+   "score": "IEC 2 - 2 BHV (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "20261227_straubing-tigers_krefeld-pinguine",
@@ -494,10 +494,10 @@
    "p_market": null,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Krefeld",
    "home_short": "Straubing",
-   "score": null
+   "score": "KEV 2 - 7 STR"
   },
   {
    "game_id": "20261227_augsburger-panther_nuernberg-ice-tigers",
@@ -530,10 +530,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "München",
    "home_short": "Ingolstadt",
-   "score": null
+   "score": "RBM 5 - 2 ING"
   },
   {
    "game_id": "20261227_grizzlys-wolfsburg_eisbaeren-berlin",
@@ -566,18 +566,18 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Köln",
    "home_short": "Frankfurt",
-   "score": null
+   "score": "KEC 1 - 3 FRA"
   }
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 2,
-  "hits": 1,
+  "settled": 6,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.07,
-  "profit_units": -0.24
+  "expected_hits": 3.2,
+  "profit_units": -0.74
  }
 }
