@@ -1,6 +1,6 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 27.12.2026 15:37 (Rīgas laiks)_
+_Atjaunināts 27.12.2026 18:59 (Rīgas laiks)_
 
 ## Spēles 27.12. — 6 spēles, koef. ≥ 2.1 — izgāja 2/6
 
@@ -52,13 +52,13 @@ Robots: **STR 54% · X 17% · KEV 29%**, vārti 3.1–2.3
 | 3 | **zem 4.5** | 37/100 | 2.53 | 2.72 | ⏳ gaida |
 
 ### KEC @ FRA · 20:00
-Robots: **FRA 46% · X 18% · KEC 36%**, vārti 2.9–2.6
+Robots: **FRA 45% · X 18% · KEC 36%**, vārti 2.9–2.6
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **KEC uzvar** | 36/100 | 2.56 | 2.76 | ⏳ gaida |
-| 2 | **zem 4.5** | 36/100 | 2.61 | 2.81 | ⏳ gaida |
-| 3 | **FRA virs 3.5** | 33/100 | 2.82 | 3.03 | ⏳ gaida |
+| 1 ★ | **KEC uzvar** | 36/100 | 2.55 | 2.74 | ⏳ gaida |
+| 2 | **zem 4.5** | 36/100 | 2.61 | 2.80 | ⏳ gaida |
+| 3 | **KEC -1.5** | 22/100 | 4.28 | 4.60 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
