@@ -199,7 +199,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 2 STL"
   },
   {
    "game_id": "401893007",
@@ -214,7 +215,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 2 STL"
   },
   {
    "game_id": "401893007",
@@ -229,7 +231,8 @@
    "fair_odds": 2.48,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 4 - 2 STL"
   },
   {
    "game_id": "401893006",
@@ -244,7 +247,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 3 - 3 CBJ (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401893006",
@@ -259,7 +263,8 @@
    "fair_odds": 2.61,
    "est_odds": 2.43,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 3 - 3 CBJ (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401893006",
@@ -274,7 +279,8 @@
    "fair_odds": 2.69,
    "est_odds": 2.5,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 3 - 3 CBJ (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401893009",
@@ -289,7 +295,8 @@
    "fair_odds": 2.64,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 4 - 1 NJ"
   },
   {
    "game_id": "401893009",
@@ -304,7 +311,8 @@
    "fair_odds": 2.74,
    "est_odds": 2.55,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 4 - 1 NJ"
   },
   {
    "game_id": "401893009",
@@ -319,7 +327,8 @@
    "fair_odds": 3.42,
    "est_odds": 3.18,
    "confidence": 29,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 4 - 1 NJ"
   },
   {
    "game_id": "401893010",
@@ -334,7 +343,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.17,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "OTT 1 - 2 NYI"
   },
   {
    "game_id": "401893010",
@@ -349,7 +359,8 @@
    "fair_odds": 2.73,
    "est_odds": 2.54,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "OTT 1 - 2 NYI"
   },
   {
    "game_id": "401893010",
@@ -364,7 +375,8 @@
    "fair_odds": 2.91,
    "est_odds": 2.71,
    "confidence": 34,
-   "result": null
+   "result": "izgāja",
+   "score": "OTT 1 - 2 NYI"
   },
   {
    "game_id": "401893008",
@@ -379,7 +391,8 @@
    "fair_odds": 2.57,
    "est_odds": 2.39,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 2 - 2 MTL (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893008",
@@ -394,7 +407,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.42,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 2 - 2 MTL (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893008",
@@ -409,7 +423,8 @@
    "fair_odds": 3.97,
    "est_odds": 3.69,
    "confidence": 25,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 2 - 2 MTL (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893011",
@@ -469,7 +484,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "OTT 1 - 2 NYI"
   },
   {
    "game_id": "401893011",
@@ -495,7 +511,8 @@
    "fair_odds": 4.32,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 4 - 1 NJ"
   }
  ],
  "safe": [
@@ -513,7 +530,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 3 - 3 CBJ (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401893008",
@@ -529,7 +547,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 2 - 2 MTL (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893005",
@@ -581,7 +600,8 @@
    "est_odds": 2.12,
    "confidence": 44,
    "data_conf": 45,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 4 - 2 STL"
   },
   {
    "game_id": "401893006",
@@ -597,7 +617,8 @@
    "est_odds": 1.7,
    "confidence": 55,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 3 - 3 CBJ (pamatlaikā; papildlaikā 4 - 3)"
   },
   {
    "game_id": "401893008",
@@ -613,7 +634,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 2 - 2 MTL (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893009",
@@ -629,7 +651,8 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 4 - 1 NJ"
   },
   {
    "game_id": "401893011",
@@ -661,7 +684,8 @@
    "est_odds": 1.84,
    "confidence": 51,
    "data_conf": 51,
-   "result": null
+   "result": "neizgāja",
+   "score": "OTT 1 - 2 NYI"
   }
  ]
 }

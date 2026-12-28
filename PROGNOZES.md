@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 28.12.2026 01:10 (Rīgas laiks)_
+_Atjaunināts 28.12.2026 04:51 (Rīgas laiks)_
 
-## Nakts uz 28.12. — 12 spēles, koef. ≥ 2.1 — izgāja 1/3
+## Nakts uz 28.12. — 12 spēles, koef. ≥ 2.1 — izgāja 8/24
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,79 +18,79 @@ Robots: **HOU -17.5**, kopā 218.5 · bukmeikeri: HOU -17.5, kopā 218.5 · gala
 Savainojumi/sastāvs: HOU: Oscar Tshiebwe (jauns komandā / atgriežas) +0.4; OKC: Shai Gilgeous-Alexander (Out) -3.6; OKC: Isaiah Hartenstein (Out) -1.0; OKC: Ajay Mitchell (Out) -1.0
 
 ### WSH @ CLE · 01:00
-Robots: **CLE -10.5**, kopā 227.5 · bukmeikeri: CLE -10.5, kopā 227.5
+Robots: **CLE -10.5**, kopā 227.5 · bukmeikeri: CLE -10.5, kopā 227.5 · gala rezultāts: **WSH 104 - 123 CLE**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **CLE -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **CLE zem 116.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **CLE -12.5** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **virs 229.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **CLE zem 116.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: CLE: Mario Hezonja (spēlēja 3/10 pēdējās) +0.5; WSH: Kyshawn George (Out) -1.4; WSH: Anthony Davis (spēlēja 7/10 pēdējās) +1.0
 
 ### CHA @ MIA · 01:00
-Robots: **MIA -10.5**, kopā 216.5 · bukmeikeri: MIA -10.5, kopā 216.5
+Robots: **MIA -10.5**, kopā 216.5 · bukmeikeri: MIA -10.5, kopā 216.5 · gala rezultāts: **CHA 129 - 123 MIA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **MIA -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 212.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **CHA virs 104.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **MIA -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **zem 212.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **CHA virs 104.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: MIA: Giannis Antetokounmpo (spēlēja 9/10 pēdējās) +0.4; CHA: Moussa Diabate (Out) -1.3; CHA: Coby White (Out) -1.3; CHA: Naz Reid (Out) -1.2
 
 ### BKN @ NY · 01:00
-Robots: **NY -10.5**, kopā 212.5 · bukmeikeri: NY -10.5, kopā 212.5
+Robots: **NY -10.5**, kopā 212.5 · bukmeikeri: NY -10.5, kopā 212.5 · gala rezultāts: **BKN 106 - 115 NY**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **NY -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **zem 208.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BKN virs 102.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **NY -12.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **zem 208.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **BKN virs 102.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: BKN: Moritz Wagner (spēlēja 5/10 pēdējās) +0.4; BKN: Trey Murphy III (spēlēja 6/10 pēdējās) +0.7
 
 ### MIL @ ORL · 01:00
-Robots: **ORL -8.5**, kopā 222.5 · bukmeikeri: ORL -8.5, kopā 222.5
+Robots: **ORL -8.5**, kopā 222.5 · bukmeikeri: ORL -8.5, kopā 222.5 · gala rezultāts: **MIL 92 - 113 ORL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **ORL -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIL virs 108.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **ORL -10.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **MIL virs 108.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: ORL: Franz Wagner (Out) -0.8; ORL: Goga Bitadze (Out) -0.5; MIL: Kyle Kuzma (Out) -0.6; MIL: Jaime Jaquez Jr. (Out) -0.5; MIL: Ousmane Dieng (Out) -0.5
 
 ### UTAH @ SAC · 01:00
-Robots: **UTAH -3.5**, kopā 234.5 · bukmeikeri: UTAH -3.5, kopā 234.5
+Robots: **UTAH -3.5**, kopā 234.5 · bukmeikeri: UTAH -3.5, kopā 234.5 · gala rezultāts: **UTAH 122 - 117 SAC**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 230.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **UTAH -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **UTAH zem 116.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 230.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **UTAH -5.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
+| 3 | **UTAH zem 116.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SAC: Zach LaVine (spēlēja 6/10 pēdējās) +0.7; UTAH: Jusuf Nurkic (Out) -1.0; UTAH: Darryn Peterson (Out) -0.7; UTAH: Mo Bamba (spēlēja 3/10 pēdējās) +0.7
 
 ### POR @ DET · 02:00
-Robots: **DET -1.5**, kopā 219.5 · bukmeikeri: DET -1.5, kopā 219.5
+Robots: **DET -1.5**, kopā 219.5 · bukmeikeri: DET -1.5, kopā 219.5 · gala rezultāts: **POR 97 - 104 DET**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **POR -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **POR virs 110.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 221.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **POR -0.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 3 | **POR virs 110.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DET: John Collins (Out) -1.0; DET: Paul Reed (spēlēja 5/10 pēdējās) +0.7; POR: Robert Williams III (Out) -0.9; POR: Jrue Holiday (spēlēja 5/10 pēdējās) +0.7
 
 ### ATL @ SA · 02:00
-Robots: **SA -3.5**, kopā 217.5 · bukmeikeri: SA -3.5, kopā 217.5
+Robots: **SA -3.5**, kopā 217.5 · bukmeikeri: SA -3.5, kopā 217.5 · gala rezultāts: **ATL 96 - 132 SA**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **SA -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **ATL virs 108.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 219.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **SA -5.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 3 | **ATL virs 108.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SA: Victor Wembanyama (Out) -4.4; SA: Stephon Castle (Day-To-Day) -0.8; ATL: Corey Kispert (Out) -0.9; ATL: Jalen Johnson (Out) -0.9; ATL: Aaron Wiggins (Out) -0.6
 
@@ -145,7 +145,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | MIN@GS | **MIN zem 116.5** | 54/100 | 1.74 | ⏳ gaida |
-| POR@DET | **POR virs 107.5** | 54/100 | 1.74 | ⏳ gaida |
+| POR@DET | **POR virs 107.5** | 54/100 | 1.74 | ❌ neizgāja |
 | MEM@LAL | **MEM zem 110.5** | 53/100 | 1.74 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
@@ -156,26 +156,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | MIN@GS | **GS uzvar & zem 230.5** | 23/100 | 4.13 | 4.44 | ⏳ gaida |
 | IND@DEN | **DEN virs 129.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
-| POR@DET | **DET -11.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| POR@DET | **DET -11.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 98/250, vienības -40.35
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 101/257, vienības -40.93
 
-2.1+ kopā: izgāja 305/750 (41%), robots gaidīja ~325.4, vienības -95.95
-1.7+ kopā: izgāja 55/102 (54%), robots gaidīja ~54.5, vienības -6.15
-Crazy Dazy kopā: izgāja 18/100 (18%), robots gaidīja ~22.7, vienības -26.70
+2.1+ kopā: izgāja 312/771 (40%), robots gaidīja ~334.5, vienības -101.97
+1.7+ kopā: izgāja 55/103 (53%), robots gaidīja ~55.0, vienības -7.15
+Crazy Dazy kopā: izgāja 18/101 (18%), robots gaidīja ~23.0, vienības -27.70
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 192/471 | -59.15 | 57/157 | -35.05 | 35/64 | -3.01 | 10/64 | -22.86 |
+| Decembris 2026 (1.–31.12.) | 199/492 | -65.17 | 60/164 | -35.63 | 35/65 | -4.01 | 10/65 | -23.86 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 28.12. | 1/3 | 1.3 | -0.86 |
+| 28.12. | 8/24 | 10.4 | -6.88 |
 | 27.12. | 6/18 | 7.8 | -5.14 |
 | 26.12. | 7/15 | 6.5 | +0.03 |
 | 24.12. | 22/45 | 19.5 | +2.17 |
@@ -194,4 +194,4 @@ Crazy Dazy kopā: izgāja 18/100 (18%), robots gaidīja ~22.7, vienības -26.70
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 750 | 41% | 43% |
+| 40-44 | 771 | 40% | 43% |
