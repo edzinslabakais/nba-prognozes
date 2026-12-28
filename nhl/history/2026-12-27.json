@@ -439,7 +439,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 3 - 4 ANA"
   },
   {
    "game_id": "401893011",
@@ -454,7 +455,8 @@
    "fair_odds": 2.49,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 3 - 4 ANA"
   },
   {
    "game_id": "401893011",
@@ -469,7 +471,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 3 - 4 ANA"
   }
  ],
  "crazy": [
@@ -498,7 +501,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.05,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 3 - 4 ANA"
   },
   {
    "game_id": "401893009",
@@ -668,7 +672,8 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 51,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 3 - 4 ANA"
   },
   {
    "game_id": "401893010",

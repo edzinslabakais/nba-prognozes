@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 28.12.2026 04:51 (Rīgas laiks)_
+_Atjaunināts 28.12.2026 15:44 (Rīgas laiks)_
 
-## Nakts uz 28.12. — 12 spēles, koef. ≥ 2.1 — izgāja 8/24
+## Nakts uz 28.12. — 12 spēles, koef. ≥ 2.1 — izgāja 16/36
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -95,46 +95,46 @@ Robots: **SA -3.5**, kopā 217.5 · bukmeikeri: SA -3.5, kopā 217.5 · gala rez
 Savainojumi/sastāvs: SA: Victor Wembanyama (Out) -4.4; SA: Stephon Castle (Day-To-Day) -0.8; ATL: Corey Kispert (Out) -0.9; ATL: Jalen Johnson (Out) -0.9; ATL: Aaron Wiggins (Out) -0.6
 
 ### IND @ DEN · 03:00
-Robots: **DEN -12.5**, kopā 231.5 · bukmeikeri: DEN -12.5, kopā 231.5
+Robots: **DEN -12.5**, kopā 231.5 · bukmeikeri: DEN -12.5, kopā 231.5 · gala rezultāts: **IND 102 - 125 DEN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DEN -14.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **DEN zem 119.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **DEN -14.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
+| 2 | **virs 233.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **DEN zem 119.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DEN: DeMar DeRozan (Out) -0.7; DEN: Aaron Gordon (vairs nav komandā) -0.4; DEN: Kris Dunn (spēlēja 4/10 pēdējās) +0.4; IND: Pascal Siakam (Out) -2.4; IND: Aaron Nesmith (Out) -1.0; IND: Tyrese Haliburton (Out) -0.7
 
 ### MIN @ GS · 03:30
-Robots: **MIN -1.5**, kopā 230.5 · bukmeikeri: MIN -1.5, kopā 230.5
+Robots: **MIN -1.5**, kopā 230.5 · bukmeikeri: MIN -1.5, kopā 230.5 · gala rezultāts: **MIN 104 - 105 GS**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **GS -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **MIN zem 113.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **GS -0.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 3 | **MIN zem 113.5** | 43/100 | 2.16 | 2.32 | ✅ izgāja |
 
 Savainojumi/sastāvs: GS: Stephen Curry (Day-To-Day) -0.7; MIN: Bones Hyland (Out) -1.1; MIN: Terrence Shannon Jr. (Out) -0.5; MIN: LaMelo Ball (spēlēja 6/10 pēdējās) +0.7
 
 ### PHI @ LAC · 04:00
-Robots: **PHI -9.5**, kopā 219.5 · bukmeikeri: PHI -9.5, kopā 219.5
+Robots: **PHI -9.5**, kopā 219.5 · bukmeikeri: PHI -9.5, kopā 219.5 · gala rezultāts: **PHI 119 - 117 LAC**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **PHI -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAC virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **PHI -11.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **LAC virs 106.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: LAC: Darius Garland (Out) -1.4; LAC: Brandon Ingram (Out) -0.9; LAC: Isaiah Jackson (Out) -0.7; PHI: LeBron James (Out) -1.8; PHI: Jaylen Brown (spēlēja 4/10 pēdējās) +1.1
 
 ### MEM @ LAL · 04:00
-Robots: **LAL -2.5**, kopā 222.5 · bukmeikeri: LAL -2.5, kopā 222.5
+Robots: **LAL -2.5**, kopā 222.5 · bukmeikeri: LAL -2.5, kopā 222.5 · gala rezultāts: **MEM 98 - 110 LAL**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **LAL -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **MEM virs 111.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **LAL -4.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
+| 3 | **MEM virs 111.5** | 43/100 | 2.16 | 2.32 | ❌ neizgāja |
 
 Savainojumi/sastāvs: MEM: Cameron Boozer (spēlēja 3/10 pēdējās) +1.1
 
@@ -144,9 +144,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| MIN@GS | **MIN zem 116.5** | 54/100 | 1.74 | ⏳ gaida |
+| MIN@GS | **MIN zem 116.5** | 54/100 | 1.74 | ✅ izgāja |
 | POR@DET | **POR virs 107.5** | 54/100 | 1.74 | ❌ neizgāja |
-| MEM@LAL | **MEM zem 110.5** | 53/100 | 1.74 | ⏳ gaida |
+| MEM@LAL | **MEM zem 110.5** | 53/100 | 1.74 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -154,28 +154,28 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| MIN@GS | **GS uzvar & zem 230.5** | 23/100 | 4.13 | 4.44 | ⏳ gaida |
-| IND@DEN | **DEN virs 129.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| MIN@GS | **GS uzvar & zem 230.5** | 23/100 | 4.13 | 4.44 | ✅ izgāja |
+| IND@DEN | **DEN virs 129.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
 | POR@DET | **DET -11.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 101/257, vienības -40.93
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 104/261, vienības -38.52
 
-2.1+ kopā: izgāja 312/771 (40%), robots gaidīja ~334.5, vienības -101.97
-1.7+ kopā: izgāja 55/103 (53%), robots gaidīja ~55.0, vienības -7.15
-Crazy Dazy kopā: izgāja 18/101 (18%), robots gaidīja ~23.0, vienības -27.70
+2.1+ kopā: izgāja 320/783 (41%), robots gaidīja ~339.7, vienības -96.81
+1.7+ kopā: izgāja 57/105 (54%), robots gaidīja ~56.1, vienības -5.67
+Crazy Dazy kopā: izgāja 19/103 (18%), robots gaidīja ~23.4, vienības -25.57
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 199/492 | -65.17 | 60/164 | -35.63 | 35/65 | -4.01 | 10/65 | -23.86 |
+| Decembris 2026 (1.–31.12.) | 207/504 | -60.01 | 63/168 | -33.22 | 37/67 | -2.53 | 11/67 | -21.73 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 28.12. | 8/24 | 10.4 | -6.88 |
+| 28.12. | 16/36 | 15.6 | -1.72 |
 | 27.12. | 6/18 | 7.8 | -5.14 |
 | 26.12. | 7/15 | 6.5 | +0.03 |
 | 24.12. | 22/45 | 19.5 | +2.17 |
@@ -194,4 +194,4 @@ Crazy Dazy kopā: izgāja 18/101 (18%), robots gaidīja ~23.0, vienības -27.70
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 771 | 40% | 43% |
+| 40-44 | 783 | 41% | 43% |

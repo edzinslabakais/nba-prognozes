@@ -504,7 +504,7 @@
     "IND: Aaron Nesmith (Out) -1.0",
     "IND: Tyrese Haliburton (Out) -0.7"
    ],
-   "score": null,
+   "score": "IND 102 - 125 DEN",
    "picks": [
     {
      "category": "starpība",
@@ -514,8 +514,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "IND 102 - 125 DEN",
      "top": true
     },
     {
@@ -526,8 +526,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 102 - 125 DEN",
      "top": false
     },
     {
@@ -538,8 +538,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "IND 102 - 125 DEN",
      "top": false
     }
    ]
@@ -564,7 +564,7 @@
     "MIN: Terrence Shannon Jr. (Out) -0.5",
     "MIN: LaMelo Ball (spēlēja 6/10 pēdējās) +0.7"
    ],
-   "score": null,
+   "score": "MIN 104 - 105 GS",
    "picks": [
     {
      "category": "kopā",
@@ -574,8 +574,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 104 - 105 GS",
      "top": true
     },
     {
@@ -586,8 +586,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 104 - 105 GS",
      "top": false
     },
     {
@@ -598,8 +598,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MIN 104 - 105 GS",
      "top": false
     }
    ]
@@ -625,7 +625,7 @@
     "PHI: LeBron James (Out) -1.8",
     "PHI: Jaylen Brown (spēlēja 4/10 pēdējās) +1.1"
    ],
-   "score": null,
+   "score": "PHI 119 - 117 LAC",
    "picks": [
     {
      "category": "starpība",
@@ -635,8 +635,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "PHI 119 - 117 LAC",
      "top": true
     },
     {
@@ -647,8 +647,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHI 119 - 117 LAC",
      "top": false
     },
     {
@@ -659,8 +659,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "PHI 119 - 117 LAC",
      "top": false
     }
    ]
@@ -682,7 +682,7 @@
    "injuries": [
     "MEM: Cameron Boozer (spēlēja 3/10 pēdējās) +1.1"
    ],
-   "score": null,
+   "score": "MEM 98 - 110 LAL",
    "picks": [
     {
      "category": "kopā",
@@ -692,8 +692,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MEM 98 - 110 LAL",
      "top": true
     },
     {
@@ -704,8 +704,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "MEM 98 - 110 LAL",
      "top": false
     },
     {
@@ -716,8 +716,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "MEM 98 - 110 LAL",
      "top": false
     }
    ]
@@ -725,11 +725,11 @@
  ],
  "summary": {
   "picks": 36,
-  "settled": 24,
-  "hits": 8,
+  "settled": 36,
+  "hits": 16,
   "pushes": 0,
-  "expected_hits": 10.42,
-  "profit_units": -6.88
+  "expected_hits": 15.63,
+  "profit_units": -1.72
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -742,8 +742,8 @@
    "confidence": 23,
    "fair_odds": 4.44,
    "est_odds": 4.13,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MIN 104 - 105 GS"
   },
   {
    "game_id": "401910203",
@@ -754,8 +754,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "IND 102 - 125 DEN"
   },
   {
    "game_id": "401910201",
@@ -772,19 +772,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.69,
+  "profit_units": 1.13
  },
  "top_summary": {
   "picks": 12,
-  "settled": 8,
-  "hits": 3,
+  "settled": 12,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 3.48,
-  "profit_units": -1.58
+  "expected_hits": 5.23,
+  "profit_units": 0.83
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -799,8 +799,8 @@
    "p_model": 0.6101,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MIN 104 - 105 GS"
   },
   {
    "game_id": "401910201",
@@ -827,17 +827,17 @@
    "p_model": 0.4537,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "MEM 98 - 110 LAL"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0.54,
-  "profit_units": -1
+  "expected_hits": 1.61,
+  "profit_units": 0.48
  },
  "safe_all": [
   {
@@ -871,10 +871,10 @@
    "p_market": 0.5357,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MIN 104 - 105 GS"
   },
   {
    "game_id": "401910201",
@@ -907,10 +907,10 @@
    "p_market": 0.534,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "MEM 98 - 110 LAL"
   },
   {
    "game_id": "401910202",
@@ -979,10 +979,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 119 - 117 LAC"
   },
   {
    "game_id": "401910197",
@@ -1051,18 +1051,18 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "IND 102 - 125 DEN"
   }
  ],
  "safe_all_summary": {
   "picks": 12,
-  "settled": 8,
-  "hits": 4,
+  "settled": 12,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 4.25,
-  "profit_units": -1.02
+  "expected_hits": 6.39,
+  "profit_units": 0.21
  }
 }

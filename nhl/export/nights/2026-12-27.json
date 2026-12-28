@@ -369,7 +369,7 @@
     "ANA: vārtsargs Ville Husso (gaidāms) +0.10",
     "COL: vārtsargs Scott Wedgewood (gaidāms) -0.03"
    ],
-   "score": null,
+   "score": "COL 3 - 4 ANA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -379,8 +379,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 3 - 4 ANA",
      "top": true
     },
     {
@@ -391,8 +391,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.31,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "COL 3 - 4 ANA",
      "top": false
     },
     {
@@ -403,8 +403,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.57,
      "confidence": 36,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "COL 3 - 4 ANA",
      "top": false
     }
    ]
@@ -412,11 +412,11 @@
  ],
  "summary": {
   "picks": 21,
-  "settled": 18,
-  "hits": 7,
+  "settled": 21,
+  "hits": 8,
   "pushes": 0,
-  "expected_hits": 6.82,
-  "profit_units": -0.15
+  "expected_hits": 8.01,
+  "profit_units": -0.84
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -441,8 +441,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.05,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "COL 3 - 4 ANA"
   },
   {
    "game_id": "401893009",
@@ -459,19 +459,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 2,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.46,
-  "profit_units": -2
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 7,
-  "settled": 6,
+  "settled": 7,
   "hits": 3,
   "pushes": 0,
-  "expected_hits": 2.47,
-  "profit_units": 1.11
+  "expected_hits": 2.9,
+  "profit_units": 0.11
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -630,10 +630,10 @@
    "p_market": 0.5128,
    "fair_odds": 1.91,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "COL 3 - 4 ANA"
   },
   {
    "game_id": "401893010",
@@ -656,10 +656,10 @@
  ],
  "safe_all_summary": {
   "picks": 7,
-  "settled": 6,
-  "hits": 3,
+  "settled": 7,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 3.08,
-  "profit_units": -0.47
+  "expected_hits": 3.6,
+  "profit_units": 0.3
  }
 }
