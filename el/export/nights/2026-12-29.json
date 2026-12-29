@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "min_odds": 2.1,
- "generated_at": "2026-12-29T11:39+00:00",
+ "generated_at": "2026-12-29T18:06+00:00",
  "games": [
   {
    "game_id": "E2026_193",
@@ -394,6 +394,24 @@
  },
  "safe_all": [
   {
+   "game_id": "E2026_193",
+   "game": "PAN@ULK",
+   "start_utc": "2026-12-29 17:45:00+00:00",
+   "riga_time": "29.12 19:45",
+   "category": "handikaps",
+   "bet": "ULK -2.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5311,
+   "p_market": null,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": "Panathinaikos",
+   "home_short": "Fenerbahce",
+   "score": null
+  },
+  {
    "game_id": "E2026_195",
    "game": "DUB@MAD",
    "start_utc": "2026-12-29 20:00:00+00:00",
@@ -427,24 +445,6 @@
    "result": null,
    "away_short": "Maccabi",
    "home_short": "Hapoel TLV",
-   "score": null
-  },
-  {
-   "game_id": "E2026_193",
-   "game": "PAN@ULK",
-   "start_utc": "2026-12-29 17:45:00+00:00",
-   "riga_time": "29.12 19:45",
-   "category": "handikaps",
-   "bet": "ULK -2.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.5311,
-   "p_market": null,
-   "fair_odds": 1.88,
-   "est_odds": 1.75,
-   "result": null,
-   "away_short": "Panathinaikos",
-   "home_short": "Fenerbahce",
    "score": null
   },
   {
