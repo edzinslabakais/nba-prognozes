@@ -98,7 +98,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 95 - 108 TOR"
   },
   {
    "game_id": "401910207",
@@ -113,7 +114,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 95 - 108 TOR"
   },
   {
    "game_id": "401910207",
@@ -128,7 +130,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 95 - 108 TOR"
   },
   {
    "game_id": "401910208",
@@ -278,7 +281,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 95 - 108 TOR"
   },
   {
    "game_id": "401910209",
@@ -322,7 +326,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 95 - 108 TOR"
   },
   {
    "game_id": "401910210",
@@ -372,7 +377,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 95 - 108 TOR"
   },
   {
    "game_id": "401910209",

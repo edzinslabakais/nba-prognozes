@@ -21,7 +21,7 @@
     "FLA: vārtsargs Akira Schmid (apstiprināts) -0.10",
     "NSH: vārtsargs Juuse Saros (gaidāms) +0.07"
    ],
-   "score": null,
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -31,7 +31,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.44,
      "est_odds": 2.27,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)",
      "top": false
     }
    ]
@@ -76,7 +79,7 @@
     "WSH: vārtsargs Logan Thompson (gaidāms) +0.00",
     "EDM: vārtsargs Tristan Jarry (apstiprināts) +0.04"
    ],
-   "score": null,
+   "score": "EDM 2 - 4 WSH",
    "picks": [
     {
      "category": "kopā",
@@ -86,7 +89,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "EDM 2 - 4 WSH",
      "top": true
     },
     {
@@ -97,7 +101,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "EDM 2 - 4 WSH",
      "top": false
     },
     {
@@ -108,7 +113,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.29,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "EDM 2 - 4 WSH",
      "top": false
     }
    ]
@@ -131,7 +137,7 @@
     "BUF: vārtsargs Colten Ellis (apstiprināts) -0.01",
     "DET: vārtsargs Michal Postava (apstiprināts) +0.18"
    ],
-   "score": null,
+   "score": "DET 6 - 2 BUF",
    "picks": [
     {
      "category": "kopā",
@@ -141,7 +147,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DET 6 - 2 BUF",
      "top": true
     },
     {
@@ -152,7 +159,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DET 6 - 2 BUF",
      "top": false
     },
     {
@@ -163,7 +171,8 @@
      "fair_odds": 2.6,
      "est_odds": 2.42,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 6 - 2 BUF",
      "top": false
     }
    ]
@@ -186,7 +195,7 @@
     "CAR: vārtsargs Pyotr Kochetkov (gaidāms) +0.03",
     "TB: vārtsargs Andrei Vasilevskiy (gaidāms) +0.08"
    ],
-   "score": null,
+   "score": "TB 2 - 6 CAR",
    "picks": [
     {
      "category": "komandas vārti",
@@ -196,7 +205,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TB 2 - 6 CAR",
      "top": true
     },
     {
@@ -207,7 +217,8 @@
      "fair_odds": 2.45,
      "est_odds": 2.28,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "TB 2 - 6 CAR",
      "top": false
     },
     {
@@ -218,7 +229,8 @@
      "fair_odds": 2.76,
      "est_odds": 2.57,
      "confidence": 36,
-     "result": null,
+     "result": "izgāja",
+     "score": "TB 2 - 6 CAR",
      "top": false
     }
    ]
@@ -241,7 +253,7 @@
     "WPG: vārtsargs Stuart Skinner (apstiprināts) -0.02",
     "SJ: vārtsargs Alex Nedeljkovic (apstiprināts) +0.00"
    ],
-   "score": null,
+   "score": "SJ 5 - 0 WPG",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -251,7 +263,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 5 - 0 WPG",
      "top": true
     },
     {
@@ -262,7 +275,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 5 - 0 WPG",
      "top": false
     },
     {
@@ -273,7 +287,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 5 - 0 WPG",
      "top": false
     }
    ]
@@ -307,6 +322,7 @@
      "est_odds": 2.16,
      "confidence": 43,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -318,6 +334,7 @@
      "est_odds": 2.28,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -329,6 +346,7 @@
      "est_odds": 3.23,
      "confidence": 29,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -336,11 +354,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
-  "hits": 0,
+  "settled": 15,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 6.24,
+  "profit_units": -3.29
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -353,8 +371,8 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893018",
@@ -377,25 +395,25 @@
    "confidence": 23,
    "fair_odds": 4.43,
    "est_odds": 4.12,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 2,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.45,
+  "profit_units": -2
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
+  "settled": 5,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.16,
+  "profit_units": -5
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -410,8 +428,8 @@
    "p_model": 0.4993,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893018",
@@ -438,17 +456,17 @@
    "p_model": 0.5029,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "TB 2 - 6 CAR"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 2,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.07,
+  "profit_units": 1.47
  },
  "safe_all": [
   {
@@ -464,10 +482,10 @@
    "p_market": 0.5465,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893016",
@@ -482,10 +500,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893014",
@@ -500,10 +518,10 @@
    "p_market": 0.5143,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893015",
@@ -518,10 +536,10 @@
    "p_market": 0.4928,
    "fair_odds": 2.07,
    "est_odds": 1.92,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "EDM 2 - 4 WSH"
   },
   {
    "game_id": "401893017",
@@ -536,10 +554,10 @@
    "p_market": 0.4365,
    "fair_odds": 2.3,
    "est_odds": 2.14,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 5 - 0 WPG"
   },
   {
    "game_id": "401893018",
@@ -562,10 +580,10 @@
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.52,
+  "profit_units": 2.53
  }
 }

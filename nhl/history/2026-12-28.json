@@ -132,7 +132,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893014",
@@ -147,7 +148,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893014",
@@ -162,7 +164,8 @@
    "fair_odds": 2.44,
    "est_odds": 2.27,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893015",
@@ -177,7 +180,8 @@
    "fair_odds": 2.33,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 2 - 4 WSH"
   },
   {
    "game_id": "401893015",
@@ -192,7 +196,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 2 - 4 WSH"
   },
   {
    "game_id": "401893015",
@@ -207,7 +212,8 @@
    "fair_odds": 2.47,
    "est_odds": 2.29,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 2 - 4 WSH"
   },
   {
    "game_id": "401893013",
@@ -222,7 +228,8 @@
    "fair_odds": 2.27,
    "est_odds": 2.11,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893013",
@@ -237,7 +244,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893013",
@@ -252,7 +260,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.42,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893016",
@@ -267,7 +276,8 @@
    "fair_odds": 2.38,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893016",
@@ -282,7 +292,8 @@
    "fair_odds": 2.45,
    "est_odds": 2.28,
    "confidence": 41,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893016",
@@ -297,7 +308,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893017",
@@ -312,7 +324,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 0 WPG"
   },
   {
    "game_id": "401893017",
@@ -327,7 +340,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 0 WPG"
   },
   {
    "game_id": "401893017",
@@ -342,7 +356,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SJ 5 - 0 WPG"
   },
   {
    "game_id": "401893018",
@@ -402,7 +417,8 @@
    "fair_odds": 4.36,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893018",
@@ -428,7 +444,8 @@
    "fair_odds": 4.43,
    "est_odds": 4.12,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   }
  ],
  "safe": [
@@ -446,7 +463,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893018",
@@ -478,7 +496,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 6 CAR"
   }
  ],
  "safe_all": [
@@ -496,7 +515,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "DET 6 - 2 BUF"
   },
   {
    "game_id": "401893016",
@@ -512,7 +532,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "TB 2 - 6 CAR"
   },
   {
    "game_id": "401893014",
@@ -528,7 +549,8 @@
    "est_odds": 1.76,
    "confidence": 53,
    "data_conf": 51,
-   "result": null
+   "result": "neizgāja",
+   "score": "NSH 2 - 2 FLA (pamatlaikā; papildlaikā 2 - 3)"
   },
   {
    "game_id": "401893015",
@@ -544,7 +566,8 @@
    "est_odds": 1.92,
    "confidence": 48,
    "data_conf": 49,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 2 - 4 WSH"
   },
   {
    "game_id": "401893017",
@@ -560,7 +583,8 @@
    "est_odds": 2.14,
    "confidence": 43,
    "data_conf": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "SJ 5 - 0 WPG"
   },
   {
    "game_id": "401893018",
