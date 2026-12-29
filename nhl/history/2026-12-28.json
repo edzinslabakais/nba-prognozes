@@ -372,7 +372,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 3 - 2 VAN"
   },
   {
    "game_id": "401893018",
@@ -387,7 +388,8 @@
    "fair_odds": 2.45,
    "est_odds": 2.28,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 3 - 2 VAN"
   },
   {
    "game_id": "401893018",
@@ -402,7 +404,8 @@
    "fair_odds": 3.47,
    "est_odds": 3.23,
    "confidence": 29,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 3 - 2 VAN"
   }
  ],
  "crazy": [
@@ -431,7 +434,8 @@
    "fair_odds": 4.43,
    "est_odds": 4.12,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LA 3 - 2 VAN"
   },
   {
    "game_id": "401893014",
@@ -480,7 +484,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 3 - 2 VAN"
   },
   {
    "game_id": "401893016",
@@ -600,7 +605,8 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LA 3 - 2 VAN"
   }
  ]
 }

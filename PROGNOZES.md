@@ -1,8 +1,8 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 29.12.2026 05:38 (Rīgas laiks)_
+_Atjaunināts 29.12.2026 15:09 (Rīgas laiks)_
 
-## Nakts uz 29.12. — 4 spēles, koef. ≥ 2.1 — izgāja 2/3
+## Nakts uz 29.12. — 4 spēles, koef. ≥ 2.1 — izgāja 6/12
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
@@ -18,35 +18,35 @@ Robots: **TOR -4.5**, kopā 222.5 · bukmeikeri: TOR -4.5, kopā 222.5 · gala r
 Savainojumi/sastāvs: TOR: Scottie Barnes (Out) -1.6; TOR: Collin Murray-Boyles (spēlēja 7/10 pēdējās) +0.4
 
 ### CLE @ BOS · 03:00
-Robots: **BOS -10.5**, kopā 221.5 · bukmeikeri: BOS -10.5, kopā 221.5
+Robots: **BOS -10.5**, kopā 221.5 · bukmeikeri: BOS -10.5, kopā 221.5 · gala rezultāts: **CLE 120 - 134 BOS**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BOS -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BOS zem 113.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 1 ★ | **BOS -12.5** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **virs 223.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **BOS zem 113.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5; CLE: Mario Hezonja (spēlēja 3/10 pēdējās) +0.5
 
 ### GS @ PHX · 04:00
-Robots: **PHX -9.5**, kopā 219.5 · bukmeikeri: PHX -9.5, kopā 219.5
+Robots: **PHX -9.5**, kopā 219.5 · bukmeikeri: PHX -9.5, kopā 219.5 · gala rezultāts: **GS 107 - 110 PHX**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **PHX -11.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **GS virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **PHX -11.5** | 44/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **GS virs 106.5** | 43/100 | 2.15 | 2.31 | ✅ izgāja |
 
 Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.8; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; GS: Stephen Curry (Out) -3.0
 
 ### MIN @ DEN · 05:30
-Robots: **DEN -6.5**, kopā 230.5 · bukmeikeri: DEN -6.5, kopā 230.5
+Robots: **DEN -6.5**, kopā 230.5 · bukmeikeri: DEN -6.5, kopā 230.5 · gala rezultāts: **MIN 113 - 101 DEN**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DEN -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIN virs 113.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 2 | **DEN -8.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 3 | **MIN virs 113.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: DEN: DeMar DeRozan (vairs nav komandā) -0.6; DEN: Derrick Jones Jr. (spēlēja 5/10 pēdējās) +0.5; MIN: Jonathan Kuminga (Out) -1.0; MIN: Bones Hyland (Out) -0.9; MIN: LaMelo Ball (spēlēja 7/10 pēdējās) +0.5
 
@@ -57,8 +57,8 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
 | NO@TOR | **NO zem 109.5** | 53/100 | 1.74 | ✅ izgāja |
-| MIN@DEN | **MIN zem 113.5** | 53/100 | 1.75 | ⏳ gaida |
-| GS@PHX | **GS zem 105.5** | 53/100 | 1.75 | ⏳ gaida |
+| MIN@DEN | **MIN zem 113.5** | 53/100 | 1.75 | ✅ izgāja |
+| GS@PHX | **GS zem 105.5** | 53/100 | 1.75 | ❌ neizgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -67,27 +67,27 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | NO@TOR | **NO -5.5** | 23/100 | 4.06 | 4.36 | ❌ neizgāja |
-| GS@PHX | **PHX -19.5** | 23/100 | 4.13 | 4.44 | ⏳ gaida |
-| CLE@BOS | **CLE virs 113.5** | 22/100 | 4.15 | 4.47 | ⏳ gaida |
+| GS@PHX | **PHX -19.5** | 23/100 | 4.13 | 4.44 | ❌ neizgāja |
+| CLE@BOS | **CLE virs 113.5** | 22/100 | 4.15 | 4.47 | ✅ izgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 105/262, vienības -37.38
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 107/265, vienības -36.10
 
-2.1+ kopā: izgāja 322/786 (41%), robots gaidīja ~341.0, vienības -95.53
-1.7+ kopā: izgāja 58/106 (55%), robots gaidīja ~56.6, vienības -4.93
-Crazy Dazy kopā: izgāja 19/104 (18%), robots gaidīja ~23.6, vienības -26.57
+2.1+ kopā: izgāja 326/795 (41%), robots gaidīja ~344.9, vienības -95.96
+1.7+ kopā: izgāja 59/108 (55%), robots gaidīja ~57.7, vienības -5.18
+Crazy Dazy kopā: izgāja 20/106 (19%), robots gaidīja ~24.1, vienības -24.42
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 209/507 | -58.73 | 64/169 | -32.08 | 38/68 | -1.79 | 11/68 | -22.73 |
+| Decembris 2026 (1.–31.12.) | 213/516 | -59.16 | 66/172 | -30.80 | 39/70 | -2.04 | 12/70 | -20.58 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
-| 29.12. | 2/3 | 1.3 | +1.28 |
+| 29.12. | 6/12 | 5.2 | +0.85 |
 | 28.12. | 16/36 | 15.6 | -1.72 |
 | 27.12. | 6/18 | 7.8 | -5.14 |
 | 26.12. | 7/15 | 6.5 | +0.03 |
@@ -106,4 +106,4 @@ Crazy Dazy kopā: izgāja 19/104 (18%), robots gaidīja ~23.6, vienības -26.57
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 786 | 41% | 43% |
+| 40-44 | 795 | 41% | 43% |
