@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 28.12.2026 21:59 (Rīgas laiks)_
+_Atjaunināts 29.12.2026 04:24 (Rīgas laiks)_
 
 ## Nakts uz 29.12. — 6 spēles, koef. ≥ 2.1
 
@@ -62,13 +62,13 @@ Robots: **WPG 44% · X 25% · SJ 31%**, vārti 3.4–2.9 · bukmeikeri: WPG 56% 
 Savainojumi/sastāvs: WPG: vārtsargs Stuart Skinner (apstiprināts) -0.02; SJ: vārtsargs Alex Nedeljkovic (apstiprināts) +0.00
 
 ### LA @ VAN · 04:30
-Robots: **VAN 22% · X 23% · LA 56%**, vārti 2.5–3.7 · bukmeikeri: LA 68% ar papildl., kopā 6.5
+Robots: **VAN 22% · X 23% · LA 56%**, vārti 2.4–3.7 · bukmeikeri: LA 68% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
-| 2 | **LA -1.5** | 41/100 | 2.27 | 2.44 | ⏳ gaida |
-| 3 | **VAN zem 1.5** | 28/100 | 3.34 | 3.59 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 2 | **LA -1.5** | 41/100 | 2.28 | 2.45 | ⏳ gaida |
+| 3 | **zem 4.5** | 29/100 | 3.23 | 3.47 | ⏳ gaida |
 
 Savainojumi/sastāvs: VAN: vārtsargs Kevin Lankinen (apstiprināts) -0.16; LA: vārtsargs Anton Forsberg (gaidāms) +0.05
 

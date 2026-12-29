@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 28.12.2026 21:59 (Rīgas laiks)_
+_Atjaunināts 29.12.2026 04:24 (Rīgas laiks)_
 
 ## Nakts uz 29.12. — 4 spēles, koef. ≥ 2.1
 
@@ -40,15 +40,15 @@ Robots: **PHX -9.5**, kopā 219.5 · bukmeikeri: PHX -9.5, kopā 219.5
 Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.8; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; GS: Stephen Curry (Out) -3.0
 
 ### MIN @ DEN · 05:30
-Robots: **DEN -5.5**, kopā 231.5 · bukmeikeri: DEN -5.5, kopā 231.5
+Robots: **DEN -6.5**, kopā 230.5 · bukmeikeri: DEN -6.5, kopā 230.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 233.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **DEN -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **MIN virs 114.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 226.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **DEN -8.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **MIN virs 113.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: DEN: DeMar DeRozan (vairs nav komandā) -0.6; DEN: Derrick Jones Jr. (spēlēja 5/10 pēdējās) +0.5; MIN: LaMelo Ball (spēlēja 7/10 pēdējās) +0.5
+Savainojumi/sastāvs: DEN: DeMar DeRozan (vairs nav komandā) -0.6; DEN: Derrick Jones Jr. (spēlēja 5/10 pēdējās) +0.5; MIN: Jonathan Kuminga (Out) -1.0; MIN: Bones Hyland (Out) -0.9; MIN: LaMelo Ball (spēlēja 7/10 pēdējās) +0.5
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
