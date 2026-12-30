@@ -18,7 +18,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "FRA 3 - 1 SWW",
    "picks": [
     {
      "category": "komandas vārti",
@@ -28,7 +28,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "FRA 3 - 1 SWW",
      "top": true
     },
     {
@@ -39,7 +40,8 @@
      "fair_odds": 2.5,
      "est_odds": 2.33,
      "confidence": 40,
-     "result": null,
+     "result": "izgāja",
+     "score": "FRA 3 - 1 SWW",
      "top": false
     },
     {
@@ -50,7 +52,8 @@
      "fair_odds": 2.66,
      "est_odds": 2.48,
      "confidence": 38,
-     "result": null,
+     "result": "izgāja",
+     "score": "FRA 3 - 1 SWW",
      "top": false
     }
    ]
@@ -70,7 +73,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "WOB 3 - 3 STR (pamatlaikā; papildlaikā 4 - 3)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -80,7 +83,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WOB 3 - 3 STR (pamatlaikā; papildlaikā 4 - 3)",
      "top": true
     },
     {
@@ -91,7 +95,8 @@
      "fair_odds": 2.47,
      "est_odds": 2.29,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WOB 3 - 3 STR (pamatlaikā; papildlaikā 4 - 3)",
      "top": false
     },
     {
@@ -102,7 +107,8 @@
      "fair_odds": 2.85,
      "est_odds": 2.65,
      "confidence": 35,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WOB 3 - 3 STR (pamatlaikā; papildlaikā 4 - 3)",
      "top": false
     }
    ]
@@ -122,7 +128,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "RBM 3 - 1 KEC",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -132,7 +138,8 @@
      "fair_odds": 2.28,
      "est_odds": 2.12,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "RBM 3 - 1 KEC",
      "top": true
     },
     {
@@ -143,7 +150,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "RBM 3 - 1 KEC",
      "top": false
     },
     {
@@ -154,7 +162,8 @@
      "fair_odds": 2.69,
      "est_odds": 2.5,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "RBM 3 - 1 KEC",
      "top": false
     }
    ]
@@ -174,7 +183,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "AEV 0 - 4 EBB",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -184,7 +193,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "AEV 0 - 4 EBB",
      "top": true
     },
     {
@@ -195,7 +205,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "AEV 0 - 4 EBB",
      "top": false
     },
     {
@@ -206,7 +217,8 @@
      "fair_odds": 3.27,
      "est_odds": 3.04,
      "confidence": 31,
-     "result": null,
+     "result": "neizgāja",
+     "score": "AEV 0 - 4 EBB",
      "top": false
     }
    ]
@@ -226,7 +238,7 @@
    "market_line": "—",
    "market_total": null,
    "injuries": [],
-   "score": null,
+   "score": "BHV 1 - 4 KEV",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -236,7 +248,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "BHV 1 - 4 KEV",
      "top": true
     },
     {
@@ -247,7 +260,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BHV 1 - 4 KEV",
      "top": false
     },
     {
@@ -258,7 +272,8 @@
      "fair_odds": 3.53,
      "est_odds": 3.28,
      "confidence": 28,
-     "result": null,
+     "result": "izgāja",
+     "score": "BHV 1 - 4 KEV",
      "top": false
     }
    ]
@@ -266,11 +281,11 @@
  ],
  "summary": {
   "picks": 15,
-  "settled": 0,
-  "hits": 0,
+  "settled": 15,
+  "hits": 7,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 5.93,
+  "profit_units": 1.67
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -283,8 +298,8 @@
    "confidence": 23,
    "fair_odds": 4.35,
    "est_odds": 4.04,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "AEV 0 - 4 EBB",
    "away_short": "Augsburg",
    "home_short": "Berlin"
   },
@@ -297,8 +312,8 @@
    "confidence": 22,
    "fair_odds": 4.48,
    "est_odds": 4.16,
-   "result": null,
-   "score": null,
+   "result": "neizgāja",
+   "score": "BHV 1 - 4 KEV",
    "away_short": "Bremerhaven",
    "home_short": "Krefeld"
   },
@@ -311,27 +326,27 @@
    "confidence": 22,
    "fair_odds": 4.51,
    "est_odds": 4.19,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "RBM 3 - 1 KEC",
    "away_short": "München",
    "home_short": "Köln"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.68,
+  "profit_units": 5.23
  },
  "top_summary": {
   "picks": 5,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.17,
+  "profit_units": 3.58
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -346,8 +361,8 @@
    "p_model": 0.547,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "FRA 3 - 1 SWW",
    "away_short": "Frankfurt",
    "home_short": "Schwenningen"
   },
@@ -362,8 +377,8 @@
    "p_model": 0.5323,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "AEV 0 - 4 EBB",
    "away_short": "Augsburg",
    "home_short": "Berlin"
   },
@@ -378,19 +393,19 @@
    "p_model": 0.5293,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
-   "score": null,
+   "result": "izgāja",
+   "score": "BHV 1 - 4 KEV",
    "away_short": "Bremerhaven",
    "home_short": "Krefeld"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.61,
+  "profit_units": 2.21
  },
  "safe_all": [
   {
@@ -406,10 +421,10 @@
    "p_market": null,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Frankfurt",
    "home_short": "Schwenningen",
-   "score": null
+   "score": "FRA 3 - 1 SWW"
   },
   {
    "game_id": "20261229_eisbaeren-berlin_augsburger-panther",
@@ -424,10 +439,10 @@
    "p_market": null,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Augsburg",
    "home_short": "Berlin",
-   "score": null
+   "score": "AEV 0 - 4 EBB"
   },
   {
    "game_id": "20261229_krefeld-pinguine_pinguins-bremerhaven",
@@ -442,10 +457,10 @@
    "p_market": null,
    "fair_odds": 1.89,
    "est_odds": 1.76,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Bremerhaven",
    "home_short": "Krefeld",
-   "score": null
+   "score": "BHV 1 - 4 KEV"
   },
   {
    "game_id": "20261229_koelner-haie_ehc-red-bull-muenchen",
@@ -460,10 +475,10 @@
    "p_market": null,
    "fair_odds": 1.9,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": "München",
    "home_short": "Köln",
-   "score": null
+   "score": "RBM 3 - 1 KEC"
   },
   {
    "game_id": "20261229_straubing-tigers_grizzlys-wolfsburg",
@@ -478,18 +493,18 @@
    "p_market": null,
    "fair_odds": 1.96,
    "est_odds": 1.82,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Wolfsburg",
    "home_short": "Straubing",
-   "score": null
+   "score": "WOB 3 - 3 STR (pamatlaikā; papildlaikā 4 - 3)"
   }
  ],
  "safe_all_summary": {
   "picks": 5,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.65,
+  "profit_units": 3.8
  }
 }
