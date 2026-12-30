@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-30",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-30T21:28+00:00",
+ "games": [
+  {
+   "game_id": "401893031",
+   "away": "BUF",
+   "home": "FLA",
+   "away_name": "Buffalo Sabres",
+   "home_name": "Florida Panthers",
+   "away_record": "20-14-5",
+   "home_record": "23-11-5",
+   "start_utc": "2026-12-31 00:00:00+00:00",
+   "riga_time": "31.12 02:00",
+   "robot_line": "FLA 49% · X 24% · BUF 27%",
+   "robot_total": "vārti 3.5–2.8",
+   "market_line": "FLA 62% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "FLA: vārtsargs Jacob Markstrom (apstiprināts) +0.03",
+    "BUF: vārtsargs Ukko-Pekka Luukkonen (apstiprināts) +0.03"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4252,
+     "p_market": 0.428,
+     "fair_odds": 2.34,
+     "est_odds": 2.18,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "BUF uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.4592,
+     "p_market": 0.3775,
+     "fair_odds": 2.54,
+     "est_odds": 2.36,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "FLA zem 2.5",
+     "p_model": 0.3653,
+     "p_market": 0.3133,
+     "fair_odds": 3.09,
+     "est_odds": 2.87,
+     "confidence": 32,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893032",
+   "away": "EDM",
+   "home": "BOS",
+   "away_name": "Edmonton Oilers",
+   "home_name": "Boston Bruins",
+   "away_record": "28-9-4",
+   "home_record": "21-17-1",
+   "start_utc": "2026-12-31 00:30:00+00:00",
+   "riga_time": "31.12 02:30",
+   "robot_line": "BOS 33% · X 25% · EDM 41%",
+   "robot_total": "vārti 2.9–3.1",
+   "market_line": "EDM 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "BOS: vārtsargs Michael DiPietro (apstiprināts) +0.21",
+    "EDM: vārtsargs Devon Levi (apstiprināts) -0.01"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "EDM uzvar",
+     "p_model": 0.3713,
+     "p_market": 0.4259,
+     "fair_odds": 2.41,
+     "est_odds": 2.24,
+     "confidence": 41,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "EDM zem 2.5",
+     "p_model": 0.4387,
+     "p_market": 0.3888,
+     "fair_odds": 2.51,
+     "est_odds": 2.33,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3623,
+     "p_market": 0.3816,
+     "fair_odds": 2.65,
+     "est_odds": 2.46,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893033",
+   "away": "SEA",
+   "home": "VAN",
+   "away_name": "Seattle Kraken",
+   "home_name": "Vancouver Canucks",
+   "away_record": "16-14-7",
+   "home_record": "8-31-2",
+   "start_utc": "2026-12-31 02:30:00+00:00",
+   "riga_time": "31.12 04:30",
+   "robot_line": "VAN 36% · X 25% · SEA 39%",
+   "robot_total": "vārti 3.1–3.2",
+   "market_line": "SEA 52% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.13",
+    "SEA: vārtsargs Joey Daccord (gaidāms) -0.15"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4426,
+     "p_market": 0.435,
+     "fair_odds": 2.29,
+     "est_odds": 2.13,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "SEA virs 3.5",
+     "p_model": 0.4011,
+     "p_market": 0.3954,
+     "fair_odds": 2.52,
+     "est_odds": 2.35,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "SEA uzvar",
+     "p_model": 0.3947,
+     "p_market": 0.394,
+     "fair_odds": 2.54,
+     "est_odds": 2.36,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893034",
+   "away": "TOR",
+   "home": "LA",
+   "away_name": "Toronto Maple Leafs",
+   "home_name": "Los Angeles Kings",
+   "away_record": "13-21-7",
+   "home_record": "17-17-3",
+   "start_utc": "2026-12-31 03:00:00+00:00",
+   "riga_time": "31.12 05:00",
+   "robot_line": "LA 48% · X 24% · TOR 28%",
+   "robot_total": "vārti 3.4–2.7",
+   "market_line": "LA 58% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "LA: vārtsargs Anton Forsberg (apstiprināts) +0.04",
+    "TOR: vārtsargs Sergei Bobrovsky (gaidāms) -0.15"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4494,
+     "p_market": 0.432,
+     "fair_odds": 2.29,
+     "est_odds": 2.13,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "LA virs 3.5",
+     "p_model": 0.4516,
+     "p_market": 0.4111,
+     "fair_odds": 2.39,
+     "est_odds": 2.22,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "TOR uzvar (ieskaitot papildlaiku)",
+     "p_model": 0.3436,
+     "p_market": 0.417,
+     "fair_odds": 2.49,
+     "est_odds": 2.31,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 12,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401893033",
+   "game": "SEA@VAN",
+   "riga_time": "31.12 04:30",
+   "category": "handikaps",
+   "bet": "VAN -1.5",
+   "confidence": 23,
+   "fair_odds": 4.37,
+   "est_odds": 4.06,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893031",
+   "game": "BUF@FLA",
+   "riga_time": "31.12 02:00",
+   "category": "komandas vārti",
+   "bet": "BUF zem 1.5",
+   "confidence": 23,
+   "fair_odds": 4.43,
+   "est_odds": 4.12,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893034",
+   "game": "TOR@LA",
+   "riga_time": "31.12 05:00",
+   "category": "kombinācija",
+   "bet": "LA uzvar & virs 6.5",
+   "confidence": 21,
+   "fair_odds": 4.73,
+   "est_odds": 4.4,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 4,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401893032",
+   "game": "EDM@BOS",
+   "riga_time": "31.12 02:30",
+   "category": "uzvarētājs",
+   "bet": "EDM uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.4992,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893034",
+   "game": "TOR@LA",
+   "riga_time": "31.12 05:00",
+   "category": "komandas vārti",
+   "bet": "TOR virs 2.5",
+   "confidence": 51,
+   "data_conf": 52,
+   "p_model": 0.4485,
+   "fair_odds": 1.97,
+   "est_odds": 1.83,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893033",
+   "game": "SEA@VAN",
+   "riga_time": "31.12 04:30",
+   "category": "uzvarētājs",
+   "bet": "SEA uzvar (ieskaitot papildlaiku)",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5176,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401893032",
+   "game": "EDM@BOS",
+   "start_utc": "2026-12-31 00:30:00+00:00",
+   "riga_time": "31.12 02:30",
+   "category": "uzvarētājs",
+   "bet": "EDM uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.4992,
+   "p_market": 0.5514,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893034",
+   "game": "TOR@LA",
+   "start_utc": "2026-12-31 03:00:00+00:00",
+   "riga_time": "31.12 05:00",
+   "category": "komandas vārti",
+   "bet": "TOR virs 2.5",
+   "confidence": 51,
+   "data_conf": 52,
+   "p_model": 0.4485,
+   "p_market": 0.5231,
+   "fair_odds": 1.97,
+   "est_odds": 1.83,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893033",
+   "game": "SEA@VAN",
+   "start_utc": "2026-12-31 02:30:00+00:00",
+   "riga_time": "31.12 04:30",
+   "category": "uzvarētājs",
+   "bet": "SEA uzvar (ieskaitot papildlaiku)",
+   "confidence": 52,
+   "data_conf": 52,
+   "p_model": 0.5176,
+   "p_market": 0.5174,
+   "fair_odds": 1.93,
+   "est_odds": 1.8,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893031",
+   "game": "BUF@FLA",
+   "start_utc": "2026-12-31 00:00:00+00:00",
+   "riga_time": "31.12 02:00",
+   "category": "uzvarētājs",
+   "bet": "FLA uzvar",
+   "confidence": 49,
+   "data_conf": 50,
+   "p_model": 0.4174,
+   "p_market": 0.5048,
+   "fair_odds": 2.05,
+   "est_odds": 1.91,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 4,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
