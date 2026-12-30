@@ -1,55 +1,55 @@
 # 🏀 EuroLeague prognozes
 
-_Atjaunināts 30.12.2026 02:37 (Rīgas laiks)_
+_Atjaunināts 30.12.2026 13:19 (Rīgas laiks)_
 
-## Spēles 29.12. — 5 spēles, koef. ≥ 2.1 — izgāja 6/15
+## Spēles 30.12. — 5 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### PAN @ ULK · 19:45
-Robots: **ULK -3.5**, kopā 160.5 · gala rezultāts: **PAN 72 - 76 ULK**
+### BAR @ IST · 19:30
+Robots: **IST -1.8**, kopā 167.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 156.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
-| 2 | **PAN virs 79.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 3 | **PAN +1.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 1 ★ | **IST -3.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 2 | **IST zem 82.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **virs 169.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-### TEL @ HTA · 21:00
-Robots: **HTA -8.2**, kopā 182.4 · gala rezultāts: **TEL 89 - 91 HTA**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **TEL +6.5** | 44/100 | 2.10 | 2.26 | ✅ izgāja |
-| 2 | **zem 178.5** | 44/100 | 2.12 | 2.28 | ❌ neizgāja |
-| 3 | **HTA virs 96.5** | 43/100 | 2.18 | 2.34 | ❌ neizgāja |
-
-### PAM @ BAS · 21:30
-Robots: **PAM -3.5**, kopā 181.1 · gala rezultāts: **PAM 105 - 93 BAS**
+### OLY @ ASV · 21:00
+Robots: **OLY -12.4**, kopā 172.8
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 182.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
-| 2 | **BAS zem 86.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 3 | **BAS +1.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 1 ★ | **ASV +10.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **OLY virs 93.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
+| 3 | **zem 168.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-### ZAL @ PAR · 21:45
-Robots: **PAR -1.9**, kopā 169.9 · gala rezultāts: **ZAL 76 - 88 PAR**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **PAR -3.5** | 44/100 | 2.12 | 2.28 | ✅ izgāja |
-| 2 | **PAR zem 83.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 3 | **virs 171.5** | 43/100 | 2.15 | 2.32 | ❌ neizgāja |
-
-### DUB @ MAD · 22:00
-Robots: **MAD -5.5**, kopā 180.5 · gala rezultāts: **DUB 102 - 88 MAD**
+### BES @ MUN · 21:00
+Robots: **MUN -2.9**, kopā 173.6
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DUB virs 88.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
-| 2 | **zem 176.5** | 44/100 | 2.13 | 2.29 | ❌ neizgāja |
-| 3 | **DUB +3.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 1 ★ | **MUN -4.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **zem 169.5** | 44/100 | 2.13 | 2.30 | ⏳ gaida |
+| 3 | **BES virs 86.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
+
+### MIL @ VIR · 21:30
+Robots: **VIR -1.4**, kopā 175.2
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 176.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **MIL zem 84.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **MIL -0.5** | 43/100 | 2.18 | 2.34 | ⏳ gaida |
+
+### RED @ PRS · 21:45
+Robots: **RED -0.6**, kopā 180.8
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **RED virs 91.5** | 44/100 | 2.11 | 2.26 | ⏳ gaida |
+| 2 | **zem 176.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 3 | **RED -2.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -57,9 +57,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| DUB@MAD | **MAD virs 91.5** | 53/100 | 1.75 | ❌ neizgāja |
-| TEL@HTA | **zem 182.5** | 53/100 | 1.75 | ✅ izgāja |
-| PAN@ULK | **ULK -2.5** | 53/100 | 1.75 | ✅ izgāja |
+| RED@PRS | **PRS +1.5** | 54/100 | 1.73 | ⏳ gaida |
+| BES@MUN | **zem 173.5** | 53/100 | 1.76 | ⏳ gaida |
+| MIL@VIR | **MIL virs 85.5** | 53/100 | 1.76 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -67,9 +67,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| TEL@HTA | **HTA -16.5** | 23/100 | 4.05 | 4.35 | ❌ neizgāja |
-| DUB@MAD | **zem 166.5** | 23/100 | 4.09 | 4.40 | ❌ neizgāja |
-| PAN@ULK | **zem 146.5** | 23/100 | 4.09 | 4.40 | ❌ neizgāja |
+| RED@PRS | **RED virs 97.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| MIL@VIR | **MIL uzvar & zem 175.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| BAR@IST | **BAR -6.5** | 23/100 | 4.09 | 4.40 | ⏳ gaida |
 
 ## Statistika
 

@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-30",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-30T11:20+00:00",
+ "games": {
+  "20261230_erc-ingolstadt_iserlohn-roosters": {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "away": "IEC",
+   "home": "ING",
+   "away_name": "Iserlohn Roosters",
+   "home_name": "ERC Ingolstadt",
+   "away_short": "Iserlohn",
+   "home_short": "Ingolstadt",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "riga_time": "30.12 20:30",
+   "robot_line": "ING 55% · X 16% · IEC 29%",
+   "robot_total": "vārti 3.5–2.6",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": []
+  }
+ },
+ "picks": [
+  {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "game": "IEC@ING",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "category": "kopā",
+   "bet": "zem 5.5",
+   "p": 0.43860895333019534,
+   "p_model": 0.4386,
+   "p_market": null,
+   "data_score": 0.4386,
+   "fair_odds": 2.28,
+   "est_odds": 2.12,
+   "confidence": 44,
+   "result": null
+  },
+  {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "game": "IEC@ING",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "ING -1.5",
+   "p": 0.38700767353167403,
+   "p_model": 0.387,
+   "p_market": null,
+   "data_score": 0.387,
+   "fair_odds": 2.58,
+   "est_odds": 2.4,
+   "confidence": 39,
+   "result": null
+  },
+  {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "game": "IEC@ING",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "category": "komandas vārti",
+   "bet": "ING zem 2.5",
+   "p": 0.3309898563814062,
+   "p_model": 0.331,
+   "p_market": null,
+   "data_score": 0.331,
+   "fair_odds": 3.02,
+   "est_odds": 2.81,
+   "confidence": 33,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "game": "IEC@ING",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "riga_time": "30.12 20:30",
+   "category": "kombinācija",
+   "bet": "ING uzvar & zem 5.5",
+   "p": 0.2300339306658124,
+   "fair_odds": 4.35,
+   "est_odds": 4.04,
+   "confidence": 23,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "game": "IEC@ING",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "riga_time": "30.12 20:30",
+   "category": "komandas vārti",
+   "bet": "IEC zem 2.5",
+   "p": 0.5193872588723184,
+   "p_model": 0.5194,
+   "p_market": null,
+   "fair_odds": 1.93,
+   "est_odds": 1.79,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
+   "game": "IEC@ING",
+   "start_utc": "2026-12-30 18:30:00+00:00",
+   "riga_time": "30.12 20:30",
+   "category": "komandas vārti",
+   "bet": "IEC zem 2.5",
+   "p": 0.5193872588723184,
+   "p_model": 0.5194,
+   "p_market": null,
+   "fair_odds": 1.93,
+   "est_odds": 1.79,
+   "confidence": 52,
+   "data_conf": 52,
+   "result": null,
+   "away_short": "Iserlohn",
+   "home_short": "Ingolstadt"
+  }
+ ]
+}
