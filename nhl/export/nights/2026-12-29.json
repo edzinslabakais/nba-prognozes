@@ -21,7 +21,7 @@
     "MTL: vārtsargs Jakub Dobes (apstiprināts) -0.16",
     "CBJ: vārtsargs Jet Greaves (apstiprināts) -0.05"
    ],
-   "score": null,
+   "score": "CBJ 4 - 3 MTL",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -31,7 +31,8 @@
      "fair_odds": 2.38,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CBJ 4 - 3 MTL",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.45,
      "est_odds": 2.28,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "CBJ 4 - 3 MTL",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.78,
      "est_odds": 2.59,
      "confidence": 36,
-     "result": null,
+     "result": "izgāja",
+     "score": "CBJ 4 - 3 MTL",
      "top": false
     }
    ]
@@ -76,7 +79,7 @@
     "OTT: vārtsargs Linus Ullmark (apstiprināts) +0.10",
     "DAL: vārtsargs Jake Oettinger (apstiprināts) +0.06"
    ],
-   "score": null,
+   "score": "DAL 2 - 5 OTT",
    "picks": [
     {
      "category": "komandas vārti",
@@ -86,7 +89,8 @@
      "fair_odds": 2.27,
      "est_odds": 2.11,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 2 - 5 OTT",
      "top": true
     },
     {
@@ -97,7 +101,8 @@
      "fair_odds": 2.4,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 2 - 5 OTT",
      "top": false
     },
     {
@@ -108,7 +113,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 2 - 5 OTT",
      "top": false
     }
    ]
@@ -131,7 +137,7 @@
     "TB: vārtsargs Dennis Hildeby (apstiprināts) -0.04",
     "NSH: vārtsargs Juuse Saros (gaidāms) +0.10"
    ],
-   "score": null,
+   "score": "NSH 4 - 4 TB (pamatlaikā; bullīšos 5 - 4)",
    "picks": [
     {
      "category": "komandas vārti",
@@ -141,7 +147,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NSH 4 - 4 TB (pamatlaikā; bullīšos 5 - 4)",
      "top": true
     },
     {
@@ -152,7 +159,8 @@
      "fair_odds": 2.64,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NSH 4 - 4 TB (pamatlaikā; bullīšos 5 - 4)",
      "top": false
     },
     {
@@ -163,7 +171,8 @@
      "fair_odds": 2.8,
      "est_odds": 2.6,
      "confidence": 36,
-     "result": null,
+     "result": "izgāja",
+     "score": "NSH 4 - 4 TB (pamatlaikā; bullīšos 5 - 4)",
      "top": false
     }
    ]
@@ -186,7 +195,7 @@
     "NYR: vārtsargs Dylan Garand (apstiprināts) +0.05",
     "DET: vārtsargs Daniil Tarasov (apstiprināts) -0.06"
    ],
-   "score": null,
+   "score": "DET 4 - 5 NYR",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -196,7 +205,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.23,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DET 4 - 5 NYR",
      "top": true
     },
     {
@@ -207,7 +217,8 @@
      "fair_odds": 2.56,
      "est_odds": 2.38,
      "confidence": 39,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 4 - 5 NYR",
      "top": false
     },
     {
@@ -218,7 +229,8 @@
      "fair_odds": 2.73,
      "est_odds": 2.54,
      "confidence": 37,
-     "result": null,
+     "result": "izgāja",
+     "score": "DET 4 - 5 NYR",
      "top": false
     }
    ]
@@ -241,7 +253,7 @@
     "PIT: vārtsargs Sergei Murashov (apstiprināts) +0.13",
     "CAR: vārtsargs Brandon Bussi (gaidāms) -0.05"
    ],
-   "score": null,
+   "score": "CAR 7 - 4 PIT",
    "picks": [
     {
      "category": "kopā",
@@ -251,7 +263,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "CAR 7 - 4 PIT",
      "top": true
     },
     {
@@ -262,7 +275,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
+     "result": "izgāja",
+     "score": "CAR 7 - 4 PIT",
      "top": false
     },
     {
@@ -273,7 +287,8 @@
      "fair_odds": 3.37,
      "est_odds": 3.14,
      "confidence": 30,
-     "result": null,
+     "result": "izgāja",
+     "score": "CAR 7 - 4 PIT",
      "top": false
     }
    ]
@@ -296,7 +311,7 @@
     "CHI: vārtsargs Spencer Knight (gaidāms) -0.11",
     "VGK: vārtsargs Adin Hill (gaidāms) +0.09"
    ],
-   "score": null,
+   "score": "VGK 5 - 2 CHI",
    "picks": [
     {
      "category": "kopā",
@@ -306,7 +321,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VGK 5 - 2 CHI",
      "top": true
     },
     {
@@ -317,7 +333,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
+     "result": "izgāja",
+     "score": "VGK 5 - 2 CHI",
      "top": false
     },
     {
@@ -328,7 +345,8 @@
      "fair_odds": 2.48,
      "est_odds": 2.3,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "VGK 5 - 2 CHI",
      "top": false
     }
    ]
@@ -351,7 +369,7 @@
     "CGY: vārtsargs Dustin Wolf (apstiprināts) -0.02",
     "SJ: vārtsargs Eric Comrie (apstiprināts) -0.11"
    ],
-   "score": null,
+   "score": "SJ 1 - 5 CGY",
    "picks": [
     {
      "category": "komandas vārti",
@@ -361,7 +379,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 1 - 5 CGY",
      "top": false
     },
     {
@@ -372,7 +391,8 @@
      "fair_odds": 2.36,
      "est_odds": 2.2,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SJ 1 - 5 CGY",
      "top": true
     },
     {
@@ -383,7 +403,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "izgāja",
+     "score": "SJ 1 - 5 CGY",
      "top": false
     }
    ]
@@ -406,7 +427,7 @@
     "COL: vārtsargs Scott Wedgewood (apstiprināts) -0.03",
     "STL: vārtsargs Joel Hofer (gaidāms) +0.14"
    ],
-   "score": null,
+   "score": "STL 3 - 5 COL",
    "picks": [
     {
      "category": "kopā",
@@ -416,7 +437,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "STL 3 - 5 COL",
      "top": true
     },
     {
@@ -427,7 +449,8 @@
      "fair_odds": 2.7,
      "est_odds": 2.51,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "STL 3 - 5 COL",
      "top": false
     },
     {
@@ -438,7 +461,8 @@
      "fair_odds": 3.27,
      "est_odds": 3.04,
      "confidence": 31,
-     "result": null,
+     "result": "neizgāja",
+     "score": "STL 3 - 5 COL",
      "top": false
     }
    ]
@@ -461,7 +485,7 @@
     "UTA: vārtsargs Karel Vejmelka (apstiprināts) +0.01",
     "NJ: vārtsargs Connor Hellebuyck (apstiprināts) +0.05"
    ],
-   "score": null,
+   "score": "NJ 2 - 5 UTA",
    "picks": [
     {
      "category": "kopā",
@@ -471,7 +495,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NJ 2 - 5 UTA",
      "top": true
     },
     {
@@ -482,7 +507,8 @@
      "fair_odds": 2.37,
      "est_odds": 2.21,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NJ 2 - 5 UTA",
      "top": false
     },
     {
@@ -493,7 +519,8 @@
      "fair_odds": 2.69,
      "est_odds": 2.5,
      "confidence": 37,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NJ 2 - 5 UTA",
      "top": false
     }
    ]
@@ -516,7 +543,7 @@
     "SEA: vārtsargs Philipp Grubauer (gaidāms) +0.05",
     "PHI: vārtsargs Dan Vladar (apstiprināts) -0.09"
    ],
-   "score": null,
+   "score": "PHI 1 - 3 SEA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -526,7 +553,8 @@
      "fair_odds": 2.33,
      "est_odds": 2.17,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 1 - 3 SEA",
      "top": true
     },
     {
@@ -537,7 +565,8 @@
      "fair_odds": 2.41,
      "est_odds": 2.24,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 1 - 3 SEA",
      "top": false
     },
     {
@@ -548,7 +577,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 1 - 3 SEA",
      "top": false
     }
    ]
@@ -571,7 +601,7 @@
     "ANA: vārtsargs Lukas Dostal (apstiprināts) -0.19",
     "TOR: vārtsargs Anthony Stolarz (gaidāms) +0.09"
    ],
-   "score": null,
+   "score": "TOR 5 - 2 ANA",
    "picks": [
     {
      "category": "komandas vārti",
@@ -581,7 +611,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TOR 5 - 2 ANA",
      "top": true
     },
     {
@@ -592,7 +623,8 @@
      "fair_odds": 2.61,
      "est_odds": 2.43,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TOR 5 - 2 ANA",
      "top": false
     },
     {
@@ -603,7 +635,8 @@
      "fair_odds": 2.61,
      "est_odds": 2.43,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TOR 5 - 2 ANA",
      "top": false
     }
    ]
@@ -611,11 +644,11 @@
  ],
  "summary": {
   "picks": 33,
-  "settled": 0,
-  "hits": 0,
+  "settled": 33,
+  "hits": 11,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 13.18,
+  "profit_units": -6.38
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -628,8 +661,8 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.01,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CAR 7 - 4 PIT"
   },
   {
    "game_id": "401893021",
@@ -640,8 +673,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NSH 4 - 4 TB (pamatlaikā; bullīšos 5 - 4)"
   },
   {
    "game_id": "401893019",
@@ -652,25 +685,25 @@
    "confidence": 23,
    "fair_odds": 4.36,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "CBJ 4 - 3 MTL"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.69,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 11,
-  "settled": 0,
-  "hits": 0,
+  "settled": 11,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 4.7,
+  "profit_units": -6.67
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -685,8 +718,8 @@
    "p_model": 0.5284,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "DAL 2 - 5 OTT"
   },
   {
    "game_id": "401893028",
@@ -699,8 +732,8 @@
    "p_model": 0.4882,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PHI 1 - 3 SEA"
   },
   {
    "game_id": "401893023",
@@ -713,17 +746,17 @@
    "p_model": 0.4956,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "CAR 7 - 4 PIT"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.63,
+  "profit_units": -1.28
  },
  "safe_all": [
   {
@@ -739,10 +772,10 @@
    "p_market": 0.5514,
    "fair_odds": 1.83,
    "est_odds": 1.7,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 2 - 5 OTT"
   },
   {
    "game_id": "401893023",
@@ -757,10 +790,10 @@
    "p_market": 0.5509,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CAR 7 - 4 PIT"
   },
   {
    "game_id": "401893021",
@@ -775,10 +808,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NSH 4 - 4 TB (pamatlaikā; bullīšos 5 - 4)"
   },
   {
    "game_id": "401893022",
@@ -793,10 +826,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DET 4 - 5 NYR"
   },
   {
    "game_id": "401893019",
@@ -811,10 +844,10 @@
    "p_market": 0.5206,
    "fair_odds": 1.91,
    "est_odds": 1.77,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "CBJ 4 - 3 MTL"
   },
   {
    "game_id": "401893028",
@@ -829,10 +862,10 @@
    "p_market": 0.5514,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 1 - 3 SEA"
   },
   {
    "game_id": "401893025",
@@ -847,10 +880,10 @@
    "p_market": 0.5427,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SJ 1 - 5 CGY"
   },
   {
    "game_id": "401893026",
@@ -865,10 +898,10 @@
    "p_market": 0.5303,
    "fair_odds": 1.95,
    "est_odds": 1.81,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "STL 3 - 5 COL"
   },
   {
    "game_id": "401893027",
@@ -883,10 +916,10 @@
    "p_market": 0.5174,
    "fair_odds": 1.99,
    "est_odds": 1.85,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NJ 2 - 5 UTA"
   },
   {
    "game_id": "401893029",
@@ -901,10 +934,10 @@
    "p_market": 0.5043,
    "fair_odds": 2.02,
    "est_odds": 1.88,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 5 - 2 ANA"
   },
   {
    "game_id": "401893024",
@@ -919,18 +952,18 @@
    "p_market": 0.4974,
    "fair_odds": 2.02,
    "est_odds": 1.88,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "VGK 5 - 2 CHI"
   }
  ],
  "safe_all_summary": {
   "picks": 11,
-  "settled": 0,
-  "hits": 0,
+  "settled": 11,
+  "hits": 9,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 5.77,
+  "profit_units": 5.1
  }
 }
