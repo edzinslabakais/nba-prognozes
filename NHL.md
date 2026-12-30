@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 30.12.2026 01:35 (Rīgas laiks)_
+_Atjaunināts 30.12.2026 02:36 (Rīgas laiks)_
 
 ## Nakts uz 30.12. — 11 spēles, koef. ≥ 2.1
 
@@ -62,12 +62,12 @@ Robots: **PIT 23% · X 23% · CAR 54%**, vārti 2.6–3.7 · bukmeikeri: CAR 66%
 Savainojumi/sastāvs: PIT: vārtsargs Sergei Murashov (apstiprināts) +0.13; CAR: vārtsargs Brandon Bussi (gaidāms) -0.05
 
 ### VGK @ CHI · 03:00
-Robots: **CHI 28% · X 24% · VGK 47%**, vārti 2.7–3.4 · bukmeikeri: VGK 60% ar papildl., kopā 6.5
+Robots: **CHI 28% · X 25% · VGK 47%**, vārti 2.7–3.4 · bukmeikeri: VGK 60% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **VGK virs 3.5** | 42/100 | 2.22 | 2.39 | ⏳ gaida |
+| 1 ★ | **zem 5.5** | 44/100 | 2.10 | 2.26 | ⏳ gaida |
+| 2 | **VGK virs 3.5** | 41/100 | 2.25 | 2.42 | ⏳ gaida |
 | 3 | **CHI uzvar (ieskaitot papildlaiku)** | 40/100 | 2.30 | 2.48 | ⏳ gaida |
 
 Savainojumi/sastāvs: CHI: vārtsargs Spencer Knight (gaidāms) -0.11; VGK: vārtsargs Adin Hill (gaidāms) +0.09

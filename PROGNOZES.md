@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 30.12.2026 01:35 (Rīgas laiks)_
+_Atjaunināts 30.12.2026 02:36 (Rīgas laiks)_
 
 ## Nakts uz 30.12. — 9 spēles, koef. ≥ 2.1
 
@@ -40,15 +40,15 @@ Robots: **IND -9.5**, kopā 220.5 · bukmeikeri: IND -9.5, kopā 220.5
 Savainojumi/sastāvs: IND: Tyrese Haliburton (Out) -0.7; LAC: Darius Garland (Out) -1.2; LAC: Rui Hachimura (vairs nav komandā) -0.4; LAC: Derrick Jones Jr. (vairs nav komandā) -0.4
 
 ### SA @ MEM · 03:00
-Robots: **SA -4.5**, kopā 218.5 · bukmeikeri: SA -4.5, kopā 218.5
+Robots: **SA -5.5**, kopā 218.5 · bukmeikeri: SA -5.5, kopā 218.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **SA -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **MEM virs 108.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **SA -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **SA zem 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: MEM: Cameron Boozer (spēlēja 4/10 pēdējās) +1.0; SA: Victor Wembanyama (Day-To-Day) -1.0; SA: Dylan Harper (spēlēja 8/10 pēdējās) +0.4
+Savainojumi/sastāvs: MEM: Cameron Boozer (spēlēja 4/10 pēdējās) +1.0; SA: Dylan Harper (spēlēja 8/10 pēdējās) +0.4; SA: Victor Wembanyama (spēlēja 8/10 pēdējās) +1.0
 
 ### MIA @ DAL · 03:00
 Robots: **MIA -2.5**, kopā 230.5 · bukmeikeri: MIA -2.5, kopā 230.5
@@ -73,13 +73,13 @@ Robots: **OKC -12.5**, kopā 226.5 · bukmeikeri: OKC -12.5, kopā 226.5
 Savainojumi/sastāvs: OKC: Ajay Mitchell (Out) -0.8; OKC: Alex Caruso (spēlēja 5/10 pēdējās) +0.5; MIL: Ryan Rollins (Out) -1.0; MIL: Kyle Kuzma (Out) -0.5; MIL: Jaime Jaquez Jr. (Out) -0.4
 
 ### PHI @ SAC · 05:00
-Robots: **PHI -8.5**, kopā 227.5 · bukmeikeri: PHI -8.5, kopā 227.5
+Robots: **PHI -8.5**, kopā 226.5 · bukmeikeri: PHI -8.5, kopā 226.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 229.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 2 | **PHI -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **PHI zem 115.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **SAC virs 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: SAC: Zach LaVine (spēlēja 7/10 pēdējās) +0.6; PHI: Jaylen Brown (Out) -0.9
 
@@ -95,13 +95,13 @@ Robots: **POR -9.5**, kopā 223.5 · bukmeikeri: POR -9.5, kopā 223.5
 Savainojumi/sastāvs: POR: Donovan Clingan (Day-To-Day) -0.7; POR: Jrue Holiday (spēlēja 5/10 pēdējās) +0.7; POR: Damian Lillard (jauns komandā / atgriežas) +2.0; BKN: Trey Murphy III (spēlēja 7/10 pēdējās) +0.5
 
 ### HOU @ LAL · 05:30
-Robots: **HOU -2.5**, kopā 224.5 · bukmeikeri: HOU -2.5, kopā 224.5
+Robots: **HOU -3.5**, kopā 223.5 · bukmeikeri: HOU -3.5, kopā 223.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **HOU -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **LAL virs 112.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **virs 225.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **HOU -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **LAL virs 111.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: LAL: Luka Doncic (Day-To-Day) +0.4; HOU: Tari Eason (Day-To-Day) -0.5
 
