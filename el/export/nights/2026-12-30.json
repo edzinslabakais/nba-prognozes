@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "min_odds": 2.1,
- "generated_at": "2026-12-30T11:19+00:00",
+ "generated_at": "2026-12-30T17:42+00:00",
  "games": [
   {
    "game_id": "E2026_197",
@@ -394,6 +394,24 @@
  },
  "safe_all": [
   {
+   "game_id": "E2026_197",
+   "game": "BAR@IST",
+   "start_utc": "2026-12-30 17:30:00+00:00",
+   "riga_time": "30.12 19:30",
+   "category": "kopā",
+   "bet": "virs 165.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5262,
+   "p_market": null,
+   "fair_odds": 1.9,
+   "est_odds": 1.77,
+   "result": null,
+   "away_short": "FC Barcelona",
+   "home_short": "Anadolu Efes",
+   "score": null
+  },
+  {
    "game_id": "E2026_200",
    "game": "RED@PRS",
    "start_utc": "2026-12-30 19:45:00+00:00",
@@ -463,24 +481,6 @@
    "result": null,
    "away_short": "Olympiacos",
    "home_short": "LDLC ASVEL",
-   "score": null
-  },
-  {
-   "game_id": "E2026_197",
-   "game": "BAR@IST",
-   "start_utc": "2026-12-30 17:30:00+00:00",
-   "riga_time": "30.12 19:30",
-   "category": "kopā",
-   "bet": "virs 165.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.5262,
-   "p_market": null,
-   "fair_odds": 1.9,
-   "est_odds": 1.77,
-   "result": null,
-   "away_short": "FC Barcelona",
-   "home_short": "Anadolu Efes",
    "score": null
   }
  ],
