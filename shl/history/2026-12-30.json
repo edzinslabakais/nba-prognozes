@@ -114,7 +114,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "LHC 0 - 3 FBK"
   },
   {
    "game_id": "afh7o4dql1",
@@ -129,7 +130,8 @@
    "fair_odds": 2.72,
    "est_odds": 2.53,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "LHC 0 - 3 FBK"
   },
   {
    "game_id": "afh7o4dql1",
@@ -144,7 +146,8 @@
    "fair_odds": 2.87,
    "est_odds": 2.67,
    "confidence": 35,
-   "result": null
+   "result": "izgāja",
+   "score": "LHC 0 - 3 FBK"
   },
   {
    "game_id": "ke6vy8w7ea",
@@ -159,7 +162,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "DIF 2 - 2 BIF (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "ke6vy8w7ea",
@@ -174,7 +178,8 @@
    "fair_odds": 2.41,
    "est_odds": 2.24,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "DIF 2 - 2 BIF (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "ke6vy8w7ea",
@@ -189,7 +194,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "DIF 2 - 2 BIF (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "okklybnb0i",
@@ -204,7 +210,8 @@
    "fair_odds": 2.6,
    "est_odds": 2.42,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "VLH 2 - 6 MIF"
   },
   {
    "game_id": "okklybnb0i",
@@ -219,7 +226,8 @@
    "fair_odds": 2.63,
    "est_odds": 2.45,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "VLH 2 - 6 MIF"
   },
   {
    "game_id": "okklybnb0i",
@@ -234,7 +242,8 @@
    "fair_odds": 2.8,
    "est_odds": 2.61,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "VLH 2 - 6 MIF"
   },
   {
    "game_id": "sskozrqaid",
@@ -249,7 +258,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAIK 4 - 1 IFB"
   },
   {
    "game_id": "sskozrqaid",
@@ -264,7 +274,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAIK 4 - 1 IFB"
   },
   {
    "game_id": "sskozrqaid",
@@ -279,7 +290,8 @@
    "fair_odds": 2.72,
    "est_odds": 2.53,
    "confidence": 37,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAIK 4 - 1 IFB"
   },
   {
    "game_id": "t2t3zvxcym",
@@ -294,7 +306,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "OHK 1 - 4 HV71"
   },
   {
    "game_id": "t2t3zvxcym",
@@ -309,7 +322,8 @@
    "fair_odds": 2.4,
    "est_odds": 2.23,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "OHK 1 - 4 HV71"
   },
   {
    "game_id": "t2t3zvxcym",
@@ -324,7 +338,8 @@
    "fair_odds": 3.55,
    "est_odds": 3.3,
    "confidence": 28,
-   "result": null
+   "result": "izgāja",
+   "score": "OHK 1 - 4 HV71"
   },
   {
    "game_id": "zc316v7i9u",
@@ -339,7 +354,8 @@
    "fair_odds": 2.36,
    "est_odds": 2.2,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "TIK 0 - 2 LHF"
   },
   {
    "game_id": "zc316v7i9u",
@@ -354,7 +370,8 @@
    "fair_odds": 2.37,
    "est_odds": 2.21,
    "confidence": 42,
-   "result": null
+   "result": "izgāja",
+   "score": "TIK 0 - 2 LHF"
   },
   {
    "game_id": "zc316v7i9u",
@@ -369,7 +386,8 @@
    "fair_odds": 2.66,
    "est_odds": 2.48,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "TIK 0 - 2 LHF"
   }
  ],
  "crazy": [
@@ -384,7 +402,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "SAIK 4 - 1 IFB"
   },
   {
    "game_id": "zc316v7i9u",
@@ -397,7 +416,8 @@
    "fair_odds": 4.44,
    "est_odds": 4.13,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "TIK 0 - 2 LHF"
   },
   {
    "game_id": "ke6vy8w7ea",
@@ -410,7 +430,8 @@
    "fair_odds": 4.44,
    "est_odds": 4.13,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DIF 2 - 2 BIF (pamatlaikā; bullīšos 3 - 2)"
   }
  ],
  "safe": [
@@ -428,7 +449,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "SAIK 4 - 1 IFB"
   },
   {
    "game_id": "afh7o4dql1",
@@ -444,7 +466,8 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "LHC 0 - 3 FBK"
   },
   {
    "game_id": "t2t3zvxcym",
@@ -460,7 +483,8 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "izgāja",
+   "score": "OHK 1 - 4 HV71"
   }
  ],
  "safe_all": [
@@ -478,9 +502,10 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Skellefteå",
-   "home_short": "Björklöven"
+   "home_short": "Björklöven",
+   "score": "SAIK 4 - 1 IFB"
   },
   {
    "game_id": "afh7o4dql1",
@@ -496,9 +521,10 @@
    "est_odds": 1.77,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Linköping",
-   "home_short": "Färjestad"
+   "home_short": "Färjestad",
+   "score": "LHC 0 - 3 FBK"
   },
   {
    "game_id": "t2t3zvxcym",
@@ -514,9 +540,10 @@
    "est_odds": 1.78,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Örebro",
-   "home_short": "HV71"
+   "home_short": "HV71",
+   "score": "OHK 1 - 4 HV71"
   },
   {
    "game_id": "okklybnb0i",
@@ -532,9 +559,10 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Växjö",
-   "home_short": "Malmö"
+   "home_short": "Malmö",
+   "score": "VLH 2 - 6 MIF"
   },
   {
    "game_id": "ke6vy8w7ea",
@@ -550,9 +578,10 @@
    "est_odds": 2.26,
    "confidence": 41,
    "data_conf": 41,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Djurgården",
-   "home_short": "Brynäs"
+   "home_short": "Brynäs",
+   "score": "DIF 2 - 2 BIF (pamatlaikā; bullīšos 3 - 2)"
   },
   {
    "game_id": "zc316v7i9u",
@@ -568,9 +597,10 @@
    "est_odds": 2.27,
    "confidence": 41,
    "data_conf": 41,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Timrå",
-   "home_short": "Luleå"
+   "home_short": "Luleå",
+   "score": "TIK 0 - 2 LHF"
   }
  ]
 }

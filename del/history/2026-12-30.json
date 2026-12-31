@@ -34,7 +34,8 @@
    "fair_odds": 2.28,
    "est_odds": 2.12,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
@@ -49,7 +50,8 @@
    "fair_odds": 2.58,
    "est_odds": 2.4,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)"
   },
   {
    "game_id": "20261230_erc-ingolstadt_iserlohn-roosters",
@@ -64,7 +66,8 @@
    "fair_odds": 3.02,
    "est_odds": 2.81,
    "confidence": 33,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.35,
    "est_odds": 4.04,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.79,
    "confidence": 52,
    "data_conf": 52,
-   "result": null,
+   "result": "neizgāja",
    "away_short": "Iserlohn",
-   "home_short": "Ingolstadt"
+   "home_short": "Ingolstadt",
+   "score": "IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)"
   }
  ]
 }
