@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-31",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-31T11:39+00:00",
+ "games": {
+  "20261231_koelner-haie_pinguins-bremerhaven": {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "away": "BHV",
+   "home": "KEC",
+   "away_name": "Pinguins Bremerhaven",
+   "home_name": "Kölner Haie",
+   "away_short": "Bremerhaven",
+   "home_short": "Köln",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "riga_time": "31.12 14:00",
+   "robot_line": "KEC 46% · X 18% · BHV 36%",
+   "robot_total": "vārti 2.9–2.6",
+   "market_line": "—",
+   "market_total": null,
+   "injuries": []
+  }
+ },
+ "picks": [
+  {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "game": "BHV@KEC",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "category": "kopā",
+   "bet": "zem 4.5",
+   "p": 0.3704288437702761,
+   "p_model": 0.3704,
+   "p_market": null,
+   "data_score": 0.3704,
+   "fair_odds": 2.7,
+   "est_odds": 2.51,
+   "confidence": 37,
+   "result": null
+  },
+  {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "game": "BHV@KEC",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "category": "uzvarētājs / handikaps",
+   "bet": "BHV uzvar",
+   "p": 0.36233459793513967,
+   "p_model": 0.3623,
+   "p_market": null,
+   "data_score": 0.3623,
+   "fair_odds": 2.76,
+   "est_odds": 2.57,
+   "confidence": 36,
+   "result": null
+  },
+  {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "game": "BHV@KEC",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "category": "komandas vārti",
+   "bet": "KEC zem 1.5",
+   "p": 0.2216875856115059,
+   "p_model": 0.2217,
+   "p_market": null,
+   "data_score": 0.2217,
+   "fair_odds": 4.51,
+   "est_odds": 4.2,
+   "confidence": 22,
+   "result": null
+  }
+ ],
+ "crazy": [
+  {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "game": "BHV@KEC",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "riga_time": "31.12 14:00",
+   "category": "komandas vārti",
+   "bet": "KEC zem 1.5",
+   "p": 0.2216875856115059,
+   "fair_odds": 4.51,
+   "est_odds": 4.2,
+   "confidence": 22,
+   "result": null
+  }
+ ],
+ "safe": [
+  {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "game": "BHV@KEC",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "riga_time": "31.12 14:00",
+   "category": "kopā",
+   "bet": "zem 5.5",
+   "p": 0.5413920739114169,
+   "p_model": 0.5414,
+   "p_market": null,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "confidence": 54,
+   "data_conf": 54,
+   "result": null
+  }
+ ],
+ "safe_all": [
+  {
+   "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
+   "game": "BHV@KEC",
+   "start_utc": "2026-12-31 12:00:00+00:00",
+   "riga_time": "31.12 14:00",
+   "category": "kopā",
+   "bet": "zem 5.5",
+   "p": 0.5413920739114169,
+   "p_model": 0.5414,
+   "p_market": null,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "confidence": 54,
+   "data_conf": 54,
+   "result": null,
+   "away_short": "Bremerhaven",
+   "home_short": "Köln"
+  }
+ ]
+}

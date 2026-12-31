@@ -1,19 +1,19 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 31.12.2026 03:52 (Rīgas laiks)_
+_Atjaunināts 31.12.2026 13:39 (Rīgas laiks)_
 
-## Spēles 30.12. — 1 spēles, koef. ≥ 2.1 — izgāja 0/3
+## Spēles 31.12. — 1 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### IEC @ ING · 20:30
-Robots: **ING 55% · X 16% · IEC 29%**, vārti 3.5–2.6 · gala rezultāts: **IEC 3 - 3 ING (pamatlaikā; papildlaikā 3 - 4)**
+### BHV @ KEC · 14:00
+Robots: **KEC 46% · X 18% · BHV 36%**, vārti 2.9–2.6
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 5.5** | 44/100 | 2.12 | 2.28 | ❌ neizgāja |
-| 2 | **ING -1.5** | 39/100 | 2.40 | 2.58 | ❌ neizgāja |
-| 3 | **ING zem 2.5** | 33/100 | 2.81 | 3.02 | ❌ neizgāja |
+| 1 ★ | **zem 4.5** | 37/100 | 2.51 | 2.70 | ⏳ gaida |
+| 2 | **BHV uzvar** | 36/100 | 2.57 | 2.76 | ⏳ gaida |
+| 3 | **KEC zem 1.5** | 22/100 | 4.20 | 4.51 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -21,7 +21,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| IEC@ING | **IEC zem 2.5** | 52/100 | 1.79 | ❌ neizgāja |
+| BHV@KEC | **zem 5.5** | 54/100 | 1.72 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -29,7 +29,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| IEC@ING | **ING uzvar & zem 5.5** | 23/100 | 4.04 | 4.35 | ❌ neizgāja |
+| BHV@KEC | **KEC zem 1.5** | 22/100 | 4.20 | 4.51 | ⏳ gaida |
 
 ## Statistika
 
