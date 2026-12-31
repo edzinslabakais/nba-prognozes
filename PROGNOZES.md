@@ -1,76 +1,54 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 31.12.2026 16:42 (Rīgas laiks)_
+_Atjaunināts 01.01.2027 00:20 (Rīgas laiks)_
 
-## Nakts uz 31.12. — 6 spēles, koef. ≥ 2.1 — izgāja 9/18
+## Nakts uz 01.01. — 4 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### NO @ DET · 02:00
-Robots: **DET -9.5**, kopā 217.5 · bukmeikeri: DET -9.5, kopā 217.5 · gala rezultāts: **NO 97 - 115 DET**
+### BKN @ SAC · 01:00
+Robots: **BKN -5.5**, kopā 224.5 · bukmeikeri: BKN -5.5, kopā 224.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DET -11.5** | 44/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **virs 219.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **NO virs 105.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **BKN -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **BKN zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: DET: John Collins (Out) -0.9; DET: Jalen Duren (Out) +0.6; DET: Paul Reed (spēlēja 5/10 pēdējās) +0.7; NO: Saddiq Bey (Out) -1.4; NO: Michael Porter Jr. (Day-To-Day) -0.5
+Savainojumi/sastāvs: SAC: De'Andre Hunter (Out) -0.8
 
-### WSH @ TOR · 02:30
-Robots: **TOR -7.5**, kopā 218.5 · bukmeikeri: TOR -7.5, kopā 218.5 · gala rezultāts: **WSH 100 - 113 TOR**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **TOR -9.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 3 | **TOR zem 110.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-
-Savainojumi/sastāvs: TOR: Immanuel Quickley (Out) -2.0; TOR: Scottie Barnes (Out) -1.3; TOR: Collin Murray-Boyles (spēlēja 7/10 pēdējās) +0.4; WSH: Anthony Davis (vairs nav komandā) -2.3; WSH: Kyshawn George (Out) -1.2
-
-### BOS @ CHI · 03:00
-Robots: **BOS -12.5**, kopā 225.5 · bukmeikeri: BOS -12.5, kopā 225.5 · gala rezultāts: **BOS 115 - 100 CHI**
+### MIA @ OKC · 03:00
+Robots: **OKC -2.5**, kopā 226.5 · bukmeikeri: OKC -2.5, kopā 226.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **BOS -14.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
-| 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **BOS zem 116.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
+| 1 ★ | **zem 222.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **OKC -4.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **MIA virs 113.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: CHI: Jalen Smith (Out) -0.8; CHI: Tobe Awaka (spēlēja 1/10 pēdējās) +0.4; CHI: Jaylin Sellers (spēlēja 1/10 pēdējās) +0.6; BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5
+Savainojumi/sastāvs: OKC: Ajay Mitchell (Out) -0.7; OKC: Isaiah Hartenstein (spēlēja 7/10 pēdējās) +0.4; OKC: Alex Caruso (spēlēja 5/10 pēdējās) +0.5
 
-### PHI @ PHX · 04:00
-Robots: **PHX -3.5**, kopā 221.5 · bukmeikeri: PHX -3.5, kopā 221.5 · gala rezultāts: **PHI 117 - 123 PHX**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **PHX -5.5** | 43/100 | 2.14 | 2.31 | ✅ izgāja |
-| 3 | **PHI virs 110.5** | 43/100 | 2.15 | 2.32 | ✅ izgāja |
-
-Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.7; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; PHI: LeBron James (Out) -1.9; PHI: Joel Embiid (Out) -1.6; PHI: Jaylen Brown (spēlēja 5/10 pēdējās) +0.9
-
-### NY @ UTAH · 04:00
-Robots: **NY -5.5**, kopā 224.5 · bukmeikeri: NY -5.5, kopā 224.5 · gala rezultāts: **NY 115 - 111 UTAH**
+### LAL @ NO · 03:00
+Robots: **LAL -10.5**, kopā 225.5 · bukmeikeri: LAL -10.5, kopā 225.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 2 | **NY -7.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
-| 3 | **NY zem 112.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 1 ★ | **LAL -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **LAL zem 115.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: UTAH: Jusuf Nurkic (Out) -0.9; UTAH: Jaxson Hayes (Day-To-Day) -0.5; UTAH: Darryn Peterson (Out) -0.5
+Savainojumi/sastāvs: NO: Zion Williamson (Out) -2.3; NO: Michael Porter Jr. (Day-To-Day) -0.5; NO: Saddiq Bey (Day-To-Day) -0.4; LAL: Walker Kessler (Day-To-Day) -0.8; LAL: Luka Doncic (spēlēja 5/10 pēdējās) +2.2
 
-### HOU @ GS · 05:00
-Robots: **HOU -4.5**, kopā 220.5 · bukmeikeri: HOU -4.5, kopā 220.5 · gala rezultāts: **HOU 105 - 106 GS**
+### NY @ PHX · 04:00
+Robots: **PHX -1.5**, kopā 211.5 · bukmeikeri: PHX -1.5, kopā 211.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 216.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
-| 2 | **HOU -6.5** | 43/100 | 2.14 | 2.31 | ❌ neizgāja |
-| 3 | **GS virs 109.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
+| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **NY -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **NY virs 106.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: GS: Stephen Curry (Out) -2.6; HOU: Kevin Durant (Out) -2.3; HOU: Fred VanVleet (Out) -1.1; HOU: Alperen Sengun (Day-To-Day) -1.0
+Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.5; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; NY: OG Anunoby (Out) -1.2; NY: Jalen Brunson (Day-To-Day) -0.7; NY: Landry Shamet (Out) -0.5
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -78,9 +56,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| PHI@PHX | **PHI zem 109.5** | 53/100 | 1.74 | ❌ neizgāja |
-| HOU@GS | **GS zem 108.5** | 53/100 | 1.74 | ✅ izgāja |
-| NY@UTAH | **NY virs 113.5** | 53/100 | 1.75 | ✅ izgāja |
+| NY@PHX | **NY virs 103.5** | 54/100 | 1.74 | ⏳ gaida |
+| MIA@OKC | **MIA zem 112.5** | 53/100 | 1.74 | ⏳ gaida |
+| BKN@SAC | **BKN virs 113.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -88,9 +66,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| PHI@PHX | **PHX -13.5** | 23/100 | 4.00 | 4.30 | ❌ neizgāja |
-| BOS@CHI | **CHI virs 114.5** | 23/100 | 4.00 | 4.31 | ❌ neizgāja |
-| HOU@GS | **HOU zem 103.5** | 23/100 | 4.01 | 4.31 | ❌ neizgāja |
+| LAL@NO | **NO zem 98.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
+| MIA@OKC | **OKC virs 122.5** | 23/100 | 4.02 | 4.33 | ⏳ gaida |
+| BKN@SAC | **SAC zem 100.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
 
 ## Statistika
 

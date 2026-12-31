@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-31",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-31T22:20+00:00",
+ "games": [
+  {
+   "game_id": "401891812",
+   "away": "COL",
+   "home": "UTA",
+   "away_name": "Colorado Avalanche",
+   "home_name": "Utah Mammoth",
+   "away_record": "23-10-5",
+   "home_record": "21-15-5",
+   "start_utc": "2026-12-31 23:00:00+00:00",
+   "riga_time": "01.01 01:00",
+   "robot_line": "UTA 32% · X 25% · COL 43%",
+   "robot_total": "vārti 3.0–3.3",
+   "market_line": "COL 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "UTA: vārtsargs Karel Vejmelka (apstiprināts) +0.01",
+    "COL: vārtsargs Scott Wedgewood (apstiprināts) -0.03"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "COL uzvar",
+     "p_model": 0.4445,
+     "p_market": 0.4291,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "UTA zem 2.5",
+     "p_model": 0.4686,
+     "p_market": 0.4215,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.3892,
+     "p_market": 0.4357,
+     "fair_odds": 2.35,
+     "est_odds": 2.18,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    }
+   ]
+  },
+  {
+   "game_id": "401893040",
+   "away": "WPG",
+   "home": "CGY",
+   "away_name": "Winnipeg Jets",
+   "home_name": "Calgary Flames",
+   "away_record": "20-16-5",
+   "home_record": "16-20-4",
+   "start_utc": "2027-01-01 01:00:00+00:00",
+   "riga_time": "01.01 03:00",
+   "robot_line": "CGY 33% · X 25% · WPG 42%",
+   "robot_total": "vārti 2.9–3.2",
+   "market_line": "WPG 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "CGY: vārtsargs Dustin Wolf (apstiprināts) -0.02",
+    "WPG: vārtsargs Stuart Skinner (apstiprināts) -0.04"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 5.5",
+     "p_model": 0.4783,
+     "p_market": 0.433,
+     "fair_odds": 2.26,
+     "est_odds": 2.1,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "WPG uzvar",
+     "p_model": 0.3881,
+     "p_market": 0.4265,
+     "fair_odds": 2.39,
+     "est_odds": 2.22,
+     "confidence": 42,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "WPG zem 2.5",
+     "p_model": 0.4376,
+     "p_market": 0.3815,
+     "fair_odds": 2.55,
+     "est_odds": 2.37,
+     "confidence": 39,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401893041",
+   "away": "NYR",
+   "home": "DAL",
+   "away_name": "New York Rangers",
+   "home_name": "Dallas Stars",
+   "away_record": "21-16-3",
+   "home_record": "22-13-3",
+   "start_utc": "2027-01-01 02:00:00+00:00",
+   "riga_time": "01.01 04:00",
+   "robot_line": "DAL 42% · X 25% · NYR 33%",
+   "robot_total": "vārti 3.2–2.9",
+   "market_line": "DAL 55% ar papildl.",
+   "market_total": "kopā 6.5",
+   "injuries": [
+    "DAL: vārtsargs Casey DeSmith (apstiprināts) -0.20",
+    "NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.03"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "uzvarētājs / handikaps",
+     "bet": "DAL uzvar",
+     "p_model": 0.3733,
+     "p_market": 0.4254,
+     "fair_odds": 2.41,
+     "est_odds": 2.24,
+     "confidence": 42,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "komandas vārti",
+     "bet": "DAL zem 2.5",
+     "p_model": 0.3976,
+     "p_market": 0.395,
+     "fair_odds": 2.53,
+     "est_odds": 2.35,
+     "confidence": 40,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 6.5",
+     "p_model": 0.4201,
+     "p_market": 0.3729,
+     "fair_odds": 2.62,
+     "est_odds": 2.44,
+     "confidence": 38,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 9,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401891812",
+   "game": "COL@UTA",
+   "riga_time": "01.01 01:00",
+   "category": "komandas vārti",
+   "bet": "COL virs 4.5",
+   "confidence": 23,
+   "fair_odds": 4.33,
+   "est_odds": 4.02,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893040",
+   "game": "WPG@CGY",
+   "riga_time": "01.01 03:00",
+   "category": "komandas vārti",
+   "bet": "CGY zem 1.5",
+   "confidence": 21,
+   "fair_odds": 4.68,
+   "est_odds": 4.35,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893041",
+   "game": "NYR@DAL",
+   "riga_time": "01.01 04:00",
+   "category": "komandas vārti",
+   "bet": "NYR zem 1.5",
+   "confidence": 21,
+   "fair_odds": 4.71,
+   "est_odds": 4.38,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401893040",
+   "game": "WPG@CGY",
+   "riga_time": "01.01 03:00",
+   "category": "uzvarētājs",
+   "bet": "WPG uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.5169,
+   "fair_odds": 1.84,
+   "est_odds": 1.71,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401893041",
+   "game": "NYR@DAL",
+   "riga_time": "01.01 04:00",
+   "category": "uzvarētājs",
+   "bet": "DAL uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.4976,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401891812",
+   "game": "COL@UTA",
+   "riga_time": "01.01 01:00",
+   "category": "kopā",
+   "bet": "virs 6.5",
+   "confidence": 43,
+   "data_conf": 44,
+   "p_model": 0.3892,
+   "fair_odds": 2.35,
+   "est_odds": 2.18,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401893040",
+   "game": "WPG@CGY",
+   "start_utc": "2027-01-01 01:00:00+00:00",
+   "riga_time": "01.01 03:00",
+   "category": "uzvarētājs",
+   "bet": "WPG uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.5169,
+   "p_market": 0.5514,
+   "fair_odds": 1.84,
+   "est_odds": 1.71,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401893041",
+   "game": "NYR@DAL",
+   "start_utc": "2027-01-01 02:00:00+00:00",
+   "riga_time": "01.01 04:00",
+   "category": "uzvarētājs",
+   "bet": "DAL uzvar (ieskaitot papildlaiku)",
+   "confidence": 54,
+   "data_conf": 55,
+   "p_model": 0.4976,
+   "p_market": 0.5514,
+   "fair_odds": 1.85,
+   "est_odds": 1.72,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401891812",
+   "game": "COL@UTA",
+   "start_utc": "2026-12-31 23:00:00+00:00",
+   "riga_time": "01.01 01:00",
+   "category": "kopā",
+   "bet": "virs 6.5",
+   "confidence": 43,
+   "data_conf": 44,
+   "p_model": 0.3892,
+   "p_market": 0.4357,
+   "fair_odds": 2.35,
+   "est_odds": 2.18,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}

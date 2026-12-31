@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-31",
+ "min_odds": 2.1,
+ "generated_at": "2026-12-31T22:20+00:00",
+ "games": [
+  {
+   "game_id": "401910231",
+   "away": "BKN",
+   "home": "SAC",
+   "away_name": "Brooklyn Nets",
+   "home_name": "Sacramento Kings",
+   "away_record": "12-21",
+   "home_record": "4-27",
+   "start_utc": "2026-12-31 23:00:00+00:00",
+   "riga_time": "01.01 01:00",
+   "robot_line": "BKN -5.5",
+   "robot_total": 224.5,
+   "market_line": "BKN -5.5",
+   "market_total": 224.5,
+   "injuries": [
+    "SAC: De'Andre Hunter (Out) -0.8"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 220.5",
+     "p_model": 0.4219,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "BKN -7.5",
+     "p_model": 0.5279,
+     "p_market": 0.434,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "BKN zem 112.5",
+     "p_model": 0.37,
+     "p_market": 0.4324,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910233",
+   "away": "MIA",
+   "home": "OKC",
+   "away_name": "Miami Heat",
+   "home_name": "Oklahoma City Thunder",
+   "away_record": "20-13",
+   "home_record": "19-14",
+   "start_utc": "2027-01-01 01:00:00+00:00",
+   "riga_time": "01.01 03:00",
+   "robot_line": "OKC -2.5",
+   "robot_total": 226.5,
+   "market_line": "OKC -2.5",
+   "market_total": 226.5,
+   "injuries": [
+    "OKC: Ajay Mitchell (Out) -0.7",
+    "OKC: Isaiah Hartenstein (spēlēja 7/10 pēdējās) +0.4",
+    "OKC: Alex Caruso (spēlēja 5/10 pēdējās) +0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "zem 222.5",
+     "p_model": 0.3289,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "OKC -4.5",
+     "p_model": 0.5274,
+     "p_market": 0.4335,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "MIA virs 113.5",
+     "p_model": 0.4701,
+     "p_market": 0.4312,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910232",
+   "away": "LAL",
+   "home": "NO",
+   "away_name": "Los Angeles Lakers",
+   "home_name": "New Orleans Pelicans",
+   "away_record": "25-8",
+   "home_record": "8-27",
+   "start_utc": "2027-01-01 01:00:00+00:00",
+   "riga_time": "01.01 03:00",
+   "robot_line": "LAL -10.5",
+   "robot_total": 225.5,
+   "market_line": "LAL -10.5",
+   "market_total": 225.5,
+   "injuries": [
+    "NO: Zion Williamson (Out) -2.3",
+    "NO: Michael Porter Jr. (Day-To-Day) -0.5",
+    "NO: Saddiq Bey (Day-To-Day) -0.4",
+    "LAL: Walker Kessler (Day-To-Day) -0.8",
+    "LAL: Luka Doncic (spēlēja 5/10 pēdējās) +2.2"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "starpība",
+     "bet": "LAL -12.5",
+     "p_model": 0.5626,
+     "p_market": 0.4356,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 44,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "kopā",
+     "bet": "virs 227.5",
+     "p_model": 0.5121,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "LAL zem 115.5",
+     "p_model": 0.3093,
+     "p_market": 0.4336,
+     "fair_odds": 2.31,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "game_id": "401910234",
+   "away": "NY",
+   "home": "PHX",
+   "away_name": "New York Knicks",
+   "home_name": "Phoenix Suns",
+   "away_record": "17-16",
+   "home_record": "17-16",
+   "start_utc": "2027-01-01 02:00:00+00:00",
+   "riga_time": "01.01 04:00",
+   "robot_line": "PHX -1.5",
+   "robot_total": 211.5,
+   "market_line": "PHX -1.5",
+   "market_total": 211.5,
+   "injuries": [
+    "PHX: Dillon Brooks (Out) -0.5",
+    "PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5",
+    "NY: OG Anunoby (Out) -1.2",
+    "NY: Jalen Brunson (Day-To-Day) -0.7",
+    "NY: Landry Shamet (Out) -0.5"
+   ],
+   "score": null,
+   "picks": [
+    {
+     "category": "kopā",
+     "bet": "virs 213.5",
+     "p_model": 0.5198,
+     "p_market": 0.4349,
+     "fair_odds": 2.3,
+     "est_odds": 2.14,
+     "confidence": 43,
+     "result": null,
+     "top": true
+    },
+    {
+     "category": "starpība",
+     "bet": "NY -0.5",
+     "p_model": 0.4187,
+     "p_market": 0.4334,
+     "fair_odds": 2.31,
+     "est_odds": 2.15,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    },
+    {
+     "category": "komandas punkti",
+     "bet": "NY virs 106.5",
+     "p_model": 0.4883,
+     "p_market": 0.4308,
+     "fair_odds": 2.32,
+     "est_odds": 2.16,
+     "confidence": 43,
+     "result": null,
+     "top": false
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "picks": 12,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "crazy_min_odds": 4.0,
+ "crazy": [
+  {
+   "game_id": "401910232",
+   "game": "LAL@NO",
+   "riga_time": "01.01 03:00",
+   "category": "komandas punkti",
+   "bet": "NO zem 98.5",
+   "confidence": 23,
+   "fair_odds": 4.31,
+   "est_odds": 4.01,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910233",
+   "game": "MIA@OKC",
+   "riga_time": "01.01 03:00",
+   "category": "komandas punkti",
+   "bet": "OKC virs 122.5",
+   "confidence": 23,
+   "fair_odds": 4.33,
+   "est_odds": 4.02,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910231",
+   "game": "BKN@SAC",
+   "riga_time": "01.01 01:00",
+   "category": "komandas punkti",
+   "bet": "SAC zem 100.5",
+   "confidence": 23,
+   "fair_odds": 4.34,
+   "est_odds": 4.03,
+   "result": null,
+   "score": null
+  }
+ ],
+ "crazy_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "top_summary": {
+  "picks": 4,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_min_odds": 1.7,
+ "safe": [
+  {
+   "game_id": "401910234",
+   "game": "NY@PHX",
+   "riga_time": "01.01 04:00",
+   "category": "komandas punkti",
+   "bet": "NY virs 103.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5882,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910233",
+   "game": "MIA@OKC",
+   "riga_time": "01.01 03:00",
+   "category": "komandas punkti",
+   "bet": "MIA zem 112.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4964,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "score": null
+  },
+  {
+   "game_id": "401910231",
+   "game": "BKN@SAC",
+   "riga_time": "01.01 01:00",
+   "category": "komandas punkti",
+   "bet": "BKN virs 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5978,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "score": null
+  }
+ ],
+ "safe_summary": {
+  "picks": 3,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ },
+ "safe_all": [
+  {
+   "game_id": "401910234",
+   "game": "NY@PHX",
+   "start_utc": "2027-01-01 02:00:00+00:00",
+   "riga_time": "01.01 04:00",
+   "category": "komandas punkti",
+   "bet": "NY virs 103.5",
+   "confidence": 54,
+   "data_conf": 54,
+   "p_model": 0.5882,
+   "p_market": 0.5357,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910233",
+   "game": "MIA@OKC",
+   "start_utc": "2027-01-01 01:00:00+00:00",
+   "riga_time": "01.01 03:00",
+   "category": "komandas punkti",
+   "bet": "MIA zem 112.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.4964,
+   "p_market": 0.534,
+   "fair_odds": 1.87,
+   "est_odds": 1.74,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910231",
+   "game": "BKN@SAC",
+   "start_utc": "2026-12-31 23:00:00+00:00",
+   "riga_time": "01.01 01:00",
+   "category": "komandas punkti",
+   "bet": "BKN virs 113.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.5978,
+   "p_market": 0.5328,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
+   "game_id": "401910232",
+   "game": "LAL@NO",
+   "start_utc": "2027-01-01 01:00:00+00:00",
+   "riga_time": "01.01 03:00",
+   "category": "komandas punkti",
+   "bet": "LAL virs 116.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.6606,
+   "p_market": 0.5317,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  }
+ ],
+ "safe_all_summary": {
+  "picks": 4,
+  "settled": 0,
+  "hits": 0,
+  "pushes": 0,
+  "expected_hits": 0,
+  "profit_units": 0
+ }
+}
