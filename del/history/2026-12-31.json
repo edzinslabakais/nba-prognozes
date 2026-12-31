@@ -34,7 +34,8 @@
    "fair_odds": 2.7,
    "est_odds": 2.51,
    "confidence": 37,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 1 - 0 KEC"
   },
   {
    "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
@@ -49,7 +50,8 @@
    "fair_odds": 2.76,
    "est_odds": 2.57,
    "confidence": 36,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 1 - 0 KEC"
   },
   {
    "game_id": "20261231_koelner-haie_pinguins-bremerhaven",
@@ -64,7 +66,8 @@
    "fair_odds": 4.51,
    "est_odds": 4.2,
    "confidence": 22,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 1 - 0 KEC"
   }
  ],
  "crazy": [
@@ -79,7 +82,8 @@
    "fair_odds": 4.51,
    "est_odds": 4.2,
    "confidence": 22,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 1 - 0 KEC"
   }
  ],
  "safe": [
@@ -97,7 +101,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "BHV 1 - 0 KEC"
   }
  ],
  "safe_all": [
@@ -115,9 +120,10 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 54,
-   "result": null,
+   "result": "izgāja",
    "away_short": "Bremerhaven",
-   "home_short": "Köln"
+   "home_short": "Köln",
+   "score": "BHV 1 - 0 KEC"
   }
  ]
 }
