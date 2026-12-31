@@ -94,7 +94,8 @@
    "fair_odds": 2.34,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893031",
@@ -109,7 +110,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893031",
@@ -124,7 +126,8 @@
    "fair_odds": 3.09,
    "est_odds": 2.87,
    "confidence": 32,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893032",
@@ -139,7 +142,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.19,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893032",
@@ -154,7 +158,8 @@
    "fair_odds": 2.55,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893032",
@@ -169,7 +174,8 @@
    "fair_odds": 2.65,
    "est_odds": 2.46,
    "confidence": 38,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893033",
@@ -184,7 +190,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 1 - 3 VAN"
   },
   {
    "game_id": "401893033",
@@ -199,7 +206,8 @@
    "fair_odds": 2.52,
    "est_odds": 2.34,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 1 - 3 VAN"
   },
   {
    "game_id": "401893033",
@@ -214,7 +222,8 @@
    "fair_odds": 2.54,
    "est_odds": 2.36,
    "confidence": 39,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 1 - 3 VAN"
   },
   {
    "game_id": "401893034",
@@ -229,7 +238,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "TOR 2 - 3 LA"
   },
   {
    "game_id": "401893034",
@@ -244,7 +254,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   },
   {
    "game_id": "401893034",
@@ -259,7 +270,8 @@
    "fair_odds": 2.49,
    "est_odds": 2.31,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   }
  ],
  "crazy": [
@@ -274,7 +286,8 @@
    "fair_odds": 4.37,
    "est_odds": 4.06,
    "confidence": 23,
-   "result": null
+   "result": "izgāja",
+   "score": "SEA 1 - 3 VAN"
   },
   {
    "game_id": "401893031",
@@ -287,7 +300,8 @@
    "fair_odds": 4.43,
    "est_odds": 4.12,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893034",
@@ -300,7 +314,8 @@
    "fair_odds": 4.73,
    "est_odds": 4.4,
    "confidence": 21,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   }
  ],
  "safe": [
@@ -318,7 +333,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893034",
@@ -334,7 +350,8 @@
    "est_odds": 1.83,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   },
   {
    "game_id": "401893033",
@@ -350,7 +367,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 1 - 3 VAN"
   }
  ],
  "safe_all": [
@@ -368,7 +386,8 @@
    "est_odds": 1.91,
    "confidence": 49,
    "data_conf": 50,
-   "result": null
+   "result": "neizgāja",
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893032",
@@ -384,7 +403,8 @@
    "est_odds": 1.73,
    "confidence": 54,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893034",
@@ -400,7 +420,8 @@
    "est_odds": 1.83,
    "confidence": 51,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   },
   {
    "game_id": "401893033",
@@ -416,7 +437,8 @@
    "est_odds": 1.8,
    "confidence": 52,
    "data_conf": 52,
-   "result": null
+   "result": "neizgāja",
+   "score": "SEA 1 - 3 VAN"
   }
  ]
 }

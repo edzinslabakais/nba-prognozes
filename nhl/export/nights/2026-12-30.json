@@ -21,7 +21,7 @@
     "FLA: vārtsargs Jacob Markstrom (apstiprināts) +0.03",
     "BUF: vārtsargs Ukko-Pekka Luukkonen (apstiprināts) +0.03"
    ],
-   "score": null,
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)",
    "picks": [
     {
      "category": "kopā",
@@ -31,7 +31,8 @@
      "fair_odds": 2.34,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)",
      "top": true
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.36,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 3.09,
      "est_odds": 2.87,
      "confidence": 32,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)",
      "top": false
     }
    ]
@@ -76,7 +79,7 @@
     "BOS: vārtsargs Michael DiPietro (apstiprināts) +0.21",
     "EDM: vārtsargs Devon Levi (apstiprināts) -0.01"
    ],
-   "score": null,
+   "score": "EDM 4 - 1 BOS",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -86,7 +89,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.19,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "EDM 4 - 1 BOS",
      "top": true
     },
     {
@@ -97,7 +101,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "EDM 4 - 1 BOS",
      "top": false
     },
     {
@@ -108,7 +113,8 @@
      "fair_odds": 2.65,
      "est_odds": 2.46,
      "confidence": 38,
-     "result": null,
+     "result": "neizgāja",
+     "score": "EDM 4 - 1 BOS",
      "top": false
     }
    ]
@@ -131,7 +137,7 @@
     "VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.13",
     "SEA: vārtsargs Joey Daccord (gaidāms) -0.15"
    ],
-   "score": null,
+   "score": "SEA 1 - 3 VAN",
    "picks": [
     {
      "category": "kopā",
@@ -141,7 +147,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SEA 1 - 3 VAN",
      "top": true
     },
     {
@@ -152,7 +159,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.34,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SEA 1 - 3 VAN",
      "top": false
     },
     {
@@ -163,7 +171,8 @@
      "fair_odds": 2.54,
      "est_odds": 2.36,
      "confidence": 39,
-     "result": null,
+     "result": "neizgāja",
+     "score": "SEA 1 - 3 VAN",
      "top": false
     }
    ]
@@ -186,7 +195,7 @@
     "LA: vārtsargs Anton Forsberg (apstiprināts) +0.04",
     "TOR: vārtsargs Sergei Bobrovsky (gaidāms) -0.15"
    ],
-   "score": null,
+   "score": "TOR 2 - 3 LA",
    "picks": [
     {
      "category": "kopā",
@@ -196,7 +205,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "TOR 2 - 3 LA",
      "top": true
     },
     {
@@ -207,7 +217,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TOR 2 - 3 LA",
      "top": false
     },
     {
@@ -218,7 +229,8 @@
      "fair_odds": 2.49,
      "est_odds": 2.31,
      "confidence": 40,
-     "result": null,
+     "result": "neizgāja",
+     "score": "TOR 2 - 3 LA",
      "top": false
     }
    ]
@@ -226,11 +238,11 @@
  ],
  "summary": {
   "picks": 12,
-  "settled": 0,
-  "hits": 0,
+  "settled": 12,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 4.82,
+  "profit_units": -7.68
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -243,8 +255,8 @@
    "confidence": 23,
    "fair_odds": 4.37,
    "est_odds": 4.06,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "SEA 1 - 3 VAN"
   },
   {
    "game_id": "401893031",
@@ -255,8 +267,8 @@
    "confidence": 23,
    "fair_odds": 4.43,
    "est_odds": 4.12,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893034",
@@ -267,25 +279,25 @@
    "confidence": 21,
    "fair_odds": 4.73,
    "est_odds": 4.4,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.67,
+  "profit_units": 1.06
  },
  "top_summary": {
   "picks": 4,
-  "settled": 0,
-  "hits": 0,
+  "settled": 4,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.72,
+  "profit_units": 0.32
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -300,8 +312,8 @@
    "p_model": 0.5616,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893034",
@@ -314,8 +326,8 @@
    "p_model": 0.4494,
    "fair_odds": 1.97,
    "est_odds": 1.83,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "TOR 2 - 3 LA"
   },
   {
    "game_id": "401893033",
@@ -328,17 +340,17 @@
    "p_model": 0.5183,
    "fair_odds": 1.93,
    "est_odds": 1.8,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "SEA 1 - 3 VAN"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.56,
+  "profit_units": -3
  },
  "safe_all": [
   {
@@ -354,10 +366,10 @@
    "p_market": 0.5048,
    "fair_odds": 2.05,
    "est_odds": 1.91,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BUF 3 - 3 FLA (pamatlaikā; bullīšos 3 - 4)"
   },
   {
    "game_id": "401893032",
@@ -372,10 +384,10 @@
    "p_market": 0.5299,
    "fair_odds": 1.86,
    "est_odds": 1.73,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "EDM 4 - 1 BOS"
   },
   {
    "game_id": "401893034",
@@ -390,10 +402,10 @@
    "p_market": 0.5231,
    "fair_odds": 1.97,
    "est_odds": 1.83,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "TOR 2 - 3 LA"
   },
   {
    "game_id": "401893033",
@@ -408,18 +420,18 @@
    "p_market": 0.5174,
    "fair_odds": 1.93,
    "est_odds": 1.8,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "SEA 1 - 3 VAN"
   }
  ],
  "safe_all_summary": {
   "picks": 4,
-  "settled": 0,
+  "settled": 4,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.05,
+  "profit_units": -4
  }
 }

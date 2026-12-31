@@ -24,7 +24,7 @@
     "NO: Saddiq Bey (Out) -1.4",
     "NO: Michael Porter Jr. (Day-To-Day) -0.5"
    ],
-   "score": null,
+   "score": "NO 97 - 115 DET",
    "picks": [
     {
      "category": "starpība",
@@ -34,7 +34,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "NO 97 - 115 DET",
      "top": true
     },
     {
@@ -45,7 +46,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 97 - 115 DET",
      "top": false
     },
     {
@@ -56,7 +58,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NO 97 - 115 DET",
      "top": false
     }
    ]
@@ -82,7 +85,7 @@
     "WSH: Anthony Davis (vairs nav komandā) -2.3",
     "WSH: Kyshawn George (Out) -1.2"
    ],
-   "score": null,
+   "score": "WSH 100 - 113 TOR",
    "picks": [
     {
      "category": "kopā",
@@ -92,7 +95,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "WSH 100 - 113 TOR",
      "top": true
     },
     {
@@ -103,7 +107,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "WSH 100 - 113 TOR",
      "top": false
     },
     {
@@ -114,7 +119,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "WSH 100 - 113 TOR",
      "top": false
     }
    ]
@@ -139,7 +145,7 @@
     "CHI: Jaylin Sellers (spēlēja 1/10 pēdējās) +0.6",
     "BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "BOS 115 - 100 CHI",
    "picks": [
     {
      "category": "starpība",
@@ -149,7 +155,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 115 - 100 CHI",
      "top": true
     },
     {
@@ -160,7 +167,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BOS 115 - 100 CHI",
      "top": false
     },
     {
@@ -171,7 +179,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 115 - 100 CHI",
      "top": false
     }
    ]
@@ -197,7 +206,7 @@
     "PHI: Joel Embiid (Out) -1.6",
     "PHI: Jaylen Brown (spēlēja 5/10 pēdējās) +0.9"
    ],
-   "score": null,
+   "score": "PHI 117 - 123 PHX",
    "picks": [
     {
      "category": "kopā",
@@ -207,7 +216,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "PHI 117 - 123 PHX",
      "top": true
     },
     {
@@ -218,7 +228,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "PHI 117 - 123 PHX",
      "top": false
     },
     {
@@ -229,7 +240,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "PHI 117 - 123 PHX",
      "top": false
     }
    ]
@@ -253,7 +265,7 @@
     "UTAH: Jaxson Hayes (Day-To-Day) -0.5",
     "UTAH: Darryn Peterson (Out) -0.5"
    ],
-   "score": null,
+   "score": "NY 115 - 111 UTAH",
    "picks": [
     {
      "category": "kopā",
@@ -263,7 +275,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NY 115 - 111 UTAH",
      "top": true
     },
     {
@@ -274,7 +287,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NY 115 - 111 UTAH",
      "top": false
     },
     {
@@ -285,7 +299,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "NY 115 - 111 UTAH",
      "top": false
     }
    ]
@@ -310,7 +325,7 @@
     "HOU: Fred VanVleet (Out) -1.1",
     "HOU: Alperen Sengun (Day-To-Day) -1.0"
    ],
-   "score": null,
+   "score": "HOU 105 - 106 GS",
    "picks": [
     {
      "category": "kopā",
@@ -320,7 +335,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "HOU 105 - 106 GS",
      "top": true
     },
     {
@@ -331,7 +347,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "HOU 105 - 106 GS",
      "top": false
     },
     {
@@ -342,7 +359,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "HOU 105 - 106 GS",
      "top": false
     }
    ]
@@ -350,11 +368,11 @@
  ],
  "summary": {
   "picks": 18,
-  "settled": 0,
-  "hits": 0,
+  "settled": 18,
+  "hits": 9,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 7.81,
+  "profit_units": 1.26
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -367,8 +385,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910222",
@@ -379,8 +397,8 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BOS 115 - 100 CHI"
   },
   {
    "game_id": "401910225",
@@ -391,25 +409,25 @@
    "confidence": 23,
    "fair_odds": 4.31,
    "est_odds": 4.01,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "HOU 105 - 106 GS"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.7,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 5,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.61,
+  "profit_units": 4.69
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -424,8 +442,8 @@
    "p_model": 0.5399,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910225",
@@ -438,8 +456,8 @@
    "p_model": 0.383,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "HOU 105 - 106 GS"
   },
   {
    "game_id": "401910224",
@@ -452,17 +470,17 @@
    "p_model": 0.4705,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "NY 115 - 111 UTAH"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 2,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.6,
+  "profit_units": 0.49
  },
  "safe_all": [
   {
@@ -478,10 +496,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NO 97 - 115 DET"
   },
   {
    "game_id": "401910223",
@@ -496,10 +514,10 @@
    "p_market": 0.5336,
    "fair_odds": 1.87,
    "est_odds": 1.74,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910225",
@@ -514,10 +532,10 @@
    "p_market": 0.5332,
    "fair_odds": 1.88,
    "est_odds": 1.74,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "HOU 105 - 106 GS"
   },
   {
    "game_id": "401910224",
@@ -532,10 +550,10 @@
    "p_market": 0.5328,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NY 115 - 111 UTAH"
   },
   {
    "game_id": "401910221",
@@ -550,10 +568,10 @@
    "p_market": 0.5322,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WSH 100 - 113 TOR"
   },
   {
    "game_id": "401910222",
@@ -568,18 +586,18 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BOS 115 - 100 CHI"
   }
  ],
  "safe_all_summary": {
   "picks": 6,
-  "settled": 0,
-  "hits": 0,
+  "settled": 6,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 3.2,
+  "profit_units": 0.99
  }
 }

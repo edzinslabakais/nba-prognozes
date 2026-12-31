@@ -146,7 +146,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 97 - 115 DET"
   },
   {
    "game_id": "401910220",
@@ -161,7 +162,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 97 - 115 DET"
   },
   {
    "game_id": "401910220",
@@ -176,7 +178,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NO 97 - 115 DET"
   },
   {
    "game_id": "401910221",
@@ -191,7 +194,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 100 - 113 TOR"
   },
   {
    "game_id": "401910221",
@@ -206,7 +210,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 100 - 113 TOR"
   },
   {
    "game_id": "401910221",
@@ -221,7 +226,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "WSH 100 - 113 TOR"
   },
   {
    "game_id": "401910222",
@@ -236,7 +242,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 115 - 100 CHI"
   },
   {
    "game_id": "401910222",
@@ -251,7 +258,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 115 - 100 CHI"
   },
   {
    "game_id": "401910222",
@@ -266,7 +274,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 115 - 100 CHI"
   },
   {
    "game_id": "401910223",
@@ -281,7 +290,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910223",
@@ -296,7 +306,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910223",
@@ -311,7 +322,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910224",
@@ -326,7 +338,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 115 - 111 UTAH"
   },
   {
    "game_id": "401910224",
@@ -341,7 +354,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 115 - 111 UTAH"
   },
   {
    "game_id": "401910224",
@@ -356,7 +370,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 115 - 111 UTAH"
   },
   {
    "game_id": "401910225",
@@ -371,7 +386,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "HOU 105 - 106 GS"
   },
   {
    "game_id": "401910225",
@@ -386,7 +402,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "HOU 105 - 106 GS"
   },
   {
    "game_id": "401910225",
@@ -401,7 +418,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "HOU 105 - 106 GS"
   }
  ],
  "crazy": [
@@ -416,7 +434,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910222",
@@ -429,7 +448,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 115 - 100 CHI"
   },
   {
    "game_id": "401910225",
@@ -442,7 +462,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "HOU 105 - 106 GS"
   }
  ],
  "safe": [
@@ -460,7 +481,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910225",
@@ -476,7 +498,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "HOU 105 - 106 GS"
   },
   {
    "game_id": "401910224",
@@ -492,7 +515,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 115 - 111 UTAH"
   }
  ],
  "safe_all": [
@@ -510,7 +534,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NO 97 - 115 DET"
   },
   {
    "game_id": "401910223",
@@ -526,7 +551,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 117 - 123 PHX"
   },
   {
    "game_id": "401910225",
@@ -542,7 +568,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "HOU 105 - 106 GS"
   },
   {
    "game_id": "401910224",
@@ -558,7 +585,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 115 - 111 UTAH"
   },
   {
    "game_id": "401910221",
@@ -574,7 +602,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "WSH 100 - 113 TOR"
   },
   {
    "game_id": "401910222",
@@ -590,7 +619,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 115 - 100 CHI"
   }
  ]
 }
