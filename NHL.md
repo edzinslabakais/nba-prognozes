@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 30.12.2026 23:28 (Rīgas laiks)_
+_Atjaunināts 31.12.2026 02:28 (Rīgas laiks)_
 
 ## Nakts uz 31.12. — 4 spēles, koef. ≥ 2.1
 
@@ -18,12 +18,12 @@ Robots: **FLA 49% · X 24% · BUF 27%**, vārti 3.5–2.8 · bukmeikeri: FLA 62%
 Savainojumi/sastāvs: FLA: vārtsargs Jacob Markstrom (apstiprināts) +0.03; BUF: vārtsargs Ukko-Pekka Luukkonen (apstiprināts) +0.03
 
 ### EDM @ BOS · 02:30
-Robots: **BOS 33% · X 25% · EDM 41%**, vārti 2.9–3.1 · bukmeikeri: EDM 55% ar papildl., kopā 6.5
+Robots: **BOS 32% · X 25% · EDM 43%**, vārti 2.8–3.2 · bukmeikeri: EDM 56% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **EDM uzvar** | 41/100 | 2.24 | 2.41 | ⏳ gaida |
-| 2 | **EDM zem 2.5** | 40/100 | 2.33 | 2.51 | ⏳ gaida |
+| 1 ★ | **EDM uzvar** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
+| 2 | **EDM zem 2.5** | 39/100 | 2.37 | 2.55 | ⏳ gaida |
 | 3 | **virs 6.5** | 38/100 | 2.46 | 2.65 | ⏳ gaida |
 
 Savainojumi/sastāvs: BOS: vārtsargs Michael DiPietro (apstiprināts) +0.21; EDM: vārtsargs Devon Levi (apstiprināts) -0.01
@@ -34,7 +34,7 @@ Robots: **VAN 36% · X 25% · SEA 39%**, vārti 3.1–3.2 · bukmeikeri: SEA 52%
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 6.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
-| 2 | **SEA virs 3.5** | 40/100 | 2.35 | 2.52 | ⏳ gaida |
+| 2 | **SEA virs 3.5** | 40/100 | 2.34 | 2.52 | ⏳ gaida |
 | 3 | **SEA uzvar** | 39/100 | 2.36 | 2.54 | ⏳ gaida |
 
 Savainojumi/sastāvs: VAN: vārtsargs Leevi Merilainen (apstiprināts) +0.13; SEA: vārtsargs Joey Daccord (gaidāms) -0.15
@@ -56,7 +56,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| EDM@BOS | **EDM uzvar (ieskaitot papildlaiku)** | 55/100 | 1.72 | ⏳ gaida |
+| EDM@BOS | **BOS virs 2.5** | 53/100 | 1.73 | ⏳ gaida |
 | TOR@LA | **TOR virs 2.5** | 52/100 | 1.83 | ⏳ gaida |
 | SEA@VAN | **SEA uzvar (ieskaitot papildlaiku)** | 52/100 | 1.80 | ⏳ gaida |
 

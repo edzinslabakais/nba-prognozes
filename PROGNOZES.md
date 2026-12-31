@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 30.12.2026 23:28 (Rīgas laiks)_
+_Atjaunināts 31.12.2026 02:28 (Rīgas laiks)_
 
 ## Nakts uz 31.12. — 6 spēles, koef. ≥ 2.1
 
@@ -18,15 +18,15 @@ Robots: **DET -9.5**, kopā 217.5 · bukmeikeri: DET -9.5, kopā 217.5
 Savainojumi/sastāvs: DET: John Collins (Out) -0.9; DET: Jalen Duren (Out) +0.6; DET: Paul Reed (spēlēja 5/10 pēdējās) +0.7; NO: Saddiq Bey (Out) -1.4; NO: Michael Porter Jr. (Day-To-Day) -0.5
 
 ### WSH @ TOR · 02:30
-Robots: **TOR -8.5**, kopā 218.5 · bukmeikeri: TOR -8.5, kopā 218.5
+Robots: **TOR -7.5**, kopā 218.5 · bukmeikeri: TOR -7.5, kopā 218.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **zem 214.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **TOR -10.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **WSH virs 106.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **TOR -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **TOR zem 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: TOR: Scottie Barnes (Out) -1.3; TOR: Immanuel Quickley (Day-To-Day) -0.8; TOR: Collin Murray-Boyles (spēlēja 7/10 pēdējās) +0.4; WSH: Anthony Davis (vairs nav komandā) -2.3; WSH: Kyshawn George (Out) -1.2
+Savainojumi/sastāvs: TOR: Immanuel Quickley (Out) -2.0; TOR: Scottie Barnes (Out) -1.3; TOR: Collin Murray-Boyles (spēlēja 7/10 pēdējās) +0.4; WSH: Anthony Davis (vairs nav komandā) -2.3; WSH: Kyshawn George (Out) -1.2
 
 ### BOS @ CHI · 03:00
 Robots: **BOS -12.5**, kopā 225.5 · bukmeikeri: BOS -12.5, kopā 225.5
@@ -37,16 +37,16 @@ Robots: **BOS -12.5**, kopā 225.5 · bukmeikeri: BOS -12.5, kopā 225.5
 | 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **BOS zem 116.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: CHI: Jalen Smith (Out) -0.8; CHI: Nic Claxton (Day-To-Day) -0.5; CHI: Tobe Awaka (spēlēja 1/10 pēdējās) +0.4; BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5
+Savainojumi/sastāvs: CHI: Jalen Smith (Out) -0.8; CHI: Tobe Awaka (spēlēja 1/10 pēdējās) +0.4; CHI: Jaylin Sellers (spēlēja 1/10 pēdējās) +0.6; BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5
 
 ### PHI @ PHX · 04:00
-Robots: **PHX -4.5**, kopā 221.5 · bukmeikeri: PHX -4.5, kopā 221.5
+Robots: **PHX -3.5**, kopā 221.5 · bukmeikeri: PHX -3.5, kopā 221.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 223.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **PHX -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
-| 3 | **PHX zem 110.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 2 | **PHX -5.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **PHI virs 110.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
 
 Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.7; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; PHI: LeBron James (Out) -1.9; PHI: Joel Embiid (Out) -1.6; PHI: Jaylen Brown (spēlēja 5/10 pēdējās) +0.9
 
@@ -62,13 +62,13 @@ Robots: **NY -5.5**, kopā 224.5 · bukmeikeri: NY -5.5, kopā 224.5
 Savainojumi/sastāvs: UTAH: Jusuf Nurkic (Out) -0.9; UTAH: Jaxson Hayes (Day-To-Day) -0.5; UTAH: Darryn Peterson (Out) -0.5
 
 ### HOU @ GS · 05:00
-Robots: **HOU -7.5**, kopā 222.5 · bukmeikeri: HOU -7.5, kopā 222.5
+Robots: **HOU -4.5**, kopā 220.5 · bukmeikeri: HOU -4.5, kopā 220.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 218.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **HOU -9.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **HOU zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 216.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **HOU -6.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **GS virs 109.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
 
 Savainojumi/sastāvs: GS: Stephen Curry (Out) -2.6; HOU: Kevin Durant (Out) -2.3; HOU: Fred VanVleet (Out) -1.1; HOU: Alperen Sengun (Day-To-Day) -1.0
 
@@ -78,9 +78,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| PHI@PHX | **PHX virs 111.5** | 53/100 | 1.74 | ⏳ gaida |
+| PHI@PHX | **PHI zem 109.5** | 53/100 | 1.74 | ⏳ gaida |
+| HOU@GS | **GS zem 108.5** | 53/100 | 1.74 | ⏳ gaida |
 | NY@UTAH | **NY virs 113.5** | 53/100 | 1.75 | ⏳ gaida |
-| HOU@GS | **HOU virs 113.5** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -88,9 +88,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| HOU@GS | **HOU virs 122.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| WSH@TOR | **TOR zem 104.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
-| BOS@CHI | **CHI virs 114.5** | 23/100 | 4.02 | 4.32 | ⏳ gaida |
+| PHI@PHX | **PHX -13.5** | 23/100 | 4.00 | 4.30 | ⏳ gaida |
+| BOS@CHI | **CHI virs 114.5** | 23/100 | 4.00 | 4.31 | ⏳ gaida |
+| HOU@GS | **HOU zem 103.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 
 ## Statistika
 
