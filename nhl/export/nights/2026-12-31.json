@@ -21,7 +21,7 @@
     "UTA: vārtsargs Karel Vejmelka (apstiprināts) +0.01",
     "COL: vārtsargs Scott Wedgewood (apstiprināts) -0.03"
    ],
-   "score": null,
+   "score": "COL 1 - 2 UTA",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -31,7 +31,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "COL 1 - 2 UTA",
      "top": false
     },
     {
@@ -42,7 +43,8 @@
      "fair_odds": 2.32,
      "est_odds": 2.16,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "COL 1 - 2 UTA",
      "top": false
     },
     {
@@ -53,7 +55,8 @@
      "fair_odds": 2.35,
      "est_odds": 2.18,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "COL 1 - 2 UTA",
      "top": true
     }
    ]
@@ -87,6 +90,7 @@
      "est_odds": 2.1,
      "confidence": 44,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -98,6 +102,7 @@
      "est_odds": 2.22,
      "confidence": 42,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -109,6 +114,7 @@
      "est_odds": 2.37,
      "confidence": 39,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -142,6 +148,7 @@
      "est_odds": 2.25,
      "confidence": 41,
      "result": null,
+     "score": null,
      "top": true
     },
     {
@@ -153,6 +160,7 @@
      "est_odds": 2.35,
      "confidence": 40,
      "result": null,
+     "score": null,
      "top": false
     },
     {
@@ -164,6 +172,7 @@
      "est_odds": 2.44,
      "confidence": 38,
      "result": null,
+     "score": null,
      "top": false
     }
    ]
@@ -171,11 +180,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 1,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.29,
+  "profit_units": -0.84
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -188,8 +197,8 @@
    "confidence": 23,
    "fair_odds": 4.33,
    "est_odds": 4.02,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401893040",
@@ -218,19 +227,19 @@
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.23,
+  "profit_units": -1
  },
  "top_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -273,17 +282,17 @@
    "p_model": 0.3892,
    "fair_odds": 2.35,
    "est_odds": 2.18,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  },
  "safe_all": [
   {
@@ -299,10 +308,10 @@
    "p_market": 0.4357,
    "fair_odds": 2.35,
    "est_odds": 2.18,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401893040",
@@ -343,10 +352,10 @@
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 1,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.43,
+  "profit_units": -1
  }
 }

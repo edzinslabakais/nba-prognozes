@@ -99,7 +99,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 129 - 105 SAC"
   },
   {
    "game_id": "401910231",
@@ -114,7 +115,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BKN 129 - 105 SAC"
   },
   {
    "game_id": "401910231",
@@ -129,7 +131,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 129 - 105 SAC"
   },
   {
    "game_id": "401910233",
@@ -305,7 +308,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BKN 129 - 105 SAC"
   }
  ],
  "safe": [
@@ -355,7 +359,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BKN 129 - 105 SAC"
   }
  ],
  "safe_all": [
@@ -373,7 +378,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BKN 129 - 105 SAC"
   },
   {
    "game_id": "401910234",

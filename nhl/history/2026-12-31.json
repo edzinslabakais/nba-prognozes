@@ -75,7 +75,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401891812",
@@ -90,7 +91,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401891812",
@@ -105,7 +107,8 @@
    "fair_odds": 2.35,
    "est_odds": 2.18,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401893040",
@@ -210,7 +213,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401893040",
@@ -286,7 +290,8 @@
    "est_odds": 2.18,
    "confidence": 43,
    "data_conf": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   }
  ],
  "safe_all": [
@@ -304,7 +309,8 @@
    "est_odds": 2.18,
    "confidence": 43,
    "data_conf": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "COL 1 - 2 UTA"
   },
   {
    "game_id": "401893040",

@@ -1,19 +1,19 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 01.01.2027 02:31 (Rīgas laiks)_
+_Atjaunināts 01.01.2027 04:56 (Rīgas laiks)_
 
-## Nakts uz 01.01. — 4 spēles, koef. ≥ 2.1
+## Nakts uz 01.01. — 4 spēles, koef. ≥ 2.1 — izgāja 1/3
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
 ### BKN @ SAC · 01:00
-Robots: **BKN -5.5**, kopā 224.5 · bukmeikeri: BKN -5.5, kopā 224.5
+Robots: **BKN -5.5**, kopā 224.5 · bukmeikeri: BKN -5.5, kopā 224.5 · gala rezultāts: **BKN 129 - 105 SAC**
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **BKN -7.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **BKN zem 112.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 1 ★ | **zem 220.5** | 43/100 | 2.14 | 2.30 | ❌ neizgāja |
+| 2 | **BKN -7.5** | 43/100 | 2.14 | 2.30 | ✅ izgāja |
+| 3 | **BKN zem 112.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
 
 Savainojumi/sastāvs: SAC: De'Andre Hunter (Out) -0.8
 
@@ -58,7 +58,7 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|
 | NY@PHX | **NY virs 103.5** | 54/100 | 1.74 | ⏳ gaida |
 | MIA@OKC | **MIA zem 112.5** | 53/100 | 1.74 | ⏳ gaida |
-| BKN@SAC | **BKN virs 113.5** | 53/100 | 1.75 | ⏳ gaida |
+| BKN@SAC | **BKN virs 113.5** | 53/100 | 1.75 | ✅ izgāja |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -68,25 +68,26 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 |---|---|---|---|---|---|
 | LAL@NO | **NO zem 98.5** | 23/100 | 4.01 | 4.31 | ⏳ gaida |
 | MIA@OKC | **OKC virs 122.5** | 23/100 | 4.02 | 4.33 | ⏳ gaida |
-| BKN@SAC | **SAC zem 100.5** | 23/100 | 4.03 | 4.34 | ⏳ gaida |
+| BKN@SAC | **SAC zem 100.5** | 23/100 | 4.03 | 4.34 | ❌ neizgāja |
 
 ## Statistika
 
-★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 118/280, vienības -27.57
+★ Reālākās no 2.1+ (1 katrā spēlē): uzvarēts 118/281, vienības -28.57
 
-2.1+ kopā: izgāja 348/840 (41%), robots gaidīja ~364.4, vienības -93.85
-1.7+ kopā: izgāja 62/114 (54%), robots gaidīja ~60.9, vienības -5.95
-Crazy Dazy kopā: izgāja 20/112 (18%), robots gaidīja ~25.4, vienības -30.42
+2.1+ kopā: izgāja 349/843 (41%), robots gaidīja ~365.7, vienības -94.71
+1.7+ kopā: izgāja 63/115 (55%), robots gaidīja ~61.4, vienības -5.20
+Crazy Dazy kopā: izgāja 20/113 (18%), robots gaidīja ~25.7, vienības -31.42
 
 ### Mēneša statistika
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
-| Decembris 2026 (1.–31.12.) | 235/561 | -57.05 | 77/187 | -22.27 | 42/76 | -2.81 | 12/76 | -26.58 |
+| Decembris 2026 (1.–31.12.) | 236/564 | -57.91 | 77/188 | -23.27 | 43/77 | -2.06 | 12/77 | -27.58 |
 | Novembris 2026 (18.–30.11.) | 113/279 | -36.80 | 41/93 | -5.30 | 20/38 | -3.14 | 8/36 | -3.84 |
 
 | Nakts | Izgāja | Robots gaidīja | Vienības |
 |---|---|---|---|
+| 01.01. | 1/3 | 1.3 | -0.86 |
 | 31.12. | 9/18 | 7.8 | +1.26 |
 | 30.12. | 13/27 | 11.7 | +0.85 |
 | 29.12. | 6/12 | 5.2 | +0.85 |
@@ -100,10 +101,9 @@ Crazy Dazy kopā: izgāja 20/112 (18%), robots gaidīja ~25.4, vienības -30.42
 | 20.12. | 5/12 | 5.2 | -1.28 |
 | 19.12. | 16/36 | 15.6 | -1.70 |
 | 18.12. | 1/9 | 3.9 | -6.85 |
-| 17.12. | 17/39 | 16.9 | -2.54 |
 
 ### Vai drošība atbilst realitātei?
 
 | Drošība | Likmes | Izgāja | Gaidīts |
 |---|---|---|---|
-| 40-44 | 840 | 41% | 43% |
+| 40-44 | 843 | 41% | 43% |
