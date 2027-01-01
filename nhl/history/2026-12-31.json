@@ -123,7 +123,8 @@
    "fair_odds": 2.26,
    "est_odds": 2.1,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893040",
@@ -138,7 +139,8 @@
    "fair_odds": 2.39,
    "est_odds": 2.22,
    "confidence": 42,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893040",
@@ -153,7 +155,8 @@
    "fair_odds": 2.55,
    "est_odds": 2.37,
    "confidence": 39,
-   "result": null
+   "result": "izgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -168,7 +171,8 @@
    "fair_odds": 2.42,
    "est_odds": 2.25,
    "confidence": 41,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   },
   {
    "game_id": "401893041",
@@ -183,7 +187,8 @@
    "fair_odds": 2.52,
    "est_odds": 2.35,
    "confidence": 40,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   },
   {
    "game_id": "401893041",
@@ -198,7 +203,8 @@
    "fair_odds": 2.62,
    "est_odds": 2.44,
    "confidence": 38,
-   "result": null
+   "result": "izgāja",
+   "score": "NYR 5 - 4 DAL"
   }
  ],
  "crazy": [
@@ -227,7 +233,8 @@
    "fair_odds": 4.68,
    "est_odds": 4.35,
    "confidence": 21,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -240,7 +247,8 @@
    "fair_odds": 4.71,
    "est_odds": 4.38,
    "confidence": 21,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   }
  ],
  "safe": [
@@ -258,7 +266,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -274,7 +283,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   },
   {
    "game_id": "401891812",
@@ -326,7 +336,8 @@
    "est_odds": 1.71,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -342,7 +353,8 @@
    "est_odds": 1.72,
    "confidence": 54,
    "data_conf": 55,
-   "result": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   }
  ]
 }

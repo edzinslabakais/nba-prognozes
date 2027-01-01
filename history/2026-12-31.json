@@ -147,7 +147,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 109 - 114 OKC"
   },
   {
    "game_id": "401910233",
@@ -162,7 +163,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 109 - 114 OKC"
   },
   {
    "game_id": "401910233",
@@ -177,7 +179,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 109 - 114 OKC"
   },
   {
    "game_id": "401910232",
@@ -192,7 +195,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 116 - 111 NO"
   },
   {
    "game_id": "401910232",
@@ -207,7 +211,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 116 - 111 NO"
   },
   {
    "game_id": "401910232",
@@ -222,7 +227,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "LAL 116 - 111 NO"
   },
   {
    "game_id": "401910234",
@@ -237,7 +243,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 102 - 121 PHX"
   },
   {
    "game_id": "401910234",
@@ -252,7 +259,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 102 - 121 PHX"
   },
   {
    "game_id": "401910234",
@@ -267,7 +275,8 @@
    "fair_odds": 2.32,
    "est_odds": 2.16,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 102 - 121 PHX"
   }
  ],
  "crazy": [
@@ -282,7 +291,8 @@
    "fair_odds": 4.31,
    "est_odds": 4.01,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 116 - 111 NO"
   },
   {
    "game_id": "401910233",
@@ -295,7 +305,8 @@
    "fair_odds": 4.33,
    "est_odds": 4.02,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "MIA 109 - 114 OKC"
   },
   {
    "game_id": "401910231",
@@ -327,7 +338,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "neizgāja",
+   "score": "NY 102 - 121 PHX"
   },
   {
    "game_id": "401910233",
@@ -343,7 +355,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 109 - 114 OKC"
   },
   {
    "game_id": "401910231",
@@ -395,7 +408,8 @@
    "est_odds": 1.74,
    "confidence": 54,
    "data_conf": 54,
-   "result": null
+   "result": "izgāja",
+   "score": "NY 102 - 121 PHX"
   },
   {
    "game_id": "401910233",
@@ -411,7 +425,8 @@
    "est_odds": 1.74,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "MIA 109 - 114 OKC"
   },
   {
    "game_id": "401910232",
@@ -427,7 +442,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAL 116 - 111 NO"
   }
  ]
 }

@@ -79,7 +79,7 @@
     "CGY: vārtsargs Dustin Wolf (apstiprināts) -0.02",
     "WPG: vārtsargs Stuart Skinner (apstiprināts) -0.04"
    ],
-   "score": null,
+   "score": "WPG 2 - 5 CGY",
    "picks": [
     {
      "category": "kopā",
@@ -89,8 +89,8 @@
      "fair_odds": 2.26,
      "est_odds": 2.1,
      "confidence": 44,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 2 - 5 CGY",
      "top": true
     },
     {
@@ -101,8 +101,8 @@
      "fair_odds": 2.39,
      "est_odds": 2.22,
      "confidence": 42,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "WPG 2 - 5 CGY",
      "top": false
     },
     {
@@ -113,8 +113,8 @@
      "fair_odds": 2.55,
      "est_odds": 2.37,
      "confidence": 39,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "WPG 2 - 5 CGY",
      "top": false
     }
    ]
@@ -137,7 +137,7 @@
     "DAL: vārtsargs Casey DeSmith (apstiprināts) -0.20",
     "NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.03"
    ],
-   "score": null,
+   "score": "NYR 5 - 4 DAL",
    "picks": [
     {
      "category": "uzvarētājs / handikaps",
@@ -147,8 +147,8 @@
      "fair_odds": 2.42,
      "est_odds": 2.25,
      "confidence": 41,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NYR 5 - 4 DAL",
      "top": true
     },
     {
@@ -159,8 +159,8 @@
      "fair_odds": 2.52,
      "est_odds": 2.35,
      "confidence": 40,
-     "result": null,
-     "score": null,
+     "result": "neizgāja",
+     "score": "NYR 5 - 4 DAL",
      "top": false
     },
     {
@@ -171,8 +171,8 @@
      "fair_odds": 2.62,
      "est_odds": 2.44,
      "confidence": 38,
-     "result": null,
-     "score": null,
+     "result": "izgāja",
+     "score": "NYR 5 - 4 DAL",
      "top": false
     }
    ]
@@ -180,11 +180,11 @@
  ],
  "summary": {
   "picks": 9,
-  "settled": 3,
-  "hits": 1,
+  "settled": 9,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 1.29,
-  "profit_units": -0.84
+  "expected_hits": 3.73,
+  "profit_units": -2.03
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -209,8 +209,8 @@
    "confidence": 21,
    "fair_odds": 4.68,
    "est_odds": 4.35,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -221,25 +221,25 @@
    "confidence": 21,
    "fair_odds": 4.71,
    "est_odds": 4.38,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.23,
-  "profit_units": -1
+  "expected_hits": 0.66,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.43,
-  "profit_units": -1
+  "expected_hits": 1.28,
+  "profit_units": -3
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -254,8 +254,8 @@
    "p_model": 0.5169,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -268,8 +268,8 @@
    "p_model": 0.4976,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "NYR 5 - 4 DAL"
   },
   {
    "game_id": "401891812",
@@ -288,11 +288,11 @@
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.43,
-  "profit_units": -1
+  "expected_hits": 1.51,
+  "profit_units": -3
  },
  "safe_all": [
   {
@@ -326,10 +326,10 @@
    "p_market": 0.5514,
    "fair_odds": 1.84,
    "est_odds": 1.71,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "WPG 2 - 5 CGY"
   },
   {
    "game_id": "401893041",
@@ -344,18 +344,18 @@
    "p_market": 0.5514,
    "fair_odds": 1.85,
    "est_odds": 1.72,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "NYR 5 - 4 DAL"
   }
  ],
  "safe_all_summary": {
   "picks": 3,
-  "settled": 1,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0.43,
-  "profit_units": -1
+  "expected_hits": 1.51,
+  "profit_units": -3
  }
 }
