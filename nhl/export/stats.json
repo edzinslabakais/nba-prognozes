@@ -1,6 +1,6 @@
 {
  "overall": {
-  "picks": 840,
+  "picks": 882,
   "settled": 840,
   "hits": 317,
   "pushes": 0,
@@ -8,7 +8,7 @@
   "profit_units": -100.25
  },
  "crazy_overall": {
-  "picks": 111,
+  "picks": 114,
   "settled": 111,
   "hits": 24,
   "pushes": 0,
@@ -16,7 +16,7 @@
   "profit_units": -12.82
  },
  "top_overall": {
-  "picks": 280,
+  "picks": 294,
   "settled": 280,
   "hits": 114,
   "pushes": 0,
@@ -24,7 +24,7 @@
   "profit_units": -30.17
  },
  "safe_all_overall": {
-  "picks": 265,
+  "picks": 279,
   "settled": 265,
   "hits": 148,
   "pushes": 0,
@@ -32,7 +32,7 @@
   "profit_units": 0.87
  },
  "safe_overall": {
-  "picks": 111,
+  "picks": 114,
   "settled": 111,
   "hits": 64,
   "pushes": 0,
@@ -1638,6 +1638,47 @@
     "expected_hits": 1.51,
     "profit_units": -3
    }
+  },
+  {
+   "date": "2027-01-02",
+   "picks": 42,
+   "settled": 0,
+   "hits": 0,
+   "pushes": 0,
+   "expected_hits": 0,
+   "profit_units": 0,
+   "crazy": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "top": {
+    "picks": 14,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe_all": {
+    "picks": 14,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   }
   }
  ],
  "calibration": [
@@ -1661,6 +1702,43 @@
   }
  ],
  "months": [
+  {
+   "month": "2027-01",
+   "label": "Janvāris 2027",
+   "days": "1.–31.01.",
+   "all": {
+    "picks": 42,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "top": {
+    "picks": 14,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "safe": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   },
+   "crazy": {
+    "picks": 3,
+    "settled": 0,
+    "hits": 0,
+    "pushes": 0,
+    "expected_hits": 0,
+    "profit_units": 0
+   }
+  },
   {
    "month": "2026-12",
    "label": "Decembris 2026",
@@ -1736,5 +1814,5 @@
    }
   }
  ],
- "updated_at": "2027-01-01T15:08+00:00"
+ "updated_at": "2027-01-01T23:35+00:00"
 }
