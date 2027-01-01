@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 01.01.2027 00:20 (Rīgas laiks)_
+_Atjaunināts 01.01.2027 02:31 (Rīgas laiks)_
 
 ## Nakts uz 01.01. — 3 spēles, koef. ≥ 2.1
 
@@ -29,12 +29,12 @@ Robots: **CGY 33% · X 25% · WPG 42%**, vārti 2.9–3.2 · bukmeikeri: WPG 55%
 Savainojumi/sastāvs: CGY: vārtsargs Dustin Wolf (apstiprināts) -0.02; WPG: vārtsargs Stuart Skinner (apstiprināts) -0.04
 
 ### NYR @ DAL · 04:00
-Robots: **DAL 42% · X 25% · NYR 33%**, vārti 3.2–2.9 · bukmeikeri: DAL 55% ar papildl., kopā 6.5
+Robots: **DAL 41% · X 25% · NYR 33%**, vārti 3.1–2.9 · bukmeikeri: DAL 55% ar papildl., kopā 6.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **DAL uzvar** | 42/100 | 2.24 | 2.41 | ⏳ gaida |
-| 2 | **DAL zem 2.5** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
+| 1 ★ | **DAL uzvar** | 41/100 | 2.25 | 2.42 | ⏳ gaida |
+| 2 | **DAL zem 2.5** | 40/100 | 2.35 | 2.52 | ⏳ gaida |
 | 3 | **virs 6.5** | 38/100 | 2.44 | 2.62 | ⏳ gaida |
 
 Savainojumi/sastāvs: DAL: vārtsargs Casey DeSmith (apstiprināts) -0.20; NYR: vārtsargs Joonas Korpisalo (apstiprināts) -0.03

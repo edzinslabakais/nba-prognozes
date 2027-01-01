@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 01.01.2027 00:20 (Rīgas laiks)_
+_Atjaunināts 01.01.2027 02:31 (Rīgas laiks)_
 
 ## Nakts uz 01.01. — 4 spēles, koef. ≥ 2.1
 
@@ -29,26 +29,26 @@ Robots: **OKC -2.5**, kopā 226.5 · bukmeikeri: OKC -2.5, kopā 226.5
 Savainojumi/sastāvs: OKC: Ajay Mitchell (Out) -0.7; OKC: Isaiah Hartenstein (spēlēja 7/10 pēdējās) +0.4; OKC: Alex Caruso (spēlēja 5/10 pēdējās) +0.5
 
 ### LAL @ NO · 03:00
-Robots: **LAL -10.5**, kopā 225.5 · bukmeikeri: LAL -10.5, kopā 225.5
+Robots: **LAL -11.5**, kopā 225.5 · bukmeikeri: LAL -11.5, kopā 225.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LAL -12.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 1 ★ | **LAL -13.5** | 44/100 | 2.13 | 2.29 | ⏳ gaida |
 | 2 | **virs 227.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 3 | **LAL zem 115.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
+| 3 | **NO virs 108.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: NO: Zion Williamson (Out) -2.3; NO: Michael Porter Jr. (Day-To-Day) -0.5; NO: Saddiq Bey (Day-To-Day) -0.4; LAL: Walker Kessler (Day-To-Day) -0.8; LAL: Luka Doncic (spēlēja 5/10 pēdējās) +2.2
+Savainojumi/sastāvs: NO: Zion Williamson (Out) -2.3; NO: Michael Porter Jr. (Out) -1.6; NO: Saddiq Bey (Day-To-Day) -0.4; LAL: Walker Kessler (Out) -2.0; LAL: Luka Doncic (spēlēja 5/10 pēdējās) +2.2
 
 ### NY @ PHX · 04:00
-Robots: **PHX -1.5**, kopā 211.5 · bukmeikeri: PHX -1.5, kopā 211.5
+Robots: **NY -1.5**, kopā 214.5 · bukmeikeri: NY -1.5, kopā 214.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **virs 213.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
-| 2 | **NY -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
-| 3 | **NY virs 106.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
+| 1 ★ | **zem 210.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
+| 2 | **PHX -0.5** | 43/100 | 2.15 | 2.31 | ⏳ gaida |
+| 3 | **NY zem 105.5** | 43/100 | 2.16 | 2.32 | ⏳ gaida |
 
-Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.5; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; NY: OG Anunoby (Out) -1.2; NY: Jalen Brunson (Day-To-Day) -0.7; NY: Landry Shamet (Out) -0.5
+Savainojumi/sastāvs: PHX: Dillon Brooks (Out) -0.5; PHX: Collin Gillespie (spēlēja 5/10 pēdējās) +0.5; NY: OG Anunoby (Out) -1.2; NY: Landry Shamet (Out) -0.5
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
