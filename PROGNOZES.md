@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 02.01.2027 01:35 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 02:42 (Rīgas laiks)_
 
 ## Nakts uz 02.01. — 5 spēles, koef. ≥ 2.1
 
@@ -37,7 +37,7 @@ Robots: **PHI -11.5**, kopā 229.5 · bukmeikeri: PHI -11.5, kopā 229.5
 | 2 | **virs 231.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **MIL virs 110.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: MIL: Ryan Rollins (Out) -0.8; MIL: Kasparas Jakucionis (spēlēja 5/10 pēdējās) +0.4; MIL: Tyler Herro (spēlēja 6/10 pēdējās) +0.8; PHI: VJ Edgecombe (Day-To-Day) -0.6; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.7; PHI: Jaylen Brown (spēlēja 6/10 pēdējās) +0.8
+Savainojumi/sastāvs: MIL: Ryan Rollins (Out) -0.8; MIL: Kasparas Jakucionis (spēlēja 5/10 pēdējās) +0.4; MIL: Tyler Herro (spēlēja 6/10 pēdējās) +0.8; PHI: VJ Edgecombe (Out) -1.4; PHI: LeBron James (spēlēja 7/10 pēdējās) +0.7; PHI: Jaylen Brown (spēlēja 6/10 pēdējās) +0.8
 
 ### DAL @ HOU · 03:30
 Robots: **HOU -13.5**, kopā 219.5 · bukmeikeri: HOU -13.5, kopā 219.5
@@ -48,7 +48,7 @@ Robots: **HOU -13.5**, kopā 219.5 · bukmeikeri: HOU -13.5, kopā 219.5
 | 2 | **virs 221.5** | 43/100 | 2.14 | 2.30 | ⏳ gaida |
 | 3 | **DAL virs 104.5** | 43/100 | 2.14 | 2.31 | ⏳ gaida |
 
-Savainojumi/sastāvs: DAL: Cooper Flagg (Day-To-Day) -1.7; DAL: Kyrie Irving (Out) -0.6; DAL: Daniel Gafford (Day-To-Day) -0.6
+Savainojumi/sastāvs: DAL: Cooper Flagg (Out) -4.1; DAL: Daniel Gafford (Out) -1.5; DAL: Caleb Martin (Out) -0.7
 
 ### BOS @ UTAH · 04:30
 Robots: **BOS -8.5**, kopā 223.5 · bukmeikeri: BOS -8.5, kopā 223.5

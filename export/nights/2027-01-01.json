@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "min_odds": 2.1,
- "generated_at": "2027-01-01T23:35+00:00",
+ "generated_at": "2027-01-02T00:42+00:00",
  "games": [
   {
    "game_id": "401910236",
@@ -136,7 +136,7 @@
     "MIL: Ryan Rollins (Out) -0.8",
     "MIL: Kasparas Jakucionis (spēlēja 5/10 pēdējās) +0.4",
     "MIL: Tyler Herro (spēlēja 6/10 pēdējās) +0.8",
-    "PHI: VJ Edgecombe (Day-To-Day) -0.6",
+    "PHI: VJ Edgecombe (Out) -1.4",
     "PHI: LeBron James (spēlēja 7/10 pēdējās) +0.7",
     "PHI: Jaylen Brown (spēlēja 6/10 pēdējās) +0.8"
    ],
@@ -145,7 +145,7 @@
     {
      "category": "starpība",
      "bet": "PHI -13.5",
-     "p_model": 0.4383,
+     "p_model": 0.4101,
      "p_market": 0.4359,
      "fair_odds": 2.29,
      "est_odds": 2.13,
@@ -156,7 +156,7 @@
     {
      "category": "kopā",
      "bet": "virs 231.5",
-     "p_model": 0.3999,
+     "p_model": 0.3998,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -167,7 +167,7 @@
     {
      "category": "komandas punkti",
      "bet": "MIL virs 110.5",
-     "p_model": 0.4071,
+     "p_model": 0.4239,
      "p_market": 0.4337,
      "fair_odds": 2.31,
      "est_odds": 2.14,
@@ -192,16 +192,16 @@
    "market_line": "HOU -13.5",
    "market_total": 219.5,
    "injuries": [
-    "DAL: Cooper Flagg (Day-To-Day) -1.7",
-    "DAL: Kyrie Irving (Out) -0.6",
-    "DAL: Daniel Gafford (Day-To-Day) -0.6"
+    "DAL: Cooper Flagg (Out) -4.1",
+    "DAL: Daniel Gafford (Out) -1.5",
+    "DAL: Caleb Martin (Out) -0.7"
    ],
    "score": null,
    "picks": [
     {
      "category": "starpība",
      "bet": "HOU -15.5",
-     "p_model": 0.3038,
+     "p_model": 0.4087,
      "p_market": 0.4367,
      "fair_odds": 2.29,
      "est_odds": 2.13,
@@ -212,7 +212,7 @@
     {
      "category": "kopā",
      "bet": "virs 221.5",
-     "p_model": 0.5918,
+     "p_model": 0.5917,
      "p_market": 0.4348,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -223,7 +223,7 @@
     {
      "category": "komandas punkti",
      "bet": "DAL virs 104.5",
-     "p_model": 0.644,
+     "p_model": 0.5785,
      "p_market": 0.4338,
      "fair_odds": 2.31,
      "est_odds": 2.14,
@@ -260,7 +260,7 @@
     {
      "category": "kopā",
      "bet": "virs 225.5",
-     "p_model": 0.4806,
+     "p_model": 0.4803,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -271,7 +271,7 @@
     {
      "category": "starpība",
      "bet": "BOS -10.5",
-     "p_model": 0.5719,
+     "p_model": 0.5713,
      "p_market": 0.4349,
      "fair_odds": 2.3,
      "est_odds": 2.14,
@@ -282,7 +282,7 @@
     {
      "category": "komandas punkti",
      "bet": "BOS zem 113.5",
-     "p_model": 0.326,
+     "p_model": 0.3266,
      "p_market": 0.4333,
      "fair_odds": 2.31,
      "est_odds": 2.15,
@@ -429,24 +429,6 @@
    "score": null
   },
   {
-   "game_id": "401910240",
-   "game": "BOS@UTAH",
-   "start_utc": "2027-01-02 02:30:00+00:00",
-   "riga_time": "02.01 04:30",
-   "category": "komandas punkti",
-   "bet": "BOS virs 114.5",
-   "confidence": 53,
-   "data_conf": 53,
-   "p_model": 0.6433,
-   "p_market": 0.532,
-   "fair_odds": 1.88,
-   "est_odds": 1.75,
-   "result": null,
-   "away_short": null,
-   "home_short": null,
-   "score": null
-  },
-  {
    "game_id": "401910237",
    "game": "LAC@TOR",
    "start_utc": "2027-01-02 00:30:00+00:00",
@@ -465,6 +447,24 @@
    "score": null
   },
   {
+   "game_id": "401910240",
+   "game": "BOS@UTAH",
+   "start_utc": "2027-01-02 02:30:00+00:00",
+   "riga_time": "02.01 04:30",
+   "category": "komandas punkti",
+   "bet": "BOS virs 114.5",
+   "confidence": 53,
+   "data_conf": 53,
+   "p_model": 0.6427,
+   "p_market": 0.532,
+   "fair_odds": 1.88,
+   "est_odds": 1.75,
+   "result": null,
+   "away_short": null,
+   "home_short": null,
+   "score": null
+  },
+  {
    "game_id": "401910238",
    "game": "PHI@MIL",
    "start_utc": "2027-01-02 01:00:00+00:00",
@@ -473,7 +473,7 @@
    "bet": "MIL zem 109.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.5601,
+   "p_model": 0.543,
    "p_market": 0.5316,
    "fair_odds": 1.88,
    "est_odds": 1.75,
@@ -491,7 +491,7 @@
    "bet": "DAL zem 103.5",
    "confidence": 53,
    "data_conf": 53,
-   "p_model": 0.3253,
+   "p_model": 0.3891,
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
