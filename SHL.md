@@ -1,6 +1,6 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 02.01.2027 13:48 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 14:11 (Rīgas laiks)_
 
 ## Spēles 02.01. — 7 spēles, koef. ≥ 2.1
 

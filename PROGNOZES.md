@@ -1,6 +1,6 @@
 # 🏀 NBA prognozes
 
-_Atjaunināts 02.01.2027 13:47 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 14:10 (Rīgas laiks)_
 
 ## Nakts uz 02.01. — 5 spēles, koef. ≥ 2.1 — izgāja 6/15
 

@@ -1,6 +1,6 @@
 # 🏒 NHL prognozes
 
-_Atjaunināts 02.01.2027 13:47 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 14:10 (Rīgas laiks)_
 
 ## Nakts uz 03.01. — 14 spēles, koef. ≥ 2.1
 
