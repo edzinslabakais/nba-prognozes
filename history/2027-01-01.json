@@ -127,7 +127,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910236",
@@ -142,7 +143,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910236",
@@ -157,7 +159,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910237",
@@ -172,7 +175,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 44,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 95 - 130 TOR"
   },
   {
    "game_id": "401910237",
@@ -187,7 +191,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 95 - 130 TOR"
   },
   {
    "game_id": "401910237",
@@ -202,7 +207,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 95 - 130 TOR"
   },
   {
    "game_id": "401910238",
@@ -217,7 +223,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 113 - 101 MIL"
   },
   {
    "game_id": "401910238",
@@ -232,7 +239,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 113 - 101 MIL"
   },
   {
    "game_id": "401910238",
@@ -247,7 +255,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "PHI 113 - 101 MIL"
   },
   {
    "game_id": "401910239",
@@ -262,7 +271,8 @@
    "fair_odds": 2.29,
    "est_odds": 2.13,
    "confidence": 44,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 114 - 104 HOU"
   },
   {
    "game_id": "401910239",
@@ -277,7 +287,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 114 - 104 HOU"
   },
   {
    "game_id": "401910239",
@@ -292,7 +303,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "DAL 114 - 104 HOU"
   },
   {
    "game_id": "401910240",
@@ -307,7 +319,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910240",
@@ -322,7 +335,8 @@
    "fair_odds": 2.3,
    "est_odds": 2.14,
    "confidence": 43,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910240",
@@ -337,7 +351,8 @@
    "fair_odds": 2.31,
    "est_odds": 2.15,
    "confidence": 43,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 121 - 107 UTAH"
   }
  ],
  "crazy": [
@@ -352,7 +367,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910239",
@@ -365,7 +381,8 @@
    "fair_odds": 4.3,
    "est_odds": 4.0,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 114 - 104 HOU"
   },
   {
    "game_id": "401910237",
@@ -378,7 +395,8 @@
    "fair_odds": 4.34,
    "est_odds": 4.03,
    "confidence": 23,
-   "result": null
+   "result": "neizgāja",
+   "score": "LAC 95 - 130 TOR"
   }
  ],
  "safe": [
@@ -396,7 +414,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910240",
@@ -412,7 +431,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910237",
@@ -428,7 +448,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 95 - 130 TOR"
   }
  ],
  "safe_all": [
@@ -446,7 +467,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910237",
@@ -462,7 +484,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "LAC 95 - 130 TOR"
   },
   {
    "game_id": "401910240",
@@ -478,7 +501,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910238",
@@ -494,7 +518,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "izgāja",
+   "score": "PHI 113 - 101 MIL"
   },
   {
    "game_id": "401910239",
@@ -510,7 +535,8 @@
    "est_odds": 1.75,
    "confidence": 53,
    "data_conf": 53,
-   "result": null
+   "result": "neizgāja",
+   "score": "DAL 114 - 104 HOU"
   }
  ]
 }

@@ -22,7 +22,7 @@
     "DET: Paul Reed (spēlēja 6/10 pēdējās) +0.6",
     "DET: Jalen Duren (spēlēja 2/10 pēdējās) +1.0"
    ],
-   "score": null,
+   "score": "ORL 104 - 119 DET",
    "picks": [
     {
      "category": "kopā",
@@ -32,7 +32,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "ORL 104 - 119 DET",
      "top": true
     },
     {
@@ -43,7 +44,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "ORL 104 - 119 DET",
      "top": false
     },
     {
@@ -54,7 +56,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "ORL 104 - 119 DET",
      "top": false
     }
    ]
@@ -81,7 +84,7 @@
     "LAC: Baba Miller (Out) -0.4",
     "LAC: Isaiah Jackson (spēlēja 5/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "LAC 95 - 130 TOR",
    "picks": [
     {
      "category": "starpība",
@@ -91,7 +94,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 44,
-     "result": null,
+     "result": "izgāja",
+     "score": "LAC 95 - 130 TOR",
      "top": true
     },
     {
@@ -102,7 +106,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LAC 95 - 130 TOR",
      "top": false
     },
     {
@@ -113,7 +118,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "LAC 95 - 130 TOR",
      "top": false
     }
    ]
@@ -140,7 +146,7 @@
     "PHI: LeBron James (spēlēja 7/10 pēdējās) +0.7",
     "PHI: Jaylen Brown (spēlēja 6/10 pēdējās) +0.8"
    ],
-   "score": null,
+   "score": "PHI 113 - 101 MIL",
    "picks": [
     {
      "category": "starpība",
@@ -150,7 +156,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 113 - 101 MIL",
      "top": true
     },
     {
@@ -161,7 +168,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 113 - 101 MIL",
      "top": false
     },
     {
@@ -172,7 +180,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "PHI 113 - 101 MIL",
      "top": false
     }
    ]
@@ -196,7 +205,7 @@
     "DAL: Daniel Gafford (Out) -1.5",
     "DAL: Caleb Martin (Out) -0.7"
    ],
-   "score": null,
+   "score": "DAL 114 - 104 HOU",
    "picks": [
     {
      "category": "starpība",
@@ -206,7 +215,8 @@
      "fair_odds": 2.29,
      "est_odds": 2.13,
      "confidence": 44,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 114 - 104 HOU",
      "top": true
     },
     {
@@ -217,7 +227,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "DAL 114 - 104 HOU",
      "top": false
     },
     {
@@ -228,7 +239,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "DAL 114 - 104 HOU",
      "top": false
     }
    ]
@@ -255,7 +267,7 @@
     "BOS: Mitchell Robinson (Out) -0.7",
     "BOS: Mike Conley (spēlēja 4/10 pēdējās) +0.5"
    ],
-   "score": null,
+   "score": "BOS 121 - 107 UTAH",
    "picks": [
     {
      "category": "kopā",
@@ -265,7 +277,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 121 - 107 UTAH",
      "top": true
     },
     {
@@ -276,7 +289,8 @@
      "fair_odds": 2.3,
      "est_odds": 2.14,
      "confidence": 43,
-     "result": null,
+     "result": "izgāja",
+     "score": "BOS 121 - 107 UTAH",
      "top": false
     },
     {
@@ -287,7 +301,8 @@
      "fair_odds": 2.31,
      "est_odds": 2.15,
      "confidence": 43,
-     "result": null,
+     "result": "neizgāja",
+     "score": "BOS 121 - 107 UTAH",
      "top": false
     }
    ]
@@ -295,11 +310,11 @@
  ],
  "summary": {
   "picks": 15,
-  "settled": 0,
-  "hits": 0,
+  "settled": 15,
+  "hits": 6,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 6.52,
+  "profit_units": -2.16
  },
  "crazy_min_odds": 4.0,
  "crazy": [
@@ -312,8 +327,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910239",
@@ -324,8 +339,8 @@
    "confidence": 23,
    "fair_odds": 4.3,
    "est_odds": 4.0,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "DAL 114 - 104 HOU"
   },
   {
    "game_id": "401910237",
@@ -336,25 +351,25 @@
    "confidence": 23,
    "fair_odds": 4.34,
    "est_odds": 4.03,
-   "result": null,
-   "score": null
+   "result": "neizgāja",
+   "score": "LAC 95 - 130 TOR"
   }
  ],
  "crazy_summary": {
   "picks": 3,
-  "settled": 0,
+  "settled": 3,
   "hits": 0,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 0.7,
+  "profit_units": -3
  },
  "top_summary": {
   "picks": 5,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.18,
+  "profit_units": 1.42
  },
  "safe_min_odds": 1.7,
  "safe": [
@@ -369,8 +384,8 @@
    "p_model": 0.5044,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910240",
@@ -383,8 +398,8 @@
    "p_model": 0.6433,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910237",
@@ -397,17 +412,17 @@
    "p_model": 0.5937,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
-   "score": null
+   "result": "izgāja",
+   "score": "LAC 95 - 130 TOR"
   }
  ],
  "safe_summary": {
   "picks": 3,
-  "settled": 0,
-  "hits": 0,
+  "settled": 3,
+  "hits": 3,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 1.6,
+  "profit_units": 2.25
  },
  "safe_all": [
   {
@@ -423,10 +438,10 @@
    "p_market": 0.5325,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "ORL 104 - 119 DET"
   },
   {
    "game_id": "401910237",
@@ -441,10 +456,10 @@
    "p_market": 0.5318,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "LAC 95 - 130 TOR"
   },
   {
    "game_id": "401910240",
@@ -459,10 +474,10 @@
    "p_market": 0.532,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "BOS 121 - 107 UTAH"
   },
   {
    "game_id": "401910238",
@@ -477,10 +492,10 @@
    "p_market": 0.5316,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "izgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "PHI 113 - 101 MIL"
   },
   {
    "game_id": "401910239",
@@ -495,18 +510,18 @@
    "p_market": 0.5315,
    "fair_odds": 1.88,
    "est_odds": 1.75,
-   "result": null,
+   "result": "neizgāja",
    "away_short": null,
    "home_short": null,
-   "score": null
+   "score": "DAL 114 - 104 HOU"
   }
  ],
  "safe_all_summary": {
   "picks": 5,
-  "settled": 0,
-  "hits": 0,
+  "settled": 5,
+  "hits": 4,
   "pushes": 0,
-  "expected_hits": 0,
-  "profit_units": 0
+  "expected_hits": 2.66,
+  "profit_units": 2.0
  }
 }
