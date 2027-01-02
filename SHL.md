@@ -1,64 +1,73 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 01.01.2027 17:08 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 12:54 (Rīgas laiks)_
 
-## Spēles 30.12. — 6 spēles, koef. ≥ 2.1 — izgāja 10/18
+## Spēles 02.01. — 7 spēles, koef. ≥ 2.1
 
 Drošība = robota aprēķinātā varbūtība, ka likme izies. ~Optibet = aptuvenais koeficients, godīgais = koeficients, pie kura likme ir tieši "vērta savu cenu".
 
-### LHC @ FBK · 20:00
-Robots: **FBK 68% · X 16% · LHC 16%**, vārti 3.6–1.9 · gala rezultāts: **LHC 0 - 3 FBK**
+### IFB @ LHF · 16:15
+Robots: **LHF 60% · X 19% · IFB 22%**, vārti 3.1–1.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LHC zem 1.5** | 44/100 | 2.13 | 2.29 | ✅ izgāja |
-| 2 | **zem 4.5** | 37/100 | 2.53 | 2.72 | ✅ izgāja |
-| 3 | **FBK -2.5** | 35/100 | 2.67 | 2.87 | ✅ izgāja |
+| 1 ★ | **zem 4.5** | 44/100 | 2.11 | 2.27 | ⏳ gaida |
+| 2 | **IFB zem 1.5** | 42/100 | 2.21 | 2.37 | ⏳ gaida |
+| 3 | **LHF -1.5** | 42/100 | 2.22 | 2.38 | ⏳ gaida |
 
-### DIF @ BIF · 20:00
-Robots: **BIF 59% · X 19% · DIF 23%**, vārti 3.2–2.0 · gala rezultāts: **DIF 2 - 2 BIF (pamatlaikā; bullīšos 3 - 2)**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **virs 5.5** | 42/100 | 2.22 | 2.39 | ❌ neizgāja |
-| 2 | **BIF -1.5** | 41/100 | 2.24 | 2.41 | ❌ neizgāja |
-| 3 | **BIF zem 2.5** | 39/100 | 2.37 | 2.54 | ✅ izgāja |
-
-### VLH @ MIF · 20:00
-Robots: **MIF 52% · X 21% · VLH 28%**, vārti 2.8–2.1 · gala rezultāts: **VLH 2 - 6 MIF**
+### MIF @ DIF · 16:15
+Robots: **DIF 42% · X 22% · MIF 36%**, vārti 2.5–2.3
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VLH zem 1.5** | 39/100 | 2.42 | 2.60 | ❌ neizgāja |
-| 2 | **VLH uzvar (ieskaitot papildlaiku)** | 38/100 | 2.45 | 2.63 | ❌ neizgāja |
-| 3 | **virs 5.5** | 36/100 | 2.61 | 2.80 | ✅ izgāja |
+| 1 ★ | **DIF uzvar** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
+| 2 | **MIF virs 2.5** | 40/100 | 2.35 | 2.53 | ⏳ gaida |
+| 3 | **virs 5.5** | 34/100 | 2.75 | 2.95 | ⏳ gaida |
 
-### SAIK @ IFB · 20:00
-Robots: **IFB 32% · X 20% · SAIK 48%**, vārti 2.5–3.0 · gala rezultāts: **SAIK 4 - 1 IFB**
-
-| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
-|---|---|---|---|---|---|
-| 1 ★ | **SAIK zem 2.5** | 43/100 | 2.15 | 2.31 | ❌ neizgāja |
-| 2 | **IFB uzvar (ieskaitot papildlaiku)** | 42/100 | 2.20 | 2.37 | ❌ neizgāja |
-| 3 | **zem 4.5** | 37/100 | 2.53 | 2.72 | ❌ neizgāja |
-
-### OHK @ HV71 · 20:00
-Robots: **HV71 42% · X 21% · OHK 37%**, vārti 2.7–2.5 · gala rezultāts: **OHK 1 - 4 HV71**
+### TIK @ FBK · 16:15
+Robots: **FBK 65% · X 17% · TIK 18%**, vārti 3.4–1.9
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **zem 4.5** | 42/100 | 2.23 | 2.39 | ❌ neizgāja |
-| 2 | **HV71 uzvar** | 42/100 | 2.23 | 2.40 | ✅ izgāja |
-| 3 | **OHK zem 1.5** | 28/100 | 3.30 | 3.55 | ✅ izgāja |
+| 1 ★ | **virs 5.5** | 44/100 | 2.12 | 2.28 | ⏳ gaida |
+| 2 | **FBK virs 3.5** | 44/100 | 2.14 | 2.30 | ⏳ gaida |
+| 3 | **TIK zem 1.5** | 43/100 | 2.18 | 2.35 | ⏳ gaida |
 
-### TIK @ LHF · 20:00
-Robots: **LHF 55% · X 20% · TIK 26%**, vārti 3.0–2.1 · gala rezultāts: **TIK 0 - 2 LHF**
+### OHK @ SAIK · 19:00
+Robots: **SAIK 62% · X 17% · OHK 21%**, vārti 3.5–2.2
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LHF zem 2.5** | 42/100 | 2.20 | 2.36 | ✅ izgāja |
-| 2 | **zem 4.5** | 42/100 | 2.21 | 2.37 | ✅ izgāja |
-| 3 | **LHF -1.5** | 38/100 | 2.48 | 2.66 | ✅ izgāja |
+| 1 ★ | **OHK virs 2.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
+| 2 | **zem 4.5** | 34/100 | 2.74 | 2.94 | ⏳ gaida |
+| 3 | **SAIK zem 2.5** | 33/100 | 2.85 | 3.06 | ⏳ gaida |
+
+### FHC @ LHC · 19:00
+Robots: **LHC 32% · X 21% · FHC 47%**, vārti 2.3–2.7
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **LHC uzvar (ieskaitot papildlaiku)** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
+| 2 | **LHC virs 2.5** | 39/100 | 2.38 | 2.55 | ⏳ gaida |
+| 3 | **virs 5.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
+
+### HV71 @ VLH · 19:00
+Robots: **VLH 53% · X 20% · HV71 27%**, vārti 3.0–2.2
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **VLH zem 2.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 2 | **virs 5.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
+| 3 | **HV71 uzvar (ieskaitot papildlaiku)** | 37/100 | 2.51 | 2.70 | ⏳ gaida |
+
+### BIF @ RBK · 19:00
+Robots: **RBK 45% · X 21% · BIF 35%**, vārti 2.8–2.5
+
+| # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
+|---|---|---|---|---|---|
+| 1 ★ | **virs 5.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
+| 2 | **BIF uzvar** | 35/100 | 2.66 | 2.86 | ⏳ gaida |
+| 3 | **RBK virs 3.5** | 30/100 | 3.11 | 3.34 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
@@ -66,9 +75,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Dati | ~Optibet | Rezultāts |
 |---|---|---|---|---|
-| SAIK@IFB | **zem 5.5** | 53/100 | 1.74 | ✅ izgāja |
-| LHC@FBK | **FBK zem 3.5** | 52/100 | 1.77 | ✅ izgāja |
-| OHK@HV71 | **HV71 uzvar (ieskaitot papildlaiku)** | 52/100 | 1.78 | ✅ izgāja |
+| FHC@LHC | **virs 4.5** | 55/100 | 1.70 | ⏳ gaida |
+| OHK@SAIK | **SAIK zem 3.5** | 54/100 | 1.71 | ⏳ gaida |
+| MIF@DIF | **DIF uzvar (ieskaitot papildlaiku)** | 53/100 | 1.75 | ⏳ gaida |
 
 ## 🎲 Crazy Dazy — koef. ≥ 4
 
@@ -76,9 +85,9 @@ Izvēlētas tikai pēc robota statistikas (forma, reitingi, savainojumi, atpūta
 
 | Spēle | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| SAIK@IFB | **SAIK uzvar & virs 5.5** | 23/100 | 4.04 | 4.34 | ❌ neizgāja |
-| TIK@LHF | **LHF -2.5** | 23/100 | 4.13 | 4.44 | ❌ neizgāja |
-| DIF@BIF | **DIF uzvar** | 23/100 | 4.13 | 4.44 | ❌ neizgāja |
+| MIF@DIF | **DIF virs 3.5** | 23/100 | 4.04 | 4.34 | ⏳ gaida |
+| BIF@RBK | **zem 3.5** | 23/100 | 4.07 | 4.37 | ⏳ gaida |
+| FHC@LHC | **virs 6.5** | 23/100 | 4.07 | 4.38 | ⏳ gaida |
 
 ## Statistika
 
@@ -92,6 +101,7 @@ Crazy Dazy kopā: izgāja 5/27 (19%), robots gaidīja ~6.2, vienības -6.83
 
 | Mēnesis | 2.1+: uzvarēts | Vien. | ★ Reālākās no 2.1+ | Vien. | 1.7+ | Vien. | Crazy Dazy | Vien. |
 |---|---|---|---|---|---|---|---|---|
+| Janvāris 2027 (1.–31.01.) | – | – | – | – | – | – | – | – |
 | Decembris 2026 (1.–31.12.) | 53/126 | +0.66 | 19/42 | -0.60 | 10/21 | -3.44 | 2/21 | -12.96 |
 | Novembris 2026 (26.–30.11.) | 19/39 | +8.52 | 6/13 | +0.28 | 3/6 | -0.74 | 3/6 | +6.13 |
 
