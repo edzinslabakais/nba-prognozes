@@ -1,6 +1,6 @@
 # ⚽ Čempionu līga prognozes
 
-_Atjaunināts 01.01.2027 17:08 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 13:47 (Rīgas laiks)_
 
 ## Spēles 09.12. — 9 spēles, koef. ≥ 2.1 — izgāja 7/27
 

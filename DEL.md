@@ -1,6 +1,6 @@
 # 🏒 DEL prognozes
 
-_Atjaunināts 02.01.2027 12:54 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 13:48 (Rīgas laiks)_
 
 ## Spēles 02.01. — 3 spēles, koef. ≥ 2.1
 
