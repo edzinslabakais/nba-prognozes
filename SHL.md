@@ -1,6 +1,6 @@
 # 🏒 SHL prognozes
 
-_Atjaunināts 02.01.2027 15:54 (Rīgas laiks)_
+_Atjaunināts 02.01.2027 18:57 (Rīgas laiks)_
 
 ## Spēles 02.01. — 7 spēles, koef. ≥ 2.1
 
@@ -38,17 +38,17 @@ Robots: **SAIK 62% · X 17% · OHK 21%**, vārti 3.5–2.2
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **OHK virs 2.5** | 37/100 | 2.54 | 2.73 | ⏳ gaida |
-| 2 | **zem 4.5** | 34/100 | 2.74 | 2.94 | ⏳ gaida |
-| 3 | **SAIK zem 2.5** | 33/100 | 2.85 | 3.06 | ⏳ gaida |
+| 1 ★ | **OHK virs 2.5** | 37/100 | 2.53 | 2.72 | ⏳ gaida |
+| 2 | **zem 4.5** | 34/100 | 2.73 | 2.94 | ⏳ gaida |
+| 3 | **SAIK zem 2.5** | 33/100 | 2.84 | 3.05 | ⏳ gaida |
 
 ### FHC @ LHC · 19:00
 Robots: **LHC 32% · X 21% · FHC 47%**, vārti 2.3–2.7
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **LHC uzvar (ieskaitot papildlaiku)** | 43/100 | 2.19 | 2.35 | ⏳ gaida |
-| 2 | **LHC virs 2.5** | 39/100 | 2.38 | 2.55 | ⏳ gaida |
+| 1 ★ | **LHC uzvar (ieskaitot papildlaiku)** | 42/100 | 2.20 | 2.36 | ⏳ gaida |
+| 2 | **LHC virs 2.5** | 39/100 | 2.38 | 2.56 | ⏳ gaida |
 | 3 | **virs 5.5** | 38/100 | 2.47 | 2.65 | ⏳ gaida |
 
 ### HV71 @ VLH · 19:00
@@ -56,18 +56,18 @@ Robots: **VLH 53% · X 20% · HV71 27%**, vārti 3.0–2.2
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
-| 1 ★ | **VLH zem 2.5** | 43/100 | 2.17 | 2.34 | ⏳ gaida |
+| 1 ★ | **VLH zem 2.5** | 43/100 | 2.17 | 2.33 | ⏳ gaida |
 | 2 | **virs 5.5** | 42/100 | 2.21 | 2.38 | ⏳ gaida |
-| 3 | **HV71 uzvar (ieskaitot papildlaiku)** | 37/100 | 2.51 | 2.70 | ⏳ gaida |
+| 3 | **HV71 uzvar (ieskaitot papildlaiku)** | 37/100 | 2.50 | 2.69 | ⏳ gaida |
 
 ### BIF @ RBK · 19:00
-Robots: **RBK 45% · X 21% · BIF 35%**, vārti 2.8–2.5
+Robots: **RBK 44% · X 21% · BIF 35%**, vārti 2.8–2.5
 
 | # | Likme | Drošība | ~Optibet | Godīgais | Rezultāts |
 |---|---|---|---|---|---|
 | 1 ★ | **virs 5.5** | 43/100 | 2.15 | 2.32 | ⏳ gaida |
-| 2 | **BIF uzvar** | 35/100 | 2.66 | 2.86 | ⏳ gaida |
-| 3 | **RBK virs 3.5** | 30/100 | 3.11 | 3.34 | ⏳ gaida |
+| 2 | **BIF uzvar** | 35/100 | 2.65 | 2.85 | ⏳ gaida |
+| 3 | **RBK virs 3.5** | 30/100 | 3.12 | 3.35 | ⏳ gaida |
 
 ## 🛡 1.7+ — koef. ≥ 1.7
 
